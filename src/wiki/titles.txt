@@ -1,0 +1,120 @@
+t-ppf|Production–possibility frontier
+t-sd|Supply and demand
+t-el|Price elasticity of demand
+t-ext|Externality
+t-gdp|Gross domestic product
+t-cpi|Consumer price index
+t-adas|AD–AS model
+t-islm|IS–LM model
+t-fis|Fiscal multiplier
+t-mm|Money multiplier
+t-debt|Government debt
+t-solow|Solow–Swan model
+t-port|Modern portfolio theory
+t-bond|Yield curve
+t-gini|Gini coefficient
+t-ca|Comparative advantage
+t-did|Difference in differences
+t-pt|Prospect theory
+t-schools|Schools of economic thought
+intro|Economics
+posnorm|Normative economics
+systems|Economic system
+cpb|Cost curve
+mstruct|Market structure
+dev|Development economics
+intl|International economics
+public|Public economics
+monetary|Monetary economics
+financial|Financial economics
+env|Environmental economics
+labour|Labour economics
+health|Health economics
+edu|Economics of education
+energy|Energy economics
+climate|Economics of climate change mitigation
+inst|Institutional economics
+polecon|Political economy
+agri|Agricultural economics
+industrial|Industrial organization
+urban|Urban economics
+gender|Feminist economics
+islamic|Islamic banking and finance
+digital|Digital economy
+exper|Experimental economics
+welfare|Welfare economics
+resource|Natural resource economics
+transport|Transport economics
+unemp|Unemployment
+cycles|Business cycle
+fxr|Exchange rate regime
+bop|Balance of payments
+forecast|Economic forecasting
+cb|Central bank
+corpfin|Corporate finance
+personal|Personal finance
+intfin|International finance
+markets|Financial market
+deriv|Derivative (finance)
+banking|Bank
+finreg|Financial regulation
+incl|Financial inclusion
+green|Sustainable finance
+fintech|Financial technology
+sovdm|Sovereign default
+devfin|Development finance institution
+classical|Classical economics
+neoclass|Neoclassical economics
+keynes|Keynesian economics
+newk|New Keynesian economics
+monetarism|Monetarism
+austrian|Austrian school of economics
+marxian|Marxian economics
+postk|Post-Keynesian economics
+newclass|New classical macroeconomics
+supply|Supply-side economics
+mmt|Modern monetary theory
+endog|Endogenous growth theory
+schump|Creative destruction
+math|Mathematical economics
+stats|Econometrics
+ols|Ordinary least squares
+ts|Time series
+panel|Panel data
+cross|Cross-sectional data
+impact|Impact evaluation
+iv|Instrumental variables estimation
+rd|Regression discontinuity design
+psm|Propensity score matching
+ml|Machine learning
+spatial|Spatial econometrics
+io|Input–output model
+cba|Cost–benefit analysis
+fxrate|Exchange rate
+reserves|Foreign exchange reserves
+curacc|Current account
+emp|Labour force
+hdi|Human Development Index
+irates|Interest rate
+revexp|Government budget
+prod|Productivity
+bdst|Economy of Bangladesh
+bdfis|Ministry of Finance (Bangladesh)
+bdmon|Bangladesh Bank
+bdrev|National Board of Revenue
+bdrem|Remittance
+bdldc|Least developed countries
+bdclim|Climate change in Bangladesh
+bdplan|Planning Commission (Bangladesh)
+bdpov|Poverty in Bangladesh
+bdtrade|Textile industry in Bangladesh
+bddebt|External debt
+global|Economic globalization
+wto|World Trade Organization
+ims|International monetary systems
+imfwb|International Monetary Fund
+crises|Financial crisis
+flows|Capital account
+regional|Economic integration
+fdi|Foreign direct investment
+outlook|World Economic Outlook

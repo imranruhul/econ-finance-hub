@@ -85,3 +85,9 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - Each topic opens its own page: explanation, charts or interactive lab, mind map, a video lesson, links to go deeper, and Previous/Next buttons.
 - Videos: every topic has one YouTube lesson (list in `src/videos.py`, sources in `src/videos_pool.txt`). On GitHub Pages they play inside the page; inside the Claude app, which blocks embedded players, a tap opens YouTube.
 - Build: `python3 -I src/build.py src` after copying `base.html`, icons and logo into `src` (see Files above).
+
+## Three views on every topic (v4)
+- Each topic page has a switch: Quick overview, Detailed discussion, More sources. The choice is remembered.
+- Detailed learning notes come from Wikipedia (CC BY-SA 4.0), shortened, with a link to each article: `notes.json`, built by `src/wikiproc.py` from the titles in `src/wiki/titles.txt`. The page credits the source on every topic.
+- Mind maps are interactive: tap a branch to open it, pinch or use + and − to zoom, drag to move. Branches come from the hub's own key ideas and the article's section structure.
+- `notes.json` must sit next to `index.html`; the page loads it when you open the detailed view.

@@ -12,7 +12,8 @@ function vidHTML(k){var v=VIDS[k];if(!v)return '';var url='https://www.youtube.c
   :'<a class="vplay" href="'+url+'" target="_blank" rel="noopener"><span class="pbtn" aria-hidden="true">▶</span><span class="vt">'+esc(v.t)+'</span><span class="vs">Tap to watch on YouTube · '+v.d+'</span></a>';
  return '<h4>Video lesson</h4><div class="vframe">'+inner+'</div><p class="vmeta"><b>'+esc(v.t)+'</b> · '+esc(v.ch)+' · '+v.d+(v.x?'':' · <i>a related lesson on the wider topic</i>')+' · <a href="'+url+'" target="_blank" rel="noopener">Open on YouTube</a></p>'}
 function subTabs(a,cur){var A=NAV[a];return '<p class="crumb"><a href="#home">Home</a> › <a href="#area-'+a+'">'+esc(A.t)+'</a></p><nav class="chips" aria-label="Topics in '+esc(A.t)+'">'+
- A.items.map(function(it){return '<a class="chip'+(it.m?' on':'')+(it.k===cur?' cur':'')+'" href="'+itemHref(it)+'">'+esc(it.t)+'</a>'}).join('')+'</nav>'}
+ A.items.map(function(it){return chipHTML(it,it.k===cur)}).join('')+'</nav>'}
+function chipHTML(it,cur){return '<a class="chip'+(cur?' cur':'')+'" href="'+itemHref(it)+'">'+esc(it.t)+(it.m?'<span class="lab">lab</span>':'')+'</a>'}
 function pager(a,k){var L=NAV[a].items,i=-1;L.forEach(function(it,j){if(it.k===k)i=j});var p=L[i-1],n=L[i+1];
  return '<nav class="pager">'+(p?'<a href="'+itemHref(p)+'"><small>← Previous</small>'+esc(p.t)+'</a>':'<a href="#area-'+a+'"><small>← Back to</small>'+esc(NAV[a].t)+'</a>')+
  (n?'<a class="nx" href="'+itemHref(n)+'"><small>Next →</small>'+esc(n.t)+'</a>':'<a class="nx" href="#area-'+a+'"><small>All topics in</small>'+esc(NAV[a].t)+'</a>')+'</nav>'}
@@ -20,16 +21,33 @@ function centerCur(box){var c=box&&box.querySelector('.cur,.on-tab');if(c)box.sc
 function setTab(v){$$('#tabs a').forEach(function(t){t.classList.toggle('on-tab',t.dataset.v===v)});centerCur(sect('tabs'))}
 function renderArea(a){var A=NAV[a];lastArea=a;var mods=A.items.filter(function(i){return i.m}).length;
  sect('areapage').innerHTML='<p class="crumb"><a href="#home">Home</a> › '+esc(A.t)+'</p><h2 class="sec-h">'+esc(A.t)+'</h2><p class="sec-sub">'+esc(A.d)+' '+A.items.length+' topics'+(mods?', including '+mods+' full module'+(mods>1?'s':'')+' with interactive labs':'')+'. Every topic has a video lesson.</p>'+
- '<nav class="chips" aria-label="Topics">'+A.items.map(function(it){return '<a class="chip'+(it.m?' on':'')+'" href="'+itemHref(it)+'">'+esc(it.t)+'</a>'}).join('')+'</nav>'+
- '<div class="icards">'+A.items.map(function(it){return '<a class="icard" href="'+itemHref(it)+'"><span class="ty">'+(it.m?'Full module · lab · quiz':'Study guide · mind map')+'</span><h3>'+esc(it.t)+'</h3><p>'+esc(it.s)+'</p><span class="go">▶ Video · open topic →</span></a>'}).join('')+'</div>'}
-function renderGuide(k){var g=GD[k],a=areaOf(k)||g.a;lastArea=a;
- sect('gpage').innerHTML='<div class="dhead">'+subTabs(a,k)+'</div><p class="xcat">'+esc(AREAS[g.a])+' · Study guide</p><h2 class="sec-h">'+esc(g.t)+'</h2>'+
-  '<div class="vbox">'+vidHTML(k)+'</div>'+guideHTML(k)+'<h4>Go deeper: connected pages</h4><p class="note">Each link searches this topic on the named platform.</p>'+links(g.t,g.a)+pager(a,k);
- drawGuideFig(k)}
+ '<nav class="chips" aria-label="Topics">'+A.items.map(function(it){return chipHTML(it,false)}).join('')+'</nav>'+
+ '<div class="icards">'+A.items.map(function(it){return '<a class="icard" href="'+itemHref(it)+'"><span class="ty">'+(it.m?'Full module · interactive lab · quiz':'Study guide · notes · mind map')+'</span><h3>'+esc(it.t)+'</h3><p>'+esc(it.s)+'</p><span class="go">▶ Video · open topic →</span></a>'}).join('')+'</div>'}
+function renderGuide(k){var g=GD[k],a=areaOf(k)||g.a,gp=sect('gpage');lastArea=a;
+ gp.innerHTML='<div class="dhead">'+subTabs(a,k)+'</div><p class="xcat">'+esc(AREAS[g.a])+' · Study guide</p><h2 class="sec-h">'+esc(g.t)+'</h2>'+modesBar()+'<div id="gview"></div>'+pager(a,k);
+ function view(){var v=sect('gview');if(!v)return;var fig=(g.f&&FIGS[g.f]?'<h4>Figure</h4><div id="xfig'+k+'" class="xfig"></div><p class="note">'+FIGS[g.f].cap+'</p>':'')+extraFig(k,'xf2'+k),
+  ideas='<h4>Key ideas to master</h4><ol>'+g.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ol>',bd=g.b?'<h4>Bangladesh context</h4><p>'+esc(g.b)+'</p>':'';
+  var mods=(g.m||[]).map(function(id){var t=$('#'+id+' h3');return t?'<a href="#'+id+'" class="chip">'+esc(t.textContent)+'<span class="lab">lab</span></a>':''}).join('');
+  if(MODE==='s'){v.innerHTML=sourcesHTML(k,g.t,g.a,'<ul>'+g.r.map(function(r){return '<li>'+esc(r)+'</li>'}).join('')+'</ul>')+(mods?'<h4>Practise with full modules</h4><div class="chips wrapc">'+mods+'</div>':'');loadNotes().then(function(){if(sect('gview')===v&&MODE==='s')v.innerHTML=sourcesHTML(k,g.t,g.a,'<ul>'+g.r.map(function(r){return '<li>'+esc(r)+'</li>'}).join('')+'</ul>')+(mods?'<h4>Practise with full modules</h4><div class="chips wrapc">'+mods+'</div>':'')})}
+  else if(MODE==='d'){v.innerHTML='<div class="vbox">'+vidHTML(k)+'</div><h4>Overview</h4><p>'+esc(g.s)+'</p>'+ideas+fig+bd+'<h3 class="wh">Detailed learning notes</h3><div class="wiki"><p class="note">Loading notes…</p></div>'+(mods?'<h4>Practise with full modules</h4><div class="chips wrapc">'+mods+'</div>':'')+'<p class="note">Overview, key ideas and Bangladesh context are original summaries written for this hub. Check figures marked "verify" against the named source before citing.</p>';
+   drawGuideFig(k);drawExtra(k,'xf2'+k);loadNotes().then(function(){var w=$('.wiki',v);if(w&&sect('gview')===v)w.innerHTML=wikiHTML(k)})}
+  else{v.innerHTML='<div class="vbox">'+vidHTML(k)+'</div><h4>In brief</h4><p>'+esc(g.s)+'</p>'+ideas+'<h4>Mind map</h4><div class="mmwrap"></div>'+fig+bd;
+   drawGuideFig(k);drawExtra(k,'xf2'+k);var mw=$('.mmwrap',v);mmTree(mw,guideTree(k));loadNotes().then(function(){if(sect('gview')===v&&MODE==='q'&&NOTES[k])mmTree(mw,guideTree(k))})}}
+ bindModes(gp,view);view()}
 function renderModule(id){var d=sect(id),a=areaOf(id);if(!d||!a)return false;lastArea=a;
- $$('#topics .topic').forEach(function(t){t.style.display=t===d?'':'none'});d.open=true;
- sect('dhead').innerHTML=subTabs(a,id);sect('dfoot').innerHTML=pager(a,id);
- var vb=$('.vbox',d);if(vb&&!vb.dataset.done){vb.innerHTML=vidHTML(id)+'<h4>Go deeper: connected pages</h4><p class="note">Each link searches this topic on the named platform.</p>'+links($('h3',d).textContent,a);vb.dataset.done=1}
+ $$('#topics .topic').forEach(function(t){t.style.display='none'});d.open=true;
+ var title=$('h3',d).textContent;sect('dhead').innerHTML=subTabs(a,id)+'<p class="xcat">'+esc(AREAS[a])+' · Full module</p><h2 class="sec-h">'+esc(title)+'</h2>'+modesBar()+'<div id="mview"></div>';sect('dfoot').innerHTML='<div id="dwiki"></div>'+pager(a,id);
+ var vb=$('.vbox',d);if(vb&&!vb.dataset.done){vb.innerHTML=vidHTML(id)+'<h4>Go deeper: connected pages</h4><p class="note">Each link searches this topic on the named platform.</p>'+links(title,a);vb.dataset.done=1}
+ function view(){var v=sect('mview'),dw=sect('dwiki');if(!v)return;dw.innerHTML='';
+  if(MODE==='d'){d.style.display='';v.innerHTML='<p class="note">The full module follows: three levels, interactive lab, worked example, applications and quiz. Learning notes from the encyclopedia come after it.</p>';
+   dw.innerHTML='<h3 class="wh">More detailed learning notes</h3><div class="wiki"><p class="note">Loading notes…</p></div>';loadNotes().then(function(){var w=$('.wiki',dw);if(w&&sect('dwiki')===dw)w.innerHTML=wikiHTML(id)})}
+  else if(MODE==='s'){d.style.display='none';var fr=$$('.tb h4',d).filter(function(h){return /further reading/i.test(h.textContent)})[0];var rd=fr&&fr.nextElementSibling?fr.nextElementSibling.outerHTML:'';
+   v.innerHTML=sourcesHTML(id,title,a,rd);loadNotes().then(function(){if(sect('mview')===v&&MODE==='s')v.innerHTML=sourcesHTML(id,title,a,rd)})}
+  else{d.style.display='none';var intro=$('.tb > p',d),tk=$$('.tb h4',d).filter(function(h){return /takeaways/i.test(h.textContent)})[0];
+   v.innerHTML='<div class="vbox">'+vidHTML(id)+'</div>'+(intro?'<h4>In brief</h4>'+intro.outerHTML.replace('<b>Introduction.</b> ',''):'')+(tk&&tk.nextElementSibling?'<h4>Key takeaways</h4>'+tk.nextElementSibling.outerHTML:'')+'<h4>Mind map</h4><div class="mmwrap"></div><p><button type="button" class="bigbtn" id="todetail">Open the full module with its interactive lab →</button></p>';
+   var mw=$('.mmwrap',v);mmTree(mw,moduleTree(id));loadNotes().then(function(){if(sect('mview')===v&&MODE==='q'&&NOTES[id])mmTree(mw,moduleTree(id))});
+   sect('todetail').onclick=function(){setMode('d');$$('#dhead .modes button').forEach(function(x){x.setAttribute('aria-selected',String(x.dataset.m==='d'))});view();d.scrollIntoView()}}}
+ bindModes(sect('dhead'),view);view();
  return true}
 function route(){var h=decodeURIComponent(location.hash.slice(1));pageMode=false;
  if(!h||h==='home'||h==='learn'){showOnly(['hero','learn']);setTab('home')}

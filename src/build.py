@@ -73,7 +73,7 @@ src = src.replace('Bold green = open now. Grey = planned (see the roadmap in the
 src = src.replace(""" s+='<circle cx="'+X(d.x)+'" cy="'+Y(d.y)+'" r="5" """, """ s+='<circle cx="'+X(d.x)+'" cy="'+Y(d.y)+'" r="'+(d.r||5)+'" """)
 exec(open(os.path.join(D, 'shell.py'), encoding='utf-8').read())
 js = 'var GUIDES=' + json.dumps(G, ensure_ascii=False).replace('</', '<\\/') + ';\n' + open(os.path.join(D, 'guides.js'), encoding='utf-8').read()
-js += '\nvar NAV=' + jdump(NAV) + ';\nvar VIDS=' + jdump(VIDS) + ';\n' + open(os.path.join(D, 'app.js'), encoding='utf-8').read()
+js += '\nvar NAV=' + jdump(NAV) + ';\nvar VIDS=' + jdump(VIDS) + ';\n' + open(os.path.join(D, 'detail.js'), encoding='utf-8').read() + '\n' + open(os.path.join(D, 'app.js'), encoding='utf-8').read()
 assert '</script' not in js.lower()
 i = src.rfind('openHash();\n})();')
 assert i > 0
