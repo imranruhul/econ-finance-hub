@@ -3,6 +3,7 @@ import json, re, sys, base64, html, os
 D = sys.argv[1] if len(sys.argv) > 1 else '.'
 sys.path.insert(0, D)
 from guides import G
+from videos import video_json
 src = open(os.path.join(D, 'base.html'), encoding='utf-8').read()
 
 MOD = {
@@ -27,15 +28,16 @@ AREA = {
  'H': ('H. Bangladesh Economy','Bangladesh-specific study guides, with official sources.'),
  'I': ('I. International & Global','Trade, capital flows and the global system.'),
 }
+SHORT = {'A':'Foundations','B':'Fields & Branches','C':'Macroeconomics','D':'Finance','E':'Schools of Thought','F':'Quantitative Methods','G':'Indicators & Data','H':'Bangladesh','I':'International'}
 cards = []
 for a in 'ABCDEFGHI':
     t, d = AREA[a]
     li = ''.join('<li class="on"><a href="#%s">%s</a></li>' % (i, html.escape(l)) for i, l in MOD[a])
     li += ''.join('<li><a class="xg" href="#x-%s" data-x="%s">%s</a></li>' % (g['k'], g['k'], html.escape(g['t'].replace('Bangladesh: ', ''))) for g in G if g['a'] == a)
-    cards.append('<div class="cat"><h3>%s</h3><p>%s</p><ul>%s</ul></div>' % (html.escape(t), html.escape(d), li))
+    cards.append('<div class="cat"><h3><a class="alink" href="#area-%s">%s</a></h3><p>%s</p><ul>%s</ul><a class="aopen" href="#area-%s">Open %s →</a></div>' % (a, html.escape(t), html.escape(d), li, a, html.escape(SHORT[a])))
 learn = ('<section id="learn" class="wrap">\n<h2 class="sec-h">Subject areas</h2>\n'
- '<p class="sec-sub">Every item opens. Green items are full modules with levels, an interactive lab, worked examples and quizzes. '
- 'The others open a study guide with an overview, mind map, figure where useful, Bangladesh context, foundational reading and links to credible learning platforms.</p>\n'
+ '<p class="sec-sub">Pick a subject area to see its topics, or tap any topic to open its own page. Every topic page has a video lesson, a mind map and links to go deeper. '
+ 'Green topics are full modules with three levels, an interactive lab, worked examples and quizzes.</p>\n'
  '<div class="cats">' + ''.join(cards) + '</div>\n<p class="legend">Green = full module. Other items = study guide (%d in total).</p>\n</section>' % len(G))
 src = re.sub(r'<section id="learn" class="wrap">.*?</section>', lambda m: learn, src, count=1, flags=re.S)
 src = src.replace('.cat li a{color:var(--accent);font-weight:600;text-decoration:none}',
@@ -61,16 +63,7 @@ src = src.replace('<title>', head + '<title>', 1)
 src = src.replace('>3</div><div style="color:var(--muted);font-size:14px">levels in every module',
  '>%d</div><div style="color:var(--muted);font-size:14px">study guides with mind maps' % len(G))
 
-# dialog + css before footer
-dlg = ('<style>\n#xd{width:min(980px,94vw);max-height:90vh;border:1px solid var(--line);border-radius:12px;padding:0;background:var(--surface);color:var(--ink)}\n'
- '#xd::backdrop{background:rgba(10,15,25,.55)}#xbody{padding:18px 20px 24px;max-height:90vh;overflow:auto;position:relative}\n'
- '#xbody h2{font-family:var(--serif);color:var(--brand);margin:0 0 8px;font-size:26px}#xbody h4{font-family:var(--serif);color:var(--brand);font-size:17px;margin:16px 0 6px}\n'
- '.xcat{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.6px;margin:0 0 4px}\n'
- '.xclose{position:sticky;float:right;top:0;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;font-size:18px;padding:2px 10px;cursor:pointer}\n'
- '.xl-links{columns:2 220px;padding-left:18px}.xl-links li{margin:3px 0}.mmbox{margin:10px 0}.mm{max-width:600px}\n'
- '</style>\n<dialog id="xd" aria-label="Study guide"><div id="xbody"></div></dialog>\n')
-src = src.replace('<footer ', dlg + '<footer ', 1)
-
+#DIALOG_REMOVED
 # legacy text in guide/roadmap
 src = src.replace('<tr><td>1 · Now</td><td>Homepage, taxonomy, 19 modules, 18 labs, glossary, library, paths, reading list, dark mode</td></tr>',
  '<tr><td>1 · Now</td><td>Homepage, taxonomy, 19 full modules, 18 labs, %d study guides with mind maps and figures, glossary, library, paths, reading list, dark mode, app icon</td></tr>' % len(G))
@@ -78,7 +71,9 @@ src = src.replace('Bold green = open now. Grey = planned (see the roadmap in the
 
 # scripts
 src = src.replace(""" s+='<circle cx="'+X(d.x)+'" cy="'+Y(d.y)+'" r="5" """, """ s+='<circle cx="'+X(d.x)+'" cy="'+Y(d.y)+'" r="'+(d.r||5)+'" """)
+exec(open(os.path.join(D, 'shell.py'), encoding='utf-8').read())
 js = 'var GUIDES=' + json.dumps(G, ensure_ascii=False).replace('</', '<\\/') + ';\n' + open(os.path.join(D, 'guides.js'), encoding='utf-8').read()
+js += '\nvar NAV=' + jdump(NAV) + ';\nvar VIDS=' + jdump(VIDS) + ';\n' + open(os.path.join(D, 'app.js'), encoding='utf-8').read()
 assert '</script' not in js.lower()
 i = src.rfind('openHash();\n})();')
 assert i > 0

@@ -78,3 +78,10 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - Numbers in labs and worked examples are illustrative and labelled so.
 - Country figures cite source and period; values marked "verify" should be checked against the source before citing.
 - Video sections currently link to searches in named channels (MIT OpenCourseWare, Khan Academy, Marginal Revolution University). Individual embeds are added only after each video is checked.
+
+## How the app is organised (v3)
+- Tabs at the top: Home, the nine subject areas (A to I), Glossary, Library, Paths, Saved and About. The ☰ button opens a menu of every topic.
+- Each subject area opens its own page with sub-tabs (one per topic) and topic cards.
+- Each topic opens its own page: explanation, charts or interactive lab, mind map, a video lesson, links to go deeper, and Previous/Next buttons.
+- Videos: every topic has one YouTube lesson (list in `src/videos.py`, sources in `src/videos_pool.txt`). On GitHub Pages they play inside the page; inside the Claude app, which blocks embedded players, a tap opens YouTube.
+- Build: `python3 -I src/build.py src` after copying `base.html`, icons and logo into `src` (see Files above).

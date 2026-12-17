@@ -1,0 +1,85 @@
+CC|3ez10ADR_gM|Intro to Economics: Crash Course Econ #1|12:09
+CC|NI9TLDIPVcs|Specialization and Trade: Crash Course Economics #2|9:04
+CC|B43YEW2FvDs|Economic Systems and Macroeconomics: Crash Course Economics #3|10:18
+CC|g9aDizJpd_s|Supply and Demand: Crash Course Economics #4|10:22
+CC|d8uTB5XorBw|Macroeconomics: Crash Course Economics #5|13:43
+CC|UHiUYj5EA0w|Productivity and Growth: Crash Course Economics #6|8:51
+CC|T8-85cZRI9o|Inflation and Bubbles and Tulips: Crash Course Economics #7|10:25
+CC|otmgFQHbaDo|Fiscal Policy and Stimulus: Crash Course Economics #8|11:54
+CC|3sUCSGVYzI0|Deficits & Debts: Crash Course Economics #9|7:31
+CC|1dq7mMort9o|Monetary Policy and the Federal Reserve: Crash Course Economics #10|9:25
+CC|Dugn51K_6WA|Money and Finance: Crash Course Economics #11|10:36
+CC|GPOv72Awo68|How it Happened - The 2008 Financial Crisis: Crash Course Economics #12|11:25
+CC|BHw4NStQsT8|Recession, Hyperinflation, and Stagflation: Crash Course Economics #13|9:54
+CC|tZvjh1dxz08|Economic Schools of Thought: Crash Course Economics #14|10:05
+CC|geoe-6NBy10|Imports, Exports, and Exchange Rates: Crash Course Economics #15|10:11
+CC|9MpVjxxpExM|Globalization and Trade and Poverty: Crash Course Economics #16|9:02
+CC|0xMCWr0O3Hs|Income and Wealth Inequality: Crash Course Economics #17|10:16
+CC|3midaQqm7NM|Marginal Analysis, Roller Coasters, Elasticity, and Van Gogh: Crash Course Economics #18|11:33
+CC|eNxk5-EJFrY|Markets, Efficiency, and Price Signals: Crash Course Economics #19|11:01
+CC|01lKDkYSFDg|Price Controls, Subsidies, and the Risks of Good Intentions: Crash Course Economics #20|10:15
+CC|13JOGWzY8kE|Market Failures, Taxes, and Subsidies: Crash Course Economics #21|12:12
+CC|BlAfFgKQ5r8|Environmental Econ: Crash Course Economics #22|8:23
+CC|8lPbkHVxenU|Economics of Education: Crash Course Economics #23|10:26
+CC|UWImfFax8Ew|Revenue, Profits, and Price: Crash Course Economics #24|11:10
+CC|Sb_-wfmJnHA|Monopolies and Anti-Competitive Markets: Crash Course Economics #25|10:17
+CC|PCcVODWm-oY|Game Theory and Oligopoly: Crash Course Economics #26|9:56
+CC|dqxQ3E1bubI|Behavioral Economics: Crash Course Economics #27|10:34
+CC|mWwXmH-n5Bo|Labor Markets and Minimum Wage: Crash Course Economics #28|10:38
+CC|cbBKoyjFLUY|The Economics of Healthcare: Crash Course Economics #29|10:26
+CC|7Qtr_vA3Prw|Taxes: Crash Course Economics #31|12:29
+CC|joG6-QZc-fw|The Underground Economy: Crash Course Economics #32|9:02
+CC|4XQXiCLzyAw|The Economics of Immigration: Crash Course Economics #33|11:21
+CC|tAvA_cOeeOI|Foreign Aid and Remittance: Crash Course Economics #34|11:57
+CC|O-t8-Vq0HO0|The Economics of Happiness: Crash Course Economics #35|10:26
+KA|FBWJYH8DZ1g|Introduction to price elasticity of demand (Khan Academy)|8:40
+MRU|LQR7rO-I96A|The Solow Model and the Steady State|7:10
+MRU|eVAS-t83Tx0|Intro to the Solow Model of Economic Growth|5:17
+MRU|SljsIacQDbc|The Iron Logic of Diminishing Returns (Solow Model Explained)|5:03
+KHAN|yro2jLBfyDQ|LM part of the IS-LM model|7:49
+KHAN|pzQnc_0eZA8|Government spending and the IS-LM model|7:09
+KHAN|oLhohwfwf_U|Aggregate demand|13:53
+KHAN|3nbalsyibKU|Short run aggregate supply|12:15
+KHAN|hPkh8kOldU4|Keynesian economics|12:05
+KHAN|Sp322oNOQLA|Changes in the AD-AS Model and the Phillips curve|6:39
+KHAN|ntxMOKXHlfo|Monetary and fiscal policy|8:54
+KHAN|TXrOpjG4dUs|The business cycle|11:16
+KHAN|3mUi9IZb4T4|Overview of fractional reserve banking|8:28
+MRU|93_Va7I7Lgg|Fractional Reserve Banking and the Money Multiplier Made Simple|6:56
+KHAN|I7FDx4DPapw|Relationship between bond prices and interest rates|13:16
+KHAN|b_cAxh44aNQ|Introduction to the yield curve|9:57
+KHAN|Qh-M3_L4xYk|Introduction to bonds|8:42
+BL|NLgB2WGGKUw|Ben Lambert: Instrumental Variables - an introduction|13:35
+BL|zTG13T_zZyk|Ben Lambert: Introduction to econometrics|6:57
+MRU|eiffOVbYvNc|Introduction to Differences-in-Differences|11:22
+MRU|WwW8y5dZs80|Econometrics: The Path from Cause to Effect|4:21
+MRU|eoJUPd6104Q|Introduction to Instrumental Variables (IV)|12:57
+KHAN|ks33lMoxst0|Introduction to present value|10:20
+KHAN|733mgqrzNKs|Time value of money|8:17
+KHAN|nnl3x1wo25g|American call options|3:33
+KHAN|pr-u4LCFYEY|Introduction to the Black-Scholes formula|10:24
+KHAN|dirBYVjDk7A|Balance of payments: Current account|6:29
+IMF|QCpou31OCik|IMF: Ask an Economist - What is the IMF?|4:39
+CNBC|lN3qrFA4jXc|What's the difference between the IMF and the World Bank?|4:16
+KHAN|y8y-gaNbe4U|Gini Coefficient and Lorenz Curve|8:15
+KHAN|Rgr1vRjxzFg|Components of GDP|4:58
+KHAN|lBDT2w5Wl84|Real GDP and nominal GDP|8:04
+BL|aYx88zmTM0U|Ben Lambert: Panel data econometrics - an introduction|11:02
+BL|sFvV9b1cGFc|Ben Lambert: Fixed Effects estimators: an introduction|7:58
+BL|v70-kLB3BLM|Ben Lambert: Stationary vs non-stationary AR(1)|7:57
+BL|2GxWgIumPTA|Ben Lambert: Dickey Fuller test for unit root|5:49
+BL|-gmlyRRscXo|Ben Lambert: Time series vs cross sectional data|3:56
+KHAN|mv5zucjq60k|Risk and reward introduction|11:39
+COURSERA|4JAMYGi0d9o|Capital Asset Pricing Model (Yale, Financial Markets)|10:34
+TED|0zvrGiPkVcs|Esther Duflo: Social experiments to fight poverty|17:18
+TEDED|_gTgloPR0Aw|What's the best way to lift people out of poverty?|5:37
+AH|Sl-qgzF70IM|Ashley Hodgson: Prospect Theory: An Overview|13:14
+KHAN|W9MuBVpEc78|Natural, cyclical, structural, and frictional unemployment|5:39
+MRU|wiWursKR9Ao|What Is the Natural Rate of Unemployment?|2:15
+TEDX|6UCuWxWiMaQ|A history of microfinance - Muhammad Yunus (TEDxVienna)|23:47
+KHAN|AaR1mPrdbTc|Introduction to inflation|7:32
+KHAN|v7ZWTZ9NgU4|Phillips curve|8:47
+BL|RG7Wr2cCWj8|Ben Lambert: What is econometrics?|7:46
+IEF|g7BCWvKYw84|Understanding Sukuk (Islamic Bonds): Concepts, Types & Structuring|4:01
+WHO|radfzAMMd9Y|Why Bangladesh Became the World's Clothing Factory|6:10
+KHAN|vUOiOi-XaoQ|Unemployment|12:53

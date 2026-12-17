@@ -47,27 +47,16 @@ function links(t,a){var q=encodeURIComponent(t.replace(/^Bangladesh: /,'Banglade
  if(a==='D'||a==='G')L.splice(2,0,['Investopedia','https://www.investopedia.com/search?q='+q]);
  if(a==='H')L.unshift(['Bangladesh Bank, BBS and Finance Division','https://www.google.com/search?q=%28site%3Abb.org.bd+OR+site%3Abbs.gov.bd+OR+site%3Amof.gov.bd%29+'+encodeURIComponent(t.replace(/^Bangladesh: /,''))]);
  return '<ul class="xl-links">'+L.map(function(l){return '<li><a target="_blank" rel="noopener" href="'+l[1]+'">'+l[0]+'</a></li>'}).join('')+'</ul>'}
-var dlg=$('#xd');
-function openGuide(k,push){var g=GD[k];if(!g)return;
- var mods=(g.m||[]).map(function(id){var t=$('#'+id+' h3');return t?'<a href="#'+id+'" class="xmod">'+t.textContent+'</a>':''}).join(' · ');
- var h='<button class="xclose" type="button" aria-label="Close">✕</button><p class="xcat">'+AREAS[g.a]+' · Study guide</p><h2>'+esc(g.t)+'</h2>'+
- '<div class="g2"><div><h4>Overview</h4><p>'+esc(g.s)+'</p><h4>Key ideas to master</h4><ol>'+g.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ol></div><div><h4>Mind map</h4>'+mindmap(g.t,g.c)+'</div></div>'+
- (g.f&&FIGS[g.f]?'<h4>Figure</h4><div id="xfig'+k+'"></div><p class="note">'+FIGS[g.f].cap+'</p>':'')+
+/* study guide page body (rendered by the router into #gpage) */
+function guideHTML(k){var g=GD[k];if(!g)return '';
+ var mods=(g.m||[]).map(function(id){var t=$('#'+id+' h3');return t?'<a href="#'+id+'" class="chip on">'+esc(t.textContent)+'</a>':''}).join('');
+ return '<div class="g2"><div><h4>Overview</h4><p>'+esc(g.s)+'</p><h4>Key ideas to master</h4><ol>'+g.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ol></div><div><h4>Mind map</h4>'+mindmap(g.t,g.c)+'</div></div>'+
+ (g.f&&FIGS[g.f]?'<h4>Figure</h4><div id="xfig'+k+'" class="xfig"></div><p class="note">'+FIGS[g.f].cap+'</p>':'')+
  (g.b?'<h4>Bangladesh context</h4><p>'+esc(g.b)+'</p>':'')+
  '<h4>Foundational reading</h4><ul>'+g.r.map(function(r){return '<li>'+esc(r)+'</li>'}).join('')+'</ul>'+
- '<h4>Learn more on credible platforms</h4><p class="note">Each link runs a search for this topic on the named platform.</p>'+links(g.t,g.a)+
- (mods?'<h4>Practise with full modules</h4><p>'+mods+'</p>':'')+
- '<p class="note">Original summary written for this hub. Check figures marked "verify" against the named source before citing.</p>';
- $('#xbody').innerHTML=h;if(g.f&&FIGS[g.f])FIGS[g.f].d($('#xfig'+k));
- $('.xclose',dlg).onclick=function(){closeGuide()};
- $$('.xmod',dlg).forEach(function(a){a.addEventListener('click',function(){if(dlg.close)dlg.close();var d=$(a.getAttribute('href'));if(d)d.open=true})});
- if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
- $('#xbody').scrollTop=0;if(push!==false&&location.hash!=='#x-'+k)history.pushState(null,'','#x-'+k)}
-function closeGuide(){if(dlg.close)dlg.close();else dlg.removeAttribute('open');if(location.hash.indexOf('#x-')===0)history.pushState(null,'',location.pathname+location.search+'#learn')}
-dlg.addEventListener('click',function(e){if(e.target===dlg)closeGuide()});
-$$('a.xg').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openGuide(a.dataset.x)})});
-function guideHash(){var h=location.hash;if(h.indexOf('#x-')===0)openGuide(h.slice(3),false);else if(dlg.open&&dlg.close)dlg.close()}
-window.addEventListener('hashchange',guideHash);window.addEventListener('popstate',guideHash);
+ (mods?'<h4>Practise with full modules</h4><div class="chips wrapc">'+mods+'</div>':'')+
+ '<p class="note">Original summary written for this hub. Check figures marked "verify" against the named source before citing.</p>'}
+function drawGuideFig(k){var g=GD[k];if(g&&g.f&&FIGS[g.f]){var el=$('#xfig'+k);if(el)FIGS[g.f].d(el)}}
 /* mind maps inside full modules */
 $$('.topic').forEach(function(t){var terms=$$('.tb dt',t).map(function(d){return d.textContent});var lo=$$('.tb h4',t).filter(function(h){return /objectives/i.test(h.textContent)})[0];
  var obj=lo?$$('li',lo.nextElementSibling).map(function(l){return l.textContent.replace(/\.$/,'')}):[];var items=terms.concat(obj.slice(0,Math.max(0,6-terms.length)));
@@ -75,5 +64,4 @@ $$('.topic').forEach(function(t){var terms=$$('.tb dt',t).map(function(d){return
  var lead=$('.tb > p',t);if(lead)lead.insertAdjacentElement('afterend',box)});
 /* search also covers study guides */
 $('#q').addEventListener('input',function(){var q=this.value.trim().toLowerCase(),box=$('#qres');if(q.length<2)return;var gm=GUIDES.filter(function(g){return (g.t+' '+g.s+' '+g.c.join(' ')).toLowerCase().indexOf(q)>=0}).slice(0,8);
- if(gm.length){box.insertAdjacentHTML('afterbegin','<p style="margin:4px 0"><b>Study guides</b></p><ul>'+gm.map(function(g){return '<li><a href="#x-'+g.k+'" class="xg" data-x="'+g.k+'">'+esc(g.t)+'</a></li>'}).join('')+'</ul>');box.style.display='block';$$('a.xg',box).forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openGuide(a.dataset.x)})})}});
-guideHash();
+ if(gm.length){box.insertAdjacentHTML('afterbegin','<p style="margin:4px 0"><b>Study guides</b></p><ul>'+gm.map(function(g){return '<li><a href="#x-'+g.k+'" class="xg" data-x="'+g.k+'">'+esc(g.t)+'</a></li>'}).join('')+'</ul>');box.style.display='block';}});
