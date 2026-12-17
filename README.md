@@ -91,3 +91,10 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - Detailed learning notes come from Wikipedia (CC BY-SA 4.0), shortened, with a link to each article: `notes.json`, built by `src/wikiproc.py` from the titles in `src/wiki/titles.txt`. The page credits the source on every topic.
 - Mind maps are interactive: tap a branch to open it, pinch or use + and − to zoom, drag to move. Branches come from the hub's own key ideas and the article's section structure.
 - `notes.json` must sit next to `index.html`; the page loads it when you open the detailed view.
+
+## Nested tabs (v5)
+- Level 1: subject areas (top bar). Each area opens an overview page: overall concept, main components, a mind map and its topics (`src/areas.py`).
+- Level 2: topics inside the area, in a sideways-scrolling row.
+- Level 3: inside each topic: Overview, Full module (for modules), its components, All notes and Sources.
+- Level 4 and deeper: parts of a component, each with its own page, as far as the notes go (up to five levels).
+- Glossary has a letter row; Paths and About have section rows.

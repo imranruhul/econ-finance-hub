@@ -14,6 +14,8 @@ for a in 'ABCDEFGHI':
     items += [{'k': g['k'], 't': g['t'].replace('Bangladesh: ', ''), 'm': 0, 's': cut(g['s'])} for g in G if g['a'] == a]
     t, d = AREA[a]
     NAV[a] = {'t': t, 'd': d, 'short': SHORT[a], 'items': items}
+from areas import OV as _OV
+AOV = {a: [list(v[0]), [list(c) for c in v[1]]] for a, v in _OV.items()}
 VIDS = video_json(D, [g['k'] for g in G] + list(intro))
 
 # viewport + search meta
@@ -116,6 +118,14 @@ body.pm .topic>summary{cursor:default}
 body.pm .topic>summary h3,body.pm .topic>summary .cat{display:none}
 .xfig{max-width:620px}
 @media(max-width:600px){.modes button{font-size:13px}}
+.lrow{margin:4px 0 6px}.lrow .rl{display:block;font-size:12px;font-weight:700;letter-spacing:.4px;color:var(--muted);text-transform:uppercase;margin:6px 2px 2px}
+.lrow.l2 .chip{background:var(--surface)}
+.lrow.l3 .chips{border-bottom:1px solid var(--line);gap:2px;padding-bottom:0}.lrow.l3 .chip{border:0;border-radius:0;border-bottom:3px solid transparent;background:transparent;min-height:44px}
+.lrow.l3 .chip.cur{background:transparent;color:var(--accent);border-bottom-color:var(--accent)}.lrow.l3 .chip.cur .lab{background:var(--surface2);color:var(--muted)}
+.lrow.l4 .chip{min-height:38px;font-size:13px;background:var(--surface2);border-color:transparent}.lrow.l4 .chip.cur{background:var(--brand);color:var(--bg)}
+.lead{font-size:17px;color:var(--muted);max-width:760px}.comp li{margin:6px 0}.comps .icard h3{font-size:17px}
+.wiki-intro{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:10px 0}
+a.bigbtn{display:inline-flex;align-items:center;text-decoration:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 '''
