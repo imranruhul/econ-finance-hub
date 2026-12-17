@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economics & Finance Knowledge Hub</title>
+<style>
+:root{--bg:#f7f5f0;--surface:#ffffff;--surface2:#efece4;--ink:#1b2333;--muted:#5a6475;--line:#dcd7cb;--brand:#1f3a5f;--accent:#0f7c74;--gold:#b5832a;--red:#b4443a;--c1:#1f6fb2;--c2:#c2532f;--c3:#2e8b57;--c4:#8a5cb8;--serif:Georgia,"Iowan Old Style","Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11151c;--surface:#181e28;--surface2:#212937;--ink:#e6e8ec;--muted:#a3acba;--line:#2f3a4b;--brand:#8db4e2;--accent:#4fc2b8;--gold:#e0b25a;--red:#e57a6f;--c1:#6fb0ee;--c2:#f08b62;--c3:#6ccf94;--c4:#c39af0}}
+:root[data-theme="dark"]{--bg:#11151c;--surface:#181e28;--surface2:#212937;--ink:#e6e8ec;--muted:#a3acba;--line:#2f3a4b;--brand:#8db4e2;--accent:#4fc2b8;--gold:#e0b25a;--red:#e57a6f;--c1:#6fb0ee;--c2:#f08b62;--c3:#6ccf94;--c4:#c39af0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:hidden}
+a{color:var(--accent)}h1,h2,h3{font-family:var(--serif);line-height:1.25}
+</style>
+</head>
+<body>
+<header>
+<div style="background:#1f3a5f;color:#fff;padding:10px 16px;font-size:14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between">
+<strong style="font-family:var(--serif);font-size:17px;letter-spacing:.3px">Econ<span style="color:#e0b25a"> &amp; </span>Finance Knowledge Hub</strong>
+<nav style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+<a href="#learn" style="color:#fff;text-decoration:none">Learn</a>
+<a href="#topics" style="color:#fff;text-decoration:none">Modules</a>
+<a href="#paths" style="color:#fff;text-decoration:none">Paths</a>
+<a href="#glossary" style="color:#fff;text-decoration:none">Glossary</a>
+<a href="#library" style="color:#fff;text-decoration:none">Library</a>
+<a href="#guide" style="color:#fff;text-decoration:none">Guide</a>
+<button id="themeBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px;cursor:pointer">Dark / light</button>
+</nav>
+</div>
+<div style="max-width:1120px;margin:0 auto;padding:40px 16px 28px">
+<p style="margin:0 0 8px;color:var(--gold);font-weight:600;letter-spacing:1px;text-transform:uppercase;font-size:13px">An open learning institution for economics and finance</p>
+<h1 style="margin:0 0 14px;font-size:clamp(30px,5vw,48px);color:var(--brand)">From scarcity to sovereign debt: learn economics the way it is practised</h1>
+<p style="margin:0 0 20px;max-width:760px;font-size:18px;color:var(--muted)">Structured modules at three levels, interactive models you can move, worked examples, Bangladesh applications and a reference library built on credible sources. Use it as a course, an encyclopedia or a personal research desk.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+<input id="q" type="search" placeholder="Search modules, terms, resources (e.g. elasticity, Gini, yield curve)" aria-label="Search the hub" style="flex:1 1 320px;min-width:0;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-size:16px">
+<a href="#paths" style="padding:12px 18px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600">Start a learning path</a>
+</div>
+<div id="qres" style="display:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:16px"></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0 22px;font-size:14px;color:var(--muted)">
+<span>Show level:</span>
+<button class="lvbtn" data-show="all" type="button" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer">All</button>
+<button class="lvbtn" data-show="b" type="button" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer">Beginner</button>
+<button class="lvbtn" data-show="i" type="button" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer">Intermediate</button>
+<button class="lvbtn" data-show="a" type="button" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer">Advanced</button>
+<a href="#reading" style="margin-left:auto;color:var(--accent)">My reading list (<span id="bmCount">0</span>)</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px">
+<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">19</div><div style="color:var(--muted);font-size:14px">fully developed modules</div></div>
+<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">18</div><div style="color:var(--muted);font-size:14px">interactive models and calculators</div></div>
+<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">3</div><div style="color:var(--muted);font-size:14px">levels in every module</div></div>
+<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">9</div><div style="color:var(--muted);font-size:14px">subject areas in the taxonomy</div></div>
+</div>
+</div>
+</header>
+
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:28px 16px}
+.sec-h{font-size:clamp(24px,3.5vw,32px);color:var(--brand);margin:0 0 6px}
+.sec-sub{color:var(--muted);margin:0 0 20px;max-width:780px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.cat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;border-top:4px solid var(--brand)}
+.cat h3{margin:0 0 4px;font-size:19px}.cat p{margin:0 0 10px;color:var(--muted);font-size:14px}
+.cat ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.cat li{font-size:13px;padding:2px 9px;border-radius:999px;background:var(--surface2);color:var(--muted)}
+.cat li a{color:var(--accent);font-weight:600;text-decoration:none}
+.cat li.on{background:transparent;border:1px solid var(--accent)}
+.legend{font-size:13px;color:var(--muted);margin-top:12px}
+</style>
+<section id="learn" class="wrap">
+<h2 class="sec-h">Subject areas</h2>
+<p class="sec-sub">The full content taxonomy. Highlighted items are fully developed modules you can open now; grey items are planned and listed so the structure is visible, not to look complete.</p>
+<div class="cats">
+<div class="cat"><h3>A. Foundations of Economics</h3><p>Core concepts every learner needs first.</p><ul>
+<li>Introduction to Economics</li><li>Positive vs normative</li><li>Economic systems</li>
+<li class="on"><a href="#t-ppf">Scarcity, choice &amp; opportunity cost</a></li>
+<li class="on"><a href="#t-sd">Supply, demand &amp; equilibrium</a></li>
+<li class="on"><a href="#t-el">Elasticity</a></li>
+<li>Consumer &amp; producer behaviour</li><li>Market structures</li>
+<li class="on"><a href="#t-ext">Market failure &amp; externalities</a></li></ul></div>
+<div class="cat"><h3>B. Fields &amp; Branches</h3><p>Development, public, monetary, environmental, behavioural, labour, energy, climate, Islamic economics and more.</p><ul>
+<li class="on"><a href="#t-gini">Development: inequality</a></li>
+<li class="on"><a href="#t-ext">Environmental: externalities</a></li>
+<li class="on"><a href="#t-pt">Behavioural: prospect theory</a></li>
+<li>Labour</li><li>Health</li><li>Energy</li><li>Climate</li><li>Institutional</li><li>Political economy</li><li>Agricultural</li><li>Urban &amp; spatial</li><li>Gender</li><li>Islamic economics</li><li>Digital</li><li>Experimental</li></ul></div>
+<div class="cat"><h3>C. Macroeconomic Analysis</h3><p>Measuring and managing the whole economy.</p><ul>
+<li class="on"><a href="#t-gdp">National income accounting</a></li>
+<li class="on"><a href="#t-cpi">Inflation &amp; CPI</a></li>
+<li class="on"><a href="#t-adas">AD–AS model</a></li>
+<li class="on"><a href="#t-islm">IS–LM model</a></li>
+<li class="on"><a href="#t-fis">Fiscal policy &amp; multipliers</a></li>
+<li class="on"><a href="#t-mm">Money supply &amp; banking</a></li>
+<li class="on"><a href="#t-debt">Public debt sustainability</a></li>
+<li class="on"><a href="#t-solow">Economic growth (Solow)</a></li>
+<li>Unemployment</li><li>Business cycles</li><li>Exchange-rate regimes</li><li>Balance of payments</li><li>Forecasting &amp; modelling</li></ul></div>
+<div class="cat"><h3>D. Finance &amp; Financial Economics</h3><p>Markets, instruments, risk and institutions.</p><ul>
+<li class="on"><a href="#t-port">Risk, return &amp; portfolio theory</a></li>
+<li class="on"><a href="#t-bond">Bonds, interest rates &amp; yield curves</a></li>
+<li>Corporate finance</li><li>Derivatives</li><li>Banking &amp; intermediation</li><li>Financial regulation</li><li>Financial inclusion</li><li>Climate &amp; green finance</li><li>FinTech</li><li>Sovereign debt management</li></ul></div>
+<div class="cat"><h3>E. Schools of Thought</h3><p>How economic ideas evolved and where they disagree.</p><ul>
+<li class="on"><a href="#t-schools">Classical to MMT: comparison table</a></li>
+<li>Keynesian (deep dive)</li><li>Monetarism</li><li>Austrian</li><li>Marxian</li><li>Post-Keynesian</li><li>New Classical</li><li>Endogenous growth</li><li>Schumpeterian</li></ul></div>
+<div class="cat"><h3>F. Quantitative Methods</h3><p>Mathematics, econometrics and causal inference.</p><ul>
+<li class="on"><a href="#t-did">Difference-in-differences</a></li>
+<li>Regression analysis</li><li>Time series</li><li>Panel data</li><li>Instrumental variables</li><li>Regression discontinuity</li><li>Propensity score matching</li><li>Machine learning in economics</li><li>Input–output &amp; SAM</li><li>Cost–benefit analysis</li></ul></div>
+<div class="cat"><h3>G. Indicators &amp; Data</h3><p>How headline numbers are built and read.</p><ul>
+<li class="on"><a href="#t-gdp">GDP growth</a></li><li class="on"><a href="#t-cpi">Inflation &amp; CPI</a></li><li class="on"><a href="#t-debt">Fiscal balance &amp; debt</a></li><li class="on"><a href="#t-gini">Inequality</a></li>
+<li>Exchange rates</li><li>Reserves</li><li>Current account</li><li>Employment &amp; poverty</li><li>HDI</li></ul></div>
+<div class="cat"><h3>H. Bangladesh Economy</h3><p>Every module carries a Bangladesh context block. A dedicated section is next on the roadmap.</p><ul>
+<li>Structural transformation</li><li>Fiscal policy &amp; budget</li><li>Monetary policy &amp; banking</li><li>Revenue mobilisation</li><li>Remittances &amp; FDI</li><li>LDC graduation</li><li>Climate &amp; energy</li><li>Development planning &amp; SDGs</li></ul></div>
+<div class="cat"><h3>I. International &amp; Global</h3><p>Trade, capital flows and the global system.</p><ul>
+<li class="on"><a href="#t-ca">Comparative advantage</a></li>
+<li>Globalisation</li><li>WTO &amp; trade agreements</li><li>International monetary system</li><li>IMF &amp; World Bank</li><li>Global financial crises</li><li>Capital flows</li></ul></div>
+</div>
+<p class="legend">Bold green = open now. Grey = planned (see the roadmap in the Guide).</p>
+</section>
+
+<style>
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.path{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.path h3{margin:0 0 6px;font-size:18px}.path .who{font-size:13px;color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
+.path ol{margin:8px 0 0;padding-left:20px}.path li{margin:3px 0}
+</style>
+<section id="paths" class="wrap">
+<h2 class="sec-h">Learning paths</h2>
+<p class="sec-sub">Ordered routes through the modules. Each step lists its prerequisite logic, so you can jump in at your level.</p>
+<div class="paths">
+<div class="path"><div class="who">Beginner · 6 modules</div><h3>How markets work</h3><ol>
+<li><a href="#t-ppf">Scarcity &amp; opportunity cost</a></li><li><a href="#t-sd">Supply &amp; demand</a></li><li><a href="#t-el">Elasticity</a></li><li><a href="#t-ext">Market failure</a></li><li><a href="#t-ca">Comparative advantage</a></li><li><a href="#t-pt">Behavioural economics</a></li></ol></div>
+<div class="path"><div class="who">Intermediate · 7 modules</div><h3>Macroeconomics for policy</h3><ol>
+<li><a href="#t-gdp">National income accounting</a></li><li><a href="#t-cpi">Inflation &amp; CPI</a></li><li><a href="#t-adas">AD–AS</a></li><li><a href="#t-islm">IS–LM</a></li><li><a href="#t-fis">Fiscal multipliers</a></li><li><a href="#t-mm">Money supply</a></li><li><a href="#t-debt">Debt sustainability</a></li></ol></div>
+<div class="path"><div class="who">Intermediate · 4 modules</div><h3>Finance essentials</h3><ol>
+<li><a href="#t-bond">Bonds &amp; yield curves</a></li><li><a href="#t-port">Risk, return &amp; portfolios</a></li><li><a href="#t-mm">Money &amp; banking</a></li><li><a href="#t-debt">Sovereign debt</a></li></ol></div>
+<div class="path"><div class="who">Advanced · 5 modules</div><h3>Growth, development &amp; evidence</h3><ol>
+<li><a href="#t-solow">Solow growth model</a></li><li><a href="#t-gini">Lorenz curve &amp; Gini</a></li><li><a href="#t-did">Difference-in-differences</a></li><li><a href="#t-schools">Schools of thought</a></li><li><a href="#t-debt">r − g debt dynamics</a></li></ol></div>
+</div>
+</section>
+
+<style>
+.topic{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:0 0 12px;overflow:hidden}
+.topic>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.topic>summary::-webkit-details-marker{display:none}
+.topic>summary .cat{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.6px;min-width:150px}
+.topic>summary h3{margin:0;font-size:20px;flex:1 1 260px}
+.topic>summary .lv{font-size:12px;color:var(--muted)}
+.topic[open]>summary{border-bottom:1px solid var(--line);background:var(--surface2)}
+.tb{padding:8px 16px 18px}
+.tb h4{font-family:var(--serif);font-size:17px;color:var(--brand);margin:18px 0 6px}
+.tb p,.tb li{max-width:820px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.tb dl{margin:0}.tb dt{font-weight:700}.tb dd{margin:0 0 6px;color:var(--muted)}
+.pill{display:inline-block;font:700 11px var(--sans);padding:2px 8px;border-radius:999px;margin-right:6px;vertical-align:2px;color:#fff}
+.pill.b{background:#2e8b57}.pill.i{background:#1f6fb2}.pill.a{background:#8a5cb8}
+.lvl{border-left:3px solid var(--line);padding-left:12px;margin:10px 0}
+.lvl[data-l="b"]{border-color:#2e8b57}.lvl[data-l="i"]{border-color:#1f6fb2}.lvl[data-l="a"]{border-color:#8a5cb8}
+.eq{font-family:"Cambria Math",Cambria,Georgia,serif;background:var(--surface2);border-radius:6px;padding:8px 12px;margin:8px 0;overflow-x:auto;white-space:nowrap}
+.lab{border:1px solid var(--accent);border-radius:10px;padding:12px;margin:14px 0;background:var(--bg)}
+.lab .lt{font-weight:700;color:var(--accent);margin:0 0 6px}
+.ctrls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px 14px;margin:8px 0}
+.ctrls label{font-size:13px;color:var(--muted);display:block}
+.ctrls input[type=range]{width:100%}
+.ctrls input[type=number]{width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+.out{font-size:15px;background:var(--surface);border-radius:6px;padding:8px 10px;margin-top:6px}
+.chart{width:100%;max-width:640px;height:auto;display:block;margin:6px 0}
+.note{font-size:13px;color:var(--muted)}
+.tb details.q{background:var(--surface2);border-radius:6px;padding:6px 10px;margin:6px 0}
+.tb details.q summary{cursor:pointer;font-weight:600}
+.rel a{margin-right:10px}
+.bm{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;font-size:12px;padding:2px 8px;cursor:pointer}
+.bm.on{border-color:var(--gold);color:var(--gold)}
+.ill{font-size:12px;color:var(--red);font-weight:600}
+</style>
+<section id="topics" class="wrap">
+<h2 class="sec-h">Learning modules</h2>
+<p class="sec-sub">Every module follows the same 17-part template: introduction, objectives, beginner, intermediate and advanced explanations, key terms, models and equations, an interactive lab, worked example, real-world, Bangladesh and comparative applications, videos, reading, takeaways, assessment and related modules. Tap a module to open it. Numbers in labs and worked examples are illustrative unless a source and period are given.</p>
+
+<details class="topic" id="t-ppf"><summary><span class="cat">A · Foundations</span><h3>Scarcity, Choice and Opportunity Cost</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-ppf">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Resources such as labour, land, capital and time are limited, while wants are not. Every choice therefore gives something up. This idea, opportunity cost, is the starting point of all economic reasoning, from a household budget to a national development plan.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Define scarcity and opportunity cost.</li><li>Read and draw a production possibility frontier (PPF).</li><li>Explain why a PPF is usually bowed outward.</li><li>Show growth and efficiency on a PPF.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Scarcity</dt><dd>Limited resources relative to wants.</dd><dt>Opportunity cost</dt><dd>The value of the best alternative given up.</dd><dt>PPF</dt><dd>Maximum combinations of two goods an economy can produce with given resources and technology.</dd><dt>Productive efficiency</dt><dd>Producing on, not inside, the PPF.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>If you spend an evening studying, the opportunity cost is whatever you would otherwise have done, such as working a paid shift. A country faces the same problem: workers building roads cannot at the same time be growing rice. A PPF draws this trade-off as a curve.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><p>Points on the frontier are efficient; points inside it signal unemployment or waste; points outside are unattainable today. The PPF is concave (bowed out) because resources are not equally suited to every use: moving more of them into one good draws in less suitable resources, so the opportunity cost of that good rises. This is the law of increasing opportunity cost. Better technology or more resources shift the frontier outward, which is economic growth.</p>
+<div class="eq">Opportunity cost of one more unit of X = − ΔY / ΔX = |slope of the PPF| (the marginal rate of transformation, MRT)</div></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>With two goods produced from one resource L, X = f(L<sub>X</sub>), Y = g(L<sub>Y</sub>) and L<sub>X</sub> + L<sub>Y</sub> = L̄. Along the frontier dY/dX = − g′(L<sub>Y</sub>) / f′(L<sub>X</sub>). With diminishing marginal products (f″, g″ &lt; 0) the MRT rises as X expands, which gives concavity. In competitive equilibrium the MRT equals the relative price p<sub>X</sub>/p<sub>Y</sub>, linking production choices to prices.</p>
+<p>The lab uses an elliptical frontier X²/a² + Y²/b² = 1, for which MRT = (b²X)/(a²Y).</p></div>
+<div class="lab" data-w="ppf"><p class="lt">Interactive lab: production possibility frontier</p><p class="note">Move the sliders to grow each sector and to pick a production point. Needs JavaScript.</p></div>
+<h4>Worked example</h4><ol><li>An economy can make at most 100 tonnes of rice (a) or 80 units of cloth (b).</li><li>At X = 60 rice, Y = 80 × √(1 − 0.36) = 80 × 0.8 = 64 cloth.</li><li>MRT = (80² × 60)/(100² × 64) = 384,000/640,000 = 0.6. One more tonne of rice costs about 0.6 units of cloth here.</li><li>At X = 90, Y = 80 × √0.19 ≈ 34.9 and MRT ≈ 1.65: rice has become much costlier in cloth terms.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> governments trade off current consumption against investment; health spending against education.</li><li><b>Bangladesh:</b> the budget choice between Annual Development Programme (ADP) capital spending and recurrent spending such as subsidies and interest is a PPF-style trade-off within a fixed resource envelope.</li><li><b>Comparative:</b> East Asian economies that shifted resources toward investment grew their frontier faster but accepted lower consumption at the time.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="production possibilities frontier opportunity cost"></ul></div>
+<div><h4>Further reading</h4><ul><li>CORE Econ, <i>The Economy</i>, Unit 3 (free online, <a href="https://www.core-econ.org" target="_blank" rel="noopener">core-econ.org</a>).</li><li>Mankiw, N. G. <i>Principles of Economics</i>, Ch. 2.</li><li>Robbins, L. (1932). <i>An Essay on the Nature and Significance of Economic Science</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Every choice has an opportunity cost.</li><li>The PPF shows efficient, inefficient and unattainable output.</li><li>Rising opportunity cost bows the frontier outward; growth shifts it out.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. A point inside the PPF means…</summary><p>Resources are unemployed or used inefficiently. Output of both goods could rise without giving anything up.</p></details>
+<details class="q"><summary>2. Why is the PPF usually bowed outward?</summary><p>Resources are specialised, so moving them into one good means using less suitable inputs, which raises its opportunity cost.</p></details>
+<details class="q"><summary>Practice problem</summary><p>Using the lab's default (a = 100, b = 80), find the opportunity cost of rice at X = 30. Answer: Y = 80√(1−0.09) ≈ 76.3, MRT = 6400×30/(10000×76.3) ≈ 0.25.</p></details>
+<p><b>Discussion:</b> Is the opportunity cost of public health spending the same in a recession as in a boom? Why?</p>
+<p class="rel"><b>Related:</b> <a href="#t-sd">Supply and demand</a><a href="#t-ca">Comparative advantage</a><a href="#t-solow">Growth</a></p>
+</div></details>
+
+<details class="topic" id="t-sd"><summary><span class="cat">A · Foundations</span><h3>Supply, Demand and Market Equilibrium</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-sd">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Supply and demand explain how prices form in competitive markets and how they respond to shocks such as a poor harvest, a tax or a rise in income. It is the most used model in economics.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>State the laws of demand and supply.</li><li>Find equilibrium price and quantity algebraically and graphically.</li><li>Distinguish movements along a curve from shifts of a curve.</li><li>Analyse a per-unit tax and its incidence.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Quantity demanded</dt><dd>Amount buyers want at a given price.</dd><dt>Equilibrium</dt><dd>Price at which quantity demanded equals quantity supplied.</dd><dt>Surplus / shortage</dt><dd>Excess supply above, excess demand below equilibrium.</dd><dt>Tax incidence</dt><dd>Who actually bears a tax, buyers or sellers.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>When onions get expensive, people buy fewer (demand slopes down) and farmers want to sell more (supply slopes up). The market settles where the two meet. If a flood destroys crops, supply falls, the price rises and less is sold.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><p>Demand shifts with income, prices of substitutes and complements, tastes, expectations and the number of buyers. Supply shifts with input costs, technology, taxes and subsidies, and the number of sellers. A per-unit tax t drives a wedge between the price buyers pay and the price sellers keep. The side of the market that is less price-responsive bears more of the tax.</p>
+<div class="eq">Q<sub>d</sub> = a − bP &nbsp;&nbsp; Q<sub>s</sub> = c + d(P − t) &nbsp;&nbsp;⇒&nbsp;&nbsp; P* = (a − c + d·t)/(b + d), &nbsp; Q* = a − bP*</div>
+<p class="note">a: demand intercept, b: demand slope, c: supply intercept, d: supply slope, t: per-unit tax collected from sellers, P*: price buyers pay.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Market demand aggregates individual demands derived from utility maximisation; supply aggregates marginal cost curves of profit-maximising firms. In linear form the buyer share of a small tax is dP*/dt = d/(b + d), which equals ε<sub>s</sub>/(ε<sub>s</sub> − ε<sub>d</sub>) in elasticity form. Deadweight loss of the tax is ½·t·ΔQ. Stability (Walrasian tâtonnement) requires excess demand to fall as price rises.</p></div>
+<div class="lab" data-w="sd"><p class="lt">Interactive lab: market equilibrium and tax</p><p class="note">Shift demand, supply and the tax. Needs JavaScript.</p></div>
+<h4>Worked example</h4><ol><li>Q<sub>d</sub> = 100 − 2P, Q<sub>s</sub> = 10 + 3P, no tax.</li><li>Set equal: 100 − 2P = 10 + 3P ⇒ 5P = 90 ⇒ P* = 18, Q* = 64.</li><li>Add t = 5 on sellers: Q<sub>s</sub> = 10 + 3(P − 5). Then P* = (90 + 15)/5 = 21, Q* = 58.</li><li>Buyers pay 3 more, sellers keep 16 (2 less). Revenue = 5 × 58 = 290; deadweight loss = ½ × 5 × 6 = 15.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> fuel prices, housing rents and food prices after harvest shocks.</li><li><b>Bangladesh:</b> seasonal spikes in onion, rice and potato prices around supply disruptions and import restrictions are standard supply-shift cases; the Trading Corporation of Bangladesh (TCB) sales are an attempt to shift effective supply to low-income buyers.</li><li><b>Comparative:</b> price ceilings on rent in many cities produce persistent shortages, as the model predicts.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="supply and demand equilibrium"></ul></div>
+<div><h4>Further reading</h4><ul><li>CORE Econ, <i>The Economy</i>, Unit 8.</li><li>Varian, H. <i>Intermediate Microeconomics</i>, Ch. 1 and 16.</li><li>Marshall, A. (1890). <i>Principles of Economics</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Equilibrium is where quantity demanded equals quantity supplied.</li><li>Shifts change equilibrium; price changes move along curves.</li><li>Tax burden falls more on the less elastic side.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Incomes rise and the good is normal. What happens?</summary><p>Demand shifts right: price and quantity both rise.</p></details>
+<details class="q"><summary>2. If supply is perfectly inelastic, who pays a tax?</summary><p>Sellers bear all of it; the buyer price does not change.</p></details>
+<details class="q"><summary>Practice problem</summary><p>Q<sub>d</sub> = 120 − 4P, Q<sub>s</sub> = 4P. Find P* and Q*. Answer: P* = 15, Q* = 60.</p></details>
+<p><b>Discussion:</b> When are price controls on essential food justified, and what complementary policies reduce the shortages they create?</p>
+<p class="rel"><b>Related:</b> <a href="#t-el">Elasticity</a><a href="#t-ext">Market failure</a><a href="#t-cpi">Inflation</a></p>
+</div></details>
+
+<details class="topic" id="t-el"><summary><span class="cat">A · Foundations</span><h3>Elasticity</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-el">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Elasticity measures how strongly one variable responds to another. It tells a finance ministry whether a tax rise will raise revenue, a firm whether a price cut will raise sales revenue, and a regulator who bears a levy.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Compute price, income and cross-price elasticities.</li><li>Use the midpoint (arc) method.</li><li>Link elasticity to total revenue.</li><li>Explain determinants of elasticity.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Price elasticity of demand</dt><dd>% change in quantity ÷ % change in price.</dd><dt>Elastic / inelastic</dt><dd>|ε| &gt; 1 / |ε| &lt; 1.</dd><dt>Income elasticity</dt><dd>Positive for normal goods, negative for inferior goods.</dd><dt>Cross-price elasticity</dt><dd>Positive for substitutes, negative for complements.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>Salt and medicine are necessities: people buy almost the same amount even if prices rise, so demand is inelastic. A particular brand of soft drink has many substitutes, so a small price rise loses many buyers: demand is elastic.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">ε<sub>d</sub> (midpoint) = [(Q₂ − Q₁)/((Q₁ + Q₂)/2)] ÷ [(P₂ − P₁)/((P₁ + P₂)/2)]</div><p>If demand is elastic, cutting price raises total revenue (P × Q); if inelastic, raising price raises revenue. Elasticity is higher with more substitutes, a larger budget share, a longer time horizon and a narrower market definition.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Point elasticity ε = (∂Q/∂P)(P/Q) = ∂lnQ/∂lnP, which is why log-log regressions estimate elasticities directly. Marginal revenue MR = P(1 + 1/ε), so a profit-maximising monopolist always prices where |ε| &gt; 1 and sets the Lerner markup (P − MC)/P = −1/ε. The Ramsey rule for optimal commodity taxation sets tax rates inversely to demand elasticities, subject to equity concerns.</p></div>
+<div class="lab" data-w="el"><p class="lt">Interactive lab: elasticity and revenue calculator</p><p class="note">Enter two price–quantity points. Needs JavaScript.</p></div>
+<h4>Worked example</h4><ol><li>Price rises from 40 to 50; quantity falls from 200 to 160.</li><li>%ΔQ = −40/180 = −22.2%; %ΔP = 10/45 = 22.2%.</li><li>ε = −1.0: unit elastic. Revenue: 8,000 before, 8,000 after, unchanged.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> tobacco taxes work as revenue tools because cigarette demand is inelastic in the short run, and as health tools because it is more elastic among young people and over time.</li><li><b>Bangladesh:</b> revenue estimates for supplementary duty changes in the budget depend on assumed elasticities of the taxed goods; poorly estimated elasticities are one source of revenue shortfalls.</li><li><b>Comparative:</b> fuel demand elasticities are low in the short run everywhere, but higher in the long run where public transport alternatives exist.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="price elasticity of demand"></ul></div>
+<div><h4>Further reading</h4><ul><li>Varian, <i>Intermediate Microeconomics</i>, Ch. 15.</li><li>Ramsey, F. P. (1927). "A Contribution to the Theory of Taxation." <i>Economic Journal</i> 37(145).</li><li>Deaton, A. &amp; Muellbauer, J. (1980). <i>Economics and Consumer Behavior</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Elasticity is a ratio of percentage changes, so it is unit-free.</li><li>Revenue rises with price only when demand is inelastic.</li><li>Elasticity matters for tax incidence, pricing and policy design.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Income elasticity of −0.3 means…</summary><p>The good is inferior: buying falls 0.3% when income rises 1%.</p></details>
+<details class="q"><summary>2. Why are long-run elasticities larger?</summary><p>People and firms have time to find substitutes and change habits and equipment.</p></details>
+<details class="q"><summary>Practice problem</summary><p>Price 10 → 12, quantity 100 → 90. Midpoint ε? Answer: (−10/95)/(2/11) ≈ −0.58, inelastic.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-sd">Supply and demand</a><a href="#t-fis">Fiscal policy</a></p>
+</div></details>
+
+<details class="topic" id="t-ext"><summary><span class="cat">A · Foundations / B · Environmental</span><h3>Market Failure and Externalities</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-ext">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Markets can fail to deliver efficient outcomes. Externalities, public goods, asymmetric information and market power are the main reasons. Understanding them justifies, and also limits, government intervention.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Name the main sources of market failure.</li><li>Show a negative externality and its deadweight loss.</li><li>Compute a Pigouvian tax.</li><li>Compare taxes, regulation, permits and Coasian bargaining.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Externality</dt><dd>A cost or benefit falling on people outside a transaction.</dd><dt>Public good</dt><dd>Non-rival and non-excludable.</dd><dt>Pigouvian tax</dt><dd>A tax equal to marginal external cost at the optimum.</dd><dt>Adverse selection</dt><dd>Hidden information before a deal (Akerlof's "lemons").</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>A brick kiln pays for coal but not for the smoke that harms nearby families. Because the harm is not in its costs, it produces more than is good for society. Making the polluter pay for the harm brings production back toward the right level.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">MSC = MPC + MEC. &nbsp;Market: MPB = MPC. &nbsp;Social optimum: MPB = MSC. &nbsp;Pigouvian tax t* = MEC at Q<sub>opt</sub></div><p>With linear MPB = a − bQ, MPC = c + dQ and constant MEC = e: Q<sub>m</sub> = (a − c)/(b + d), Q<sub>opt</sub> = (a − c − e)/(b + d), deadweight loss = ½·e·(Q<sub>m</sub> − Q<sub>opt</sub>).</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Coase (1960) showed that with well-defined property rights and zero transaction costs, bargaining reaches efficiency whoever holds the rights; real transaction costs explain why this rarely happens for diffuse pollution. Weitzman (1974) showed price instruments (taxes) beat quantity instruments (caps) when marginal benefit of abatement is flatter than marginal cost, and vice versa. Public goods satisfy the Samuelson condition Σ MRS = MRT.</p></div>
+<div class="lab" data-w="ext"><p class="lt">Interactive lab: negative externality and Pigouvian tax</p><p class="note">Change the external cost and see the market and social outcomes. Needs JavaScript.</p></div>
+<h4>Worked example</h4><ol><li>MPB = 100 − Q, MPC = 20 + Q, MEC = 20.</li><li>Market: 100 − Q = 20 + Q ⇒ Q<sub>m</sub> = 40.</li><li>Optimum: 100 − Q = 40 + Q ⇒ Q<sub>opt</sub> = 30.</li><li>Pigouvian tax = 20 per unit; deadweight loss removed = ½ × 20 × 10 = 100.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> carbon taxes and emission trading systems (for example the EU ETS) price greenhouse-gas externalities.</li><li><b>Bangladesh:</b> brick kiln air pollution around Dhaka and industrial effluent in rivers are textbook negative externalities; the Department of Environment regulates kilns through licensing and technology rules (a command-and-control approach).</li><li><b>Comparative:</b> Sweden has had a carbon tax since 1991; India uses coal cess and clean-energy funds.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="negative externality pigouvian tax"></ul></div>
+<div><h4>Further reading</h4><ul><li>Pigou, A. C. (1920). <i>The Economics of Welfare</i>.</li><li>Coase, R. (1960). "The Problem of Social Cost." <i>Journal of Law and Economics</i> 3.</li><li>Akerlof, G. (1970). "The Market for 'Lemons'." <i>Quarterly Journal of Economics</i> 84(3).</li><li>Weitzman, M. (1974). "Prices vs. Quantities." <i>Review of Economic Studies</i> 41(4).</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Externalities make private and social costs differ.</li><li>A tax equal to marginal external damage restores efficiency.</li><li>The best instrument depends on information and transaction costs.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Is national defence a public good? Why?</summary><p>Yes. One person's protection does not reduce another's (non-rival), and residents cannot be excluded (non-excludable).</p></details>
+<details class="q"><summary>2. Does a positive externality cause over- or under-production?</summary><p>Under-production, so a subsidy can raise welfare (for example vaccination).</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-sd">Supply and demand</a><a href="#t-pt">Behavioural economics</a></p>
+</div></details>
+
+<details class="topic" id="t-gdp"><summary><span class="cat">C · Macro / G · Indicators</span><h3>National Income Accounting: GDP, GNI, NNP and Saving</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-gdp">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> GDP is the headline measure of an economy's output. Knowing how it is built, and what it leaves out, is essential for reading budgets, growth targets and debt ratios, which are almost always expressed as shares of GDP.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Explain the production, income and expenditure approaches.</li><li>Move from GDP to GNI, NNP and national saving.</li><li>Distinguish nominal and real GDP and the GDP deflator.</li><li>State the limits of GDP as a welfare measure.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>GDP</dt><dd>Market value of final goods and services produced within a country in a period.</dd><dt>GNI</dt><dd>GDP plus net primary income from abroad.</dd><dt>NNP / NNI</dt><dd>Net of depreciation (consumption of fixed capital).</dd><dt>GDP deflator</dt><dd>Nominal GDP ÷ real GDP × 100.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>GDP adds up everything a country produces in a year, counting each item once at its final sale. A shirt sold to a shopper counts; the cotton and thread inside it do not count separately, because their value is already in the shirt's price.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">GDP = C + I + G + (X − M) &nbsp;&nbsp; GNI = GDP + NPI<sub>abroad</sub> &nbsp;&nbsp; NNP = GNP − depreciation</div><div class="eq">Gross national saving = GNDI − C − G = I + CA &nbsp;(GNDI adds net current transfers such as remittances)</div><p>The three approaches give the same total in principle; in practice a statistical discrepancy appears. Real GDP values output at base-year (or chain-linked) prices, so its growth measures volume change, not price change.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>The System of National Accounts 2008 (SNA 2008, UN et al.) is the international standard; a 2025 update (SNA 2025) has been adopted and countries are moving toward it. Chain-linked volume indices avoid base-year substitution bias but are not additive across components. The saving–investment identity S − I = CA links domestic accounts to the balance of payments; with the government split out, (S<sub>p</sub> − I) + (T − G) = CA, the "twin deficits" accounting relation.</p></div>
+<div class="lab" data-w="gdp"><p class="lt">Interactive lab: GDP, GNI and NNP calculator</p><p class="note">Enter expenditure components. Needs JavaScript.</p></div>
+<h4>Worked example (illustrative numbers)</h4><ol><li>C = 700, I = 250, G = 120, X = 150, M = 220 (billion).</li><li>GDP = 700 + 250 + 120 + 150 − 220 = 1,000.</li><li>Net primary income from abroad = −15 ⇒ GNI = 985.</li><li>Depreciation = 80 ⇒ NNI ≈ 905.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> IMF and rating agencies quote deficits, debt and tax revenue as % of GDP, so a GDP revision changes every ratio.</li><li><b>Bangladesh:</b> the Bangladesh Bureau of Statistics (BBS) compiles GDP on a July–June fiscal year and rebased the series to 2015-16 prices. Because remittances are current transfers, Bangladesh's gross national disposable income and national saving sit well above GDP-based measures. Check the latest BBS release for current figures.</li><li><b>Comparative:</b> Ireland's GDP is inflated by multinational profit shifting, so its central bank publishes modified GNI (GNI*) instead.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="GDP national income accounting expenditure approach"></ul></div>
+<div><h4>Further reading</h4><ul><li>UN, EC, IMF, OECD, World Bank. <i>System of National Accounts 2008</i> (<a href="https://unstats.un.org/unsd/nationalaccount/" target="_blank" rel="noopener">UN Statistics Division</a>).</li><li>Stiglitz, Sen &amp; Fitoussi (2009). <i>Report by the Commission on the Measurement of Economic Performance and Social Progress</i>.</li><li>Coyle, D. (2014). <i>GDP: A Brief but Affectionate History</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>GDP counts final output once; three approaches should agree.</li><li>GNI and disposable income matter for remittance-receiving economies.</li><li>GDP is a measure of activity, not of welfare.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Is a remittance from Dubai part of Bangladesh's GDP?</summary><p>No. It is a current transfer. It enters gross national disposable income, not GDP or GNI.</p></details>
+<details class="q"><summary>2. Nominal GDP rose 12% and the deflator rose 7%. Real growth?</summary><p>About 4.7% ((1.12/1.07) − 1).</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-cpi">Inflation</a><a href="#t-fis">Fiscal policy</a><a href="#t-debt">Debt</a></p>
+</div></details>
+
+<details class="topic" id="t-cpi"><summary><span class="cat">C · Macro / G · Indicators</span><h3>Inflation and the Consumer Price Index</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-cpi">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Inflation is a sustained rise in the general price level. It erodes real incomes, redistributes between borrowers and lenders, and is the main target of most central banks.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Build a Laspeyres price index.</li><li>Compute point-to-point and 12-month average inflation.</li><li>Convert nominal values to real values.</li><li>Distinguish demand-pull, cost-push and expectations-driven inflation.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>CPI</dt><dd>Cost of a fixed basket relative to a base period.</dd><dt>Core inflation</dt><dd>Excludes volatile items such as food and energy.</dd><dt>Real interest rate</dt><dd>Nominal rate minus expected inflation (Fisher).</dd><dt>Deflation</dt><dd>A falling general price level.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>If a family's usual monthly shopping cost Tk 20,000 last year and Tk 21,800 now, prices of that basket rose 9%. If wages rose only 6%, the family is worse off in real terms.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">CPI<sub>t</sub> = Σ p<sub>t</sub>q<sub>0</sub> / Σ p<sub>0</sub>q<sub>0</sub> × 100 &nbsp;&nbsp; π<sub>t</sub> = (CPI<sub>t</sub>/CPI<sub>t−12</sub> − 1) × 100</div><div class="eq">Real value = Nominal value ÷ (CPI/100) &nbsp;&nbsp; Fisher: (1 + i) = (1 + r)(1 + π<sup>e</sup>) ≈ r + π<sup>e</sup></div><p>A fixed-weight index overstates cost-of-living increases because households substitute toward relatively cheaper goods (substitution bias).</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>The quantity theory MV = PY implies, in growth rates, π ≈ μ + v − g. The expectations-augmented Phillips curve π<sub>t</sub> = π<sup>e</sup><sub>t</sub> − β(u<sub>t</sub> − u<sub>n</sub>) + ε<sub>t</sub> separates demand pressure from supply shocks. New Keynesian models replace it with π<sub>t</sub> = βE<sub>t</sub>π<sub>t+1</sub> + κx<sub>t</sub>. Exchange-rate pass-through matters greatly in import-dependent economies.</p></div>
+<div class="lab" data-w="cpi"><p class="lt">Interactive lab: two-good CPI and real-value converter</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>Basket: 10 kg rice at Tk 50, 2 litres oil at Tk 160. Base cost = 500 + 320 = 820.</li><li>Now rice is Tk 58 and oil Tk 190: cost = 580 + 380 = 960.</li><li>Index = 960/820 × 100 = 117.1, inflation 17.1%.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> central banks such as the Fed, ECB and Bank of England target around 2% inflation.</li><li><b>Bangladesh:</b> BBS publishes CPI monthly with national, urban and rural indices and food and non-food splits. Bangladesh experienced persistently high inflation after 2022, linked to exchange-rate depreciation, global commodity prices and domestic supply factors; Bangladesh Bank tightened policy in response. Check the latest BBS and Bangladesh Bank releases for figures.</li><li><b>Comparative:</b> Sri Lanka's 2022 crisis and Türkiye's 2021–23 episode show how currency collapse and policy credibility drive inflation.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="inflation consumer price index explained"></ul></div>
+<div><h4>Further reading</h4><ul><li>ILO, IMF et al. (2020). <i>Consumer Price Index Manual: Concepts and Methods</i>.</li><li>Friedman, M. (1968). "The Role of Monetary Policy." <i>American Economic Review</i> 58(1).</li><li>Mishkin, F. <i>The Economics of Money, Banking and Financial Markets</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>The CPI tracks a fixed basket; inflation is its percentage change.</li><li>Always compare nominal values in real terms.</li><li>Expectations and the exchange rate shape inflation dynamics.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Nominal rate 9%, expected inflation 10%. Real rate?</summary><p>About −1% (exactly 1.09/1.10 − 1 ≈ −0.9%). Savers lose purchasing power.</p></details>
+<details class="q"><summary>2. Why is food inflation especially harmful for poor households?</summary><p>Food has a larger budget share for them, so their personal inflation rate is higher than the headline average.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-adas">AD–AS</a><a href="#t-mm">Money supply</a><a href="#t-bond">Interest rates</a></p>
+</div></details>
+
+<details class="topic" id="t-adas"><summary><span class="cat">C · Macroeconomic Analysis</span><h3>Aggregate Demand and Aggregate Supply</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-adas">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> The AD–AS model shows how output and the price level respond to demand shocks (such as a fiscal stimulus) and supply shocks (such as an oil-price spike). It frames the classic policy dilemma between stabilising output and stabilising prices.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Explain the slopes of AD, SRAS and LRAS.</li><li>Analyse demand and supply shocks.</li><li>Explain stagflation.</li><li>Describe self-correction toward potential output.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Aggregate demand</dt><dd>Total spending on output at each price level.</dd><dt>SRAS</dt><dd>Output firms supply when some prices or wages are sticky.</dd><dt>LRAS</dt><dd>Vertical at potential output Y<sub>n</sub>.</dd><dt>Output gap</dt><dd>(Y − Y<sub>n</sub>)/Y<sub>n</sub>.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>When everyone spends more, firms sell more and raise prices. When costs jump, for example fuel, firms produce less and charge more. The first raises output and prices together; the second raises prices while output falls.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">AD: Y = A − αP &nbsp;&nbsp; SRAS: P = P<sup>e</sup> + β(Y − Y<sub>n</sub>) &nbsp;&nbsp; LRAS: Y = Y<sub>n</sub></div><div class="eq">Equilibrium: Y* = (A − αP<sup>e</sup> + αβY<sub>n</sub>)/(1 + αβ)</div><p class="note">A: autonomous demand (fiscal and monetary stance, confidence); α: AD slope; P<sup>e</sup>: expected price level; β: SRAS slope.</p><p>Over time P<sup>e</sup> adjusts toward actual P, shifting SRAS until output returns to Y<sub>n</sub>.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Modern teaching replaces AD with a monetary-policy rule (the AD–AS or IS–MP–PC framework: Romer 2000; Carlin &amp; Soskice). The three-equation New Keynesian model, IS: x<sub>t</sub> = E<sub>t</sub>x<sub>t+1</sub> − σ(i<sub>t</sub> − E<sub>t</sub>π<sub>t+1</sub> − r<sup>n</sup>), Phillips curve and a Taylor rule, delivers the same intuitions with forward-looking expectations.</p></div>
+<div class="lab" data-w="adas"><p class="lt">Interactive lab: AD–AS shocks</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>A = 200, α = 1, P<sup>e</sup> = 100, β = 0.5, Y<sub>n</sub> = 100.</li><li>Y* = (200 − 100 + 50)/1.5 = 100; P* = 100. Economy at potential.</li><li>Demand boom: A = 230 ⇒ Y* = 120, P* = 110. Output above potential, inflationary pressure.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> the 1970s oil shocks were adverse supply shocks producing stagflation; 2020–21 combined demand stimulus with supply bottlenecks.</li><li><b>Bangladesh:</b> fuel and electricity price adjustments and import-cost increases after the 2022 taka depreciation act as cost-push (SRAS) shocks, while remittance-financed consumption supports AD.</li><li><b>Comparative:</b> economies with credible inflation targets see smaller second-round effects because expectations stay anchored.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="aggregate demand aggregate supply model"></ul></div>
+<div><h4>Further reading</h4><ul><li>Blanchard, O. <i>Macroeconomics</i>, Ch. 9–10.</li><li>Carlin, W. &amp; Soskice, D. <i>Macroeconomics: Institutions, Instability, and the Financial System</i>.</li><li>Romer, D. (2000). "Keynesian Macroeconomics without the LM Curve." <i>Journal of Economic Perspectives</i> 14(2).</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Demand shocks move output and prices in the same direction.</li><li>Supply shocks move them in opposite directions.</li><li>In the long run output returns to potential; only prices change.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Why is stagflation a dilemma for a central bank?</summary><p>Tightening fights inflation but deepens the output fall; easing supports output but adds to inflation.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-islm">IS–LM</a><a href="#t-cpi">Inflation</a><a href="#t-fis">Fiscal policy</a></p>
+</div></details>
+
+<details class="topic" id="t-islm"><summary><span class="cat">C · Macroeconomic Analysis</span><h3>The IS–LM Model</h3><span class="lv">Intermediate → Advanced</span><button class="bm" type="button" data-id="t-islm">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> IS–LM, formalised by Hicks (1937) from Keynes's <i>General Theory</i>, shows how goods markets and money markets jointly determine output and the interest rate in the short run. It remains the workhorse for thinking about fiscal–monetary interaction and crowding out.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Derive the IS and LM curves.</li><li>Solve for equilibrium Y and r.</li><li>Show fiscal crowding out and monetary transmission.</li><li>Explain the liquidity trap.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>IS curve</dt><dd>(Y, r) pairs where planned spending equals output.</dd><dt>LM curve</dt><dd>(Y, r) pairs where money demand equals money supply.</dd><dt>Crowding out</dt><dd>Higher public spending raises r and reduces private investment.</dd><dt>Liquidity trap</dt><dd>Flat LM at very low rates; money policy loses traction.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>When the government spends more, incomes rise, people want more cash for transactions, and if the money supply is fixed, interest rates rise. Higher rates discourage some private investment, so the boost to output is smaller than the spending itself would suggest.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">IS: Y = k(Ā − b·r), &nbsp; k = 1/(1 − c(1 − t)), &nbsp; Ā = C₀ + I₀ + G</div><div class="eq">LM: M/P = eY − h·r &nbsp;⇒&nbsp; r = (eY − M/P)/h</div><div class="eq">Y* = k(Ā + (b/h)(M/P)) / (1 + k·b·e/h)</div><p class="note">c: marginal propensity to consume; t: tax rate; b: investment sensitivity to r; e: income sensitivity of money demand; h: interest sensitivity of money demand.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>The fiscal policy multiplier in IS–LM is dY/dG = k/(1 + kbe/h), smaller than k because of crowding out, and approaching k as h → ∞ (liquidity trap). Adding open-economy capital mobility gives Mundell–Fleming: under floating rates and perfect mobility fiscal policy is ineffective and monetary policy is strong; under fixed rates the reverse. Modern central banks set r directly, making LM horizontal at the policy rate (the IS–MP approach).</p></div>
+<div class="lab" data-w="islm"><p class="lt">Interactive lab: IS–LM</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>c = 0.8, t = 0.25 ⇒ k = 1/(1 − 0.6) = 2.5. Ā = 400, b = 20, e = 0.5, h = 50, M/P = 300.</li><li>Y* = 2.5(400 + 0.4×300)/(1 + 2.5×20×0.5/50) = 2.5×520/1.5 ≈ 866.7.</li><li>r* = (0.5 × 866.7 − 300)/50 ≈ 2.67%.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> after 2008 and in 2020, advanced economies faced near-zero rates, where fiscal policy was more powerful, as IS–LM predicts.</li><li><b>Bangladesh:</b> large government borrowing from banks can raise lending rates and squeeze private sector credit growth, a crowding-out channel regularly discussed in Bangladesh Bank's Monetary Policy Statements.</li><li><b>Comparative:</b> Japan's long period at the zero lower bound is the classic liquidity-trap case.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="IS LM model macroeconomics"></ul></div>
+<div><h4>Further reading</h4><ul><li>Hicks, J. R. (1937). "Mr. Keynes and the 'Classics'." <i>Econometrica</i> 5(2).</li><li>Keynes, J. M. (1936). <i>The General Theory of Employment, Interest and Money</i>.</li><li>Mankiw, N. G. <i>Macroeconomics</i>, Ch. 11–12.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>IS–LM jointly determines short-run Y and r.</li><li>Crowding out shrinks fiscal multipliers unless money policy accommodates.</li><li>In a liquidity trap fiscal policy is relatively more effective.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. What happens to r and Y if the central bank expands M/P?</summary><p>LM shifts right: r falls, investment and Y rise.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-fis">Fiscal multipliers</a><a href="#t-mm">Money supply</a><a href="#t-adas">AD–AS</a></p>
+</div></details>
+
+<details class="topic" id="t-fis"><summary><span class="cat">C · Macro / B · Public Finance</span><h3>Fiscal Policy and Multipliers</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-fis">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Fiscal policy uses government spending, taxes and transfers to influence demand, distribution and long-run growth. The multiplier tells us how much output changes per taka of fiscal action, a number at the centre of every budget debate.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Derive spending, tax and balanced-budget multipliers.</li><li>Explain leakages: saving, taxes and imports.</li><li>Distinguish automatic stabilisers and discretionary policy.</li><li>Assess what evidence says about multiplier size.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>MPC</dt><dd>Share of an extra taka of disposable income consumed.</dd><dt>Automatic stabilisers</dt><dd>Taxes and transfers that move with the cycle without new decisions.</dd><dt>Primary balance</dt><dd>Fiscal balance excluding interest payments.</dd><dt>Ricardian equivalence</dt><dd>Debt-financed tax cuts do not change demand if households save for future taxes.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>When the government pays a contractor, the contractor's workers spend part of their wages at shops, shopkeepers spend part of that, and so on. Each round is smaller because some money is saved, taxed or spent on imports. The total effect is the multiplier.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">Spending multiplier k<sub>G</sub> = 1 / [1 − c(1 − t) + m]</div><div class="eq">Lump-sum tax multiplier k<sub>T</sub> = −c / [1 − c(1 − t) + m]</div><p class="note">c: MPC; t: marginal tax rate; m: marginal propensity to import. With t = m = 0 the balanced-budget multiplier equals 1.</p><p>These are simple Keynesian multipliers with fixed prices and interest rates; they are upper bounds when crowding out, supply constraints or forward-looking behaviour matter.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Empirical multipliers vary with the state of the economy, the exchange-rate regime, openness and debt levels. Ilzetzki, Mendoza &amp; Végh (2013) find multipliers near zero in open economies with flexible exchange rates and in high-debt countries, and larger in closed, fixed-rate economies. Auerbach &amp; Gorodnichenko (2012) find larger multipliers in recessions. Public investment multipliers depend on efficiency (IMF, 2014 WEO Ch. 3).</p></div>
+<div class="lab" data-w="fis"><p class="lt">Interactive lab: fiscal multiplier calculator</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>c = 0.8, t = 0.1, m = 0.2.</li><li>Denominator = 1 − 0.8×0.9 + 0.2 = 0.48 ⇒ k<sub>G</sub> ≈ 2.08.</li><li>A Tk 1,000 crore spending increase raises output by at most about Tk 2,080 crore in this simple model.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> the 2009 US stimulus and 2020 pandemic packages were justified with multiplier estimates.</li><li><b>Bangladesh:</b> fiscal policy is set in the annual budget and the Medium-Term Macroeconomic Policy Statement (MTMPS) prepared by the Finance Division. A high import share and low tax-to-GDP ratio shape the size and composition of multipliers; ADP implementation rates also affect the realised impulse.</li><li><b>Comparative:</b> Germany's "debt brake" and the EU fiscal rules constrain discretionary policy; many emerging economies use deficit ceilings.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="fiscal policy multiplier explained"></ul></div>
+<div><h4>Further reading</h4><ul><li>Ilzetzki, E., Mendoza, E. &amp; Végh, C. (2013). "How Big (Small?) Are Fiscal Multipliers?" <i>Journal of Monetary Economics</i> 60(2).</li><li>Auerbach, A. &amp; Gorodnichenko, Y. (2012). "Measuring the Output Responses to Fiscal Policy." <i>AEJ: Economic Policy</i> 4(2).</li><li>Barro, R. (1974). "Are Government Bonds Net Wealth?" <i>Journal of Political Economy</i> 82(6).</li><li>IMF <a href="https://www.imf.org/en/Publications/FM" target="_blank" rel="noopener">Fiscal Monitor</a>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Leakages (saving, taxes, imports) shrink multipliers.</li><li>Spending multipliers exceed tax multipliers in simple models.</li><li>Evidence shows multipliers depend on slack, openness and debt.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Why are multipliers smaller in very open economies?</summary><p>A larger share of extra spending leaks into imports and supports foreign rather than domestic output.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-islm">IS–LM</a><a href="#t-debt">Debt sustainability</a><a href="#t-gdp">GDP</a></p>
+</div></details>
+
+<details class="topic" id="t-mm"><summary><span class="cat">C · Macro / B · Monetary</span><h3>Money Supply, Banking and the Money Multiplier</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-mm">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Most money is bank deposits, created when banks lend. The money multiplier links central-bank money (reserve money) to broad money, and helps explain how reserve requirements and public cash holding affect credit.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Define reserve money, narrow and broad money.</li><li>Derive the money multiplier.</li><li>Explain why the multiplier is not a mechanical rule in modern practice.</li><li>Describe central-bank tools.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Reserve money (MB)</dt><dd>Currency in circulation plus bank reserves at the central bank.</dd><dt>Broad money (M2)</dt><dd>Currency plus demand and time deposits.</dd><dt>CRR</dt><dd>Cash reserve ratio required on deposits.</dd><dt>Currency ratio</dt><dd>Cash held by the public ÷ deposits.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>When you deposit money, the bank keeps part as reserves and lends the rest. The borrower spends it, the receiver deposits it, and the next bank lends part again. Total deposits can grow to a multiple of the original reserves.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">MB = C + R, &nbsp; M = C + D, &nbsp; cr = C/D, &nbsp; rr = R/D &nbsp;⇒&nbsp; mm = M/MB = (1 + cr)/(cr + rr)</div><p>A higher reserve ratio or a higher preference for cash lowers the multiplier. Excess reserves held by banks count in rr, so in a crisis, when banks hoard reserves, the multiplier falls.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>In practice most central banks target a short-term interest rate and supply reserves on demand; the causation runs from loans to deposits to reserves (McLeay, Radia &amp; Thomas, 2014, Bank of England Quarterly Bulletin). The multiplier is then an accounting ratio rather than a policy lever, and is unstable when excess reserves are large, as after quantitative easing. Reserve-money targeting frameworks, historically used in IMF programmes and by Bangladesh Bank, still treat it as an operational link.</p></div>
+<div class="lab" data-w="mm"><p class="lt">Interactive lab: money multiplier</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>rr = 0.04, cr = 0.15.</li><li>mm = 1.15/0.19 ≈ 6.05.</li><li>Reserve money of 400 supports broad money of about 2,421.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> after 2008, US reserves rose many-fold but broad money far less: the multiplier collapsed.</li><li><b>Bangladesh:</b> Bangladesh Bank sets the CRR and statutory liquidity ratio and reports reserve money and broad money growth against targets in its Monetary Policy Statement; it has been moving toward an interest-rate-based framework with a policy rate corridor. See <a href="https://www.bb.org.bd" target="_blank" rel="noopener">bb.org.bd</a> for current settings.</li><li><b>Comparative:</b> China actively uses the required reserve ratio as a policy tool; the US set reserve requirements to zero in March 2020.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="money multiplier fractional reserve banking"></ul></div>
+<div><h4>Further reading</h4><ul><li>McLeay, M., Radia, A. &amp; Thomas, R. (2014). "Money Creation in the Modern Economy." <i>Bank of England Quarterly Bulletin</i> Q1.</li><li>Mishkin, F. <i>The Economics of Money, Banking and Financial Markets</i>, Ch. 14.</li><li>Walsh, C. <i>Monetary Theory and Policy</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Broad money is a multiple of reserve money, set by cr and rr.</li><li>Modern central banks mainly steer interest rates, not money quantities.</li><li>The multiplier is useful accounting but unstable in crises.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Mobile financial services reduce cash holding. Effect on mm?</summary><p>cr falls, so the multiplier rises, all else equal.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-islm">IS–LM</a><a href="#t-cpi">Inflation</a><a href="#t-bond">Interest rates</a></p>
+</div></details>
+
+<details class="topic" id="t-debt"><summary><span class="cat">C · Macro / D · Sovereign Debt</span><h3>Public Debt Dynamics and Sustainability</h3><span class="lv">Intermediate → Advanced</span><button class="bm" type="button" data-id="t-debt">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Whether public debt is sustainable depends less on its level than on the race between the interest rate and growth, and on the primary balance. This module gives the core equation behind every IMF–World Bank debt sustainability analysis (DSA).</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Derive the debt-dynamics equation.</li><li>Compute the debt-stabilising primary balance.</li><li>Interpret r − g.</li><li>Understand the role of exchange rates and contingent liabilities.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Debt-to-GDP (d)</dt><dd>Public debt as a share of nominal GDP.</dd><dt>Primary balance (pb)</dt><dd>Revenue minus non-interest spending, % of GDP.</dd><dt>Effective interest rate (r)</dt><dd>Interest paid ÷ previous debt stock.</dd><dt>Snowball effect</dt><dd>Debt growth driven by r − g.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>Debt as a share of the economy falls if the economy grows faster than interest piles up, or if the government collects more than it spends before paying interest. If interest outruns growth, the government must run a surplus just to keep the ratio steady.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">d<sub>t</sub> = d<sub>t−1</sub>·(1 + r)/(1 + g) − pb<sub>t</sub> &nbsp;&nbsp; (r, g nominal)</div><div class="eq">Debt-stabilising primary balance: pb* = d·(r − g)/(1 + g)</div><p>With foreign-currency debt share α and depreciation ε, the interest term becomes d<sub>t−1</sub>[(1 + r)(1 + αε)]/(1 + g): depreciation raises the debt ratio directly.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Iterating forward, solvency requires the present value of future primary surpluses to cover current debt (the intertemporal budget constraint) when r &gt; g. Blanchard (2019) argued that when r &lt; g persistently, debt has lower fiscal cost, though risks remain if r − g reverses. DSAs combine this with stress tests and fan charts; for low-income countries the joint IMF–World Bank LIC-DSF rates risk of external debt distress using thresholds that depend on debt-carrying capacity.</p></div>
+<div class="lab" data-w="debt"><p class="lt">Interactive lab: debt-to-GDP simulator (20 years)</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>d = 40%, r = 6%, g = 10% nominal, pb = −1% of GDP.</li><li>d<sub>1</sub> = 40 × 1.06/1.10 + 1 = 38.55 + 1 = 39.55%.</li><li>Stabilising pb* = 40 × (−0.04)/1.10 ≈ −1.45%: a primary deficit up to about 1.45% of GDP keeps debt stable.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> Japan sustains very high debt with very low r; Sri Lanka's 2022 default followed revenue collapse, high foreign-currency debt and depreciation.</li><li><b>Bangladesh:</b> public debt is moderate relative to GDP, but very low revenue means interest payments absorb a large share of revenue, which is the more binding constraint. The Finance Division publishes a Medium-Term Debt Management Strategy, and IMF Article IV and programme documents contain the joint DSA. Check those documents for current ratings and figures.</li><li><b>Comparative:</b> interest-to-revenue ratios are often a better early-warning signal than debt-to-GDP for low-revenue countries.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="public debt sustainability r minus g"></ul></div>
+<div><h4>Further reading</h4><ul><li>Blanchard, O. (2019). "Public Debt and Low Interest Rates." <i>American Economic Review</i> 109(4).</li><li>IMF (2022). <i>Staff Guidance Note on the Sovereign Risk and Debt Sustainability Framework for Market Access Countries</i>.</li><li>IMF–World Bank <a href="https://www.imf.org/en/Publications/DSA" target="_blank" rel="noopener">LIC DSA database</a>.</li><li>Reinhart, C. &amp; Rogoff, K. (2009). <i>This Time Is Different</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Debt dynamics hinge on r − g and the primary balance.</li><li>Depreciation raises the burden of foreign-currency debt.</li><li>For low-revenue states, interest-to-revenue matters as much as debt-to-GDP.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. If r = g, what primary balance stabilises debt?</summary><p>Zero. Any primary deficit then raises the debt ratio.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-fis">Fiscal policy</a><a href="#t-bond">Bonds</a><a href="#t-gdp">GDP</a></p>
+</div></details>
+
+<details class="topic" id="t-solow"><summary><span class="cat">C · Growth / B · Development</span><h3>Economic Growth: The Solow Model</h3><span class="lv">Intermediate → Advanced</span><button class="bm" type="button" data-id="t-solow">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Why are some countries rich and others poor? The Solow (1956) model shows how saving, population growth and technology determine long-run income per worker, and why capital accumulation alone cannot sustain growth.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Derive the steady state.</li><li>Explain diminishing returns and convergence.</li><li>Find the golden-rule saving rate.</li><li>Use growth accounting.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Steady state</dt><dd>Capital per worker where investment equals break-even investment.</dd><dt>Break-even investment</dt><dd>(n + δ)k: keeps k constant.</dd><dt>Conditional convergence</dt><dd>Poorer countries grow faster toward their own steady state.</dd><dt>TFP</dt><dd>Total factor productivity: output not explained by inputs.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>A country that saves more builds more machines and becomes richer, but each extra machine adds less than the one before. Eventually new investment only replaces worn-out machines and equips new workers. Lasting growth then needs better technology.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">y = k<sup>α</sup> &nbsp;&nbsp; Δk = s·k<sup>α</sup> − (n + δ)k &nbsp;&nbsp; k* = [s/(n + δ)]<sup>1/(1−α)</sup> &nbsp;&nbsp; y* = (k*)<sup>α</sup></div><p class="note">s: saving rate; n: labour-force growth; δ: depreciation; α: capital share. Golden-rule saving rate (maximum steady-state consumption): s<sub>gold</sub> = α.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>With labour-augmenting technology growing at g, variables per effective worker reach a steady state and output per worker grows at g. Growth accounting: g<sub>Y</sub> = g<sub>A</sub> + αg<sub>K</sub> + (1 − α)g<sub>L</sub>. Mankiw, Romer &amp; Weil (1992) add human capital and explain much of cross-country income variation. Endogenous growth (Romer 1990) makes g the result of R&amp;D and ideas.</p></div>
+<div class="lab" data-w="solow"><p class="lt">Interactive lab: Solow steady state</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>s = 0.3, n = 0.01, δ = 0.05, α = 1/3.</li><li>k* = (0.3/0.06)<sup>1.5</sup> = 5<sup>1.5</sup> ≈ 11.18; y* = 11.18<sup>1/3</sup> ≈ 2.24.</li><li>Raising s to 0.33 (= α, golden rule) maximises steady-state consumption.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> East Asian growth combined high investment with rising TFP (debated by Young 1995 and Krugman 1994).</li><li><b>Bangladesh:</b> sustained growth since the 1990s came with rising investment, labour moving from agriculture to manufacturing (especially ready-made garments) and falling population growth. Long-run growth plans stress raising private investment and productivity rather than capital alone.</li><li><b>Comparative:</b> Vietnam and Bangladesh are often compared as labour-intensive manufacturing growth stories.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="Solow growth model steady state"></ul></div>
+<div><h4>Further reading</h4><ul><li>Solow, R. (1956). "A Contribution to the Theory of Economic Growth." <i>Quarterly Journal of Economics</i> 70(1).</li><li>Mankiw, Romer &amp; Weil (1992). "A Contribution to the Empirics of Economic Growth." <i>QJE</i> 107(2).</li><li>Romer, P. (1990). "Endogenous Technological Change." <i>Journal of Political Economy</i> 98(5).</li><li>Jones, C. &amp; Vollrath, D. <i>Introduction to Economic Growth</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Saving raises the level of income, not long-run growth.</li><li>Sustained growth requires technological progress.</li><li>The golden rule saving rate equals the capital share in Cobb–Douglas.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Population growth rises. Effect on k* and y*?</summary><p>Break-even investment rises, so both fall.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-ppf">PPF</a><a href="#t-gdp">GDP</a><a href="#t-schools">Schools of thought</a></p>
+</div></details>
+
+<details class="topic" id="t-port"><summary><span class="cat">D · Finance</span><h3>Risk, Return and Portfolio Theory</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-port">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Investors care about both expected return and risk. Markowitz (1952) showed that combining assets that do not move together lowers risk without proportionally lowering return. This is diversification, the one free lunch in finance.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Compute portfolio return and variance.</li><li>Explain the role of correlation.</li><li>Find the minimum-variance portfolio.</li><li>Relate to CAPM and beta.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Expected return</dt><dd>Probability-weighted average return.</dd><dt>Standard deviation (σ)</dt><dd>Volatility of returns.</dd><dt>Correlation (ρ)</dt><dd>Co-movement between −1 and +1.</dd><dt>Efficient frontier</dt><dd>Portfolios with maximum return for each risk level.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>Do not put all your eggs in one basket. If one investment falls while another rises, holding both smooths your results. The less two assets move together, the more you gain from holding both.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">E(R<sub>p</sub>) = wμ₁ + (1 − w)μ₂ &nbsp;&nbsp; σ<sub>p</sub>² = w²σ₁² + (1 − w)²σ₂² + 2w(1 − w)ρσ₁σ₂</div><div class="eq">Minimum-variance weight: w* = (σ₂² − ρσ₁σ₂)/(σ₁² + σ₂² − 2ρσ₁σ₂)</div></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>With a risk-free asset, the best risky portfolio is the tangency portfolio maximising the Sharpe ratio (E(R) − r<sub>f</sub>)/σ. If all investors share beliefs, it is the market portfolio, giving the CAPM: E(R<sub>i</sub>) = r<sub>f</sub> + β<sub>i</sub>(E(R<sub>m</sub>) − r<sub>f</sub>), β<sub>i</sub> = Cov(R<sub>i</sub>, R<sub>m</sub>)/Var(R<sub>m</sub>). Empirically, multi-factor models (Fama &amp; French 1993) explain returns better than CAPM alone.</p></div>
+<div class="lab" data-w="port"><p class="lt">Interactive lab: two-asset frontier</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>Asset 1: μ = 12%, σ = 20%. Asset 2: μ = 6%, σ = 10%. ρ = 0.2.</li><li>50/50 portfolio: E = 9%; σ² = 0.25×0.04 + 0.25×0.01 + 2×0.25×0.2×0.02 = 0.0145 ⇒ σ ≈ 12.0%.</li><li>Risk is well below the 15% simple average of the two σ's: diversification at work.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> pension funds and sovereign wealth funds allocate across asset classes using mean–variance logic.</li><li><b>Bangladesh:</b> national savings certificates, treasury bonds, bank deposits and listed equities on the Dhaka Stock Exchange offer different risk–return mixes; the government sets savings-certificate rates administratively.</li><li><b>Comparative:</b> international diversification works less well in crises, when correlations rise.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="portfolio diversification efficient frontier"></ul></div>
+<div><h4>Further reading</h4><ul><li>Markowitz, H. (1952). "Portfolio Selection." <i>Journal of Finance</i> 7(1).</li><li>Sharpe, W. (1964). "Capital Asset Prices." <i>Journal of Finance</i> 19(3).</li><li>Fama, E. &amp; French, K. (1993). "Common Risk Factors in the Returns on Stocks and Bonds." <i>Journal of Financial Economics</i> 33(1).</li><li>Bodie, Kane &amp; Marcus. <i>Investments</i>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Diversification lowers risk when correlation is below 1.</li><li>Only systematic (market) risk is rewarded in CAPM.</li><li>Correlations are unstable, especially in crises.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. With ρ = −1, what is possible?</summary><p>A portfolio with zero variance can be built from the two assets.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-bond">Bonds</a><a href="#t-pt">Behavioural finance</a></p>
+</div></details>
+
+<details class="topic" id="t-bond"><summary><span class="cat">D · Finance</span><h3>Bonds, Interest Rates and Yield Curves</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-bond">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Bonds finance governments and firms. Their prices move inversely with yields, and the yield curve, which plots yields across maturities, is closely watched as a signal of growth and policy expectations.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Price a coupon bond.</li><li>Explain the inverse price–yield relation.</li><li>Compute Macaulay and modified duration.</li><li>Interpret normal, flat and inverted yield curves.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Coupon</dt><dd>Periodic interest payment on face value.</dd><dt>Yield to maturity</dt><dd>Discount rate equating price to the present value of cash flows.</dd><dt>Duration</dt><dd>Weighted average time of cash flows; price sensitivity to yields.</dd><dt>Term premium</dt><dd>Extra yield for holding longer maturities.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>A bond is a loan you can sell. If new bonds start paying higher interest, your old bond with a lower coupon becomes less attractive, so its price falls. That is why bond prices fall when interest rates rise.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">P = Σ<sub>t=1..N</sub> C/(1 + y)<sup>t</sup> + F/(1 + y)<sup>N</sup> &nbsp;&nbsp; D<sub>mac</sub> = Σ t·PV(CF<sub>t</sub>)/P &nbsp;&nbsp; D<sub>mod</sub> = D<sub>mac</sub>/(1 + y)</div><p>%ΔP ≈ −D<sub>mod</sub> × Δy. Longer maturity and lower coupons mean higher duration and more interest-rate risk.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Under the expectations hypothesis the n-period yield is the average of expected future short rates; adding a term premium gives y<sub>n,t</sub> = (1/n)Σ E<sub>t</sub>i<sub>t+k</sub> + TP<sub>n,t</sub>. Nelson–Siegel models fit the curve with level, slope and curvature factors. Yield-curve inversions have preceded most US recessions since the 1960s (Estrella &amp; Mishkin 1998), though the 2022–24 inversion did not, which shows the signal is not mechanical.</p></div>
+<div class="lab" data-w="bond"><p class="lt">Interactive lab: bond price and duration</p><p class="note">Annual coupons. Needs JavaScript.</p></div>
+<h4>Worked example</h4><ol><li>Face 100, coupon 8%, 3 years, yield 10%.</li><li>P = 8/1.1 + 8/1.21 + 108/1.331 = 7.27 + 6.61 + 81.14 = 95.03.</li><li>Below par because the coupon is below the yield.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> rising rates in 2022 caused large mark-to-market losses on long bonds, a factor in the 2023 failure of Silicon Valley Bank.</li><li><b>Bangladesh:</b> the government issues treasury bills (91, 182, 364 days) and treasury bonds (2 to 20 years) through Bangladesh Bank auctions; the cut-off yields form the domestic yield curve. See Bangladesh Bank's auction results for current yields.</li><li><b>Comparative:</b> many emerging markets rely on short-term domestic debt, which raises rollover risk.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="bond prices yields duration yield curve"></ul></div>
+<div><h4>Further reading</h4><ul><li>Fabozzi, F. <i>Bond Markets, Analysis, and Strategies</i>.</li><li>Estrella, A. &amp; Mishkin, F. (1998). "Predicting U.S. Recessions." <i>Review of Economics and Statistics</i> 80(1).</li><li>Nelson, C. &amp; Siegel, A. (1987). "Parsimonious Modeling of Yield Curves." <i>Journal of Business</i> 60(4).</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Bond prices and yields move inversely.</li><li>Duration measures interest-rate risk.</li><li>The yield curve reflects expected policy rates plus term premia.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Modified duration 6, yields rise 0.5 point. Price change?</summary><p>About −3%.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-port">Portfolio theory</a><a href="#t-debt">Debt</a><a href="#t-mm">Money &amp; banking</a></p>
+</div></details>
+
+<details class="topic" id="t-gini"><summary><span class="cat">B · Development / G · Indicators</span><h3>Inequality: Lorenz Curve and Gini Coefficient</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-gini">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Average income hides how it is shared. The Lorenz curve and Gini coefficient summarise distribution and are used in poverty reports, tax-policy evaluation and SDG target 10.1.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Draw a Lorenz curve from quintile shares.</li><li>Compute a Gini coefficient.</li><li>Compare income and consumption inequality.</li><li>Know alternative measures (Palma, Theil).</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Lorenz curve</dt><dd>Cumulative income share against cumulative population share.</dd><dt>Gini coefficient</dt><dd>Area between equality line and Lorenz curve ÷ total area below the equality line; 0 to 1.</dd><dt>Palma ratio</dt><dd>Top 10% share ÷ bottom 40% share.</dd><dt>Quintile</dt><dd>A fifth of the population ranked by income.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>Line everyone up from poorest to richest. If the poorest fifth earns a fifth of all income, and so on, income is perfectly equal and the Lorenz curve is a straight diagonal line. The more it sags below the diagonal, the more unequal the society.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">G = 1 − Σ<sub>k=1..n</sub> (X<sub>k</sub> − X<sub>k−1</sub>)(Y<sub>k</sub> + Y<sub>k−1</sub>) &nbsp;&nbsp;(Brown formula, X, Y cumulative shares)</div><p>Grouped data understate the true Gini because inequality within groups is ignored. Consumption Ginis are typically lower than income Ginis because households smooth consumption.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>G = (1/(2n²μ)) Σ<sub>i</sub>Σ<sub>j</sub>|y<sub>i</sub> − y<sub>j</sub>|, half the relative mean absolute difference. The Gini satisfies the Pigou–Dalton transfer principle, scale invariance and anonymity but is not additively decomposable by subgroup; the Theil index is. Survey under-coverage of top incomes biases Ginis downward; combining surveys with tax data (Piketty, Saez and co-authors) corrects for this.</p></div>
+<div class="lab" data-w="gini"><p class="lt">Interactive lab: Lorenz curve from quintile shares</p><p class="note">Defaults are illustrative, not data for any country. Needs JavaScript.</p></div>
+<h4>Worked example (illustrative shares 6, 10, 15, 22, 47%)</h4><ol><li>Cumulative Y: 0.06, 0.16, 0.31, 0.53, 1.00; each ΔX = 0.2.</li><li>Σ(Y<sub>k</sub> + Y<sub>k−1</sub>) = 0.06 + 0.22 + 0.47 + 0.84 + 1.53 = 3.12.</li><li>G = 1 − 0.2 × 3.12 = 0.376.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> the World Bank Poverty and Inequality Platform publishes comparable Ginis.</li><li><b>Bangladesh:</b> BBS's Household Income and Expenditure Survey (HIES) is the source. HIES 2022 reported an income Gini of roughly 0.5 and a much lower consumption Gini; verify exact values in the BBS HIES 2022 report before citing.</li><li><b>Comparative:</b> South Africa has among the world's highest Ginis; Nordic countries among the lowest after taxes and transfers.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="Lorenz curve Gini coefficient"></ul></div>
+<div><h4>Further reading</h4><ul><li>Atkinson, A. (2015). <i>Inequality: What Can Be Done?</i></li><li>Cowell, F. <i>Measuring Inequality</i> (free online).</li><li>World Bank <a href="https://pip.worldbank.org" target="_blank" rel="noopener">Poverty and Inequality Platform</a>.</li><li>BBS <a href="https://bbs.gov.bd" target="_blank" rel="noopener">HIES reports</a>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>The Lorenz curve shows the whole distribution; Gini compresses it to one number.</li><li>Different distributions can share the same Gini.</li><li>Income and consumption Ginis answer different questions.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Can two Lorenz curves cross? What then?</summary><p>Yes. Then ranking the two distributions depends on the measure chosen; Gini alone can mislead.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-fis">Fiscal policy</a><a href="#t-gdp">GDP</a></p>
+</div></details>
+
+<details class="topic" id="t-ca"><summary><span class="cat">I · International</span><h3>Comparative Advantage and the Gains from Trade</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-ca">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Ricardo (1817) showed that countries gain from trade even when one is better at producing everything. What matters is relative, not absolute, efficiency. This idea underpins the case for open trade and shapes debates on industrial policy.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Distinguish absolute and comparative advantage.</li><li>Compute opportunity costs from labour requirements.</li><li>Find the range of mutually beneficial terms of trade.</li><li>Outline Heckscher–Ohlin and new trade theory.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Comparative advantage</dt><dd>Lower opportunity cost of producing a good.</dd><dt>Terms of trade</dt><dd>Export prices relative to import prices.</dd><dt>Heckscher–Ohlin</dt><dd>Countries export goods using their abundant factor intensively.</dd><dt>Intra-industry trade</dt><dd>Two-way trade in similar goods (new trade theory).</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>A senior lawyer might type faster than her assistant but still hires him, because her time is worth more in court. Countries are the same: each does best by specialising in what it gives up least to produce, and trading for the rest.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">Opportunity cost of X in country A = a<sub>LX</sub>/a<sub>LY</sub> &nbsp;(labour hours per unit)</div><p>A has a comparative advantage in X if a<sub>LX</sub>/a<sub>LY</sub> &lt; a*<sub>LX</sub>/a*<sub>LY</sub>. Trade benefits both when the world price ratio lies between the two countries' autarky opportunity costs.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>The Heckscher–Ohlin model implies the Stolper–Samuelson theorem (trade raises the real return of the abundant factor) and factor-price equalisation. Krugman (1980) and Melitz (2003) explain trade among similar countries through scale economies and firm heterogeneity. Gravity models predict bilateral trade from economic size and distance and are the empirical workhorse.</p></div>
+<div class="lab" data-w="ca"><p class="lt">Interactive lab: who should specialise?</p><p class="note">Enter labour hours per unit. Needs JavaScript.</p></div>
+<h4>Worked example (illustrative)</h4><ol><li>Country A: 2 hours per shirt, 4 per phone. Country B: 6 per shirt, 6 per phone.</li><li>A's cost of a shirt = 0.5 phone; B's = 1 phone. A has the comparative advantage in shirts.</li><li>Any price between 0.5 and 1 phone per shirt benefits both.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> global value chains split production by stage according to comparative advantage.</li><li><b>Bangladesh:</b> labour abundance gave Bangladesh a comparative advantage in ready-made garments, which dominate merchandise exports. LDC graduation, scheduled for November 2026 under a UN General Assembly decision, changes preferential market access and makes export diversification more urgent; check the latest UN and government updates on timing.</li><li><b>Comparative:</b> Vietnam diversified from garments into electronics assembly through FDI.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="comparative advantage Ricardo trade"></ul></div>
+<div><h4>Further reading</h4><ul><li>Ricardo, D. (1817). <i>On the Principles of Political Economy and Taxation</i>, Ch. 7.</li><li>Krugman, Obstfeld &amp; Melitz. <i>International Economics: Theory and Policy</i>.</li><li>Melitz, M. (2003). "The Impact of Trade on Intra-Industry Reallocations." <i>Econometrica</i> 71(6).</li><li>WTO <a href="https://www.wto.org" target="_blank" rel="noopener">World Trade Report</a>.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Comparative, not absolute, advantage drives gains from trade.</li><li>Trade creates winners and losers within countries.</li><li>Dynamic comparative advantage can be built over time.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Can a country have a comparative advantage in nothing?</summary><p>No. With two goods, if it lacks comparative advantage in one, it must have it in the other.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-ppf">PPF</a><a href="#t-sd">Supply and demand</a></p>
+</div></details>
+
+<details class="topic" id="t-did"><summary><span class="cat">F · Quantitative Methods</span><h3>Causal Inference: Difference-in-Differences</h3><span class="lv">Intermediate → Advanced</span><button class="bm" type="button" data-id="t-did">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Did a policy work? Comparing outcomes before and after is not enough, because other things change too. Difference-in-differences (DiD) uses a comparison group to net out common trends. It is among the most used tools in policy evaluation.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Compute a 2×2 DiD estimate.</li><li>State and probe the parallel trends assumption.</li><li>Write the regression form.</li><li>Know recent advances for staggered adoption.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Treatment group</dt><dd>Units exposed to the policy.</dd><dt>Parallel trends</dt><dd>Without treatment, both groups would have moved together.</dd><dt>Event study</dt><dd>Leads and lags of treatment to test pre-trends and trace dynamics.</dd><dt>ATT</dt><dd>Average treatment effect on the treated.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>Suppose one district gets a new school-meal programme and a similar district does not. Attendance rises 8 points in the first district and 3 points in the other over the same period. The programme's effect is the extra rise: 5 points.</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">DiD = (Ȳ<sub>T,post</sub> − Ȳ<sub>T,pre</sub>) − (Ȳ<sub>C,post</sub> − Ȳ<sub>C,pre</sub>)</div><div class="eq">Y<sub>it</sub> = β₀ + β₁Treat<sub>i</sub> + β₂Post<sub>t</sub> + δ(Treat<sub>i</sub>×Post<sub>t</sub>) + ε<sub>it</sub> &nbsp;&nbsp; δ = DiD</div><p>Cluster standard errors at the level of treatment assignment (Bertrand, Duflo &amp; Mullainathan 2004).</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>With staggered treatment timing and heterogeneous effects, two-way fixed-effects regressions can be badly biased because already-treated units act as controls (Goodman-Bacon 2021). Robust estimators include Callaway &amp; Sant'Anna (2021), Sun &amp; Abraham (2021) and de Chaisemartin &amp; D'Haultfœuille (2020). Synthetic control (Abadie et al. 2010) is an alternative when there is one treated unit.</p></div>
+<div class="lab" data-w="did"><p class="lt">Interactive lab: 2×2 DiD calculator</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example</h4><p>Card &amp; Krueger (1994) compared fast-food employment in New Jersey (minimum wage rose in 1992) with eastern Pennsylvania (no change) and found no fall in employment in New Jersey relative to Pennsylvania. The design, not the specific numbers, is the lesson; see the paper for estimates.</p>
+<h4>Applications</h4><ul><li><b>Real world:</b> evaluating minimum wages, tax reforms, health insurance expansions.</li><li><b>Bangladesh:</b> DiD designs are used in evaluations of programmes such as stipends, microfinance expansion and social safety nets, comparing covered and non-covered upazilas or households over time. In your own work, the HIES rounds can support repeated cross-section DiD where policy exposure varies by area.</li><li><b>Comparative:</b> Duflo (2001) evaluated Indonesia's school construction programme using variation by region and birth cohort.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="difference in differences causal inference"></ul></div>
+<div><h4>Further reading</h4><ul><li>Angrist, J. &amp; Pischke, J.-S. (2009). <i>Mostly Harmless Econometrics</i>, Ch. 5.</li><li>Cunningham, S. <i>Causal Inference: The Mixtape</i> (<a href="https://mixtape.scunning.com" target="_blank" rel="noopener">free online</a>).</li><li>Huntington-Klein, N. <i>The Effect</i> (<a href="https://theeffectbook.net" target="_blank" rel="noopener">free online</a>).</li><li>Card, D. &amp; Krueger, A. (1994). <i>American Economic Review</i> 84(4).</li><li>Goodman-Bacon, A. (2021). <i>Journal of Econometrics</i> 225(2).</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>DiD removes fixed group differences and common time shocks.</li><li>Its credibility rests on parallel trends; always show pre-trends.</li><li>Use modern estimators with staggered adoption.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Pre-treatment trends differ. What can you do?</summary><p>Report the event study honestly, consider group-specific trends with caution, use synthetic control or matching, or look for a better comparison group.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-gini">Inequality</a><a href="#t-pt">Behavioural economics</a></p>
+</div></details>
+
+<details class="topic" id="t-pt"><summary><span class="cat">B · Behavioural Economics</span><h3>Behavioural Economics: Prospect Theory and Loss Aversion</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-pt">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> People do not always behave as the textbook rational agent. Kahneman and Tversky (1979) showed that people evaluate gains and losses relative to a reference point and feel losses more than equal gains. These insights now shape pensions, tax compliance and public policy design.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Describe the prospect-theory value function.</li><li>Explain loss aversion and reference dependence.</li><li>Recognise framing, present bias and defaults.</li><li>Assess "nudge" policies and their limits.</li></ul></div>
+<div><h4>Key terms</h4><dl><dt>Reference point</dt><dd>The baseline against which outcomes are judged.</dd><dt>Loss aversion (λ)</dt><dd>Losses weigh more than gains of equal size.</dd><dt>Present bias</dt><dd>Over-weighting the present relative to the future.</dd><dt>Nudge</dt><dd>Changing choice architecture without restricting options.</dd></dl></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>Basic explanation</h4><p>Losing Tk 1,000 feels worse than finding Tk 1,000 feels good. Because of this, people hold losing investments too long and are swayed by how options are described, for example "90% survive" versus "10% die".</p></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>Detailed explanation</h4><div class="eq">v(x) = x<sup>α</sup> for x ≥ 0; &nbsp; v(x) = −λ(−x)<sup>β</sup> for x &lt; 0</div><p class="note">Tversky &amp; Kahneman (1992) estimated median α = β ≈ 0.88 and λ ≈ 2.25 in their experiments. These are estimates from specific samples, not universal constants.</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Formal treatment</h4><p>Cumulative prospect theory adds rank-dependent probability weighting w(p) that over-weights small probabilities. Quasi-hyperbolic discounting U<sub>t</sub> = u(c<sub>t</sub>) + βΣδ<sup>k</sup>u(c<sub>t+k</sub>) (Laibson 1997) captures present bias. Replication concerns affect some behavioural findings, so effect sizes from large pre-registered field studies should be preferred; DellaVigna &amp; Linos (2022) find nudge effects at scale are real but smaller than in academic trials.</p></div>
+<div class="lab" data-w="pt"><p class="lt">Interactive lab: value function</p><p class="note">Needs JavaScript.</p></div>
+<h4>Worked example</h4><ol><li>With α = β = 0.88, λ = 2.25: v(+100) = 100<sup>0.88</sup> ≈ 57.5.</li><li>v(−100) = −2.25 × 57.5 ≈ −129.4.</li><li>A 50:50 bet of ±100 has value 0.5 × 57.5 − 0.5 × 129.4 ≈ −36: most people reject it.</li></ol>
+<h4>Applications</h4><ul><li><b>Real world:</b> automatic enrolment in UK workplace pensions raised participation sharply by switching the default.</li><li><b>Bangladesh:</b> behavioural design can matter for tax compliance messaging, mobile-money savings products and uptake of safety-net benefits; any specific programme claims should be checked against published evaluations.</li><li><b>Comparative:</b> the UK Behavioural Insights Team and many governments run nudge units.</li></ul>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="prospect theory loss aversion Kahneman"></ul></div>
+<div><h4>Further reading</h4><ul><li>Kahneman, D. &amp; Tversky, A. (1979). "Prospect Theory." <i>Econometrica</i> 47(2).</li><li>Tversky, A. &amp; Kahneman, D. (1992). "Advances in Prospect Theory." <i>Journal of Risk and Uncertainty</i> 5(4).</li><li>Thaler, R. &amp; Sunstein, C. (2008). <i>Nudge</i>.</li><li>DellaVigna, S. &amp; Linos, E. (2022). "RCTs to Scale." <i>Econometrica</i> 90(1).</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>People judge outcomes relative to a reference point.</li><li>Losses loom larger than gains.</li><li>Defaults and framing shape choices; effects at scale are modest but real.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. Why does an automatic-enrolment default work?</summary><p>Inertia and present bias mean many people keep whatever option requires no action.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-port">Portfolio theory</a><a href="#t-ext">Market failure</a></p>
+</div></details>
+
+<details class="topic" id="t-schools"><summary><span class="cat">E · Schools of Thought</span><h3>Schools of Economic Thought: A Comparative Map</h3><span class="lv">Beginner → Advanced</span><button class="bm" type="button" data-id="t-schools">Save</button></summary><div class="tb">
+<p><b>Introduction.</b> Economists disagree less about accounting identities than about how markets adjust, what drives expectations and what governments can achieve. Knowing the schools helps you read policy debates, including IMF advice and budget commentary, with a critical eye.</p>
+<div class="g2"><div><h4>Learning objectives</h4><ul><li>Place major schools in historical order.</li><li>Compare core assumptions and policy views.</li><li>Separate broad consensus from live controversy.</li></ul></div>
+<div><h4>Areas of broad consensus</h4><ul><li>Incentives matter; prices carry information.</li><li>Sustained high inflation is a monetary phenomenon over the long run.</li><li>In the short run, demand affects output because some prices are sticky.</li><li>Long-run growth depends on productivity.</li></ul></div></div>
+<div class="lvl" data-l="b"><h4><span class="pill b">Beginner</span>How to read the table</h4><p>Each row is a tradition. Read across to see what it assumes, who built it and what it implies for policy. Disagreements usually trace back to the "core assumption" column.</p></div>
+<div style="overflow-x:auto"><table class="sch"><thead><tr><th>School</th><th>Era</th><th>Core assumption</th><th>Key contributors</th><th>Policy implication</th><th>Main criticism</th></tr></thead><tbody>
+<tr><td>Classical</td><td>1776–1870</td><td>Markets self-correct; Say's law</td><td>Smith, Ricardo, Mill</td><td>Free trade, limited state</td><td>Ignores demand deficiency</td></tr>
+<tr><td>Marxian</td><td>1867–</td><td>Value from labour; class conflict drives change</td><td>Marx, Engels</td><td>Social ownership</td><td>Labour theory of value; planning failures</td></tr>
+<tr><td>Neoclassical</td><td>1870–</td><td>Marginalism; optimising agents; equilibrium</td><td>Jevons, Menger, Walras, Marshall</td><td>Markets efficient barring failures</td><td>Unrealistic rationality and information</td></tr>
+<tr><td>Austrian</td><td>1871–</td><td>Subjective value; knowledge dispersed; process not equilibrium</td><td>Menger, Mises, Hayek</td><td>Sound money, minimal intervention</td><td>Resists formal testing</td></tr>
+<tr><td>Institutional</td><td>1899–</td><td>Institutions and rules shape outcomes</td><td>Veblen, Commons; new: Coase, North, Williamson</td><td>Get institutions right</td><td>Hard to generalise</td></tr>
+<tr><td>Keynesian</td><td>1936–</td><td>Aggregate demand can be deficient; sticky wages</td><td>Keynes, Hicks, Samuelson</td><td>Counter-cyclical fiscal and monetary policy</td><td>Weak micro-foundations; 1970s stagflation</td></tr>
+<tr><td>Post-Keynesian</td><td>1950s–</td><td>Fundamental uncertainty; endogenous money</td><td>Robinson, Kaldor, Minsky</td><td>Active demand management, financial regulation</td><td>Less formal unity</td></tr>
+<tr><td>Monetarism</td><td>1956–</td><td>Money growth drives nominal income; natural rate</td><td>Friedman, Schwartz</td><td>Stable money-growth rules</td><td>Velocity unstable after 1980s</td></tr>
+<tr><td>New Classical</td><td>1970s–</td><td>Rational expectations; continuous market clearing</td><td>Lucas, Sargent, Prescott</td><td>Credible rules; policy ineffective if anticipated</td><td>Struggles with persistent unemployment</td></tr>
+<tr><td>Supply-side</td><td>1970s–</td><td>Tax rates affect incentives to work and invest</td><td>Laffer, Mundell</td><td>Lower marginal tax rates</td><td>Revenue effects usually overstated empirically</td></tr>
+<tr><td>New Keynesian</td><td>1980s–</td><td>Rational expectations plus nominal rigidities</td><td>Mankiw, Woodford, Galí, Blanchard</td><td>Inflation targeting; Taylor rules</td><td>Financial sector weak before 2008</td></tr>
+<tr><td>Endogenous growth</td><td>1986–</td><td>Ideas and human capital have increasing returns</td><td>Romer, Lucas, Aghion &amp; Howitt</td><td>Support R&amp;D and education</td><td>Hard to identify empirically</td></tr>
+<tr><td>Schumpeterian</td><td>1911–</td><td>Innovation and creative destruction</td><td>Schumpeter; Aghion &amp; Howitt</td><td>Competition and innovation policy</td><td>Distributional costs of churn</td></tr>
+<tr><td>Behavioural</td><td>1979–</td><td>Bounded rationality, biases</td><td>Kahneman, Tversky, Thaler</td><td>Nudges, better defaults</td><td>Replication, scale</td></tr>
+<tr><td>Modern Monetary Theory</td><td>1990s–</td><td>Currency issuers face inflation, not financing, limits</td><td>Wray, Kelton, Mosler</td><td>Fiscal policy for full employment; job guarantee</td><td>Mainstream: ignores inflation and FX constraints, especially for open economies</td></tr>
+</tbody></table></div>
+<div class="lvl" data-l="i"><h4><span class="pill i">Intermediate</span>The neoclassical synthesis and its successors</h4><p>Post-war macroeconomics blended Keynesian short-run analysis with neoclassical long-run growth (the neoclassical synthesis). The 1970s stagflation and the Lucas critique pushed the field toward micro-founded, forward-looking models, and the "new neoclassical synthesis" (New Keynesian DSGE) became the central-bank standard. The 2008 crisis renewed attention to finance, inequality and heterogeneous agents (HANK models).</p></div>
+<div class="lvl" data-l="a"><h4><span class="pill a">Advanced</span>Critical evaluation</h4><p>Compare schools on testable predictions: for example the response of output to anticipated monetary shocks, fiscal multipliers at the zero lower bound, or the inflation consequences of large deficits under different exchange-rate regimes. For MMT in particular, note that a small open economy borrowing in foreign currency faces an external constraint that domestic currency issuance cannot relax.</p></div>
+<div class="g2"><div><h4>Video lessons</h4><ul class="vids" data-s="history of economic thought schools Keynes Hayek"></ul></div>
+<div><h4>Further reading</h4><ul><li>Heilbroner, R. <i>The Worldly Philosophers</i>.</li><li>Snowdon, B. &amp; Vane, H. (2005). <i>Modern Macroeconomics: Its Origins, Development and Current State</i>.</li><li>Blaug, M. <i>Economic Theory in Retrospect</i>.</li><li>Lucas, R. (1976). "Econometric Policy Evaluation: A Critique." <i>Carnegie-Rochester Conference Series</i> 1.</li></ul></div></div>
+<h4>Key takeaways</h4><ul><li>Schools differ mainly in assumptions about adjustment, expectations and institutions.</li><li>Modern mainstream macro is a synthesis, not a single school.</li><li>Judge a school by its predictions and evidence, not its label.</li></ul>
+<h4>Check your understanding</h4>
+<details class="q"><summary>1. What is the Lucas critique?</summary><p>Relationships estimated under one policy regime can change when policy changes, because people's expectations and behaviour adjust.</p></details>
+<p class="rel"><b>Related:</b> <a href="#t-islm">IS–LM</a><a href="#t-solow">Growth</a><a href="#t-pt">Behavioural</a></p>
+</div></details>
+</section>
+
+<style>
+.sch{border-collapse:collapse;width:100%;min-width:760px;font-size:14px;margin:10px 0}
+.sch th,.sch td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.sch th{background:var(--brand);color:#fff}
+.sch tr:nth-child(even) td{background:var(--surface2)}
+#reading .rl{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:14px}
+</style>
+<section id="reading" class="wrap">
+<h2 class="sec-h">My reading list</h2>
+<p class="sec-sub">Press Save on any module. Your list is stored in this browser only; nothing is sent anywhere.</p>
+<div class="rl" id="rlist"><p class="note">No saved modules yet.</p></div>
+</section>
+
+<style>
+#glossary .gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 18px;margin:12px 0 0}
+#glossary .gi{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+#glossary .gi b{color:var(--brand)}#glossary .gi span{display:block;font-size:14px;color:var(--muted)}
+.fbox{width:100%;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-size:16px}
+</style>
+<section id="glossary" class="wrap">
+<h2 class="sec-h">Glossary</h2>
+<p class="sec-sub">Plain definitions of core terms. Type to filter.</p>
+<input id="gq" class="fbox" type="search" placeholder="Filter terms…" aria-label="Filter glossary">
+<div class="gl" id="gl">
+<div class="gi"><b>Aggregate demand</b><span>Total planned spending on an economy's output at each price level.</span></div>
+<div class="gi"><b>Annual Development Programme (ADP)</b><span>Bangladesh's annual public investment plan, the development part of the budget.</span></div>
+<div class="gi"><b>Arbitrage</b><span>Profiting from price differences for the same asset across markets.</span></div>
+<div class="gi"><b>Automatic stabilisers</b><span>Taxes and transfers that move with the cycle without new policy decisions.</span></div>
+<div class="gi"><b>Balance of payments</b><span>Record of a country's transactions with the rest of the world: current, capital and financial accounts.</span></div>
+<div class="gi"><b>Basis point</b><span>One hundredth of a percentage point (0.01%).</span></div>
+<div class="gi"><b>Beta (β)</b><span>Sensitivity of an asset's return to market returns.</span></div>
+<div class="gi"><b>Broad money (M2)</b><span>Currency plus demand and time deposits.</span></div>
+<div class="gi"><b>Capital adequacy ratio</b><span>Bank capital relative to risk-weighted assets (Basel framework).</span></div>
+<div class="gi"><b>Comparative advantage</b><span>Ability to produce a good at a lower opportunity cost than others.</span></div>
+<div class="gi"><b>Consumer surplus</b><span>Difference between what buyers are willing to pay and what they pay.</span></div>
+<div class="gi"><b>Contingent liability</b><span>An obligation that arises only if an event occurs, such as a state guarantee on SOE debt.</span></div>
+<div class="gi"><b>Core inflation</b><span>Inflation excluding volatile items such as food and energy.</span></div>
+<div class="gi"><b>Crowding out</b><span>Public borrowing raising interest rates and reducing private investment.</span></div>
+<div class="gi"><b>Current account</b><span>Trade in goods and services plus primary and secondary income flows.</span></div>
+<div class="gi"><b>Deadweight loss</b><span>Lost total surplus when output departs from the efficient level.</span></div>
+<div class="gi"><b>Debt sustainability analysis (DSA)</b><span>Projection and stress-testing of debt ratios to judge default risk.</span></div>
+<div class="gi"><b>Deflator (GDP)</b><span>Nominal GDP ÷ real GDP × 100; a broad price index.</span></div>
+<div class="gi"><b>Depreciation (capital)</b><span>Wear and obsolescence of the capital stock.</span></div>
+<div class="gi"><b>Depreciation (currency)</b><span>A fall in a currency's value against others.</span></div>
+<div class="gi"><b>Difference-in-differences</b><span>Comparing changes over time between treated and control groups.</span></div>
+<div class="gi"><b>Discount rate</b><span>Rate used to convert future values to present values.</span></div>
+<div class="gi"><b>Duration</b><span>Weighted average time to a bond's cash flows; measures interest-rate sensitivity.</span></div>
+<div class="gi"><b>Elasticity</b><span>Percentage response of one variable to a 1% change in another.</span></div>
+<div class="gi"><b>Endogeneity</b><span>Correlation between a regressor and the error term, biasing estimates.</span></div>
+<div class="gi"><b>Equilibrium</b><span>A state where no agent has an incentive to change behaviour; in markets, Qd = Qs.</span></div>
+<div class="gi"><b>Externality</b><span>A cost or benefit affecting third parties not reflected in prices.</span></div>
+<div class="gi"><b>Fiscal deficit</b><span>Government expenditure exceeding revenue in a period.</span></div>
+<div class="gi"><b>Fiscal multiplier</b><span>Change in output per unit change in government spending or taxes.</span></div>
+<div class="gi"><b>Foreign exchange reserves</b><span>External assets held by the central bank, often measured in months of imports.</span></div>
+<div class="gi"><b>GDP</b><span>Market value of final goods and services produced within a country in a period.</span></div>
+<div class="gi"><b>Gini coefficient</b><span>Inequality measure from 0 (equal) to 1 (one person has all).</span></div>
+<div class="gi"><b>GNI</b><span>GDP plus net primary income from abroad.</span></div>
+<div class="gi"><b>Inflation targeting</b><span>Monetary framework with a public numerical inflation target.</span></div>
+<div class="gi"><b>Instrumental variable</b><span>A variable that shifts the regressor but affects the outcome only through it.</span></div>
+<div class="gi"><b>Liquidity trap</b><span>Situation where monetary easing fails to lower rates or raise spending.</span></div>
+<div class="gi"><b>Loss aversion</b><span>Losses weighing more than equal-sized gains.</span></div>
+<div class="gi"><b>Marginal propensity to consume</b><span>Share of an extra unit of disposable income that is spent.</span></div>
+<div class="gi"><b>Monetary policy</b><span>Central bank actions on interest rates and liquidity to achieve price and financial stability.</span></div>
+<div class="gi"><b>Moral hazard</b><span>Taking more risk when protected from consequences.</span></div>
+<div class="gi"><b>MTMPS</b><span>Medium-Term Macroeconomic Policy Statement, presented with Bangladesh's budget.</span></div>
+<div class="gi"><b>Natural rate of unemployment</b><span>Unemployment consistent with stable inflation.</span></div>
+<div class="gi"><b>Nominal vs real</b><span>Current-price values vs values adjusted for inflation.</span></div>
+<div class="gi"><b>Opportunity cost</b><span>Value of the best alternative forgone.</span></div>
+<div class="gi"><b>Output gap</b><span>Difference between actual and potential output.</span></div>
+<div class="gi"><b>Phillips curve</b><span>Short-run trade-off between inflation and unemployment.</span></div>
+<div class="gi"><b>Pigouvian tax</b><span>A tax equal to marginal external damage.</span></div>
+<div class="gi"><b>Policy rate</b><span>The central bank's main interest rate signal.</span></div>
+<div class="gi"><b>Present value</b><span>Today's value of future cash flows, discounted.</span></div>
+<div class="gi"><b>Primary balance</b><span>Fiscal balance excluding interest payments.</span></div>
+<div class="gi"><b>Public good</b><span>Non-rival and non-excludable good.</span></div>
+<div class="gi"><b>Purchasing power parity</b><span>Exchange rate equalising the price of a common basket across countries.</span></div>
+<div class="gi"><b>Quantitative easing</b><span>Central bank purchases of longer-term assets to lower long rates.</span></div>
+<div class="gi"><b>Real exchange rate</b><span>Nominal rate adjusted for relative price levels.</span></div>
+<div class="gi"><b>Remittances</b><span>Transfers from workers abroad to households at home.</span></div>
+<div class="gi"><b>Reserve money</b><span>Currency in circulation plus bank reserves at the central bank.</span></div>
+<div class="gi"><b>Risk premium</b><span>Extra expected return demanded for bearing risk.</span></div>
+<div class="gi"><b>Sharpe ratio</b><span>Excess return per unit of volatility.</span></div>
+<div class="gi"><b>Steady state</b><span>A position where key per-worker variables are constant (growth models).</span></div>
+<div class="gi"><b>Stagflation</b><span>High inflation combined with stagnant output and rising unemployment.</span></div>
+<div class="gi"><b>Tax-to-GDP ratio</b><span>Tax revenue as a share of GDP; a key measure of fiscal capacity.</span></div>
+<div class="gi"><b>Terms of trade</b><span>Export prices relative to import prices.</span></div>
+<div class="gi"><b>Total factor productivity</b><span>Output growth not explained by measured inputs.</span></div>
+<div class="gi"><b>Yield curve</b><span>Yields plotted against maturity for similar-risk bonds.</span></div>
+<div class="gi"><b>Yield to maturity</b><span>The discount rate equating a bond's price to its cash flows.</span></div>
+</div>
+</section>
+
+<style>
+.lib{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+.lib th,.lib td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.lib th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+</style>
+<section id="library" class="wrap">
+<h2 class="sec-h">Resource library</h2>
+<p class="sec-sub">External resources with direct links and attribution. Everything in the modules above is original explanation; everything here belongs to its publisher. Filter by type or search.</p>
+<input id="lq" class="fbox" type="search" placeholder="Search the library…" aria-label="Search library">
+<div class="chips" id="lchips"><button class="chip on" data-f="all" type="button">All</button><button class="chip" data-f="Data" type="button">Data</button><button class="chip" data-f="Bangladesh" type="button">Bangladesh</button><button class="chip" data-f="Course" type="button">Courses</button><button class="chip" data-f="Textbook" type="button">Textbooks</button><button class="chip" data-f="Research" type="button">Research</button><button class="chip" data-f="Video" type="button">Video</button><button class="chip" data-f="Report" type="button">Reports</button></div>
+<div style="overflow-x:auto"><table class="lib" id="lib"><thead><tr><th>Resource</th><th>Type</th><th>Publisher</th><th>Use it for</th></tr></thead><tbody>
+<tr data-t="Data"><td><a href="https://data.worldbank.org" target="_blank" rel="noopener">World Development Indicators</a></td><td>Data</td><td>World Bank</td><td>Cross-country GDP, poverty, social indicators</td></tr>
+<tr data-t="Data"><td><a href="https://www.imf.org/en/Publications/WEO" target="_blank" rel="noopener">World Economic Outlook &amp; database</a></td><td>Data</td><td>IMF</td><td>Macro forecasts, fiscal and external data</td></tr>
+<tr data-t="Data"><td><a href="https://data.imf.org" target="_blank" rel="noopener">IMF Data portal</a></td><td>Data</td><td>IMF</td><td>IFS, BOP, government finance statistics</td></tr>
+<tr data-t="Data"><td><a href="https://kidb.adb.org" target="_blank" rel="noopener">Key Indicators Database</a></td><td>Data</td><td>Asian Development Bank</td><td>Asia–Pacific comparisons</td></tr>
+<tr data-t="Data"><td><a href="https://data-explorer.oecd.org" target="_blank" rel="noopener">OECD Data Explorer</a></td><td>Data</td><td>OECD</td><td>Advanced-economy statistics</td></tr>
+<tr data-t="Data"><td><a href="https://unstats.un.org" target="_blank" rel="noopener">UN Statistics Division</a></td><td>Data</td><td>United Nations</td><td>National accounts, SDG indicators</td></tr>
+<tr data-t="Data"><td><a href="https://hdr.undp.org" target="_blank" rel="noopener">Human Development Reports</a></td><td>Data</td><td>UNDP</td><td>HDI and related indices</td></tr>
+<tr data-t="Data"><td><a href="https://pip.worldbank.org" target="_blank" rel="noopener">Poverty and Inequality Platform</a></td><td>Data</td><td>World Bank</td><td>Comparable poverty and Gini</td></tr>
+<tr data-t="Data"><td><a href="https://fred.stlouisfed.org" target="_blank" rel="noopener">FRED</a></td><td>Data</td><td>Federal Reserve Bank of St. Louis</td><td>Long time series, easy charts</td></tr>
+<tr data-t="Data"><td><a href="https://ourworldindata.org" target="_blank" rel="noopener">Our World in Data</a></td><td>Data</td><td>Global Change Data Lab</td><td>Long-run visual data with sources</td></tr>
+<tr data-t="Data"><td><a href="https://wits.worldbank.org" target="_blank" rel="noopener">WITS</a></td><td>Data</td><td>World Bank</td><td>Trade and tariff data</td></tr>
+<tr data-t="Data"><td><a href="https://www.bis.org/statistics/" target="_blank" rel="noopener">BIS Statistics</a></td><td>Data</td><td>Bank for International Settlements</td><td>Credit, debt securities, policy rates</td></tr>
+<tr data-t="Bangladesh"><td><a href="https://bbs.gov.bd" target="_blank" rel="noopener">Bangladesh Bureau of Statistics</a></td><td>Bangladesh</td><td>Government of Bangladesh</td><td>GDP, CPI, HIES, labour force survey</td></tr>
+<tr data-t="Bangladesh"><td><a href="https://www.bb.org.bd" target="_blank" rel="noopener">Bangladesh Bank</a></td><td>Bangladesh</td><td>Central bank</td><td>Monetary policy, money and banking, BOP, auctions</td></tr>
+<tr data-t="Bangladesh"><td><a href="https://mof.gov.bd" target="_blank" rel="noopener">Ministry of Finance</a></td><td>Bangladesh</td><td>Finance Division</td><td>Budget, MTMPS, Bangladesh Economic Review, debt bulletins</td></tr>
+<tr data-t="Bangladesh"><td><a href="https://nbr.gov.bd" target="_blank" rel="noopener">National Board of Revenue</a></td><td>Bangladesh</td><td>NBR</td><td>Tax laws and revenue</td></tr>
+<tr data-t="Bangladesh"><td><a href="https://plandiv.gov.bd" target="_blank" rel="noopener">Planning Division</a></td><td>Bangladesh</td><td>Ministry of Planning</td><td>Five Year Plans, ADP</td></tr>
+<tr data-t="Course"><td><a href="https://www.core-econ.org" target="_blank" rel="noopener">CORE Econ: The Economy</a></td><td>Course</td><td>CORE Econ</td><td>Free modern introductory textbook</td></tr>
+<tr data-t="Course"><td><a href="https://ocw.mit.edu/search/?d=Economics" target="_blank" rel="noopener">MIT OpenCourseWare Economics</a></td><td>Course</td><td>MIT</td><td>Full university courses with notes</td></tr>
+<tr data-t="Course"><td><a href="https://www.khanacademy.org/economics-finance-domain" target="_blank" rel="noopener">Khan Academy Economics &amp; Finance</a></td><td>Course</td><td>Khan Academy</td><td>Short beginner lessons and exercises</td></tr>
+<tr data-t="Course"><td><a href="https://mru.org" target="_blank" rel="noopener">Marginal Revolution University</a></td><td>Course</td><td>MRU</td><td>Short video courses</td></tr>
+<tr data-t="Course"><td><a href="https://www.imf.org/en/Capacity-Development/Training/ICDTC" target="_blank" rel="noopener">IMF online training</a></td><td>Course</td><td>IMF</td><td>Free courses on DSA, fiscal and monetary analysis</td></tr>
+<tr data-t="Textbook"><td>Mankiw, <i>Principles of Economics</i> / <i>Macroeconomics</i></td><td>Textbook</td><td>Cengage / Macmillan</td><td>Introductory to intermediate</td></tr>
+<tr data-t="Textbook"><td>Varian, <i>Intermediate Microeconomics</i></td><td>Textbook</td><td>W. W. Norton</td><td>Intermediate micro</td></tr>
+<tr data-t="Textbook"><td>Romer, <i>Advanced Macroeconomics</i></td><td>Textbook</td><td>McGraw-Hill</td><td>Graduate macro</td></tr>
+<tr data-t="Textbook"><td>Wooldridge, <i>Introductory Econometrics</i></td><td>Textbook</td><td>Cengage</td><td>Applied econometrics</td></tr>
+<tr data-t="Textbook"><td><a href="https://otexts.com/fpp3/" target="_blank" rel="noopener">Hyndman &amp; Athanasopoulos, <i>Forecasting: Principles and Practice</i></a></td><td>Textbook</td><td>OTexts (free)</td><td>Time-series forecasting in R</td></tr>
+<tr data-t="Textbook"><td><a href="https://mixtape.scunning.com" target="_blank" rel="noopener">Cunningham, <i>Causal Inference: The Mixtape</i></a></td><td>Textbook</td><td>Yale UP (free online)</td><td>Causal inference with code</td></tr>
+<tr data-t="Research"><td><a href="https://www.nber.org/papers" target="_blank" rel="noopener">NBER Working Papers</a></td><td>Research</td><td>NBER</td><td>Frontier research</td></tr>
+<tr data-t="Research"><td><a href="https://ideas.repec.org" target="_blank" rel="noopener">IDEAS / RePEc</a></td><td>Research</td><td>RePEc</td><td>Search economics papers and authors</td></tr>
+<tr data-t="Research"><td><a href="https://www.imf.org/en/Publications/WP" target="_blank" rel="noopener">IMF Working Papers</a></td><td>Research</td><td>IMF</td><td>Policy-oriented research</td></tr>
+<tr data-t="Research"><td><a href="https://openknowledge.worldbank.org" target="_blank" rel="noopener">World Bank Open Knowledge Repository</a></td><td>Research</td><td>World Bank</td><td>Reports and policy research</td></tr>
+<tr data-t="Research"><td><a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar</a></td><td>Research</td><td>Google</td><td>Citation search</td></tr>
+<tr data-t="Report"><td><a href="https://www.imf.org/en/Publications/FM" target="_blank" rel="noopener">Fiscal Monitor</a></td><td>Report</td><td>IMF</td><td>Fiscal policy and debt trends</td></tr>
+<tr data-t="Report"><td><a href="https://www.imf.org/en/Publications/GFSR" target="_blank" rel="noopener">Global Financial Stability Report</a></td><td>Report</td><td>IMF</td><td>Financial stability risks</td></tr>
+<tr data-t="Report"><td><a href="https://www.adb.org/outlook" target="_blank" rel="noopener">Asian Development Outlook</a></td><td>Report</td><td>ADB</td><td>Regional forecasts incl. Bangladesh</td></tr>
+<tr data-t="Report"><td><a href="https://www.worldbank.org/en/publication/global-economic-prospects" target="_blank" rel="noopener">Global Economic Prospects</a></td><td>Report</td><td>World Bank</td><td>Global outlook</td></tr>
+<tr data-t="Video"><td><a href="https://www.youtube.com/@mitocw" target="_blank" rel="noopener">MIT OpenCourseWare</a></td><td>Video</td><td>MIT</td><td>Full lecture series</td></tr>
+<tr data-t="Video"><td><a href="https://www.youtube.com/@khanacademy" target="_blank" rel="noopener">Khan Academy</a></td><td>Video</td><td>Khan Academy</td><td>Short concept videos</td></tr>
+<tr data-t="Video"><td><a href="https://www.youtube.com/@MarginalRevolutionUniversity" target="_blank" rel="noopener">Marginal Revolution University</a></td><td>Video</td><td>MRU</td><td>Concise economics explainers</td></tr>
+<tr data-t="Video"><td><a href="https://www.youtube.com/@YaleCourses" target="_blank" rel="noopener">Yale Courses</a></td><td>Video</td><td>Yale University</td><td>Full courses incl. financial markets</td></tr>
+</tbody></table></div>
+<p class="note">Video in modules: each module lists search links into these channels for its topic. Individual videos will be embedded only after each one is checked as live, relevant and from the named creator (see roadmap).</p>
+</section>
+
+<style>
+#guide .gcard{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin:0 0 14px}
+#guide h3{margin:0 0 8px;color:var(--brand);font-size:20px}
+#guide pre{background:var(--surface2);border-radius:6px;padding:10px;overflow-x:auto;font-size:13px;white-space:pre}
+#guide td,#guide th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;font-size:14px}
+#guide table{border-collapse:collapse;width:100%;min-width:600px}
+ul.vids:empty::after{content:"Search links appear when JavaScript runs.";font-size:13px;color:var(--muted)}
+</style>
+<section id="guide" class="wrap">
+<h2 class="sec-h">Architecture, maintainer guide and roadmap</h2>
+<p class="sec-sub">How the hub is built, how to grow it to hundreds of modules without restructuring, and what comes next.</p>
+
+<div class="gcard"><h3>1. Information architecture</h3>
+<p>Three layers keep the site navigable as it grows:</p>
+<ul><li><b>Taxonomy:</b> 9 subject areas (A–I) → topics → modules. Each module has one primary area and any number of tags, so a module like "Public debt" appears under Macro, Finance and Indicators without duplication.</li>
+<li><b>Learning paths:</b> ordered lists of module IDs with stated levels, kept separate from the taxonomy so a path can cross areas.</li>
+<li><b>Reference layer:</b> glossary, resource library, formula and calculator index, video index. Modules link into these; nothing is copied twice.</li></ul>
+<p><b>Navigation:</b> top bar (Learn, Modules, Paths, Glossary, Library, Guide), global search, level filter, reading list. Every module ends with related modules to create a web, not a tree.</p></div>
+
+<div class="gcard"><h3>2. Recommended technology stack for the full site</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>Layer</th><th>Choice</th><th>Why</th></tr></thead><tbody>
+<tr><td>Framework</td><td>Astro (static-first) with MDX content collections</td><td>Fast pages, Markdown authoring, interactive "islands" only where needed</td></tr>
+<tr><td>Content</td><td>One MDX file per module with typed front-matter (schema below)</td><td>Adding a topic is adding a file; schema validation catches missing parts</td></tr>
+<tr><td>Maths</td><td>KaTeX</td><td>Proper equation rendering, works offline at build time</td></tr>
+<tr><td>Charts</td><td>D3 or Observable Plot, wrapped as reusable components</td><td>One "Lab" component per model, reused across modules</td></tr>
+<tr><td>Search</td><td>Pagefind (static index)</td><td>Full-text search without a server</td></tr>
+<tr><td>Data</td><td>CSV/JSON in a /data folder, refreshed by scripts from World Bank / IMF APIs</td><td>Charts read versioned data with reference periods stored alongside</td></tr>
+<tr><td>CMS</td><td>Decap CMS or Git-based editing (free)</td><td>Browser form for editing modules, saved as Git commits</td></tr>
+<tr><td>Accounts (later)</td><td>Optional; e.g. Supabase for progress tracking</td><td>Only if progress sync across devices is wanted; costs and data protection to be approved first</td></tr>
+<tr><td>Hosting</td><td>Any static host (GitHub Pages, Netlify, Cloudflare Pages free tiers)</td><td>Not set up: needs your approval</td></tr>
+</tbody></table></div></div>
+
+<div class="gcard"><h3>3. Module content schema</h3>
+<p>Every module, in this page and in the full build, carries the same fields. This is the contract that keeps hundreds of modules consistent.</p>
+<pre>id: t-debt
+title: Public Debt Dynamics and Sustainability
+area: C            # A–I
+tags: [macro, public-finance, sovereign-debt, indicators]
+levels: [intermediate, advanced]
+prerequisites: [t-gdp, t-fis]
+related: [t-bond, t-fis]
+lab: debt          # interactive component id, or none
+videos:            # only verified entries
+  - {title: "...", channel: "...", url: "https://www.youtube.com/watch?v=...",
+     duration: "12:05", why: "...", checked: 2026-12-17}
+reading:
+  - {cite: "Blanchard (2019) AER 109(4)", url: "...", type: paper}
+data_refs:
+  - {indicator: "Central government debt, % GDP", source: "IMF WEO", period: "2025"}
+review: {status: draft|reviewed, reviewer: "", date: ""}
+sections: intro, objectives, basic, detailed, terms, models, maths, charts,
+          worked_example, real_world, bangladesh, comparative, videos,
+          reading, takeaways, assessment, related</pre></div>
+
+<div class="gcard"><h3>4. How to add a new module to this page</h3>
+<ol><li>Copy any <code>&lt;details class="topic"&gt;</code> block in the Modules section and give it a new <code>id</code> (for example <code>t-phillips</code>).</li>
+<li>Fill each part of the template. Mark beginner, intermediate and advanced blocks with <code>data-l="b"</code>, <code>"i"</code> or <code>"a"</code> so the level filter works.</li>
+<li>For a lab, add <code>&lt;div class="lab" data-w="yourid"&gt;</code> and a matching function in the <code>LABS</code> object in the script at the bottom. Use the shared <code>plot()</code> and <code>slider()</code> helpers.</li>
+<li>For videos, keep <code>&lt;ul class="vids" data-s="search words"&gt;</code>, or replace it with checked embeds: <code>&lt;iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"&gt;</code> plus title, channel, duration and one line on relevance.</li>
+<li>Link it from the taxonomy card and, if useful, a learning path. Add new terms to the glossary and sources to the library.</li></ol>
+<p><b>Run locally:</b> the page is a single self-contained HTML file. Save it as <code>index.html</code> and open it in any browser, or serve the folder with <code>python3 -m http.server 8000</code> and visit <code>http://localhost:8000</code>. No installation, accounts or paid services are needed.</p></div>
+
+<div class="gcard"><h3>5. Accuracy policy</h3>
+<ul><li>Equations and models are standard textbook results with sources named.</li>
+<li>Numbers in labs and worked examples are illustrative and labelled so.</li>
+<li>Country statistics are cited with source and period; where a value is recalled rather than checked against the source, the text says to verify it.</li>
+<li>Videos are linked as searches into named channels until each individual video is checked.</li>
+<li>Consensus is separated from contested views (see Schools of Thought).</li></ul></div>
+
+<div class="gcard"><h3>6. Roadmap</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>Phase</th><th>Scope</th></tr></thead><tbody>
+<tr><td>1 · Now</td><td>Homepage, taxonomy, 19 modules, 18 labs, glossary, library, paths, reading list, dark mode</td></tr>
+<tr><td>2 · Bangladesh section</td><td>Structural transformation, budget analysis, revenue mobilisation, monetary policy and banking, exchange rate, remittances, LDC graduation, with dated, sourced data series</td></tr>
+<tr><td>3 · Verified video layer</td><td>Check and embed 2–3 videos per module with title, channel, duration and relevance note</td></tr>
+<tr><td>4 · Macro &amp; finance expansion</td><td>Phillips curve, unemployment, exchange-rate regimes, balance of payments, Laffer curve, money and central banking, derivatives, financial regulation, climate finance</td></tr>
+<tr><td>5 · Methods lab</td><td>Regression, IV, RD, PSM, panel, time series with downloadable datasets and R/Python/Stata notebooks</td></tr>
+<tr><td>6 · Live indicators</td><td>Dashboard pulling World Bank and IMF API data with reference periods; Bangladesh vs peers</td></tr>
+<tr><td>7 · Platform</td><td>Move to Astro + MDX, Pagefind search, Decap CMS editing, optional accounts for progress tracking (each step only with your approval)</td></tr>
+</tbody></table></div></div>
+</section>
+
+<footer style="border-top:1px solid var(--line);padding:20px 16px;text-align:center;color:var(--muted);font-size:13px">
+Economics &amp; Finance Knowledge Hub · Original explanations; external resources belong to their publishers and are linked with attribution. Illustrative numbers are labelled. Built December 2026.
+</footer>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var store={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* theme */
+var root=document.documentElement,th=store.get('theme',null);if(th)root.setAttribute('data-theme',th);
+$('#themeBtn').addEventListener('click',function(){var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var n=dark?'light':'dark';root.setAttribute('data-theme',n);store.set('theme',n);redrawAll()});
+/* level filter */
+$$('.lvbtn').forEach(function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-show');$$('.lvbtn').forEach(function(x){x.style.background=x===b?'var(--brand)':'var(--surface)';x.style.color=x===b?'#fff':'var(--ink)'});$$('.lvl').forEach(function(l){l.style.display=(s==='all'||l.getAttribute('data-l')===s)?'':'none'})})});
+/* open topic on hash */
+function openHash(){var h=location.hash;if(h&&h.indexOf('#t-')===0){var d=$(h);if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(function(){d.scrollIntoView({behavior:'smooth'})},30)}}}
+window.addEventListener('hashchange',openHash);
+$$('a[href^="#t-"]').forEach(function(a){a.addEventListener('click',function(){var d=$(a.getAttribute('href'));if(d)d.open=true})});
+/* bookmarks */
+var bms=store.get('bms',[]);
+function renderBm(){$$('.bm').forEach(function(b){var on=bms.indexOf(b.dataset.id)>=0;b.classList.toggle('on',on);b.textContent=on?'Saved':'Save'});$('#bmCount').textContent=bms.length;var l=$('#rlist');if(!bms.length){l.innerHTML='<p class="note">No saved modules yet.</p>';return}l.innerHTML='<ol>'+bms.map(function(id){var t=$('#'+id+' h3');return t?'<li><a href="#'+id+'">'+t.textContent+'</a></li>':''}).join('')+'</ol>'}
+$$('.bm').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var i=bms.indexOf(b.dataset.id);if(i>=0)bms.splice(i,1);else bms.push(b.dataset.id);store.set('bms',bms);renderBm()})});
+renderBm();
+/* videos: search links into credible channels */
+var CH=[['MIT OpenCourseWare','MIT OpenCourseWare'],['Khan Academy','Khan Academy'],['Marginal Revolution University','Marginal Revolution University']];
+$$('ul.vids').forEach(function(u){var s=u.dataset.s;u.innerHTML=CH.map(function(c){return '<li><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(c[1]+' '+s)+'">'+c[0]+': '+s+'</a></li>'}).join('')+'<li class="note" style="list-style:none">Search links into named channels; pick the lecture that matches your level.</li>'});
+/* global search */
+var idx=$$('.topic').map(function(t){return {id:t.id,title:$('h3',t).textContent,text:t.textContent.toLowerCase()}});
+$('#q').addEventListener('input',function(){var q=this.value.trim().toLowerCase(),box=$('#qres');if(q.length<2){box.style.display='none';return}
+var tm=idx.filter(function(t){return t.text.indexOf(q)>=0}).sort(function(a,b){return (b.title.toLowerCase().indexOf(q)>=0)-(a.title.toLowerCase().indexOf(q)>=0)}).slice(0,8);
+var gm=$$('#gl .gi').filter(function(g){return g.textContent.toLowerCase().indexOf(q)>=0}).slice(0,6);
+var lm=$$('#lib tbody tr').filter(function(r){return r.textContent.toLowerCase().indexOf(q)>=0}).slice(0,5);
+var h='';if(tm.length)h+='<p style="margin:4px 0"><b>Modules</b></p><ul>'+tm.map(function(t){return '<li><a href="#'+t.id+'">'+t.title+'</a></li>'}).join('')+'</ul>';
+if(gm.length)h+='<p style="margin:4px 0"><b>Glossary</b></p><ul>'+gm.map(function(g){return '<li>'+g.innerHTML.replace('<span>',' — <span>')+'</li>'}).join('')+'</ul>';
+if(lm.length)h+='<p style="margin:4px 0"><b>Library</b></p><ul>'+lm.map(function(r){return '<li>'+r.cells[0].innerHTML+' <span class="note">('+r.cells[2].textContent+')</span></li>'}).join('')+'</ul>';
+box.innerHTML=h||'<p class="note">No match. Try a broader word.</p>';box.style.display='block';$$('a[href^="#t-"]',box).forEach(function(a){a.addEventListener('click',function(){$(a.getAttribute('href')).open=true})})});
+/* glossary + library filters */
+$('#gq').addEventListener('input',function(){var q=this.value.toLowerCase();$$('#gl .gi').forEach(function(g){g.style.display=g.textContent.toLowerCase().indexOf(q)>=0?'':'none'})});
+var lf='all';function libf(){var q=$('#lq').value.toLowerCase();$$('#lib tbody tr').forEach(function(r){r.style.display=((lf==='all'||r.dataset.t===lf)&&r.textContent.toLowerCase().indexOf(q)>=0)?'':'none'})}
+$('#lq').addEventListener('input',libf);$$('#lchips .chip').forEach(function(c){c.addEventListener('click',function(){lf=c.dataset.f;$$('#lchips .chip').forEach(function(x){x.classList.toggle('on',x===c)});libf()})});
+
+/* ---------- plotting helpers ---------- */
+function css(v){return getComputedStyle(root).getPropertyValue(v).trim()||'#888'}
+function f(x,d){d=d===undefined?2:d;return isFinite(x)?Number(x).toLocaleString(undefined,{maximumFractionDigits:d,minimumFractionDigits:0}):'—'}
+function plot(el,o){
+ var W=560,H=340,L=52,R=16,T=14,B=44,pw=W-L-R,ph=H-T-B;
+ var X=function(x){return L+(x-o.x0)/(o.x1-o.x0)*pw},Y=function(y){return T+ph-(y-o.y0)/(o.y1-o.y0)*ph};
+ var ink=css('--ink'),mu=css('--muted'),ln=css('--line');
+ var s='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+(o.title||'chart')+'"><rect x="'+L+'" y="'+T+'" width="'+pw+'" height="'+ph+'" fill="none" stroke="'+ln+'"/>';
+ for(var i=0;i<=5;i++){var gx=o.x0+(o.x1-o.x0)*i/5,gy=o.y0+(o.y1-o.y0)*i/5;
+  s+='<line x1="'+X(gx)+'" x2="'+X(gx)+'" y1="'+T+'" y2="'+(T+ph)+'" stroke="'+ln+'" stroke-dasharray="2 4"/><text x="'+X(gx)+'" y="'+(T+ph+16)+'" fill="'+mu+'" font-size="11" text-anchor="middle">'+f(gx,1)+'</text>';
+  s+='<line x1="'+L+'" x2="'+(L+pw)+'" y1="'+Y(gy)+'" y2="'+Y(gy)+'" stroke="'+ln+'" stroke-dasharray="2 4"/><text x="'+(L-6)+'" y="'+(Y(gy)+4)+'" fill="'+mu+'" font-size="11" text-anchor="end">'+f(gy,1)+'</text>'}
+ s+='<text x="'+(L+pw/2)+'" y="'+(H-6)+'" fill="'+ink+'" font-size="12" text-anchor="middle">'+(o.xl||'')+'</text><text x="12" y="'+(T+ph/2)+'" fill="'+ink+'" font-size="12" text-anchor="middle" transform="rotate(-90 12 '+(T+ph/2)+')">'+(o.yl||'')+'</text>';
+ s+='<defs><clipPath id="cp'+el.id+'"><rect x="'+L+'" y="'+T+'" width="'+pw+'" height="'+ph+'"/></clipPath></defs><g clip-path="url(#cp'+el.id+')">';
+ (o.lines||[]).forEach(function(l){var p=l.pts.filter(function(q){return isFinite(q[0])&&isFinite(q[1])}).map(function(q){return X(q[0]).toFixed(1)+','+Y(q[1]).toFixed(1)}).join(' ');
+  s+='<polyline points="'+p+'" fill="none" stroke="'+css(l.c)+'" stroke-width="'+(l.w||2.4)+'"'+(l.dash?' stroke-dasharray="6 5"':'')+'/>'});
+ (o.dots||[]).forEach(function(d){s+='<circle cx="'+X(d.x)+'" cy="'+Y(d.y)+'" r="5" fill="'+css(d.c||'--ink')+'"/>'+(d.t?'<text x="'+(X(d.x)+8)+'" y="'+(Y(d.y)-8)+'" fill="'+ink+'" font-size="12">'+d.t+'</text>':'')});
+ s+='</g>';
+ var lx=L+8,ly=T+16;(o.lines||[]).forEach(function(l){if(!l.label)return;s+='<line x1="'+lx+'" x2="'+(lx+18)+'" y1="'+(ly-4)+'" y2="'+(ly-4)+'" stroke="'+css(l.c)+'" stroke-width="3"'+(l.dash?' stroke-dasharray="4 3"':'')+'/><text x="'+(lx+24)+'" y="'+ly+'" fill="'+ink+'" font-size="12">'+l.label+'</text>';ly+=16});
+ el.innerHTML=s+'</svg>'}
+function range(a,b,n){var r=[];for(var i=0;i<=n;i++)r.push(a+(b-a)*i/n);return r}
+var uid=0;
+function build(box,ctrls,draw){
+ var form=document.createElement('div');form.className='ctrls';var st={};
+ ctrls.forEach(function(c){var id='c'+(uid++),lab=document.createElement('label');var type=c.num?'number':'range';
+  lab.innerHTML=c.l+(c.num?'':': <b></b>')+'<input id="'+id+'" type="'+type+'" min="'+c.min+'" max="'+c.max+'" step="'+c.s+'" value="'+c.v+'">';form.appendChild(lab);
+  var inp=$('input',lab),out=$('b',lab);st[c.k]=+c.v;if(out)out.textContent=c.v;
+  inp.addEventListener('input',function(){st[c.k]=+inp.value;if(out)out.textContent=inp.value;go()})});
+ var ch=document.createElement('div');ch.id='ch'+(uid++);var res=document.createElement('div');res.className='out';
+ box.appendChild(form);box.appendChild(ch);box.appendChild(res);
+ function go(){draw(st,ch,res)}box._go=go;go()}
+function redrawAll(){$$('.lab').forEach(function(b){if(b._go)b._go()})}
+
+/* ---------- labs ---------- */
+var LABS={
+ppf:function(b){build(b,[{k:'a',l:'Max rice (a)',min:50,max:150,s:1,v:100},{k:'bb',l:'Max cloth (b)',min:40,max:120,s:1,v:80},{k:'p',l:'Rice produced (% of max)',min:1,max:99,s:1,v:60}],function(s,ch,r){
+ var x=s.a*s.p/100,y=s.bb*Math.sqrt(1-Math.pow(x/s.a,2)),mrt=(s.bb*s.bb*x)/(s.a*s.a*y);
+ var pts=range(0,Math.PI/2,60).map(function(t){return [s.a*Math.sin(t),s.bb*Math.cos(t)]}),base=range(0,Math.PI/2,60).map(function(t){return [100*Math.sin(t),80*Math.cos(t)]});
+ plot(ch,{x0:0,x1:160,y0:0,y1:130,xl:'Rice (tonnes)',yl:'Cloth (units)',lines:[{pts:base,c:'--muted',dash:1,w:1.5,label:'Original PPF'},{pts:pts,c:'--c1',label:'Current PPF'}],dots:[{x:x,y:y,c:'--c2',t:'A'},{x:x*0.6,y:y*0.6,c:'--muted',t:'inefficient'}]});
+ r.innerHTML='At A: rice '+f(x,1)+', cloth '+f(y,1)+'. Opportunity cost of one more tonne of rice = <b>'+f(mrt)+' units of cloth</b>.'})},
+sd:function(b){build(b,[{k:'a',l:'Demand intercept a',min:60,max:160,s:1,v:100},{k:'b',l:'Demand slope b',min:0.5,max:5,s:0.1,v:2},{k:'c',l:'Supply intercept c',min:-20,max:50,s:1,v:10},{k:'d',l:'Supply slope d',min:0.5,max:5,s:0.1,v:3},{k:'t',l:'Per-unit tax t',min:0,max:20,s:0.5,v:0}],function(s,ch,r){
+ var P0=(s.a-s.c)/(s.b+s.d),Q0=s.a-s.b*P0,P=(s.a-s.c+s.d*s.t)/(s.b+s.d),Q=s.a-s.b*P,Ps=P-s.t,pm=Math.max(60,s.a/s.b*1.05);
+ var dem=range(0,pm,40).map(function(p){return [s.a-s.b*p,p]}),sup=range(0,pm,40).map(function(p){return [s.c+s.d*(p-s.t),p]}),sup0=range(0,pm,40).map(function(p){return [s.c+s.d*p,p]});
+ var L=[{pts:dem,c:'--c1',label:'Demand'},{pts:sup,c:'--c2',label:s.t?'Supply with tax':'Supply'}];if(s.t)L.push({pts:sup0,c:'--c2',dash:1,w:1.5,label:'Supply, no tax'});
+ plot(ch,{x0:0,x1:Math.max(120,s.a*1.05),y0:0,y1:pm,xl:'Quantity',yl:'Price',lines:L,dots:[{x:Q,y:P,c:'--c3',t:'E'}]});
+ r.innerHTML=Q<0?'No positive equilibrium with these values.':'Equilibrium price <b>'+f(P)+'</b>, quantity <b>'+f(Q)+'</b>.'+(s.t?' Sellers keep '+f(Ps)+'. Buyers bear '+f(P-P0)+' of the '+f(s.t)+' tax ('+f((P-P0)/s.t*100,0)+'%). Revenue '+f(s.t*Q)+', deadweight loss '+f(0.5*s.t*(Q0-Q))+'.':'')})},
+el:function(b){build(b,[{k:'p1',l:'Price 1',min:0,max:1e6,s:'any',v:40,num:1},{k:'q1',l:'Quantity 1',min:0,max:1e9,s:'any',v:200,num:1},{k:'p2',l:'Price 2',min:0,max:1e6,s:'any',v:50,num:1},{k:'q2',l:'Quantity 2',min:0,max:1e9,s:'any',v:160,num:1}],function(s,ch,r){
+ var e=((s.q2-s.q1)/((s.q1+s.q2)/2))/((s.p2-s.p1)/((s.p1+s.p2)/2)),a=Math.abs(e),k=a>1.0001?'elastic':a<0.9999?'inelastic':'unit elastic',r1=s.p1*s.q1,r2=s.p2*s.q2;
+ plot(ch,{x0:0,x1:Math.max(s.q1,s.q2)*1.4||1,y0:0,y1:Math.max(s.p1,s.p2)*1.4||1,xl:'Quantity',yl:'Price',lines:[{pts:[[s.q1,s.p1],[s.q2,s.p2]],c:'--c1',label:'Arc between the two points'}],dots:[{x:s.q1,y:s.p1,c:'--c1',t:'1'},{x:s.q2,y:s.p2,c:'--c2',t:'2'}]});
+ r.innerHTML='Midpoint elasticity <b>'+f(e)+'</b> ('+k+'). Revenue '+f(r1)+' → '+f(r2)+' ('+(r2>r1?'up':r2<r1?'down':'unchanged')+').'})},
+ext:function(b){build(b,[{k:'e',l:'Marginal external cost (MEC)',min:0,max:50,s:1,v:20},{k:'a',l:'MPB intercept',min:60,max:150,s:1,v:100},{k:'c',l:'MPC intercept',min:0,max:50,s:1,v:20}],function(s,ch,r){
+ var Qm=(s.a-s.c)/2,Qo=Math.max(0,(s.a-s.c-s.e)/2),q=range(0,100,40);
+ plot(ch,{x0:0,x1:100,y0:0,y1:160,xl:'Quantity',yl:'Price / cost',lines:[{pts:q.map(function(x){return [x,s.a-x]}),c:'--c1',label:'MPB (demand)'},{pts:q.map(function(x){return [x,s.c+x]}),c:'--c2',label:'MPC (private supply)'},{pts:q.map(function(x){return [x,s.c+s.e+x]}),c:'--red',dash:1,label:'MSC = MPC + MEC'}],dots:[{x:Qm,y:s.a-Qm,c:'--c2',t:'Market'},{x:Qo,y:s.a-Qo,c:'--c3',t:'Optimum'}]});
+ r.innerHTML='Market output <b>'+f(Qm,1)+'</b>, social optimum <b>'+f(Qo,1)+'</b>. Pigouvian tax = '+f(s.e)+' per unit. Deadweight loss without the tax ≈ <b>'+f(0.5*s.e*(Qm-Qo))+'</b>.'})},
+gdp:function(b){build(b,[{k:'C',l:'Consumption C',min:0,max:1e9,s:'any',v:700,num:1},{k:'I',l:'Investment I',min:0,max:1e9,s:'any',v:250,num:1},{k:'G',l:'Government G',min:0,max:1e9,s:'any',v:120,num:1},{k:'X',l:'Exports X',min:0,max:1e9,s:'any',v:150,num:1},{k:'M',l:'Imports M',min:0,max:1e9,s:'any',v:220,num:1},{k:'N',l:'Net primary income abroad',min:-1e9,max:1e9,s:'any',v:-15,num:1},{k:'D',l:'Depreciation',min:0,max:1e9,s:'any',v:80,num:1},{k:'R',l:'Net current transfers (e.g. remittances)',min:-1e9,max:1e9,s:'any',v:60,num:1}],function(s,ch,r){
+ var gdp=s.C+s.I+s.G+s.X-s.M,gni=gdp+s.N,nni=gni-s.D,gndi=gni+s.R,sav=gndi-s.C-s.G,ca=s.X-s.M+s.N+s.R;
+ ch.innerHTML='';r.innerHTML='GDP = <b>'+f(gdp)+'</b> · GNI = <b>'+f(gni)+'</b> · NNI = <b>'+f(nni)+'</b> · GNDI = <b>'+f(gndi)+'</b><br>Gross national saving = '+f(sav)+' (≈ I + CA = '+f(s.I+ca)+') · Current account = '+f(ca)+' ('+f(ca/gdp*100,1)+'% of GDP)'})},
+cpi:function(b){build(b,[{k:'q1',l:'Good 1 base quantity',min:0,max:1e6,s:'any',v:10,num:1},{k:'p10',l:'Good 1 base price',min:0,max:1e6,s:'any',v:50,num:1},{k:'p11',l:'Good 1 current price',min:0,max:1e6,s:'any',v:58,num:1},{k:'q2',l:'Good 2 base quantity',min:0,max:1e6,s:'any',v:2,num:1},{k:'p20',l:'Good 2 base price',min:0,max:1e6,s:'any',v:160,num:1},{k:'p21',l:'Good 2 current price',min:0,max:1e6,s:'any',v:190,num:1},{k:'w',l:'Nominal wage now (to deflate)',min:0,max:1e9,s:'any',v:30000,num:1}],function(s,ch,r){
+ var b0=s.q1*s.p10+s.q2*s.p20,b1=s.q1*s.p11+s.q2*s.p21,cpi=b1/b0*100;ch.innerHTML='';
+ r.innerHTML='Basket cost '+f(b0)+' → '+f(b1)+'. Index = <b>'+f(cpi,1)+'</b>, inflation <b>'+f(cpi-100,1)+'%</b>. Wage of '+f(s.w,0)+' is worth <b>'+f(s.w/(cpi/100),0)+'</b> in base-period prices.'})},
+adas:function(b){build(b,[{k:'A',l:'Autonomous demand A',min:150,max:260,s:1,v:200},{k:'Pe',l:'Expected price level Pᵉ (supply shock)',min:80,max:130,s:1,v:100},{k:'Yn',l:'Potential output Yₙ',min:80,max:130,s:1,v:100}],function(s,ch,r){
+ var al=1,be=0.5,Y=(s.A-al*s.Pe+al*be*s.Yn)/(1+al*be),P=s.Pe+be*(Y-s.Yn),y=range(40,180,40);
+ plot(ch,{x0:40,x1:180,y0:40,y1:180,xl:'Real output Y',yl:'Price level P',lines:[{pts:y.map(function(v){return [v,(s.A-v)/al]}),c:'--c1',label:'AD'},{pts:y.map(function(v){return [v,s.Pe+be*(v-s.Yn)]}),c:'--c2',label:'SRAS'},{pts:[[s.Yn,0],[s.Yn,300]],c:'--c3',dash:1,label:'LRAS'}],dots:[{x:Y,y:P,c:'--ink',t:'E'}]});
+ var gap=(Y-s.Yn)/s.Yn*100;r.innerHTML='Y* = <b>'+f(Y,1)+'</b>, P* = <b>'+f(P,1)+'</b>. Output gap '+f(gap,1)+'% ('+(gap>0.5?'inflationary gap: Pᵉ will rise and SRAS shift up':gap<-0.5?'recessionary gap: Pᵉ will fall over time':'at potential')+').'})},
+islm:function(b){build(b,[{k:'A',l:'Autonomous spending Ā (incl. G)',min:200,max:600,s:5,v:400},{k:'m',l:'Real money supply M/P',min:100,max:500,s:5,v:300},{k:'c',l:'MPC c',min:0.5,max:0.9,s:0.01,v:0.8}],function(s,ch,r){
+ var t=0.25,bi=20,e=0.5,h=50,k=1/(1-s.c*(1-t)),Y=k*(s.A+bi/h*s.m)/(1+k*bi*e/h),R=(e*Y-s.m)/h,y=range(200,2000,40);
+ plot(ch,{x0:200,x1:2000,y0:-5,y1:20,xl:'Output Y',yl:'Interest rate r (%)',lines:[{pts:y.map(function(v){return [v,(s.A-v/k)/bi]}),c:'--c1',label:'IS'},{pts:y.map(function(v){return [v,(e*v-s.m)/h]}),c:'--c2',label:'LM'}],dots:[{x:Y,y:R,c:'--ink',t:'E'}]});
+ var mg=k/(1+k*bi*e/h);r.innerHTML='Y* = <b>'+f(Y,1)+'</b>, r* = <b>'+f(R)+'%</b>. Simple multiplier k = '+f(k)+'; IS–LM fiscal multiplier = '+f(mg)+' (crowding out absorbs '+f((1-mg/k)*100,0)+'%).'})},
+fis:function(b){build(b,[{k:'c',l:'MPC c',min:0.3,max:0.95,s:0.01,v:0.8},{k:'t',l:'Marginal tax rate t',min:0,max:0.5,s:0.01,v:0.1},{k:'m',l:'Marginal propensity to import m',min:0,max:0.5,s:0.01,v:0.2},{k:'g',l:'Change in G (Tk crore)',min:0,max:1e9,s:'any',v:1000,num:1}],function(s,ch,r){
+ var d=1-s.c*(1-s.t)+s.m,kg=1/d,kt=-s.c/d,rounds=[],x=s.g,cum=0;for(var i=1;i<=12;i++){cum+=x;rounds.push([i,cum]);x*=s.c*(1-s.t)-s.m;if(x<0)x=0}
+ plot(ch,{x0:1,x1:12,y0:0,y1:Math.max(cum,s.g*kg)*1.1,xl:'Spending round',yl:'Cumulative ΔY',lines:[{pts:rounds,c:'--c1',label:'Cumulative output effect'},{pts:[[1,s.g*kg],[12,s.g*kg]],c:'--c3',dash:1,label:'Limit = k × ΔG'}]});
+ r.innerHTML='Spending multiplier <b>'+f(kg)+'</b>, tax multiplier <b>'+f(kt)+'</b>. ΔY ≤ <b>'+f(s.g*kg,0)+'</b> (fixed prices and interest rates; an upper bound).'})},
+mm:function(b){build(b,[{k:'rr',l:'Reserve ratio rr (incl. excess)',min:0.01,max:0.3,s:0.005,v:0.04},{k:'cr',l:'Currency-deposit ratio cr',min:0,max:0.6,s:0.01,v:0.15},{k:'mb',l:'Reserve money',min:0,max:1e9,s:'any',v:400,num:1}],function(s,ch,r){
+ var mm=(1+s.cr)/(s.cr+s.rr),rrs=range(0.01,0.3,40);
+ plot(ch,{x0:0,x1:0.3,y0:0,y1:Math.max(12,mm*1.1),xl:'Reserve ratio rr',yl:'Money multiplier',lines:[{pts:rrs.map(function(x){return [x,(1+s.cr)/(s.cr+x)]}),c:'--c1',label:'mm at current cr'}],dots:[{x:s.rr,y:mm,c:'--c2',t:'now'}]});
+ r.innerHTML='Multiplier <b>'+f(mm)+'</b>. Broad money ≈ <b>'+f(mm*s.mb,0)+'</b>; deposits ≈ '+f(mm*s.mb/(1+s.cr),0)+', currency ≈ '+f(mm*s.mb*s.cr/(1+s.cr),0)+'.'})},
+debt:function(b){build(b,[{k:'d',l:'Initial debt (% of GDP)',min:0,max:150,s:1,v:40},{k:'r',l:'Nominal interest rate r (%)',min:0,max:20,s:0.1,v:6},{k:'g',l:'Nominal GDP growth g (%)',min:-5,max:20,s:0.1,v:10},{k:'pb',l:'Primary balance (% of GDP, + = surplus)',min:-8,max:6,s:0.1,v:-1},{k:'fx',l:'Annual depreciation on FX debt (%)',min:0,max:20,s:0.5,v:0},{k:'a',l:'FX share of debt (%)',min:0,max:100,s:1,v:0}],function(s,ch,r){
+ var d=s.d,p=[[0,d]];for(var t=1;t<=20;t++){d=d*(1+s.r/100)*(1+s.a/100*s.fx/100)/(1+s.g/100)-s.pb;p.push([t,d])}
+ var reff=(1+s.r/100)*(1+s.a/100*s.fx/100)-1,pbs=s.d*(reff-s.g/100)/(1+s.g/100);
+ plot(ch,{x0:0,x1:20,y0:0,y1:Math.max(80,Math.max.apply(null,p.map(function(q){return q[1]}))*1.1),xl:'Years',yl:'Debt, % of GDP',lines:[{pts:p,c:'--c1',label:'Debt path'},{pts:[[0,s.d],[20,s.d]],c:'--muted',dash:1,w:1.5,label:'Starting level'}]});
+ r.innerHTML='Debt after 20 years: <b>'+f(d,1)+'% of GDP</b>. Debt-stabilising primary balance at today\'s level: <b>'+f(pbs)+'% of GDP</b>. Effective r − g = '+f(reff*100-s.g,1)+' points. Illustrative, not a forecast.'})},
+solow:function(b){build(b,[{k:'s',l:'Saving rate s',min:0.05,max:0.6,s:0.01,v:0.3},{k:'n',l:'Population growth n',min:0,max:0.05,s:0.001,v:0.01},{k:'d',l:'Depreciation δ',min:0.01,max:0.1,s:0.005,v:0.05},{k:'a',l:'Capital share α',min:0.2,max:0.6,s:0.01,v:0.33}],function(s,ch,r){
+ var ks=Math.pow(s.s/(s.n+s.d),1/(1-s.a)),ys=Math.pow(ks,s.a),km=ks*2,k=range(0,km,60);
+ plot(ch,{x0:0,x1:km,y0:0,y1:Math.pow(km,s.a)*1.05,xl:'Capital per worker k',yl:'Per worker',lines:[{pts:k.map(function(x){return [x,Math.pow(x,s.a)]}),c:'--muted',w:1.5,label:'Output y = k^α'},{pts:k.map(function(x){return [x,s.s*Math.pow(x,s.a)]}),c:'--c1',label:'Investment s·y'},{pts:k.map(function(x){return [x,(s.n+s.d)*x]}),c:'--c2',label:'Break-even (n+δ)k'}],dots:[{x:ks,y:s.s*ys,c:'--ink',t:'k*'}]});
+ r.innerHTML='k* = <b>'+f(ks)+'</b>, y* = <b>'+f(ys)+'</b>, consumption c* = '+f((1-s.s)*ys)+'. Golden-rule saving rate = α = '+f(s.a)+(Math.abs(s.s-s.a)<0.005?' (you are at it).':s.s>s.a?' (saving above it lowers steady-state consumption).':' (saving more would raise steady-state consumption).')})},
+port:function(b){build(b,[{k:'m1',l:'Asset 1 return μ₁ (%)',min:0,max:25,s:0.5,v:12},{k:'s1',l:'Asset 1 risk σ₁ (%)',min:1,max:50,s:0.5,v:20},{k:'m2',l:'Asset 2 return μ₂ (%)',min:0,max:25,s:0.5,v:6},{k:'s2',l:'Asset 2 risk σ₂ (%)',min:1,max:50,s:0.5,v:10},{k:'rho',l:'Correlation ρ',min:-1,max:1,s:0.05,v:0.2}],function(s,ch,r){
+ var pts=range(0,1,50).map(function(w){var m=w*s.m1+(1-w)*s.m2,v=w*w*s.s1*s.s1+(1-w)*(1-w)*s.s2*s.s2+2*w*(1-w)*s.rho*s.s1*s.s2;return [Math.sqrt(Math.max(v,0)),m]});
+ var den=s.s1*s.s1+s.s2*s.s2-2*s.rho*s.s1*s.s2,w=den?Math.min(1,Math.max(0,(s.s2*s.s2-s.rho*s.s1*s.s2)/den)):0.5,mv=w*s.m1+(1-w)*s.m2,sv=Math.sqrt(Math.max(0,w*w*s.s1*s.s1+(1-w)*(1-w)*s.s2*s.s2+2*w*(1-w)*s.rho*s.s1*s.s2));
+ plot(ch,{x0:0,x1:Math.max(s.s1,s.s2)*1.2,y0:0,y1:Math.max(s.m1,s.m2)*1.25+1,xl:'Risk σ (%)',yl:'Expected return (%)',lines:[{pts:pts,c:'--c1',label:'All mixes of the two assets'}],dots:[{x:s.s1,y:s.m1,c:'--c2',t:'Asset 1'},{x:s.s2,y:s.m2,c:'--c3',t:'Asset 2'},{x:sv,y:mv,c:'--ink',t:'Min variance'}]});
+ r.innerHTML='Minimum-variance portfolio (no short sales): <b>'+f(w*100,0)+'%</b> in asset 1, return '+f(mv)+'%, risk <b>'+f(sv)+'%</b>.'})},
+bond:function(b){build(b,[{k:'F',l:'Face value',min:1,max:1e9,s:'any',v:100,num:1},{k:'c',l:'Coupon rate (%)',min:0,max:20,s:0.25,v:8},{k:'y',l:'Yield to maturity (%)',min:0.25,max:25,s:0.25,v:10},{k:'N',l:'Years to maturity',min:1,max:30,s:1,v:3}],function(s,ch,r){
+ function pr(y){var p=0;for(var t=1;t<=s.N;t++)p+=s.F*s.c/100/Math.pow(1+y,t);return p+s.F/Math.pow(1+y,s.N)}
+ var y=s.y/100,P=pr(y),dm=0;for(var t=1;t<=s.N;t++)dm+=t*(s.F*s.c/100+(t===s.N?s.F:0))/Math.pow(1+y,t);dm/=P;
+ var ys=range(0.0025,0.25,50);plot(ch,{x0:0,x1:25,y0:0,y1:pr(0.0025)*1.05,xl:'Yield (%)',yl:'Price',lines:[{pts:ys.map(function(v){return [v*100,pr(v)]}),c:'--c1',label:'Price–yield curve'}],dots:[{x:s.y,y:P,c:'--c2',t:'now'}]});
+ r.innerHTML='Price <b>'+f(P)+'</b> ('+(P>s.F+1e-9?'premium':P<s.F-1e-9?'discount':'par')+'). Macaulay duration <b>'+f(dm)+'</b> years, modified duration <b>'+f(dm/(1+y))+'</b>: a 1-point rise in yield changes price by about '+f(-dm/(1+y))+'%.'})},
+gini:function(b){build(b,[{k:'a',l:'Poorest 20% share',min:0,max:100,s:'any',v:6,num:1},{k:'b',l:'Second 20%',min:0,max:100,s:'any',v:10,num:1},{k:'c',l:'Middle 20%',min:0,max:100,s:'any',v:15,num:1},{k:'d',l:'Fourth 20%',min:0,max:100,s:'any',v:22,num:1},{k:'e',l:'Richest 20%',min:0,max:100,s:'any',v:47,num:1}],function(s,ch,r){
+ var sh=[s.a,s.b,s.c,s.d,s.e],tot=sh.reduce(function(x,y){return x+y},0)||1,cum=[0],g=0;sh.forEach(function(v){cum.push(cum[cum.length-1]+v/tot)});
+ for(var i=1;i<=5;i++)g+=0.2*(cum[i]+cum[i-1]);g=1-g;
+ plot(ch,{x0:0,x1:100,y0:0,y1:100,xl:'Cumulative % of population',yl:'Cumulative % of income',lines:[{pts:[[0,0],[100,100]],c:'--muted',dash:1,w:1.5,label:'Perfect equality'},{pts:cum.map(function(v,i){return [i*20,v*100]}),c:'--c1',label:'Lorenz curve'}]});
+ r.innerHTML='Gini (grouped data) = <b>'+f(g,3)+'</b>. Top 20% / bottom 20% ratio = '+f(s.e/(s.a||1),1)+'.'+(Math.abs(tot-100)>0.01?' Shares summed to '+f(tot,1)+' and were rescaled to 100.':'')})},
+ca:function(b){build(b,[{k:'ax',l:'Country A: hours per shirt',min:0.01,max:1e6,s:'any',v:2,num:1},{k:'ay',l:'Country A: hours per phone',min:0.01,max:1e6,s:'any',v:4,num:1},{k:'bx',l:'Country B: hours per shirt',min:0.01,max:1e6,s:'any',v:6,num:1},{k:'by',l:'Country B: hours per phone',min:0.01,max:1e6,s:'any',v:6,num:1}],function(s,ch,r){
+ var oa=s.ax/s.ay,ob=s.bx/s.by,txt;ch.innerHTML='';
+ if(Math.abs(oa-ob)<1e-9)txt='Same opportunity costs: no gains from specialisation.';
+ else{var A=oa<ob?'shirts':'phones',B=oa<ob?'phones':'shirts';txt='A should specialise in <b>'+A+'</b>, B in <b>'+B+'</b>. Mutually beneficial price of a shirt: between <b>'+f(Math.min(oa,ob))+'</b> and <b>'+f(Math.max(oa,ob))+'</b> phones.'}
+ var abs=(s.ax<s.bx&&s.ay<s.by)?' A has an absolute advantage in both goods, yet both still gain.':(s.bx<s.ax&&s.by<s.ay)?' B has an absolute advantage in both goods, yet both still gain.':'';
+ r.innerHTML='Opportunity cost of a shirt: A = '+f(oa)+' phones, B = '+f(ob)+' phones. '+txt+abs})},
+did:function(b){build(b,[{k:'tp',l:'Treated, before',min:-1e9,max:1e9,s:'any',v:60,num:1},{k:'ta',l:'Treated, after',min:-1e9,max:1e9,s:'any',v:68,num:1},{k:'cp',l:'Control, before',min:-1e9,max:1e9,s:'any',v:55,num:1},{k:'ca',l:'Control, after',min:-1e9,max:1e9,s:'any',v:58,num:1}],function(s,ch,r){
+ var dd=(s.ta-s.tp)-(s.ca-s.cp),cf=s.tp+(s.ca-s.cp),lo=Math.min(s.tp,s.ta,s.cp,s.ca,cf),hi=Math.max(s.tp,s.ta,s.cp,s.ca,cf),pad=(hi-lo)*0.3||1;
+ plot(ch,{x0:0,x1:1,y0:lo-pad,y1:hi+pad,xl:'Before (0) → After (1)',yl:'Outcome',lines:[{pts:[[0,s.tp],[1,s.ta]],c:'--c1',label:'Treated'},{pts:[[0,s.cp],[1,s.ca]],c:'--c2',label:'Control'},{pts:[[0,s.tp],[1,cf]],c:'--c1',dash:1,w:1.5,label:'Treated counterfactual (parallel trend)'}],dots:[{x:1,y:s.ta,c:'--c1'},{x:1,y:cf,c:'--muted',t:'effect = gap'}]});
+ r.innerHTML='DiD estimate = ('+f(s.ta)+' − '+f(s.tp)+') − ('+f(s.ca)+' − '+f(s.cp)+') = <b>'+f(dd)+'</b>. Valid only if trends would have been parallel without treatment.'})},
+pt:function(b){build(b,[{k:'al',l:'Curvature α = β',min:0.3,max:1,s:0.01,v:0.88},{k:'lam',l:'Loss aversion λ',min:1,max:4,s:0.05,v:2.25},{k:'x',l:'Bet size (± amount, 50:50)',min:10,max:100,s:1,v:100}],function(s,ch,r){
+ function v(x){return x>=0?Math.pow(x,s.al):-s.lam*Math.pow(-x,s.al)}var xs=range(-100,100,80);
+ plot(ch,{x0:-100,x1:100,y0:v(-100)*1.05,y1:Math.max(v(100)*1.3,10),xl:'Gain / loss relative to reference point',yl:'Felt value v(x)',lines:[{pts:xs.map(function(x){return [x,v(x)]}),c:'--c1',label:'Prospect theory value'},{pts:[[-100,-100*Math.pow(100,s.al-1)],[100,100*Math.pow(100,s.al-1)]],c:'--muted',dash:1,w:1.5,label:'Symmetric reference'}],dots:[{x:s.x,y:v(s.x),c:'--c3'},{x:-s.x,y:v(-s.x),c:'--red'}]});
+ var ev=0.5*v(s.x)+0.5*v(-s.x);r.innerHTML='v(+'+s.x+') = '+f(v(s.x),1)+', v(−'+s.x+') = '+f(v(-s.x),1)+'. Felt value of a fair 50:50 bet = <b>'+f(ev,1)+'</b> → '+(ev<0?'rejected':'accepted')+'.'})}
+};
+$$('.lab').forEach(function(bx){var fn=LABS[bx.dataset.w];if(fn){var n=$('.note',bx);if(n)n.textContent='Move the sliders or edit the numbers; the chart and results update instantly.';fn(bx)}});
+openHash();
+})();
+</script>
+
+</body>
+</html>
