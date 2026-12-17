@@ -1,8 +1,29 @@
 # Economics & Finance Knowledge Hub
 
-An interactive learning site for economics and finance: 19 modules at three levels (beginner, intermediate, advanced), 18 interactive models and calculators, learning paths, a searchable glossary and a resource library.
+An interactive learning site for economics and finance: 19 full modules at three levels (beginner, intermediate, advanced), 18 interactive models and calculators, 101 study guides with mind maps and figures, learning paths, a searchable glossary and a resource library.
 
-The whole site is one self-contained file, `index.html`. It needs no build step, no server code and no paid services.
+The site is `index.html` plus its app icons and `manifest.webmanifest`. It needs no server code and no paid services.
+
+## Files
+
+| Path | What it is |
+|---|---|
+| `index.html` | The whole site (built file; open this) |
+| `manifest.webmanifest`, `icon-*.png`, `icon.ico` | App name and icons for installing on desktop and phone |
+| `brand/` | Logo samples and the open-book app icon (SVG and PNG; `app-icon-1024.png` is the high-resolution icon) |
+| `src/base.html` | The page without study guides (modules, labs, glossary, library) |
+| `src/guides.py` | Data for all 101 study guides: summary, key ideas, readings, Bangladesh notes, figure type |
+| `src/guides.js` | Renders study guides, mind maps and figures |
+| `src/build.py` | Combines the sources into `index.html` |
+
+To add or edit a study guide, edit `src/guides.py`, then run:
+
+```
+cd src
+cp ../icon-64.png ../icon-180.png .   # already present
+python build.py .
+copy index.html ..\index.html   (Windows)   or   cp index.html ../index.html
+```
 
 ## Run it on your computer
 
@@ -32,6 +53,12 @@ GitHub Pages is free for **public** repositories. This repository was created **
 Every time you push a change to `main`, the live site updates automatically.
 
 To use your own domain later (for example a name you register), add it under **Settings → Pages → Custom domain** and follow GitHub's DNS instructions. Registering a domain costs money.
+
+## Install it as an app with the open-book icon
+
+**Desktop (Edge or Chrome):** open the GitHub Pages address, then Edge ⋯ → Apps → *Install this site as an app*, or Chrome ⋮ → *Cast, save and share* → *Install page as app*. The open-book icon and the name "Econ Hub" come from `manifest.webmanifest`.
+
+**iPhone:** open the GitHub Pages address in Safari → Share → *Add to Home Screen*. The open-book icon is used automatically.
 
 ## Alternatives to GitHub Pages (free tiers)
 
