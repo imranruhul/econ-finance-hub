@@ -126,6 +126,7 @@ body.pm .topic>summary h3,body.pm .topic>summary .cat{display:none}
 .lead{font-size:17px;color:var(--muted);max-width:760px}.comp li{margin:6px 0}.comps .icard h3{font-size:17px}
 .wiki-intro{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:10px 0}
 a.bigbtn{display:inline-flex;align-items:center;text-decoration:none}
+@media(max-width:600px){.brand strong{font-size:22px!important;line-height:1.1}.brand .ef{display:block;white-space:nowrap}.brand .kh{display:block;font-size:15px;letter-spacing:1.5px;color:#cfe0f2;margin-top:2px}.brand svg{width:48px!important;height:48px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 '''
