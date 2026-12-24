@@ -1,6 +1,6 @@
 # Economics & Finance Knowledge Hub
 
-An interactive learning site for economics and finance: 19 full modules at three levels (beginner, intermediate, advanced), 18 interactive models and calculators, 101 study guides with mind maps and figures, learning paths, a searchable glossary and a resource library.
+An interactive learning site for economics and finance: 27 full modules at three levels (beginner, intermediate, advanced), 26 interactive models and calculators, 27 scored quizzes, a filterable video library, 101 study guides with mind maps and figures, learning paths, a searchable glossary and a resource library.
 
 The site is `index.html` plus its app icons and `manifest.webmanifest`. It needs no server code and no paid services.
 
@@ -98,3 +98,13 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - Level 3: inside each topic: Overview, Full module (for modules), its components, All notes and Sources.
 - Level 4 and deeper: parts of a component, each with its own page, as far as the notes go (up to five levels).
 - Glossary has a letter row; Paths and About have section rows.
+
+## Ministry of Finance, videos, quizzes and progress (v6)
+- Six sections: Home, Learn, Ministry of Finance, Bangladesh, Videos, Reference. Phones get a bottom bar. One search covers everything.
+- Ministry of Finance area (J): eight full modules in `src/ministry.py`, with their labs. The FEEM companion path is in the Paths section of `src/base.html`.
+- Quizzes: `src/quizzes.py`. Each entry is question, options, index of the right option, reason.
+- Progress: saved in the browser. Inside Claude it is also saved privately for each signed-in viewer.
+- **Add a video:** add one line to `videos.json`. No rebuild is needed.
+  `{"id": "11-character YouTube id", "title": "", "source": "", "duration": "4:17", "topics": ["t-debtmgt"], "level": "Beginner", "language": "English", "added": "YYYY-MM-DD", "why": "one line"}`
+  Topic ids are the end of a page address: `t-debtmgt` from `#t-debtmgt`, `bdrev` from `#x-bdrev`.
+- Build: `python3 src/build.py src && cp src/index.html index.html`

@@ -6,7 +6,7 @@ import os
 CH = {'CC': 'CrashCourse', 'KHAN': 'Khan Academy', 'KA': 'Khan Academy', 'MRU': 'Marginal Revolution University',
       'BL': 'Ben Lambert', 'IMF': 'IMF', 'CNBC': 'CNBC International', 'TED': 'TED', 'TEDED': 'TED-Ed',
       'AH': 'Ashley Hodgson', 'TEDX': 'TEDx Talks', 'COURSERA': 'Coursera (Yale University)',
-      'IEF': 'Islamic Economics & Finance', 'WHO': 'Whereonomics'}
+      'IEF': 'Islamic Economics & Finance', 'WHO': 'Whereonomics', 'IMFI': 'IMF Institute Learning Channel', 'PIIE': 'Peterson Institute for International Economics'}
 
 
 def pool(d):
@@ -53,6 +53,8 @@ V = {
  'global': ('9MpVjxxpExM', 1), 'wto': ('NI9TLDIPVcs', 0), 'ims': ('geoe-6NBy10', 0), 'imfwb': ('lN3qrFA4jXc', 1),
  'crises': ('GPOv72Awo68', 1), 'flows': ('dirBYVjDk7A', 0), 'regional': ('9MpVjxxpExM', 0), 'fdi': ('9MpVjxxpExM', 0),
  'outlook': ('QCpou31OCik', 0),
+ 't-budcycle': ('J_Os6KSqDBo', 1), 't-mtbf': ('KXM9l_J6gaY', 0), 't-frules': ('mzaUv9Q8rSY', 0), 't-revpolicy': ('NIup7B9uRpc', 0),
+ 't-debtmgt': ('sxg6GtG6r5U', 1), 't-pfm': ('J_Os6KSqDBo', 1), 't-soe': ('m-xDP1PZPUs', 1), 't-finsec': ('jQkzPHqNmI0', 1),
 }
 
 

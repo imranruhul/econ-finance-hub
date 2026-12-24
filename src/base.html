@@ -24,7 +24,7 @@ a{color:var(--accent)}h1,h2,h3{font-family:var(--serif);line-height:1.25}
 <a href="#glossary" style="color:#fff;text-decoration:none">Glossary</a>
 <a href="#library" style="color:#fff;text-decoration:none">Library</a>
 <a href="#guide" style="color:#fff;text-decoration:none">Guide</a>
-<button id="themeBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px;cursor:pointer">Dark / light</button>
+<button id="themeBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px;cursor:pointer" aria-label="Switch between light and dark">Theme</button>
 </nav>
 </div>
 <div style="max-width:1120px;margin:0 auto;padding:40px 16px 28px">
@@ -45,10 +45,10 @@ a{color:var(--accent)}h1,h2,h3{font-family:var(--serif);line-height:1.25}
 <a href="#reading" style="margin-left:auto;color:var(--accent)">My reading list (<span id="bmCount">0</span>)</a>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px">
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">19</div><div style="color:var(--muted);font-size:14px">fully developed modules</div></div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">18</div><div style="color:var(--muted);font-size:14px">interactive models and calculators</div></div>
+<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">27</div><div style="color:var(--muted);font-size:14px">fully developed modules</div></div>
+<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">26</div><div style="color:var(--muted);font-size:14px">interactive models and calculators</div></div>
 <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">3</div><div style="color:var(--muted);font-size:14px">levels in every module</div></div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">9</div><div style="color:var(--muted);font-size:14px">subject areas in the taxonomy</div></div>
+<div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px"><div style="font-family:var(--serif);font-size:26px;color:var(--brand)">10</div><div style="color:var(--muted);font-size:14px">subject areas in the taxonomy</div></div>
 </div>
 </div>
 </header>
@@ -124,6 +124,8 @@ a{color:var(--accent)}h1,h2,h3{font-family:var(--serif);line-height:1.25}
 <h2 class="sec-h">Learning paths</h2>
 <p class="sec-sub">Ordered routes through the modules. Each step lists its prerequisite logic, so you can jump in at your level.</p>
 <div class="paths">
+<div class="path"><div class="who">Finance Division and IPF trainees · 9 steps</div><h3>FEEM companion path</h3><p class="note">For the Fiscal Economics and Economic Management course at the Institute of Public Finance. The order is the hub's own, not the official syllabus.</p><ol>
+<li><a href="#t-gdp">National income</a> and <a href="#t-cpi">inflation</a></li><li><a href="#t-adas">AD–AS</a>, <a href="#t-islm">IS–LM</a> and <a href="#t-mm">money</a></li><li><a href="#t-ext">Market failure</a> and <a href="#t-fis">fiscal multipliers</a></li><li><a href="#t-revpolicy">Revenue policy</a> and <a href="#x-bdrev">revenue in Bangladesh</a></li><li><a href="#t-budcycle">The budget cycle</a> and <a href="#t-mtbf">MTBF and MTMPS</a></li><li><a href="#t-frules">Fiscal rules</a>, <a href="#t-debt">debt dynamics</a> and <a href="#t-debtmgt">debt management</a></li><li><a href="#t-pfm">PFM and accountability</a></li><li><a href="#t-soe">State-owned enterprises</a> and <a href="#t-finsec">financial-sector oversight</a></li><li>Development issues: <a href="#x-bdldc">LDC graduation</a>, <a href="#x-bdclim">climate</a>, <a href="#x-bdplan">planning</a> and <a href="#x-bdpov">poverty</a></li></ol></div>
 <div class="path"><div class="who">Beginner · 6 modules</div><h3>How markets work</h3><ol>
 <li><a href="#t-ppf">Scarcity &amp; opportunity cost</a></li><li><a href="#t-sd">Supply &amp; demand</a></li><li><a href="#t-el">Elasticity</a></li><li><a href="#t-ext">Market failure</a></li><li><a href="#t-ca">Comparative advantage</a></li><li><a href="#t-pt">Behavioural economics</a></li></ol></div>
 <div class="path"><div class="who">Intermediate · 7 modules</div><h3>Macroeconomics for policy</h3><ol>
@@ -710,10 +712,10 @@ ul.vids:empty::after{content:"Search links appear when JavaScript runs.";font-si
 
 <div class="gcard"><h3>1. Information architecture</h3>
 <p>Three layers keep the site navigable as it grows:</p>
-<ul><li><b>Taxonomy:</b> 9 subject areas (A–I) → topics → modules. Each module has one primary area and any number of tags, so a module like "Public debt" appears under Macro, Finance and Indicators without duplication.</li>
+<ul><li><b>Taxonomy:</b> 10 subject areas (A–J) → topics → modules. Each module has one primary area and any number of tags, so a module like "Public debt" appears under Macro, Finance and Indicators without duplication.</li>
 <li><b>Learning paths:</b> ordered lists of module IDs with stated levels, kept separate from the taxonomy so a path can cross areas.</li>
 <li><b>Reference layer:</b> glossary, resource library, formula and calculator index, video index. Modules link into these; nothing is copied twice.</li></ul>
-<p><b>Navigation:</b> top bar (Learn, Modules, Paths, Glossary, Library, Guide), global search, level filter, reading list. Every module ends with related modules to create a web, not a tree.</p></div>
+<p><b>Navigation:</b> six sections (Home, Learn, Ministry of Finance, Bangladesh, Videos, Reference), a bottom bar on phones, and one search that covers modules, study guides, glossary, videos and library. Every module ends with related modules.</p></div>
 
 <div class="gcard"><h3>2. Recommended technology stack for the full site</h3>
 <div style="overflow-x:auto"><table><thead><tr><th>Layer</th><th>Choice</th><th>Why</th></tr></thead><tbody>
@@ -789,7 +791,7 @@ var store={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.par
 var root=document.documentElement,th=store.get('theme',null);if(th)root.setAttribute('data-theme',th);
 $('#themeBtn').addEventListener('click',function(){var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var n=dark?'light':'dark';root.setAttribute('data-theme',n);store.set('theme',n);redrawAll()});
 /* level filter */
-$$('.lvbtn').forEach(function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-show');$$('.lvbtn').forEach(function(x){x.style.background=x===b?'var(--brand)':'var(--surface)';x.style.color=x===b?'#fff':'var(--ink)'});$$('.lvl').forEach(function(l){l.style.display=(s==='all'||l.getAttribute('data-l')===s)?'':'none'})})});
+$$('.lvbtn').forEach(function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-show');$$('.lvbtn').forEach(function(x){x.style.background=x===b?'var(--brand)':'var(--surface)';x.style.color=x===b?'var(--bg)':'var(--ink)'});$$('.lvl').forEach(function(l){l.style.display=(s==='all'||l.getAttribute('data-l')===s)?'':'none'})})});
 /* open topic on hash */
 function openHash(){var h=location.hash;if(h&&h.indexOf('#t-')===0){var d=$(h);if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(function(){d.scrollIntoView({behavior:'smooth'})},30)}}}
 window.addEventListener('hashchange',openHash);
@@ -804,14 +806,6 @@ var CH=[['MIT OpenCourseWare','MIT OpenCourseWare'],['Khan Academy','Khan Academ
 $$('ul.vids').forEach(function(u){var s=u.dataset.s;u.innerHTML=CH.map(function(c){return '<li><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(c[1]+' '+s)+'">'+c[0]+': '+s+'</a></li>'}).join('')+'<li class="note" style="list-style:none">Search links into named channels; pick the lecture that matches your level.</li>'});
 /* global search */
 var idx=$$('.topic').map(function(t){return {id:t.id,title:$('h3',t).textContent,text:t.textContent.toLowerCase()}});
-$('#q').addEventListener('input',function(){var q=this.value.trim().toLowerCase(),box=$('#qres');if(q.length<2){box.style.display='none';return}
-var tm=idx.filter(function(t){return t.text.indexOf(q)>=0}).sort(function(a,b){return (b.title.toLowerCase().indexOf(q)>=0)-(a.title.toLowerCase().indexOf(q)>=0)}).slice(0,8);
-var gm=$$('#gl .gi').filter(function(g){return g.textContent.toLowerCase().indexOf(q)>=0}).slice(0,6);
-var lm=$$('#lib tbody tr').filter(function(r){return r.textContent.toLowerCase().indexOf(q)>=0}).slice(0,5);
-var h='';if(tm.length)h+='<p style="margin:4px 0"><b>Modules</b></p><ul>'+tm.map(function(t){return '<li><a href="#'+t.id+'">'+t.title+'</a></li>'}).join('')+'</ul>';
-if(gm.length)h+='<p style="margin:4px 0"><b>Glossary</b></p><ul>'+gm.map(function(g){return '<li>'+g.innerHTML.replace('<span>',' — <span>')+'</li>'}).join('')+'</ul>';
-if(lm.length)h+='<p style="margin:4px 0"><b>Library</b></p><ul>'+lm.map(function(r){return '<li>'+r.cells[0].innerHTML+' <span class="note">('+r.cells[2].textContent+')</span></li>'}).join('')+'</ul>';
-box.innerHTML=h||'<p class="note">No match. Try a broader word.</p>';box.style.display='block';$$('a[href^="#t-"]',box).forEach(function(a){a.addEventListener('click',function(){$(a.getAttribute('href')).open=true})})});
 /* glossary + library filters */
 $('#gq').addEventListener('input',function(){var q=this.value.toLowerCase();$$('#gl .gi').forEach(function(g){g.style.display=g.textContent.toLowerCase().indexOf(q)>=0?'':'none'})});
 var lf='all';function libf(){var q=$('#lq').value.toLowerCase();$$('#lib tbody tr').forEach(function(r){r.style.display=((lf==='all'||r.dataset.t===lf)&&r.textContent.toLowerCase().indexOf(q)>=0)?'':'none'})}

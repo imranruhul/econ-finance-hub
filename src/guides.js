@@ -1,7 +1,7 @@
 /* ---------- study guides, mind maps, figures ---------- */
-var AREAS={A:'A · Foundations',B:'B · Fields & Branches',C:'C · Macroeconomic Analysis',D:'D · Finance',E:'E · Schools of Thought',F:'F · Quantitative Methods',G:'G · Indicators & Data',H:'H · Bangladesh Economy',I:'I · International & Global'};
+var AREAS={A:'A · Foundations',B:'B · Fields & Branches',C:'C · Macroeconomic Analysis',D:'D · Finance',E:'E · Schools of Thought',F:'F · Quantitative Methods',G:'G · Indicators & Data',H:'H · Bangladesh Economy',I:'I · International & Global',J:'J · Ministry of Finance'};
 var GD={};GUIDES.forEach(function(g){GD[g.k]=g});
-function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function wrapTxt(s,n){var w=s.split(' '),L=[],c='';w.forEach(function(x){if((c+' '+x).trim().length>n&&c){L.push(c);c=x}else c=(c+' '+x).trim()});if(c)L.push(c);return L.slice(0,3)}
 var PAL=['--c1','--c2','--c3','--c4','--gold','--accent'];
 function mindmap(title,items){

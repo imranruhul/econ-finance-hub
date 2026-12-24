@@ -4,7 +4,14 @@ D = sys.argv[1] if len(sys.argv) > 1 else '.'
 sys.path.insert(0, D)
 from guides import G
 from videos import video_json
+from quizzes import QUIZ
 src = open(os.path.join(D, 'base.html'), encoding='utf-8').read()
+# self-check: a bad quiz or video entry stops the build
+for k, qs in QUIZ.items():
+    for q in qs: assert len(q) == 4 and 0 <= q[2] < len(q[1]) == len(set(q[1])), (k, q[0])
+VJ = json.load(open(os.path.join(D, '..', 'videos.json'), encoding='utf-8'))
+assert len({v['id'] for v in VJ}) == len(VJ), 'duplicate video'
+for v in VJ: assert re.fullmatch(r'[\w-]{11}', v['id']) and re.fullmatch(r'(\d+:)?\d+:\d\d', v['duration']) and v['level'] in ('Beginner', 'Intermediate', 'Advanced'), v
 
 MOD = {
  'A': [('t-ppf','Scarcity, choice & opportunity cost'),('t-sd','Supply, demand & equilibrium'),('t-el','Elasticity'),('t-ext','Market failure & externalities')],
@@ -29,8 +36,9 @@ AREA = {
  'I': ('I. International & Global','Trade, capital flows and the global system.'),
 }
 SHORT = {'A':'Foundations','B':'Fields & Branches','C':'Macroeconomics','D':'Finance','E':'Schools of Thought','F':'Quantitative Methods','G':'Indicators & Data','H':'Bangladesh','I':'International'}
+exec(open(os.path.join(D, 'ministry.py'), encoding='utf-8').read())
 cards = []
-for a in 'ABCDEFGHI':
+for a in 'ABCDEFGHIJ':
     t, d = AREA[a]
     li = ''.join('<li class="on"><a href="#%s">%s</a></li>' % (i, html.escape(l)) for i, l in MOD[a])
     li += ''.join('<li><a class="xg" href="#x-%s" data-x="%s">%s</a></li>' % (g['k'], g['k'], html.escape(g['t'].replace('Bangladesh: ', ''))) for g in G if g['a'] == a)
@@ -73,7 +81,7 @@ src = src.replace('Bold green = open now. Grey = planned (see the roadmap in the
 src = src.replace(""" s+='<circle cx="'+X(d.x)+'" cy="'+Y(d.y)+'" r="5" """, """ s+='<circle cx="'+X(d.x)+'" cy="'+Y(d.y)+'" r="'+(d.r||5)+'" """)
 exec(open(os.path.join(D, 'shell.py'), encoding='utf-8').read())
 js = 'var GUIDES=' + json.dumps(G, ensure_ascii=False).replace('</', '<\\/') + ';\n' + open(os.path.join(D, 'guides.js'), encoding='utf-8').read()
-js += '\nvar NAV=' + jdump(NAV) + ';\nvar VIDS=' + jdump(VIDS) + ';\nvar AOV=' + jdump(AOV) + ';\n' + open(os.path.join(D, 'detail.js'), encoding='utf-8').read() + '\n' + open(os.path.join(D, 'app.js'), encoding='utf-8').read()
+js += '\nvar NAV=' + jdump(NAV) + ';\nvar VIDS=' + jdump(VIDS) + ';\nvar AOV=' + jdump(AOV) + ';\nvar QUIZ=' + jdump(QUIZ) + ';\n' + open(os.path.join(D, 'detail.js'), encoding='utf-8').read() + '\n' + open(os.path.join(D, 'app.js'), encoding='utf-8').read().replace('var lastArea', open(os.path.join(D, 'plus.js'), encoding='utf-8').read() + '\nvar lastArea', 1)
 assert '</script' not in js.lower()
 i = src.rfind('openHash();\n})();')
 assert i > 0

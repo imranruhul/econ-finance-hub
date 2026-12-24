@@ -64,4 +64,11 @@ OV = {
        ("Investment", "foreign direct investment"),
        ("Institutions", "the IMF and World Bank"),
        ("Risks and outlook", "financial crises, globalisation and the world economy")]),
+'J': (["The Ministry of Finance plans, raises, borrows, spends and accounts for public money. The Finance Division leads on the budget, fiscal policy, public debt, expenditure control and dealings with the IMF. Revenue, external relations and financial institutions are handled by the ministry's other divisions.",
+       "The eight modules follow a taka through the system: how the budget is made, how the medium-term path is set, how revenue is raised, how the deficit is financed, and how spending, enterprises and banks are held to account. Bangladesh figures carry their source and period."],
+      [("Planning", "the budget cycle, MTBF and MTMPS"),
+       ("Policy", "fiscal stance, fiscal rules and revenue policy"),
+       ("Financing", "public debt management"),
+       ("Control and accountability", "PFM, audit and parliamentary scrutiny"),
+       ("Fiscal risks", "state-owned enterprises and the financial sector")]),
 }
