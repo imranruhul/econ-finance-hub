@@ -98,3 +98,8 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - Level 3: inside each topic: Overview, Full module (for modules), its components, All notes and Sources.
 - Level 4 and deeper: parts of a component, each with its own page, as far as the notes go (up to five levels).
 - Glossary has a letter row; Paths and About have section rows.
+
+## Ten field tabs (v6, Dec 25)
+- Tabs: Foundations & Micro, Macro & Growth, Public Finance, Money & Banking, Finance & Markets, International & Trade, Development & Welfare, Environment & Climate, Methods & Data, Ideas & History.
+- The separate Ministry of Finance and Bangladesh tabs are gone: Finance Division modules sit in Public Finance (financial-sector oversight in Finance & Markets), Bangladesh guides in their fields, each topic has a "Bangladesh in practice" section, and `#bangladesh` lists every Bangladesh topic. Area pages have a "Show only Bangladesh topics" filter.
+- `index.html` and `videos.json` here match the live Claude page. `src/regroup.py` made this version from the previous live page; the older build scripts in `src/` do not yet include the Dec 22 to Dec 25 additions (videos page, quizzes, Finance Division modules).
