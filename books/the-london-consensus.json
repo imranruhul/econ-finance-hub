@@ -1,0 +1,444 @@
+{
+ "slug": "the-london-consensus",
+ "type": "chapter",
+ "status": "sample",
+ "title": {
+  "bn": "দ্য লন্ডন কনসেনসাস: একুশ শতকের অর্থনৈতিক মূলনীতি",
+  "en": "The London Consensus: Economic Principles for the 21st Century"
+ },
+ "authors": "Tim Besley, Irene Bucelli and Andrés Velasco (eds)",
+ "year": 2025,
+ "edition": "First published 2025",
+ "publisher": "LSE Press, London",
+ "isbn": "978-1-911712-43-5",
+ "doi": "https://doi.org/10.31389/lsepress.tlc",
+ "licence": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "attribution": "Besley, Tim, Bucelli, Irene and Velasco, Andrés (eds) (2025) The London Consensus: Economic Principles for the 21st Century, London: LSE Press. Text © The Authors 2025.",
+  "note": {
+   "bn": "পরিবর্তন করা হয়েছে: মূল লেখা নিজের ভাষায় সংক্ষেপ, পুনর্বিন্যাস ও অনুবাদ করা হয়েছে। শুধু অবাণিজ্যিক ব্যবহারের জন্য। লেখকেরা বা এলএসই প্রেস এই নোট অনুমোদন করেননি।",
+   "en": "Changes were made: these notes summarise, reorganise and translate the text in the note writer's own words. For non-commercial use only. The authors and LSE Press have not endorsed them."
+  }
+ },
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "১৯৯০ সালের দিকে জন উইলিয়ামসন 'ওয়াশিংটন কনসেনসাস' (Washington Consensus) নামে একগুচ্ছ নীতি তুলে ধরেছিলেন। এরপর অর্থনীতিবিদেরা নতুন কী শিখলেন, সেটিই এ বইয়ের প্রশ্ন। টিম বেসলি, আইরিন বুচেলি ও আন্দ্রেস ভেলাসকো ২০২৩ সালের মে মাসে লন্ডন স্কুল অব ইকোনমিকসে একদল অর্থনীতিবিদকে ডাকেন। তাঁরা জানতে চান, একুশ শতকের জন্য নতুন একটি ঐকমত্য কেমন হতে পারে। সেই লেখাগুলো নিয়েই এ বই। বেশির ভাগ অধ্যায়ের শেষে অন্য অর্থনীতিবিদদের ছোট প্রতিক্রিয়াও আছে।",
+   "en": "The London Consensus asks what economists have learned since John Williamson set out the Washington Consensus around 1990. Tim Besley, Irene Bucelli and Andrés Velasco invited a group of economists to the London School of Economics in May 2023 and asked each of them what a new consensus for the twenty-first century would look like. The book collects their papers, and most chapters also carry short replies from other economists."
+  },
+  {
+   "bn": "সতেরোটি অধ্যায়ে এসেছে উৎপাদনশীলতা, বাণিজ্য, রাজস্ব ও মুদ্রানীতি, কর্মসংস্থান, লিঙ্গবৈষম্য, আয়বৈষম্য, কল্যাণ রাষ্ট্র, শিক্ষা, স্বাস্থ্য, জলবায়ু, রাজনীতি ও রাষ্ট্রের সক্ষমতা। সম্পাদকেরা কোনো তৈরি তালিকা দেননি। তাঁদের কথায়, এটি এমন কিছু মূলনীতি, যা বিকল্পগুলোর মধ্য থেকে বেছে নিতে নীতিনির্ধারকদের সাহায্য করে (পৃ. ৩৩)। প্রবৃদ্ধি ও বাজার এখানেও গুরুত্বপূর্ণ। তবে ভালো কাজ, এলাকাভিত্তিক উন্নয়ন, অভিঘাত থেকে সুরক্ষা, রাজনীতি ও কার্যকর রাষ্ট্রও সমান মনোযোগ পেয়েছে।",
+   "en": "Seventeen chapters cover productivity, trade, fiscal and monetary policy, jobs, gender, inequality, the welfare state, schooling, health, climate, politics and state capacity. The editors do not offer a checklist. They call the result \"a set of principles that assist policymakers when choosing among alternatives\" (p. 33). Growth and markets still matter in this view, but so do good jobs, places, protection from shocks, politics and a state that can deliver."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "যাঁরা সামষ্টিক ও ব্যষ্টিক অর্থনীতির প্রাথমিক ধারণা রাখেন এমন শিক্ষার্থী, বাজেট বা উন্নয়ন পরিকল্পনা তৈরির সঙ্গে যুক্ত কর্মকর্তা, এবং নীতিচিন্তা কীভাবে বদলেছে তা এক বইয়ে জানতে চান এমন সাংবাদিক ও গবেষক। যুক্তিগুলো মূলত কথায় লেখা, তাই গণিত খুব কম লাগে।",
+  "en": "Students who know basic macro and microeconomics, officials who prepare budgets or development plans, and journalists or researchers who want one volume on how policy thinking has changed. Most of the argument is in words, so little mathematics is needed."
+ },
+ "summary": [
+  {
+   "bn": "ওয়াশিংটন কনসেনসাস জোর দিয়েছিল রাজস্ব শৃঙ্খলা, উন্মুক্ত বাণিজ্য, বেসরকারীকরণ ও নিয়ন্ত্রণ শিথিল করার ওপর। সম্পাদকেরা মানেন, এর কিছু অংশ সময়ের পরীক্ষায় টিকেছে। তাঁদের মতে, এটি বাণিজ্য বিস্তারে সাহায্য করেছে, আর সেই বাণিজ্য বিশ্বে দারিদ্র্য কমার একটি কারণ। বড় বাজেট ঘাটতি মেটাতে মুদ্রানীতি ব্যবহার করা উচিত নয়, এ ধারণাও টিকে আছে। তবে তাঁরা মনে করেন, অনেক কিছু বাদ পড়েছিল: বণ্টন, রাজনীতি, রাষ্ট্রের সক্ষমতা, জলবায়ু এবং মানুষের জীবনের নানা ঝুঁকি। ভূমিকা অধ্যায়ে তাঁরা বইয়ের শিক্ষাকে পাঁচটি মূলনীতিতে সাজিয়েছেন।",
+   "en": "The Washington Consensus stressed fiscal discipline, open trade, privatisation and deregulation. The editors accept that parts of it have lasted. They credit it with helping to spread trade, which in their view contributed to the large fall in world poverty, and with the idea that monetary policy should not finance big deficits. They also think it left out too much: distribution, politics, state capacity, the climate and the many kinds of risk that people face. Their introduction groups the lessons of the book under five principles."
+  },
+  {
+   "bn": "প্রথমত, লক্ষ্য হলো মানুষের ভালো থাকা (wellbeing), আর তা শুধু টাকার হিসাব নয়। একটি দেশ কী উৎপাদন করে, কীভাবে ও কোথায় করে, তাতে কেমন কাজ তৈরি হয়, সবই গুরুত্বপূর্ণ। তাই দক্ষতা ও ন্যায্যতাকে পুরোপুরি আলাদা করা যায় না। দ্বিতীয়ত, প্রবৃদ্ধি দরকার, তবে এলাকার কথাও ভাবতে হবে। শুধু দাম ঠিক থাকলেই প্রবৃদ্ধি শুরু হয় না। উদ্ভাবন ও নতুন খাতে সহায়তা লাগে, পিছিয়ে পড়া অঞ্চলকেও উপেক্ষা করা যায় না। তৃতীয়ত, সরকারকে অভিঘাত সামলানোর শক্তি গড়তে হবে এবং শেষ ভরসার বিমাকারী (insurer of last resort) হতে হবে। কারণ অনেক বড় অভিঘাতের বিমা বেসরকারি বাজারে মেলে না, আর সংকটে কিছু বাজার উধাও হয়ে যায়।",
+   "en": "First, wellbeing is the goal, and it is more than money. What a country produces, how and where it produces it, and the kinds of jobs that result all matter, so efficiency and fairness cannot be fully separated. Second, growth matters, but so does place. Getting prices right is not enough to start growth; innovation and new activities need support, and regions left behind cannot be ignored. Third, governments should build resilience and act as insurer of last resort, because private markets do not cover many large shocks and some markets vanish in a crisis."
+  },
+  {
+   "bn": "চতুর্থত, ভালো অর্থনীতির জন্য ভালো রাজনীতি চাই। স্বৈরশাসক বা বিদেশি ঋণদাতার চাপিয়ে দেওয়া সংস্কারের প্রতি দেশের মানুষের মালিকানাবোধ প্রায়ই থাকে না, ফলে পরে তা উল্টে যায়। পঞ্চমত, প্রায় সব কাজের জন্যই সক্ষম রাষ্ট্র দরকার। সম্পাদকেরা তিন ধরনের সক্ষমতার কথা বলেন: রাজস্ব সংগ্রহ, স্থিতিশীল আইনি ও প্রশাসনিক কাঠামো, এবং নীতি বাস্তবে কার্যকর করা।",
+   "en": "Fourth, good economics needs good politics. Reforms imposed by autocrats or outside lenders often lack local ownership and are later reversed. Fifth, a capable state is needed for almost everything. The editors name three capacities: raising revenue, providing a stable legal and administrative framework, and delivering policies in practice."
+  },
+  {
+   "bn": "এরপর অধ্যায়গুলো বিষয় ধরে ধরে এসব ধারণা পরখ করে। কাঠামোগত নীতির ক্ষেত্রে ভূমিকায় যে পথের কথা বলা হয়েছে, তার নাম 'সরবরাহমুখী প্রগতিশীলতা' (supply-side progressivism)। অর্থাৎ শিল্প, প্রতিযোগিতা ও প্রযুক্তি নীতিকে এমনভাবে কাজে লাগানো, যাতে প্রবৃদ্ধির সুফল সবার কাছে পৌঁছায়। সামষ্টিক অর্থনৈতিক নীতিকে দেখা হয়েছে অভিঘাত থেকে সুরক্ষার উপায় হিসেবে। এর জন্য ভালো সময়ে রাজস্ব সামর্থ্য জমিয়ে রাখতে হয়। সম্পাদকেরা মনে করিয়ে দেন, সব দেশ এক রকম নয়, তাই প্রতিটি দেশকে নিজের অগ্রাধিকার ঠিক করতে হবে। তাঁদের মতে, এটি অর্থনীতির জ্ঞান নিয়ে ঐকমত্য, নীতির তালিকা নিয়ে নয় (পৃ. ৩৩)। আর অধ্যায়গুলোর প্রতিক্রিয়া দেখায়, বিতর্ক এখনো চলছে।",
+   "en": "The chapters then work through these ideas area by area. The introduction calls its approach to structural policy \"supply-side progressivism\": industrial, competition and technology policies that aim at inclusive growth. It treats macroeconomic policy as a source of protection from shocks, which needs fiscal room built up in good times. The editors stress that countries differ, so each must set its own priorities. They describe the book as an economic consensus, not a policy consensus (p. 33), and the replies to the chapters show that debate remains open."
+  }
+ ],
+ "summarySource": {
+  "bn": "সম্পাদকদের ভূমিকা (অধ্যায় ১, পৃ. ১–৩৮) অবলম্বনে।",
+  "en": "Based on the editors' introduction (Chapter 1, pp. 1–38)."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "লন্ডন অর্থনৈতিক ঐকমত্যের পথে: ভূমিকা",
+    "en": "Towards a London Economic Consensus: an introduction"
+   },
+   "authors": "Tim Besley, Andrés Velasco",
+   "startPage": 1
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "সবুজ ও অন্তর্ভুক্তিমূলক উৎপাদনশীলতা বৃদ্ধি",
+    "en": "Fostering green and inclusive productivity growth"
+   },
+   "authors": "Philippe Aghion, John Van Reenen",
+   "startPage": 41
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "উৎপাদনবাদ প্রসঙ্গে",
+    "en": "On productivism"
+   },
+   "authors": "Dani Rodrik",
+   "startPage": 77
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "ওয়াশিংটন কনসেনসাসের পর আন্তর্জাতিক বাণিজ্য: লাভ ও ক্ষতি",
+    "en": "International trade since the Washington Consensus: the gains and the pains"
+   },
+   "authors": "Dave Donaldson",
+   "startPage": 117
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "রপ্তানিনির্ভর প্রবৃদ্ধি",
+    "en": "Export-led growth"
+   },
+   "authors": "Ricardo Hausmann",
+   "startPage": 143
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "রাজস্ব নীতি ও সরকারি ঋণ",
+    "en": "Fiscal policy and public debt"
+   },
+   "authors": "Ricardo Reis, Andrés Velasco",
+   "startPage": 197,
+   "page": "ch06-fiscal-policy-and-public-debt"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "মুদ্রা ও আর্থিক নীতি",
+    "en": "Monetary and financial policies"
+   },
+   "authors": "Hélène Rey",
+   "startPage": 219
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "শ্রমবাজার ও কাজের ভবিষ্যৎ",
+    "en": "Labour markets and the future of work"
+   },
+   "authors": "Christopher Pissarides",
+   "startPage": 253
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "শ্রমবাজার ও লিঙ্গবৈষম্য",
+    "en": "Labour markets and gender inequality"
+   },
+   "authors": "Oriana Bandiera, Barbara Petrongolo",
+   "startPage": 281
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "বৈষম্য নিয়ে কি 'নতুন ঐকমত্য' আছে?",
+    "en": "Is there a ‘new consensus’ on inequality?"
+   },
+   "authors": "Francisco H. G. Ferreira",
+   "startPage": 313
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "কল্যাণ রাষ্ট্র",
+    "en": "Welfare state"
+   },
+   "authors": "Nicholas Barr",
+   "startPage": 351
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "শিখনসংকট মোকাবিলা: গড়ে ওঠা ঐকমত্য",
+    "en": "Addressing the learning crisis: an emergent consensus"
+   },
+   "authors": "Lant Pritchett",
+   "startPage": 391
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "সহনশীল ও টেকসই সর্বজনীন স্বাস্থ্যসেবার পথে",
+    "en": "Towards resilient and sustainable universal healthcare coverage"
+   },
+   "authors": "Alistair McGuire, Joan Costa-i-Font, Ranjeeta Thomas",
+   "startPage": 433
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "জলবায়ু ও পরিবেশ: যা জানি, যা জানা দরকার",
+    "en": "Climate and environment: what we know and what we need to know"
+   },
+   "authors": "Robin Burgess, Tim Dobermann",
+   "startPage": 475
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "নিম্ন ও মধ্যম আয়ের দেশে জলবায়ু পরিবর্তন মোকাবিলা",
+    "en": "Tackling climate change in low- and middle-income countries"
+   },
+   "authors": "Elizabeth Robinson, Chukwumerije Okereke",
+   "startPage": 507
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "উদার অর্থনৈতিক নীতি থেকে উদার রাজনৈতিক প্রতিষ্ঠান?",
+    "en": "From liberal economic policies to liberal political institutions?"
+   },
+   "authors": "Tim Besley, Torsten Persson",
+   "startPage": 535
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "রাষ্ট্রের সক্ষমতা",
+    "en": "State capacity"
+   },
+   "authors": "Dan Honig, Adnan Khan, Joana Naritomi",
+   "startPage": 573
+  },
+  {
+   "n": null,
+   "title": {
+    "bn": "শেষকথা",
+    "en": "Afterword"
+   },
+   "authors": "Pranab Bardhan",
+   "startPage": 615
+  }
+ ],
+ "pages": [
+  {
+   "slug": "ch06-fiscal-policy-and-public-debt",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "bn": "রাজস্ব নীতি ও সরকারি ঋণ",
+    "en": "Fiscal policy and public debt"
+   },
+   "authors": "Ricardo Reis and Andrés Velasco",
+   "bookPages": "197–217",
+   "sections": [
+    {
+     "id": "argument",
+     "h": {
+      "bn": "মূল বক্তব্য",
+      "en": "Main argument"
+     },
+     "p": [
+      {
+       "bn": "ওয়াশিংটন কনসেনসাস রাজস্ব নীতিকে (fiscal policy) তিনটি কাজ দিয়েছিল। এক, শৃঙ্খলা রাখা, যাতে অতিরিক্ত ঋণ বা টাকা ছাপানো অর্থনীতিকে অস্থির না করে। দুই, মৌলিক স্বাস্থ্য, শিক্ষা, কল্যাণ ও অবকাঠামোয় ব্যয়। তিন, মাঝারি হারে বিস্তৃত ভিত্তি থেকে কর তোলা (পৃ. ১৯৭)। রেইস ও ভেলাসকোর মতে, বেশির ভাগ অর্থনীতিবিদ এখনো এ তিনটির সঙ্গে একমত। কিন্তু বাস্তবের চর্চা বদলেছে। সংকটে সরকার এখন অনেক বড় আকারে ব্যয় ও সহায়তা নিয়ে নামে।",
+       "en": "The Washington Consensus gave fiscal policy three jobs: keep discipline so that debt and money creation do not destabilise the economy; spend on basic health, education, welfare and infrastructure; and raise revenue from a broad base at moderate rates (p. 197). Reis and Velasco say most economists still agree with these. Practice, however, has moved on. Governments now respond to crises with much larger fiscal action."
+      },
+      {
+       "bn": "তাই তাঁরা দুটি নীতি যোগ করেন। প্রথমত, এমন অভিঘাত এলে সরকার এগিয়ে আসবে, যার বিমা মানুষ নিজে করতে পারে না, কিংবা যখন কোনো বাজার ভেঙে পড়ার মুখে। দ্বিতীয়ত, সেই সামর্থ্য ধরে রাখতে সরকারি ঋণের (public debt) বিশেষ মর্যাদা রক্ষা করতে হবে, যাতে অন্যরা ঋণ না পেলেও সরকার পায়।",
+       "en": "They therefore add two principles. Governments should act when shocks hit that people cannot insure against, or when markets are about to collapse. To be able to do that, they must protect the special standing of public debt, so that they can still borrow when others cannot."
+      }
+     ]
+    },
+    {
+     "id": "ideas",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "Key ideas"
+     },
+     "l": [
+      {
+       "bn": "ঘটনার পরে বিমা। মন্দা বা জ্বালানির দামের হঠাৎ লাফ প্রায় সবাইকে একসঙ্গে আঘাত করে। তাই বেসরকারি বিমা কোম্পানি এ ঝুঁকি ভাগ করে নিতে পারে না। সরকার পারে: আগে থেকে তৈরি স্বয়ংক্রিয় স্থিতিকারক (automatic stabilisers) দিয়ে, পরে লক্ষ্যভিত্তিক সহায়তা দিয়ে। এখানে নৈতিক ঝুঁকি (moral hazard) কম। বিমা করা সাইকেলের মালিক তালা না-ও দিতে পারেন, কিন্তু একা কেউ মন্দা ডেকে আনতে পারেন না (পৃ. ১৯৯)।",
+       "en": "Insurance after the event. A recession or an energy price spike hits almost everyone at once, so private insurers cannot pool the risk. Government can, through automatic stabilisers set up beforehand and targeted transfers afterwards. Moral hazard is weaker here: an insured owner may leave a bicycle unlocked, but no single person can cause a recession (p. 199)."
+      },
+      {
+       "bn": "বিমা আর পুনর্বণ্টন (redistribution) এক জিনিস নয় (পৃ. ২০০)। সহায়তা যাবে তাঁদের কাছে, যাঁরা অভিঘাতে ক্ষতিগ্রস্ত। তাঁরা সব সময় গড়ে সবচেয়ে দরিদ্র মানুষ না-ও হতে পারেন।",
+       "en": "Insurance differs from redistribution. Help should go to those the shock has hit, who are not always those who are poor on average: \"Insurance is not the same as redistribution\" (p. 200)."
+      },
+      {
+       "bn": "শেষ ভরসার বাজার-রক্ষক (market-maker of last resort)। সংকটে ঋণদাতারা সরে যান, সম্পদের দাম পড়ে, তাতে ঋণ পাওয়া আরও কঠিন হয়। সরকার বিশ্বাসযোগ্যভাবে সহায়তার প্রতিশ্রুতি দিলে এই চক্র থামতে পারে। কখনো কখনো কোনো টাকা খরচ না করেই তা সম্ভব (পৃ. ২০১)।",
+       "en": "Market-maker of last resort. In a crisis lenders withdraw and asset prices fall, which tightens borrowing further. A credible promise of public credit can stop this spiral, sometimes without any money being spent (p. 201)."
+      },
+      {
+       "bn": "ওঠানামা বড় হবে, গড় ঘাটতি নয়। লেখকদের যুক্তি ঘাটতির ওঠানামার পরিসর (amplitude) বাড়ানোর পক্ষে, গড় ঘাটতি বাড়ানোর পক্ষে নয় (পৃ. ২০২)। ভালো বছরের উদ্বৃত্ত দিয়ে খারাপ বছরের ঘাটতি মেটানো হবে।",
+       "en": "Bigger swings, not bigger average deficits. The case is \"for a larger amplitude of the public deficit, not for a larger deficit on average\" (p. 202). Surpluses in good years pay for deficits in bad ones."
+      }
+     ]
+    },
+    {
+     "id": "models",
+     "h": {
+      "bn": "পদ্ধতি ও মডেল",
+      "en": "Methods and models"
+     },
+     "p": [
+      {
+       "bn": "অধ্যায়টি একটি পর্যালোচনা, যেখানে তত্ত্বের সঙ্গে সাম্প্রতিক অভিজ্ঞতা মেলানো হয়েছে। এখানে নতুন কোনো মডেল হিসাব করা হয়নি। যুক্তির ভিত তিনটি তাত্ত্বিক ধারণা। প্রথমটি অনুপস্থিত বিমা বাজার: ভীত পরিবার বেশি সঞ্চয় করে, চাহিদা কমে, মন্দা গভীর হয়। একে বলে সঞ্চয়ের আপাতবিরোধ (paradox of thrift)। দ্বিতীয়টি জামানতের সীমা (collateral constraint): সম্পদের মূল্যের নির্দিষ্ট গুণিতক পর্যন্তই ঋণ মেলে, তাই দাম পড়লে ঋণ ও ব্যয় দুটিই কমে। তৃতীয়টি গিয়ের্মো কালভোর কাজের সঙ্গে যুক্ত, একাধিক ভারসাম্য (multiple equilibria): ঋণদাতারা খেলাপির ভয়ে বেশি সুদ চাইলে সেই বাড়তি খরচই খেলাপির ঝুঁকি বাড়াতে পারে (পৃ. ২০৪)। ঋণের মেয়াদ কম হলে বা ঋণ বিদেশি মুদ্রায় হলে এ বিপদ বাড়ে।",
+       "en": "The chapter is a review that joins theory with recent experience; it does not estimate a new model. Three ideas from theory carry the argument. The first is missing insurance markets: frightened households save more, demand falls and the slump deepens (the paradox of thrift). The second is a collateral constraint: people can borrow only a multiple of what their assets are worth, so falling prices cut credit and spending. The third, linked to Guillermo Calvo, is multiple equilibria: if lenders fear default they ask for higher interest, and that cost can itself make default more likely (p. 204). Short maturities and foreign-currency debt raise this danger."
+      },
+      {
+       "bn": "লেখকদের সিদ্ধান্ত, ঋণের টেকসই অবস্থা (debt sustainability) সম্ভাবনার বিষয়, যা হঠাৎ বদলে যেতে পারে (পৃ. ২০৫)। সরকার একধরনের 'ঋণ-আয়' (debt revenue) পায়ও। সরকারি বন্ড নিরাপদ ও সহজে বিক্রিযোগ্য বলে বিনিয়োগকারীরা কম মুনাফায় রাজি হন। তবে এ সুবিধা হারিয়েও যেতে পারে।",
+       "en": "The authors conclude that debt sustainability is a matter of probability and can change suddenly (p. 205). Governments also earn a \"debt revenue\": investors accept lower returns on public bonds because these are liquid and safe. That advantage can disappear."
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ ও উদাহরণ",
+      "en": "Evidence"
+     },
+     "l": [
+      {
+       "bn": "২০২২ সালে জ্বালানির দাম লাফিয়ে বাড়লে ভোক্তাদের বাঁচাতে জার্মানি ২০০ বিলিয়ন ইউরো ব্যয় করে, যা জিডিপির ৫ শতাংশের বেশি (পৃ. ১৯৯–২০০)। মহামারির সময় ব্যবসা টিকিয়ে রাখতেই যুক্তরাজ্যের ফার্লো কর্মসূচি (furlough scheme) চালু হয়।",
+       "en": "Germany spent €200 billion, over 5% of GDP, on shielding consumers from the 2022 energy price spike (pp. 199–200). The UK furlough scheme was designed to help businesses survive the pandemic."
+      },
+      {
+       "bn": "লেখকদের মতে, রাজস্ব বিধি (fiscal rules) মেনে চলায় উদীয়মান দেশগুলোর মধ্যে সম্ভবত সবচেয়ে সফল চিলি। ২০০০ সাল থেকে দেশটি ঋণ কম রেখেছে, আর ২০০৭–০৯ ও কোভিড-১৯ দুই সংকটেই বাজার থেকে ঋণ নেওয়ার সুযোগ ধরে রেখেছে (পৃ. ২০৪)।",
+       "en": "Chile is described as arguably the most successful emerging economy with fiscal rules: since 2000 it has kept debt low and held on to market access in both the 2007–09 and COVID-19 crises (p. 204)."
+      },
+      {
+       "bn": "২০২২ সালে যুক্তরাজ্যের 'মিনি-বাজেট' সংকট দেখায়, ধনী দেশও বিনিয়োগকারীর আস্থা হারাতে পারে। উদীয়মান দেশের সরকারি বন্ডের চাহিদা আরও অস্থির (পৃ. ২০৬)।",
+       "en": "The UK mini-budget crisis of 2022 shows that even rich countries can lose investors' trust. Emerging economies face \"a fickle demand for government bonds\" (p. 206)."
+      }
+     ]
+    },
+    {
+     "id": "replies",
+     "h": {
+      "bn": "দুটি প্রতিক্রিয়া কী যোগ করে",
+      "en": "What the two replies add"
+     },
+     "p": [
+      {
+       "bn": "অলিভিয়ে ব্লঁশার মোটের ওপর একমত। তিনি 'প্রায়-স্বয়ংক্রিয়' (quasi-automatic) স্থিতিকারক চান, যা নির্দিষ্ট সীমা পেরোলেই চালু হবে। মাস্ট্রিখট চুক্তির মতো স্থির সংখ্যার বিধি নিয়ে তিনি সতর্ক করেন, আর প্রতিটি দেশের জন্য আলাদা ঋণ বিশ্লেষণ চান (পৃ. ২১১–২১৪)। ক্রিসি জিয়ানিৎসারু আরও নমনীয় বিধি চান, সঙ্গে জলবায়ু ও প্রকৃতির দিকে বেশি নজর। দাশগুপ্ত রিভিউ উদ্ধৃত করে তিনি জানান, ২০২১ সালে ৫৯টি দেশে জীববৈচিত্র্য-সংশ্লিষ্ট কর ছিল মাত্র ২০৬টি (পৃ. ২১৬)।",
+       "en": "Olivier Blanchard largely agrees, and wants \"quasi-automatic\" stabilisers that start when a set threshold is crossed. He warns against rules built on fixed numbers, such as the Maastricht limits, and prefers debt analysis made for each country (pp. 211–214). Chryssi Giannitsarou asks for more flexible rules and more attention to climate and nature: citing the Dasgupta Review, she counts only 206 biodiversity-relevant taxes in 59 countries in 2021 (p. 216)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সংকটকালীন সহায়তা ক্ষতিগ্রস্তদের কাছেই পৌঁছানো চাই। কখন তা শেষ হবে, সেই শর্ত আইনেই লিখে রাখা দরকার (পৃ. ২০২)।",
+       "en": "Aim crisis support at those the shock has hit, and write end dates or conditions into the law (p. 202)."
+      },
+      {
+       "bn": "ভালো বছরে সঞ্চয় করতে হবে। বাজেটের বিধি হবে সহজবোধ্য, তবে বড় অভিঘাতের জন্য ব্যতিক্রমের সুযোগ (escape clause) থাকবে (পৃ. ২০৪)।",
+       "en": "Save in good years. Budget rules should be simple enough to understand, with escape clauses for large shocks (p. 204)."
+      },
+      {
+       "bn": "শুধু ঋণের পরিমাণ নয়, মেয়াদ ও মুদ্রার দিকেও নজর রাখতে হবে। ঋণ পরিকল্পনা খোলাখুলি জানাতে হবে।",
+       "en": "Watch the maturity and currency of debt as well as its size, and explain debt plans openly."
+      },
+      {
+       "bn": "বেশির ভাগ দেশের বাইরের সহায়তাও লাগবে। লেখকেরা এখনকার চেয়ে অনেক বড় ও দ্রুত সাড়া দিতে পারে এমন বৈশ্বিক নিরাপত্তা জাল (global financial safety net) চান (পৃ. ২০৬)।",
+       "en": "Most countries also need outside help. The authors want a global safety net \"both vastly larger and more agile than what is in place today\" (p. 206)."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "p": [
+      {
+       "bn": "অধ্যায়টিতে বাংলাদেশের আলোচনা নেই। বিশ্বব্যাংক ও আইএমএফের হিসাবে, ২০২৪–২৫ অর্থবছরে সরকারি ও সরকারি নিশ্চয়তাপ্রাপ্ত ঋণ ছিল জিডিপির ৪১ শতাংশ। ঋণসংকটের ঝুঁকি তাদের মতে মাঝারি, তবে অভিঘাত সামলানোর জায়গা সীমিত। একই বছরে কর আদায় ছিল জিডিপির ৬.৮ শতাংশ, আগের বছর ৭.৪ শতাংশ। অভ্যন্তরীণ ঋণের ২৯.৭ শতাংশ এক বছরের মধ্যে পরিশোধযোগ্য (২০২৩–২৪ অর্থবছর শেষের হিসাব)।",
+       "en": "The chapter does not discuss Bangladesh. The World Bank and IMF put public and publicly guaranteed debt at 41% of GDP in FY25 and rate the risk of debt distress as moderate, \"with limited space to absorb shocks\". Tax collections were 6.8% of GDP in FY25, down from 7.4% a year earlier. Of the domestic debt, 29.7% falls due within a year (figure for end-FY24)."
+      },
+      {
+       "bn": "অধ্যায়টির আলোকে দেখলে মনে হয়, ঋণের পরিমাণ এখানে প্রধান উদ্বেগ নয়। দুর্বলতা দুই জায়গায়: রাজস্ব এত কম যে ভালো বছরেও সঞ্চয়ের সুযোগ সামান্য, আর দেশের ভেতরের ঋণ ঘন ঘন নবায়ন করতে হয়। ঘূর্ণিঝড় ও বন্যার মতো অভিঘাতের বিমা পরিবারগুলো একা করতে পারে না। তাই বিমার যুক্তিটি এখানে ভালোই খাটে, তবে সহায়তার তালিকা আগে থেকে তৈরি থাকতে হবে। কর আদায় বাড়ানো ও অভ্যন্তরীণ ঋণের মেয়াদ লম্বা করাই লেখকদের বলা সামর্থ্য গড়ার সবচেয়ে কাজের পথ।",
+       "en": "Read with this chapter, those numbers suggest that the level of debt is not the main worry. The weak points are low revenue, which leaves little to save in good years, and frequent refinancing at home. Cyclones and floods are shocks that households cannot insure on their own, so the insurance argument fits well, but only if aid lists are ready before the shock. Raising tax revenue and lengthening domestic maturities would do most to create the room the authors describe."
+      }
+     ],
+     "src": {
+      "t": "World Bank and IMF, Bangladesh: Joint World Bank–IMF Debt Sustainability Analysis, January 2026, pp. 1, 2, 6, 7",
+      "u": "https://documents1.worldbank.org/curated/en/099031026152040124/pdf/BOSIB-1ddb40f3-1fc8-4fac-a7e3-3453630474f8.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "রাজস্ব সামর্থ্য",
+      "en": "fiscal space"
+     },
+     "meaning": {
+      "bn": "ঋণদাতার আস্থা না হারিয়ে সংকটে ঋণ নেওয়া ও ব্যয় করার সুযোগ।",
+      "en": "Room to borrow and spend in a crisis without losing lenders' trust."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্বয়ংক্রিয় স্থিতিকারক",
+      "en": "automatic stabilisers"
+     },
+     "meaning": {
+      "bn": "যে কর ও ভাতা নতুন সিদ্ধান্ত ছাড়াই মন্দায় সাড়া দেয়, যেমন বেকার ভাতা।",
+      "en": "Taxes and benefits that respond to a slump without a new decision, such as unemployment insurance."
+     }
+    },
+    {
+     "term": {
+      "bn": "চক্রানুগ নীতি",
+      "en": "procyclical policy"
+     },
+     "meaning": {
+      "bn": "তেজি সময়ে বেশি ব্যয় আর মন্দায় কাটছাঁট, যা ওঠানামা আরও বাড়ায়।",
+      "en": "Spending more in booms and cutting in slumps, which makes both worse."
+     }
+    },
+    {
+     "term": {
+      "bn": "ব্যতিক্রমের ধারা",
+      "en": "escape clause"
+     },
+     "meaning": {
+      "bn": "বড় অভিঘাতে বাজেট বিধি সাময়িক স্থগিত রাখার ব্যবস্থা।",
+      "en": "A provision that suspends a budget rule during a large shock."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্বপূরণীয় ঋণসংকট",
+      "en": "self-fulfilling debt crisis"
+     },
+     "meaning": {
+      "bn": "যে সংকটে খেলাপির ভয়ই সুদের খরচ বাড়িয়ে খেলাপি ডেকে আনে।",
+      "en": "A crisis in which the fear of default raises interest costs and so helps to cause default."
+     }
+    }
+   ],
+   "related": [
+    "t-fis",
+    "t-debt",
+    "t-debtmgt",
+    "t-frules"
+   ],
+   "source": "Reis, Ricardo and Velasco, Andrés (2025) ‘Fiscal policy and public debt’, in: Besley, Tim, Bucelli, Irene and Velasco, Andrés (eds) The London Consensus: Economic Principles for the 21st Century, first published 2025, London: LSE Press, Chapter 6, pp. 197–217, including replies by Olivier Blanchard (pp. 211–214) and Chryssi Giannitsarou (pp. 215–217).",
+   "sourceUrl": "https://doi.org/10.31389/lsepress.tlc.f"
+  }
+ ]
+}
