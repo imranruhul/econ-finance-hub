@@ -108,3 +108,4 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - Desktop home: all 10 fields shown together as wrapped buttons; after scrolling, one sticky tab line with ‹ › arrows.
 - iPhone: "Choose a field" button on home opens a full list; a "☰ Fields" button in the header (and in the top corner after scrolling) reopens it on any page.
 - Applied with `src/tabsfix.py` on top of the v6 page.
+- iPhone (v7.1): the same single swipeable tab row on Home and every page; after scrolling down it hides and the "☰ Fields" corner button brings it back (`src/tabsfix2.py`).

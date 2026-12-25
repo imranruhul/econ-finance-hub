@@ -134,6 +134,14 @@ body.gridup #tabwrap{display:none}
 @media(max-width:700px){#tabwrap{display:none}.fgrid{display:none}.fopen{display:block}body.scrolled:not(.onhome) #fbtn{display:block}.fopen-top{display:inline-flex!important}}
 .fopen-top{display:none}
 </style>
+<style>
+@media(max-width:700px){
+#tabwrap,body.gridup #tabwrap{display:flex}#tabwrap #tabs{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#tabwrap #tabs::-webkit-scrollbar{display:none}#tabwrap .tarr{display:none}
+.fopen,.fopen-top{display:none!important}
+body.scrolled #tabwrap{display:none}body.scrolled #fbtn{display:block}
+body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top)}body.tabsopen #fbtn{display:none}}
+</style>
 </head>
 <body>
 <header>
@@ -1525,15 +1533,15 @@ function fieldGrid(){return '<div id="fieldgrid"><button type="button" class="fo
  sh.innerHTML='<div class="bhead"><strong>Go to</strong><button type="button" class="fclose" aria-label="Close">✕</button></div><nav>'+fieldLinks().map(function(l){return '<a href="'+l[0]+'">'+esc(l[1])+'</a>'}).join('')+'</nav>';document.body.appendChild(sh);
  var fb=document.createElement('button');fb.id='fbtn';fb.type='button';fb.setAttribute('aria-label','Open the field tabs');fb.textContent='☰ Fields';document.body.appendChild(fb);
  function open(){sh.classList.add('open')}function close(){sh.classList.remove('open')}
- fb.onclick=open;var tb=$('.topbar nav');if(tb){var b2=document.createElement('button');b2.type='button';b2.className='hbtn fopen-top';b2.textContent='☰ Fields';b2.onclick=open;tb.insertBefore(b2,tb.firstChild)}$('.fclose',sh).onclick=close;sh.addEventListener('click',function(e){if(e.target.closest('a'))close()});
+ var y0=0;fb.onclick=function(){if(window.matchMedia('(max-width:700px)').matches){y0=window.scrollY;document.body.classList.add('tabsopen')}else open()};var tb=$('.topbar nav');if(tb){var b2=document.createElement('button');b2.type='button';b2.className='hbtn fopen-top';b2.textContent='☰ Fields';b2.onclick=open;tb.insertBefore(b2,tb.firstChild)}$('.fclose',sh).onclick=close;sh.addEventListener('click',function(e){if(e.target.closest('a'))close()});
  document.addEventListener('click',function(e){if(e.target.closest('.fopen'))open()});
  /* sticky line gets arrows to move left and right */
  var t=sect('tabs');if(t){var w=document.createElement('div');w.id='tabwrap';t.parentNode.insertBefore(w,t);
   var L=document.createElement('button'),R=document.createElement('button');L.className='tarr';R.className='tarr';L.type=R.type='button';L.textContent='‹';R.textContent='›';L.setAttribute('aria-label','Scroll tabs left');R.setAttribute('aria-label','Scroll tabs right');
   w.appendChild(L);w.appendChild(t);w.appendChild(R);L.onclick=function(){t.scrollBy({left:-320,behavior:'smooth'})};R.onclick=function(){t.scrollBy({left:320,behavior:'smooth'})}}
  /* on the home page the sticky line shows only once the wrapped grid has scrolled away */
- function onScroll(){var g=sect('fieldgrid'),home=sect('homebox')&&sect('homebox').style.display!=='none';var past=!home||!g||g.getBoundingClientRect().bottom<0;document.body.classList.toggle('gridup',!past);document.body.classList.toggle('onhome',home);document.body.classList.toggle('scrolled',window.scrollY>90)}
- window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('hashchange',function(){close();setTimeout(onScroll,0)});setTimeout(onScroll,0)})();
+ function onScroll(){var g=sect('fieldgrid'),home=sect('homebox')&&sect('homebox').style.display!=='none';var past=!home||!g||g.getBoundingClientRect().bottom<0;document.body.classList.toggle('gridup',!past);document.body.classList.toggle('onhome',home);document.body.classList.toggle('scrolled',window.scrollY>90);if(document.body.classList.contains('tabsopen')&&Math.abs(window.scrollY-y0)>60)document.body.classList.remove('tabsopen')}
+ window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('hashchange',function(){close();document.body.classList.remove('tabsopen');setTimeout(onScroll,0)});setTimeout(onScroll,0)})();
 function route(){var h=decodeURIComponent(location.hash.slice(1));pageMode=false;
  var m=h.match(/^(x-[a-z]+|t-[a-z]+)(?:-(mod|full|src|quiz|s[\d-]+))?$/);
  if(m&&!NOTES){sect('gpage').innerHTML='<p class="note" style="padding:20px">Loading…</p>';showOnly(['gpage']);loadNotes().then(route);return}
