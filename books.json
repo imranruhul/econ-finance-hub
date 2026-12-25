@@ -1,0 +1,23 @@
+{
+ "books": [
+  {
+   "slug": "the-london-consensus",
+   "type": "chapter",
+   "status": "complete",
+   "title": {
+    "bn": "দ্য লন্ডন কনসেনসাস: একুশ শতকের অর্থনৈতিক মূলনীতি",
+    "en": "The London Consensus: Economic Principles for the 21st Century"
+   },
+   "authors": "Tim Besley, Irene Bucelli and Andrés Velasco (eds)",
+   "year": 2025,
+   "publisher": "LSE Press, London",
+   "field": {
+    "bn": "অর্থনৈতিক নীতি",
+    "en": "Economic policy"
+   },
+   "licence": "CC BY-NC 4.0",
+   "file": "books/the-london-consensus.json",
+   "pages": 18
+  }
+ ]
+}
