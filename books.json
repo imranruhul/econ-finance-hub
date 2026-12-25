@@ -94,6 +94,25 @@
    "licence": "All rights reserved",
    "file": "books/welfare-economics-and-social-choice-theory.json",
    "pages": 12
+  },
+  {
+   "slug": "macroeconomics-in-emerging-markets",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "উদীয়মান বাজারের সামষ্টিক অর্থনীতি",
+    "en": "Macroeconomics in Emerging Markets"
+   },
+   "authors": "Peter J. Montiel",
+   "year": 2011,
+   "publisher": "Cambridge University Press",
+   "field": {
+    "bn": "সামষ্টিক অর্থনীতি",
+    "en": "Macroeconomics"
+   },
+   "licence": null,
+   "file": "books/macroeconomics-in-emerging-markets.json",
+   "pages": 12
   }
  ]
 }
