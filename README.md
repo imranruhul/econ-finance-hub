@@ -103,3 +103,8 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - Tabs: Foundations & Micro, Macro & Growth, Public Finance, Money & Banking, Finance & Markets, International & Trade, Development & Welfare, Environment & Climate, Methods & Data, Ideas & History.
 - The separate Ministry of Finance and Bangladesh tabs are gone: Finance Division modules sit in Public Finance (financial-sector oversight in Finance & Markets), Bangladesh guides in their fields, each topic has a "Bangladesh in practice" section, and `#bangladesh` lists every Bangladesh topic. Area pages have a "Show only Bangladesh topics" filter.
 - `index.html` and `videos.json` here match the live Claude page. `src/regroup.py` made this version from the previous live page; the older build scripts in `src/` do not yet include the Dec 22 to Dec 25 additions (videos page, quizzes, Finance Division modules).
+
+## Field tabs on every screen (v7, Dec 26)
+- Desktop home: all 10 fields shown together as wrapped buttons; after scrolling, one sticky tab line with ‹ › arrows.
+- iPhone: "Choose a field" button on home opens a full list; a "☰ Fields" button in the header (and in the top corner after scrolling) reopens it on any page.
+- Applied with `src/tabsfix.py` on top of the v6 page.

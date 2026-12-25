@@ -118,6 +118,22 @@ a.bigbtn{display:inline-flex;align-items:center;text-decoration:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <style>.bdbox{border-left:4px solid #2e8b57;background:var(--surface);border-radius:0 12px 12px 0;padding:6px 14px 10px;margin:14px 0}.bdtag{align-self:flex-start;font-size:11px;font-weight:700;color:#fff;background:#2e8b57;border-radius:999px;padding:2px 8px}.bdbtn{min-height:44px;padding:0 16px;border:1px solid #2e8b57;border-radius:999px;background:var(--surface);color:var(--ink);font-size:15px;cursor:pointer}.bdbtn[aria-pressed=true]{background:#2e8b57;color:#fff}</style>
+<style>
+#tabwrap{position:sticky;top:0;z-index:50;display:flex;align-items:stretch;background:var(--surface);border-bottom:1px solid var(--line)}
+#tabwrap #tabs{position:static;flex:1;border-bottom:0;box-shadow:none}
+.tarr{flex:none;width:40px;border:0;background:var(--surface2);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+body.gridup #tabwrap{display:none}
+#fieldgrid{margin:0 0 18px}.fgrid{display:flex;flex-wrap:wrap;gap:8px}
+.fgrid a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:15px}
+.fgrid a:hover{border-color:var(--accent);color:var(--accent)}
+.fopen{display:none;width:100%;min-height:52px;border:0;border-radius:12px;background:var(--accent);color:#fff;font-size:17px;font-weight:600;cursor:pointer}
+#fbtn{display:none;position:fixed;z-index:70;top:calc(8px + env(safe-area-inset-top));right:calc(8px + env(safe-area-inset-right));min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:pointer}
+#fsheet{position:fixed;inset:0;z-index:110;background:var(--bg);overflow:auto;display:none;padding:calc(10px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom))}
+#fsheet.open{display:block}#fsheet nav{display:grid;gap:8px;margin-top:8px}
+#fsheet nav a{display:flex;align-items:center;min-height:52px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:17px}
+@media(max-width:700px){#tabwrap{display:none}.fgrid{display:none}.fopen{display:block}body.scrolled:not(.onhome) #fbtn{display:block}.fopen-top{display:inline-flex!important}}
+.fopen-top{display:none}
+</style>
 </head>
 <body>
 <header>
@@ -1364,7 +1380,7 @@ function renderProgress(){var ks=allKeys(),q=Object.keys(QUIZ),m=q.filter(functi
  '<h3>All quizzes</h3><ul class="plist">'+q.map(function(k){return '<li><a href="'+hrefOf(k)+'-quiz">'+esc(titleOf(k))+'</a><span>'+(levelOf(k)?levelOf(k)+' · '+PROG[k].b+'%':'Not started')+'</span></li>'}).join('')+'</ul>'}
 function renderHome(){var l=store.get('last',null),q=Object.keys(QUIZ),m=q.filter(function(k){return levelOf(k)==='Mastered'}).length;
  var T=[['#learn','Learn','Ten fields, from foundations to ideas and history'],['#area-C','Public finance','Budget cycle, MTBF, fiscal rules, revenue, debt, PFM and SOEs, with a FEEM path'],['#bangladesh','Bangladesh in practice','Every Bangladesh topic across the ten areas'],['#videos','Videos','Lessons you can filter by topic, level and length'],['#progress','My progress',m+' of '+q.length+' quizzes mastered'],['#more','Reference','Glossary, library, paths, saved modules and labs']];
- sect('homebox').innerHTML=(l&&titleOf(l)!==l?'<a class="cont" href="'+hrefOf(l)+'"><span>Continue</span><b>'+esc(titleOf(l))+'</b></a>':'')+'<div class="tiles">'+T.map(function(t){return '<a href="'+t[0]+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></a>'}).join('')+'</div>'}
+ sect('homebox').innerHTML=fieldGrid()+(l&&titleOf(l)!==l?'<a class="cont" href="'+hrefOf(l)+'"><span>Continue</span><b>'+esc(titleOf(l))+'</b></a>':'')+'<div class="tiles">'+T.map(function(t){return '<a href="'+t[0]+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></a>'}).join('')+'</div>'}
 function renderMore(){sect('more').innerHTML='<h2 class="sec-h">Reference</h2><div class="tiles">'+[['#glossary','Glossary','Plain definitions, by letter'],['#library','Library','Data, journals, courses and channels'],['#paths','Learning paths','Ordered routes, including FEEM'],['#reading','Saved modules','Your reading list'],['#progress','My progress','Quiz scores and topics read'],['#guide','About','How the hub is built and kept accurate']].map(function(t){return '<a href="'+t[0]+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></a>'}).join('')+'</div>'+
  '<h3>Interactive labs</h3><ul class="plist two">'+$$('#topics .topic').filter(function(t){return $('.lab[data-w]',t)}).map(function(t){return '<li><a href="#'+t.id+'-mod">'+esc($('.lab .lt',t).textContent.replace(/^Interactive lab: /,'').replace(/^./,function(c){return c.toUpperCase()}))+'</a></li>'}).join('')+'</ul>'}
 
@@ -1501,6 +1517,23 @@ function renderBd(){lastArea=null;var h=crumb([['#home','Home'],['','Bangladesh 
  sect('areapage').innerHTML=h}
 /* the Learn page lists the ten fields */
 (function(){var c=$('#learn .cats');if(!c)return;c.innerHTML=Object.keys(NAV).map(function(a){var A=NAV[a];return '<div class="cat"><h3><a class="alink" href="#area-'+a+'">'+esc(A.t)+'</a></h3><p>'+esc(A.d)+'</p><ul>'+A.items.map(function(it){return '<li'+(it.m?' class="on"':'')+'><a href="'+itemHref(it)+'">'+esc(it.t)+'</a></li>'}).join('')+'</ul><a class="aopen" href="#area-'+a+'">Open '+esc(A.short)+' →</a></div>'}).join('')})();
+
+/* ---------- field tabs reachable on every screen ---------- */
+function fieldLinks(){return [['#home','Home']].concat(Object.keys(NAV).map(function(a){return ['#area-'+a,NAV[a].short]})).concat([['#bangladesh','Bangladesh in practice'],['#videos','Videos'],['#more','Reference']])}
+function fieldGrid(){return '<div id="fieldgrid"><button type="button" class="fopen">Choose a field ▾</button><nav class="fgrid" aria-label="Fields">'+Object.keys(NAV).map(function(a){return '<a href="#area-'+a+'">'+esc(NAV[a].short)+'</a>'}).join('')+'</nav></div>'}
+(function(){var sh=document.createElement('div');sh.id='fsheet';sh.setAttribute('role','dialog');sh.setAttribute('aria-label','Choose a field');
+ sh.innerHTML='<div class="bhead"><strong>Go to</strong><button type="button" class="fclose" aria-label="Close">✕</button></div><nav>'+fieldLinks().map(function(l){return '<a href="'+l[0]+'">'+esc(l[1])+'</a>'}).join('')+'</nav>';document.body.appendChild(sh);
+ var fb=document.createElement('button');fb.id='fbtn';fb.type='button';fb.setAttribute('aria-label','Open the field tabs');fb.textContent='☰ Fields';document.body.appendChild(fb);
+ function open(){sh.classList.add('open')}function close(){sh.classList.remove('open')}
+ fb.onclick=open;var tb=$('.topbar nav');if(tb){var b2=document.createElement('button');b2.type='button';b2.className='hbtn fopen-top';b2.textContent='☰ Fields';b2.onclick=open;tb.insertBefore(b2,tb.firstChild)}$('.fclose',sh).onclick=close;sh.addEventListener('click',function(e){if(e.target.closest('a'))close()});
+ document.addEventListener('click',function(e){if(e.target.closest('.fopen'))open()});
+ /* sticky line gets arrows to move left and right */
+ var t=sect('tabs');if(t){var w=document.createElement('div');w.id='tabwrap';t.parentNode.insertBefore(w,t);
+  var L=document.createElement('button'),R=document.createElement('button');L.className='tarr';R.className='tarr';L.type=R.type='button';L.textContent='‹';R.textContent='›';L.setAttribute('aria-label','Scroll tabs left');R.setAttribute('aria-label','Scroll tabs right');
+  w.appendChild(L);w.appendChild(t);w.appendChild(R);L.onclick=function(){t.scrollBy({left:-320,behavior:'smooth'})};R.onclick=function(){t.scrollBy({left:320,behavior:'smooth'})}}
+ /* on the home page the sticky line shows only once the wrapped grid has scrolled away */
+ function onScroll(){var g=sect('fieldgrid'),home=sect('homebox')&&sect('homebox').style.display!=='none';var past=!home||!g||g.getBoundingClientRect().bottom<0;document.body.classList.toggle('gridup',!past);document.body.classList.toggle('onhome',home);document.body.classList.toggle('scrolled',window.scrollY>90)}
+ window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('hashchange',function(){close();setTimeout(onScroll,0)});setTimeout(onScroll,0)})();
 function route(){var h=decodeURIComponent(location.hash.slice(1));pageMode=false;
  var m=h.match(/^(x-[a-z]+|t-[a-z]+)(?:-(mod|full|src|quiz|s[\d-]+))?$/);
  if(m&&!NOTES){sect('gpage').innerHTML='<p class="note" style="padding:20px">Loading…</p>';showOnly(['gpage']);loadNotes().then(route);return}
