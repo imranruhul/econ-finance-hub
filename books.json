@@ -3,7 +3,7 @@
   {
    "slug": "the-london-consensus",
    "type": "chapter",
-   "status": "sample",
+   "status": "complete",
    "title": {
     "bn": "দ্য লন্ডন কনসেনসাস: একুশ শতকের অর্থনৈতিক মূলনীতি",
     "en": "The London Consensus: Economic Principles for the 21st Century"
@@ -17,7 +17,7 @@
    },
    "licence": "CC BY-NC 4.0",
    "file": "books/the-london-consensus.json",
-   "pages": 1
+   "pages": 18
   }
  ]
 }
