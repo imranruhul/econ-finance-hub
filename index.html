@@ -1412,7 +1412,7 @@ function endBox(k){var r=(PROG[k]||{}).r;return '<div class="endbox"><button cla
 var VLIB=[],vlibP=fetch('videos.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){VLIB=j.filter(function(v){return /^[\w-]{11}$/.test(v.id)})}).catch(function(){});
 function secs(d){return String(d).split(':').reduce(function(a,b){return a*60+(+b)},0)}
 function vAreas(v){var o={};v.topics.forEach(function(k){for(var a in NAV)if(NAV[a].items.some(function(i){return i.k===k}))o[a]=1});return Object.keys(o)}
-function frame(id,t,auto){return '<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0'+(auto?'&autoplay=1':'')+'" title="'+esc(t)+'" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'}
+function frame(id,t,auto){return '<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0&playsinline=1'+(auto?'&autoplay=1':'')+'" title="'+esc(t)+'" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'}
 function vCard(v){var meta='<span class="vm">'+esc(v.source)+' · '+esc(v.duration)+' · '+esc(v.level)+'</span>',in_='<b>'+esc(v.title)+'</b>'+meta+(v.why?'<span>'+esc(v.why)+'</span>':'');
  return '<li>'+(EMBED?'<button type="button" class="vgo" data-id="'+v.id+'">'+in_+'<em>Play here</em></button>':'<a class="vgo" href="https://www.youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener">'+in_+'<em>Watch on YouTube</em></a>')+
  '<div class="vtags">'+v.topics.slice(0,3).map(function(k){return '<a href="'+hrefOf(k)+'">'+esc(titleOf(k))+'</a>'}).join('')+'</div></li>'}
