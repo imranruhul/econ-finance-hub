@@ -75,6 +75,25 @@
    "licence": "All rights reserved",
    "file": "books/climate-adaptation-handbook.json",
    "pages": 13
+  },
+  {
+   "slug": "welfare-economics-and-social-choice-theory",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "কল্যাণ অর্থনীতি ও সামাজিক পছন্দ তত্ত্ব",
+    "en": "Welfare Economics and Social Choice Theory"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "year": 2006,
+   "publisher": "Springer, New York",
+   "field": {
+    "bn": "কল্যাণ অর্থনীতি",
+    "en": "Welfare economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/welfare-economics-and-social-choice-theory.json",
+   "pages": 12
   }
  ]
 }
