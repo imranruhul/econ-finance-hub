@@ -37,6 +37,25 @@
    "licence": "All rights reserved",
    "file": "books/spatial-econometrics.json",
    "pages": 8
+  },
+  {
+   "slug": "behavioural-economics-bleichrodt",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "আচরণগত অর্থনীতি: উচ্চতর অর্থনৈতিক নীতি ও তত্ত্ব",
+    "en": "Behavioural Economics: Advanced Economic Policy and Theory"
+   },
+   "authors": "Han Bleichrodt",
+   "year": 2025,
+   "publisher": "Palgrave Macmillan, Cham",
+   "field": {
+    "bn": "আচরণগত অর্থনীতি",
+    "en": "Behavioural economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/behavioural-economics-bleichrodt.json",
+   "pages": 9
   }
  ]
 }

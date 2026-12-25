@@ -1,0 +1,2133 @@
+{
+ "slug": "behavioural-economics-bleichrodt",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "আচরণগত অর্থনীতি: উচ্চতর অর্থনৈতিক নীতি ও তত্ত্ব",
+  "en": "Behavioural Economics: Advanced Economic Policy and Theory"
+ },
+ "authors": "Han Bleichrodt",
+ "year": 2025,
+ "edition": "First published 2025 (no edition stated)",
+ "publisher": "Palgrave Macmillan (Springer Nature Switzerland AG), Cham",
+ "isbn": "978-3-031-69165-2",
+ "doi": "https://doi.org/10.1007/978-3-031-69166-9",
+ "licence": {
+  "name": "book page at the publisher",
+  "url": "https://doi.org/10.1007/978-3-031-69166-9",
+  "attribution": "© The Editor(s) (if applicable) and The Author(s), under exclusive license to Springer Nature Switzerland AG 2025. All rights reserved. See the",
+  "note": {
+   "bn": "বইটি উন্মুক্ত নয়। এই বিষয়ভিত্তিক পাতাগুলো আমাদের নিজের ভাষা, নিজের কাঠামো ও নতুন উদাহরণ দিয়ে লেখা। বইয়ের কোনো চিত্র, সারণি বা অনুশীলনী নকল করা হয়নি।",
+   "en": "This book is not open access. These topic pages are written in our own words, with our own structure and new examples. No figure, table or exercise from the book is copied."
+  }
+ },
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "মানুষের বাস্তব আচরণকে গুরুত্ব দিলে অর্থনীতি কীভাবে বদলায়, এই পাঠ্যবই তা বোঝায়। আলিকান্তে বিশ্ববিদ্যালয়ের হান ব্লাইখরোট শুরু করেন যুক্তিসংগত পছন্দের (rational choice) প্রচলিত মডেল দিয়ে। তারপর মনোবিজ্ঞান ও পরীক্ষার প্রমাণ দিয়ে তার একেকটি অংশ যাচাই করেন। বারোটি অধ্যায়ে আছে উপযোগ ও সুখ, গবেষণার পদ্ধতি, ক্ষতিভীতি, সম্ভাবনা বিচার, ঝুঁকি, অস্পষ্টতা, সময় ও নীতি।",
+   "en": "This textbook explains how economics changes when it takes real human behaviour seriously. Han Bleichrodt of the University of Alicante begins with the standard model of rational choice and tests it, one part at a time, against evidence from psychology and experiments. Twelve chapters cover utility and happiness, research methods, loss aversion, probability judgement, risk, ambiguity, time and policy."
+  },
+  {
+   "bn": "বইটির শক্তি ভারসাম্যে। লেখক বিখ্যাত ফলাফলগুলো তুলে ধরেন, তারপর দেখান কোনগুলো নিয়ে বিতর্ক আছে, আর কোনগুলো আবার করলে মেলেনি। তত্ত্ব সব সময় কেন্দ্রে থাকে। তাই পাঠক শুধু চমকপ্রদ ফল জানেন না, সেটি কেন গুরুত্বপূর্ণ তা-ও বোঝেন। শেষ অধ্যায়ের প্রশ্ন, সরকার এই জ্ঞান দিয়ে কী করতে পারে, আর কোথায় তার থামা উচিত।",
+   "en": "Its strength is balance. The author presents the famous findings, then shows which ones are disputed or have failed when repeated. Theory stays at the centre, so the reader learns why a result matters and not only that it is surprising. The last chapter asks what governments may do with this knowledge, and where they should stop."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "স্নাতক পর্যায়ের শেষ দিক থেকে শুরু করে অর্থনীতির সব শিক্ষার্থী এই বই থেকে উপকার পাবেন। আরও পাবেন ফরম, কর, ভাতা বা জনসচেতনতার প্রচার সাজান এমন কর্মকর্তা, এবং জরিপ বা পরীক্ষা চালান এমন গবেষকেরা। বেশির ভাগ অধ্যায়ের শুরুর দিকে গণিত কম। উচ্চতর অংশে বীজগণিত ও সম্ভাবনার ভালো ধারণা লাগে।",
+  "en": "Students of economics from the later undergraduate years upward, officials who design forms, taxes, benefits or public campaigns, and researchers who run surveys or experiments. The opening parts of most chapters need little mathematics. The advanced sections assume comfort with algebra and probability."
+ },
+ "summary": [
+  {
+   "bn": "বইটি শুরু হয় একটি সংজ্ঞা ও একটি সতর্কতা দিয়ে। আচরণগত অর্থনীতি (behavioural economics) অর্থনীতিতে মনোবিজ্ঞান যোগ করে, কিন্তু আনুষ্ঠানিক তত্ত্ব ছাড়ে না, মূলধারাকে বাতিলও করে না। মানুষ সামঞ্জস্যপূর্ণ পছন্দের মূল নিয়মগুলো ভাঙে, আর সেই ভাঙার একটি ধরন আছে যা বারবার ফিরে আসে। লেখক সব জায়গায় দুটি প্রশ্ন আলাদা রাখেন: মানুষ কী করে, আর মানুষের কী করা উচিত।",
+   "en": "The book opens with a definition and a warning. Behavioural economics adds psychology to economics, but it keeps formal theory and does not replace the mainstream. People break the basic rules of consistent choice in patterns that repeat. The author separates two questions throughout: what people do, and what they should do."
+  },
+  {
+   "bn": "দুটি অধ্যায়ে আছে উপযোগের (utility) ইতিহাস: আনন্দ থেকে শুধু পছন্দের ক্রম, তারপর আবার মাপা যায় এমন কিছুর দিকে ফেরা। স্মৃতি, মানিয়ে নেওয়া ও ভুল আন্দাজের কারণে আমরা যা বেছে নিই, পরে সব সময় তা উপভোগ করি না। আরও দুটি অধ্যায় পদ্ধতি নিয়ে। সেখানে আছে টাকার প্রণোদনা, মাঠ-পরীক্ষা, মস্তিষ্ক ও জিনের গবেষণা, এবং ফল পুনরাবৃত্তির সংকট (replication crisis)। অর্থনীতির অবস্থা মনোবিজ্ঞানের চেয়ে ভালো, তবে নিশ্চিন্ত থাকার মতো নয়। পরামর্শগুলো ব্যবহারিক: নমুনার নিয়ম আগে ঠিক করা, সব পরীক্ষার ফল জানানো এবং তথ্য প্রকাশ করা।",
+   "en": "Two chapters trace utility from pleasure, to a bare ranking of choices, and back towards something that can be measured. Memory, adaptation and poor forecasting mean that what we choose is not always what we later enjoy. Two more chapters deal with method. They cover payments, field experiments, brain and gene studies, and the replication crisis. Economics has done better than psychology, but not well enough for comfort. The advice is practical: fix the sampling rule in advance, report every test, and publish the data."
+  },
+  {
+   "bn": "বইয়ের মাঝখানে আছে মূল তত্ত্ব। মানুষ একটি তুলনার বিন্দু থেকে লাভ-ক্ষতি মাপে, আর ক্ষতির ওজন বেশি দেয়। সম্ভাবনা বিচার করে সহজ নিয়মে। ছোট সম্ভাবনাকে বেশি আর বড় সম্ভাবনাকে কম ওজন দেয়। প্রসপেক্ট তত্ত্ব (prospect theory) এসব ধারণাকে একসঙ্গে আনে। লেখক একে হাতে থাকা সেরা বর্ণনা বলেন, আবার বিপক্ষের প্রমাণও তুলে ধরেন। সম্ভাবনাই অজানা হলে অনেকে তা এড়াতে দাম দিতে রাজি হয়; কয়েকটি প্রতিদ্বন্দ্বী মডেল এর ব্যাখ্যা খোঁজে।",
+   "en": "The middle of the book holds its main theory. People judge gains and losses from a reference point, and losses weigh more. They rely on rules of thumb to judge chances. They overweight small probabilities and underweight large ones. Prospect theory brings these ideas together. The author ranks it as the best description available, while listing the evidence against it. When chances are unknown, many people pay to avoid the unknown, and several rival models try to explain this."
+  },
+  {
+   "bn": "সময় নিয়ে অধ্যায়টি দেখায় ভালো পরিকল্পনা কেন ব্যর্থ হয়। মানুষ বর্তমানকে বাড়তি গুরুত্ব দেয়, তাই কাল এলে কালকের জন্য করা সংকল্প টেকে না। যাঁরা নিজের এই স্বভাব জানেন, নিজেকে আগে থেকে বেঁধে রাখার উপায় (commitment) তাঁদের কাজে লাগতে পারে।",
+   "en": "The chapter on time shows why good plans fail. People put special weight on the present, so tomorrow's intention gives way when tomorrow comes. Commitment can help those who know this about themselves."
+  },
+  {
+   "bn": "শেষ অধ্যায় নীতি নিয়ে। নাজ (nudge) বা মৃদু ঠেলা সস্তা ও কার্যকর হতে পারে, তবে ফল জায়গাভেদে বদলায়, সময়ে ফিকে হয়, বড় পরিসরে ছোট হয়ে আসে। বিশেষজ্ঞরা মানুষের পছন্দ শুধরে দিতে চাইলে আগে জানতে হবে মানুষ সত্যিই কী চায়; সমালোচকেরা মনে করেন, তা জানা কঠিন। বইটির উত্তর সংযত: প্রমাণ, স্বচ্ছতা ও পছন্দের স্বাধীনতার প্রতি সম্মান রেখে আচরণগত হাতিয়ার ব্যবহার করুন।",
+   "en": "The final chapter turns to policy. Nudges can be cheap and effective, yet results vary, fade or shrink at scale. If experts correct people's choices, they must first know what people truly want, and critics doubt that they can. The book's answer is modest: use behavioural tools with evidence, openness and respect for freedom of choice."
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "ভূমিকা",
+    "en": "Preface"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 1
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "আচরণগত অর্থনীতির শিল্প",
+    "en": "The Art of Behavioural Economics"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 5,
+   "page": "what-behavioural-economics-is"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "উপযোগের সংক্ষিপ্ত ইতিহাস",
+    "en": "A Short History of Utility"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 29,
+   "page": "what-behavioural-economics-is"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "আচরণগত অর্থনীতিতে উপযোগ",
+    "en": "Utility in Behavioural Economics"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 51,
+   "page": "utility-happiness-and-wellbeing"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "পদ্ধতি, প্রথম ভাগ",
+    "en": "Methods Part 1"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 75,
+   "page": "experiments-and-reliable-evidence"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "পদ্ধতি, দ্বিতীয় ভাগ",
+    "en": "Methods Part 2"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 95,
+   "page": "experiments-and-reliable-evidence"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "তুলনানির্ভরতা, ক্ষতিভীতি ও মালিকানার প্রভাব",
+    "en": "Reference-Dependence, Loss Aversion, and the Endowment Effect"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 125,
+   "page": "reference-points-loss-aversion-and-defaults"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "সম্ভাবনা বিচার",
+    "en": "Probability Judgement"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 151,
+   "page": "judging-probability"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "ঝুঁকির মধ্যে সিদ্ধান্ত",
+    "en": "Decision Under Risk"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 181,
+   "page": "decisions-under-risk"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "অস্পষ্টতা",
+    "en": "Ambiguity"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 219,
+   "page": "ambiguity-when-chances-are-unknown"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "সময়ের পছন্দ",
+    "en": "Time Preference"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 247,
+   "page": "time-preference-and-present-bias"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "আচরণগত অর্থনীতি ও নীতি",
+    "en": "Behavioural Economics and Policy"
+   },
+   "authors": "Han Bleichrodt",
+   "startPage": 275,
+   "page": "nudges-and-public-policy"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "what-behavioural-economics-is",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "আচরণগত অর্থনীতি কী, আর কী নয়",
+    "en": "What behavioural economics is, and what it is not"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "5–47",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "প্রচলিত অর্থনীতি সাধারণত এমন একজন মানুষকে ধরে শুরু করে, যিনি জানেন কী চান, সব বিকল্প সামঞ্জস্য রেখে সাজাতে পারেন এবং সেরাটি বেছে নেন। আচরণগত অর্থনীতি (behavioural economics) অর্থনীতির হাতিয়ার ছাড়ে না, তবে মনোবিজ্ঞানের প্রমাণ দিয়ে ছবিটি যাচাই করে। ব্লাইখরোটের মতে, এটি আচরণবিজ্ঞানে সমৃদ্ধ অর্থনীতি, তবে তত্ত্বকে গুরুত্ব দিয়েই (পৃ. ৫)। মানুষের অদ্ভুত অভ্যাসের তালিকা করলেই চলে না। মানুষ কখন প্রচলিত মডেল থেকে সরে যায় এবং কোন দিকে সরে, তা-ও বলতে হয়।",
+       "en": "Standard economics often begins with a person who knows what they want, ranks every option consistently and picks the best one. Behavioural economics keeps the tools of economics but checks that picture against evidence from psychology. Bleichrodt defines it as economics enriched by behavioural science \"while taking theories seriously\" (p. 5). A list of odd habits is not enough. A good account must say when people depart from the standard model, and in which direction."
+      },
+      {
+       "bn": "এটি প্রচলিত অর্থনীতির সংযোজন, বিকল্প নয়। বইটি স্পষ্ট করে বলে, মূলধারার অর্থনীতির সবটুকু এতে বাতিল হয়ে যায় না (পৃ. ৮)। দাম, প্রণোদনা ও বাজেট আগের মতোই গুরুত্বপূর্ণ।",
+       "en": "It is also an addition, not a replacement. The book says plainly that behavioural economics \"does not replace all of mainstream economics\" (p. 8). Prices, incentives and budgets still matter."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "দুটি প্রশ্ন আলাদা রাখা হয়। বর্ণনামূলক তত্ত্ব (descriptive theory) বলে মানুষ আসলে কী করে; তার বিচার হয় পূর্বাভাস কতটা মেলে তা দিয়ে। আদর্শমূলক তত্ত্ব (normative theory) বলে মানুষের কী করা উচিত; তার বিচার হয় নীতিগুলো যুক্তিসংগত কি না তা দিয়ে। একটি নিয়ম বাস্তব আচরণ না মেলালেও পরামর্শ হিসেবে ভালো হতে পারে (পৃ. ৮–১১)।",
+       "en": "Two questions are kept apart. A descriptive theory (what people do) is judged by how well it predicts. A normative theory (what people should do) is judged by whether its principles are reasonable. A rule can fail as a description and still be good advice (pp. 8–11)."
+      },
+      {
+       "bn": "যুক্তিসংগত পছন্দের ভিত্তি কয়েকটি সহজ শর্ত। সম্পূর্ণতা (completeness) মানে যেকোনো দুটি বিকল্পের তুলনা করা যায়। সংক্রমণশীলতা (transitivity) মানে A যদি B-এর চেয়ে ভালো হয় এবং B যদি C-এর চেয়ে ভালো হয়, তবে A অবশ্যই C-এর চেয়ে ভালো।",
+       "en": "Rational choice rests on simple conditions. Completeness means a person can compare any two options. Transitivity means that if A is better than B, and B is better than C, then A is better than C."
+      },
+      {
+       "bn": "পরীক্ষায় এসব শর্ত যাচাই করা হয়। পছন্দের উল্টে যাওয়া (preference reversal) ঘটলে মানুষ দুটি বাজির মধ্যে নিরাপদটি বেছে নেয়, অথচ ঝুঁকিপূর্ণটির দাম বেশি বলে। অর্থাৎ উত্তর নির্ভর করে প্রশ্নটি কীভাবে করা হয়েছে তার ওপর (পৃ. ১৫–১৮)।",
+       "en": "Experiments test these conditions. In a preference reversal, people choose the safer of two bets but put a higher price on the riskier one. The answer depends on how the question is asked (pp. 15–18)."
+      },
+      {
+       "bn": "উপযোগ (utility) কথাটির অর্থও বদলেছে। শুরুর লেখকেরা একে আনন্দ হিসেবে দেখতেন। পরে অর্থনীতিবিদেরা শুধু পছন্দের ক্রমটুকু রাখেন। ঝুঁকি ও স্বাস্থ্য নিয়ে গবেষণা আবার পছন্দের তীব্রতা মাপার ধারণা ফিরিয়ে আনে (পৃ. ২৯–৪২)।",
+       "en": "The meaning of utility has moved too. Early writers treated it as pleasure. Later economists kept only the ranking of options. Work on risk and health brought back measures of strength, not only order (pp. 29–42)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি ইউনিয়ন পরিষদ তিনটি পানির পাম্পের একটি কিনবে। পাম্প A-র দাম ৪০,০০০ টাকা, টেকে ৫ বছর। পাম্প B-র দাম ৪৬,০০০ টাকা, টেকে ৭ বছর। পাম্প C-র দাম ৫২,০০০ টাকা, টেকে ৯ বছর। কর্মকর্তার নিয়মটি সহজ: দুটি দামের পার্থক্য ৮,০০০ টাকার মধ্যে হলে দাম না দেখে বেশি টেকসইটি নেবেন, নইলে সস্তাটি।",
+       "en": "A union office must choose one of three water pumps. Pump A costs Tk 40,000 and lasts 5 years. Pump B costs Tk 46,000 and lasts 7 years. Pump C costs Tk 52,000 and lasts 9 years. The officer uses a simple rule: if two prices are within Tk 8,000 of each other, ignore price and take the longer life; otherwise take the cheaper pump."
+      },
+      {
+       "bn": "প্রতিটি ধাপ ঠিকই মনে হয়। A-র চেয়ে B ভালো, কারণ পার্থক্য ৬,০০০ টাকা। একই কারণে B-র চেয়ে C ভালো। কিন্তু C-র চেয়ে A ভালো, কারণ সেখানে পার্থক্য ১২,০০০ টাকা। পছন্দ বৃত্তে ঘুরছে, তাই কোনো পাম্পই সেরা নয়। প্রতিবার বদলাতে ১০০ টাকা লাগলে এক চক্কর ঘুরে আগের পাম্পেই ফিরতে খরচ হবে ৩০০ টাকা। সমাধান হলো তিনটিকে একসঙ্গে একই মাপে তুলনা করা। যেমন বছরপ্রতি খরচ: A-র ৮,০০০ টাকা, B-র প্রায় ৬,৫৭১ টাকা এবং C-র প্রায় ৫,৭৭৮ টাকা।",
+       "en": "Each step looks sensible. B beats A, because the gap is Tk 6,000. C beats B for the same reason. But A beats C, because that gap is Tk 12,000. The choices go round in a circle, so no pump is best. If the officer paid Tk 100 for each switch, one full circle would cost Tk 300 and end with the same pump. The cure is to compare all three at once on one measure, such as cost per year: Tk 8,000 for A, about Tk 6,571 for B and about Tk 5,778 for C."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "সমস্যাটি কত গভীর? পছন্দের উল্টে যাওয়া নিয়ে মনোবিজ্ঞানীদের ফলাফল ভুল প্রমাণ করতেই গ্রেদার ও প্লট পরীক্ষা শুরু করেন। কিন্তু তাঁদের পরীক্ষাতেও প্রবণতাটি দূর হয়নি। এটি এ শাখার সবচেয়ে পরিচিত ধাঁধাগুলোর একটি হয়ে ওঠে।",
+       "en": "How deep is the problem? Grether and Plott set out to discredit the psychologists' findings on preference reversal. Their experiments did not make the pattern go away, and it became one of the field's best-known puzzles."
+      },
+      {
+       "bn": "ভুল, নাকি পছন্দ? নীতিটি বুঝিয়ে বলার পরও মানুষ যদি আগের পছন্দে থাকে, কেউ কেউ বলেন নীতিটিকেই আবার ভেবে দেখা দরকার। অন্যরা বলেন, আগে ব্যাখ্যা, পরে নীতি।",
+       "en": "Error or preference? If people keep a choice after the principle is explained to them, some argue that the principle itself needs a second look. Others say explanation should come first and policy later."
+      },
+      {
+       "bn": "ব্যক্তি, নাকি সমাজ? বিশ্বব্যাংকের ২০১৫ সালের প্রতিবেদন যোগ করে, মানুষ সামাজিকভাবে এবং সবার জানা মানসিক ছকের (mental models) মাধ্যমেও ভাবে। বইটি মূলত ব্যক্তির পছন্দ নিয়ে, তাই এ দৃষ্টিভঙ্গি আরও বিস্তৃত।",
+       "en": "Individual or social? The World Bank's 2015 report adds that people also think socially and through shared mental models. This is wider than the book's focus on individual choice."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আগে ঠিক করুন কোন প্রশ্নের উত্তর দিচ্ছেন। \"মানুষ এই ভাতার আবেদন করে না\" একটি বর্ণনা। \"মানুষের আবেদন করা উচিত\" একটি মূল্যবিচার, এর জন্য আলাদা যুক্তি লাগে।",
+       "en": "Say which question you are answering. \"People do not claim this benefit\" is a description. \"People should claim it\" is a value judgement and needs its own argument."
+      },
+      {
+       "bn": "আগে সাধারণ কারণগুলো বাদ দিন। কোনো সেবা কম ব্যবহারের পেছনে খরচ, দূরত্ব বা খারাপ মান থাকতে পারে, মানসিক পক্ষপাত নয়।",
+       "en": "Rule out ordinary causes first. Low use of a service may reflect cost, distance or poor quality, not a bias."
+      },
+      {
+       "bn": "জরিপের জরুরি প্রশ্ন একাধিকভাবে করুন, কারণ প্রশ্নের ধরন বদলালে উত্তরও বদলাতে পারে।",
+       "en": "Ask important survey questions in more than one way, because the form of the question can change the answer."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "এ দেশের সরকারি দপ্তরে প্রায়ই দুটি দুটি করে দরপত্র, স্থান বা উপকারভোগীর তুলনা হয়। পাম্পের উদাহরণ দেখায়, সবাই সৎ থাকলেও এভাবে সিদ্ধান্ত বৃত্তে ঘুরতে পারে। প্রস্তাব খোলার আগেই একটি নম্বর দেওয়ার নিয়ম লিখে রাখলে কম খরচে এ ঝুঁকি কমে, নিরীক্ষায় ব্যাখ্যা করাও সহজ হয়।",
+       "en": "Public offices here often compare bids, sites or beneficiaries two at a time. The pump example shows how that can go in circles even when everyone is honest. Writing one scoring rule before the options are opened is a cheap protection, and it is easier to defend at audit."
+      },
+      {
+       "bn": "কর্মকর্তারাও মানুষ। বিশ্বব্যাংকের ওই প্রতিবেদনে উন্নয়নকর্মীদের নিজেদের পক্ষপাত নিয়েও একটি অধ্যায় আছে। তাই আচরণগত প্রশিক্ষণ কর্মসূচির উপকারভোগীদের জন্য যতটা দরকার, যাঁরা কর্মসূচি বানান তাঁদের জন্যও ততটাই।",
+       "en": "Officials are people too. The World Bank report has a chapter on the biases of development professionals. Behavioural training is therefore as useful for those who design programmes as for those who receive them."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "World Bank, World Development Report 2015",
+      "u": "https://www.worldbank.org/en/publication/wdr2015"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Grether, D. and Plott, C. (1979), \"Economic Theory of Choice and the Preference Reversal Phenomenon\", American Economic Review 69(4), 623–638.",
+       "en": "Grether, D. and Plott, C. (1979), \"Economic Theory of Choice and the Preference Reversal Phenomenon\", American Economic Review 69(4), 623–638."
+      },
+      {
+       "bn": "World Bank (2015), World Development Report 2015: Mind, Society, and Behavior.",
+       "en": "World Bank (2015), World Development Report 2015: Mind, Society, and Behavior."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "বর্ণনামূলক তত্ত্ব",
+      "en": "Descriptive theory"
+     },
+     "meaning": {
+      "bn": "মানুষ আসলে কী করে, তার তত্ত্ব।",
+      "en": "A theory of what people do."
+     }
+    },
+    {
+     "term": {
+      "bn": "আদর্শমূলক তত্ত্ব",
+      "en": "Normative theory"
+     },
+     "meaning": {
+      "bn": "মানুষের কী করা উচিত, তার তত্ত্ব।",
+      "en": "A theory of what people should do."
+     }
+    },
+    {
+     "term": {
+      "bn": "সংক্রমণশীলতা",
+      "en": "Transitivity"
+     },
+     "meaning": {
+      "bn": "A যদি B-এর চেয়ে এবং B যদি C-এর চেয়ে ভালো হয়, তবে A অবশ্যই C-এর চেয়ে ভালো।",
+      "en": "If A beats B and B beats C, A must beat C."
+     }
+    },
+    {
+     "term": {
+      "bn": "পছন্দের উল্টে যাওয়া",
+      "en": "Preference reversal"
+     },
+     "meaning": {
+      "bn": "একটি বেছে নিয়ে অন্যটির দাম বেশি বলা।",
+      "en": "Choosing one option but pricing the other higher."
+     }
+    },
+    {
+     "term": {
+      "bn": "উপযোগ",
+      "en": "Utility"
+     },
+     "meaning": {
+      "bn": "কোনো বিকল্পের মূল্য কতটা, তা বোঝানোর সংখ্যা।",
+      "en": "A number that stands for how much an option is valued."
+     }
+    }
+   ],
+   "related": [
+    "x-cpb",
+    "x-posnorm",
+    "x-exper"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapters 2 and 3, pp. 5–47.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "utility-happiness-and-wellbeing",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "উপযোগ, সুখ ও ভালো থাকা",
+    "en": "Utility, happiness and wellbeing"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "29–72",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতিবিদেরা যখন বলেন কোনো পছন্দে উপযোগ (utility) বেশি, সাধারণত তাঁরা শুধু বোঝান যে মানুষ সেটিই বেছে নিয়েছে। কিন্তু বেছে নেওয়া আর সেই পছন্দ নিয়ে বেঁচে থাকা এক কথা নয়। সিদ্ধান্তের উপযোগ (decision utility) হলো বাছাইয়ের সময় একটি বিকল্প আমাদের কাছে কতটা গুরুত্ব পায়। অনুভূত উপযোগ (experienced utility) হলো পরে জীবন কেমন লাগে। দুটি সব সময় মিললে মানুষের পছন্দ দেখেই কল্যাণ বোঝা যেত। কেন মেলে না, এই বিষয়ের বড় অংশ তা নিয়েই।",
+       "en": "When economists say a choice gives more utility, they usually mean only that people chose it. But choosing and living with a choice are different things. Decision utility is the weight an option gets when we choose. Experienced utility is how life feels afterwards. If the two always matched, watching choices would tell us all we need to know about welfare. Much of this topic is about why they do not."
+      },
+      {
+       "bn": "কথাটির ইতিহাস জানলে এই বিভ্রান্তি বোঝা যায়। বেন্থামের অনুসারীরা উপযোগ বলতে আনন্দ ও কষ্ট বোঝাতেন। পরে অর্থনীতিবিদেরা দেখলেন, শুধু পছন্দের ক্রম দিয়েই চাহিদা ব্যাখ্যা করা যায়, তাই অনুভূতিকে অদরকারি ভেবে বাদ দিলেন (পৃ. ২৯–৩৭)। সুখ নিয়ে জরিপ সেই অনুভূতিকে আবার ফিরিয়ে এনেছে, এবার তথ্য হিসেবে।",
+       "en": "The history of the word explains the confusion. Bentham's followers meant pleasure and pain. Later economists found that demand could be explained by rankings alone, so they dropped feelings as unnecessary (pp. 29–37). Happiness surveys have brought feelings back, this time as data."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "স্মৃতি সবকিছু সমানভাবে ধরে রাখে না। মানুষ কোনো ঘটনা বিচার করে মূলত তার সবচেয়ে তীব্র মুহূর্ত ও শেষটুকু দিয়ে; কতক্ষণ চলেছিল তাতে গুরুত্ব কম দেয়। একে বলে চূড়া ও সমাপ্তির নিয়ম (peak-end rule) (পৃ. ৫১–৫৩)।",
+       "en": "Memory is selective. People judge a past event mostly by its strongest moment and its end, and give little weight to how long it lasted. This is the peak-end rule (pp. 51–53)."
+      },
+      {
+       "bn": "মানুষ মানিয়ে নেয়, তবে সবকিছুর সঙ্গে নয়। বইয়ে উদ্ধৃত গবেষণা বলছে, বিয়ে বা বিচ্ছেদের পর অনুভূতি আগের অবস্থার দিকে ফেরে। কিন্তু বেকারত্ব, দীর্ঘ ব্যথা, প্রতিবন্ধিতা বা দারিদ্র্যের পর ততটা ফেরে না (পৃ. ৫৪–৫৫)।",
+       "en": "People adapt, but not to everything. The studies in the book find that feelings return towards normal after marriage or divorce, but much less after unemployment, long pain, disability or poverty (pp. 54–55)."
+      },
+      {
+       "bn": "ভবিষ্যতে কেমন লাগবে, মানুষ তা ভুল আন্দাজ করে। আমরা ধরে নিই, আগামীকালের রুচি আজকের মতোই থাকবে। একে বলে প্রক্ষেপণ পক্ষপাত (projection bias) (পৃ. ৫৫–৫৮)।",
+       "en": "People misjudge their future feelings. We assume tomorrow's tastes will be like today's. This is projection bias (pp. 55–58)."
+      },
+      {
+       "bn": "তুলনাও গুরুত্বপূর্ণ। কিছু গবেষণা বলছে, ভালো থাকার ক্ষেত্রে নিজের আয়ের চেয়ে অন্যের তুলনায় আয় কত, তার গুরুত্ব প্রায় দ্বিগুণ (পৃ. ৬১)।",
+       "en": "Comparison matters. Some studies suggest that income relative to others counts about twice as much for wellbeing as income itself (p. 61)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একজন কেরানি দুটি ফ্ল্যাটের একটি নেবেন। ফ্ল্যাট X ছোট, অফিসের কাছে: দিনে ১ ঘণ্টা যাতায়াত, ৪ ঘণ্টা অবসর সন্ধ্যা। ফ্ল্যাট Y বড়, দূরে: ৩ ঘণ্টা যাতায়াত, ২ ঘণ্টা সন্ধ্যা। দুই ক্ষেত্রেই যাতায়াতের নম্বর ১০-এ ৩। সন্ধ্যার নম্বর X-এ ৬, Y-এ ৮।",
+       "en": "A clerk chooses between two flats. Flat X is small and near the office: 1 hour of travel and 4 hours of free evening a day. Flat Y is large and far away: 3 hours of travel and 2 hours of evening. The clerk rates travel at 3 out of 10 in both cases, evenings in X at 6, and evenings in Y at 8."
+      },
+      {
+       "bn": "ফ্ল্যাট দেখার দিন চোখে পড়ে বড় ঘর। তাই ৬-এর চেয়ে ৮ বড়, জেতে Y। এবার ঘণ্টা ধরে যোগ করুন। X দেয় ১ × ৩ + ৪ × ৬ = ২৭। Y দেয় ৩ × ৩ + ২ × ৮ = ২৫। বড় ঘরে অভ্যস্ত হয়ে নম্বর ৮ থেকে ৭-এ নামলে Y কমে হয় ২৩। সিদ্ধান্তটি অবহেলার ছিল না। যা সহজে কল্পনা করা যায় তা গুরুত্ব পেয়েছে, প্রতিদিনের বাসযাত্রা বাদ পড়েছে। নম্বরগুলো পদ্ধতি বোঝাতে বানানো।",
+       "en": "On viewing day the large rooms are what the clerk sees, so 8 beats 6 and Y wins. Now add up the hours. X gives 1 × 3 + 4 × 6 = 27. Y gives 3 × 3 + 2 × 8 = 25. If the clerk gets used to the large rooms and their rating falls from 8 to 7, Y drops to 23. The choice was not careless. It gave weight to what was easy to picture and forgot the daily bus ride. These ratings are invented to show the method."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "প্রবৃদ্ধি কি মানুষকে সুখী করে? ইস্টারলিন ও তাঁর সহলেখকেরা (২০১০) দেখান, স্বল্প মেয়াদে সুখ আয়ের সঙ্গে ওঠানামা করে, কিন্তু দশ বছর বা তার বেশি সময়ে করে না; কয়েকটি উন্নয়নশীল দেশেও তা-ই। স্যাকস, স্টিভেনসন ও উলফার্স (২০১০) উল্টো কথা বলেন: দেশের প্রবৃদ্ধি হলে জীবন নিয়ে সন্তুষ্টি সাধারণত বাড়ে। এই বিতর্কের মীমাংসা এখানে হচ্ছে না।",
+       "en": "Does growth make people happier? Easterlin and co-authors (2010) report that happiness moves with income in the short run but not over ten years or more, and that this holds for several developing countries. Sacks, Stevenson and Wolfers (2010) reach the opposite view: life satisfaction typically rises as countries grow. The dispute is not settled here."
+      },
+      {
+       "bn": "সরকারের লক্ষ্য কি সুখ হওয়া উচিত? দরিদ্র মানুষ প্রত্যাশা কম বলে সন্তুষ্টির কথা জানালে সুখের লক্ষ্যমাত্রা অবহেলার অজুহাত হয়ে উঠতে পারে। বইটি এই সমস্যা ও নুসবাউমের সমালোচনা নিয়ে আলোচনা করে (পৃ. ৬২–৬৫)।",
+       "en": "Should government aim at happiness? If poor people report contentment because they expect little, a happiness target could excuse neglect. The book discusses this problem and Nussbaum's criticism (pp. 62–65)."
+      },
+      {
+       "bn": "অনুভূতি কি মাপা যায়? সময়ের সঙ্গে উত্তরের তুলনা করা যাতে সম্ভব হয়, সে জন্য ওইসিডি (OECD) পরিসংখ্যান দপ্তরের জন্য নির্দেশিকা প্রকাশ করে। প্রথমটি ২০১৩ সালে, হালনাগাদ সংস্করণ ২০২৫ সালে।",
+       "en": "Can feelings be measured? The OECD publishes guidelines for statistical offices, first in 2013 and updated in 2025, so that answers can be compared over time."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আয়, স্বাস্থ্য ও শিক্ষার তথ্যের পাশে ভালো থাকার তথ্য ব্যবহার করুন, বদলে নয়।",
+       "en": "Use wellbeing data beside income, health and schooling data, not in place of them."
+      },
+      {
+       "bn": "যেসব ক্ষতির সঙ্গে মানুষ মানিয়ে নিতে পারে না, সেগুলোকে অগ্রাধিকার দিন: বেকারত্ব, ব্যথা ও দারিদ্র্য।",
+       "en": "Give priority to harms people do not adapt to, such as joblessness, pain and poverty."
+      },
+      {
+       "bn": "সরকারি সেবার শেষটা ভালো করুন। শেষ ধাপটি পরিষ্কার হলে পুরো অভিজ্ঞতার স্মৃতিই ভালো হতে পারে।",
+       "en": "In public services, end well. A clear final step can shape how the whole visit is remembered."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "একটি সংখ্যা কখনো পুরো ছবি দেয় না। পরিবারের ব্যয় দিয়ে মাপা দারিদ্র্য ২০২২ সালে ছিল ১৮.৭%। শিক্ষা, স্বাস্থ্য ও জীবনমানের ঘাটতি গুনে তৈরি জাতীয় বহুমাত্রিক সূচকে ২০১৯ সালে ২৪.০৫% মানুষ দরিদ্র ছিলেন। বছর ও পদ্ধতি আলাদা, তাই একটি থেকে অন্যটি বিয়োগ করা ঠিক নয়। এরা আলাদা প্রশ্নের উত্তর দেয়।",
+       "en": "One number is never the whole picture. Poverty measured by household spending was 18.7% in 2022. The national multidimensional index, which counts lacks in schooling, health and living standards, put 24.05% of people in poverty in 2019. The years and methods differ, so the two should not be subtracted. They answer different questions."
+      },
+      {
+       "bn": "নিয়মিত খানা জরিপে জীবন-সন্তুষ্টি নিয়ে যাচাই করা কয়েকটি প্রশ্ন যোগ করলে তৃতীয় একটি দৃষ্টিকোণ মিলত। প্রশ্নগুলো প্রকাশিত মান মেনে করা দরকার, আর কখনোই দারিদ্র্যরেখার বিকল্প নয়।",
+       "en": "A few tested life-satisfaction questions in a regular household survey would add a third view. They should follow a published standard and never replace the poverty line."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "National Multidimensional Poverty Index for Bangladesh, 2025 report",
+      "u": "https://ophi.org.uk/sites/default/files/2025-08/Bangladesh_MPI_2025_report.pdf"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Easterlin, R. et al. (2010), \"The happiness–income paradox revisited\", PNAS 107(52), doi 10.1073/pnas.1015962107.",
+       "en": "Easterlin, R. et al. (2010), \"The happiness–income paradox revisited\", PNAS 107(52), doi 10.1073/pnas.1015962107."
+      },
+      {
+       "bn": "Sacks, D., Stevenson, B. and Wolfers, J. (2010), \"Subjective Well-Being, Income, Economic Development and Growth\", NBER Working Paper 16441.",
+       "en": "Sacks, D., Stevenson, B. and Wolfers, J. (2010), \"Subjective Well-Being, Income, Economic Development and Growth\", NBER Working Paper 16441."
+      },
+      {
+       "bn": "OECD (2025), OECD Guidelines on Measuring Subjective Well-being (2025 Update).",
+       "en": "OECD (2025), OECD Guidelines on Measuring Subjective Well-being (2025 Update)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সিদ্ধান্তের উপযোগ",
+      "en": "Decision utility"
+     },
+     "meaning": {
+      "bn": "বাছাইয়ের সময় কোনো বিকল্প যতটা গুরুত্ব পায়।",
+      "en": "The weight an option gets when we choose."
+     }
+    },
+    {
+     "term": {
+      "bn": "অনুভূত উপযোগ",
+      "en": "Experienced utility"
+     },
+     "meaning": {
+      "bn": "ফলটি নিয়ে বাঁচার সময় কেমন লাগে।",
+      "en": "How an outcome feels while we live it."
+     }
+    },
+    {
+     "term": {
+      "bn": "মানিয়ে নেওয়া",
+      "en": "Adaptation"
+     },
+     "meaning": {
+      "bn": "পরিবর্তনের পর অনুভূতির আগের অবস্থার দিকে ফেরা।",
+      "en": "Feelings moving back towards normal after a change."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রক্ষেপণ পক্ষপাত",
+      "en": "Projection bias"
+     },
+     "meaning": {
+      "bn": "ভবিষ্যতের রুচি আজকের মতোই থাকবে ধরে নেওয়া।",
+      "en": "Assuming future tastes will match today's."
+     }
+    },
+    {
+     "term": {
+      "bn": "চূড়া ও সমাপ্তির নিয়ম",
+      "en": "Peak-end rule"
+     },
+     "meaning": {
+      "bn": "তীব্রতম মুহূর্ত ও শেষটুকু দিয়ে অতীতকে বিচার করা।",
+      "en": "Judging the past by its strongest moment and its end."
+     }
+    }
+   ],
+   "related": [
+    "x-welfare",
+    "x-health",
+    "x-hdi"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapters 3 and 4, pp. 29–72.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "experiments-and-reliable-evidence",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "পরীক্ষা ও নির্ভরযোগ্য প্রমাণ",
+    "en": "Experiments and reliable evidence"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "75–120",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "আচরণ নিয়ে কোনো দাবি ততটাই ভালো, যতটা ভালো তার পেছনের গবেষণা। একটি পরীক্ষাগারের চমকপ্রদ ফল সত্যিকারের প্রবণতা হতে পারে, শুধু ওই দলের বৈশিষ্ট্য হতে পারে, আবার নিছক কাকতালও হতে পারে। এই বিষয়টি এগুলো আলাদা করা নিয়ে: অর্থনীতিবিদেরা কীভাবে পরীক্ষা করেন, কিছু বিখ্যাত ফল কেন আবার করলে মেলে না, এবং গবেষণা থেকে কর্মসূচি বানানোর আগে কর্মকর্তার কী জিজ্ঞেস করা উচিত।",
+       "en": "Behavioural claims are only as good as the studies behind them. A striking result in one laboratory may be a real pattern, a feature of that group, or luck. This topic is about telling these apart: how economists run experiments, why some famous findings fail when repeated, and what an official should ask before turning a study into a programme."
+      },
+      {
+       "bn": "তিন ধরনের সংশয় আলাদা করে দেখা দরকার। ফলটি কি ঠিকভাবে মাপা হয়েছিল? নতুন মানুষ নিয়ে করলে কি আবার একই ফল মিলবে? অন্য জায়গায়, পুরো মাত্রায় এবং সাধারণ কর্মীদের হাতে চালালে কি তা টিকবে? একটি গবেষণা প্রথম পরীক্ষায় পাস করে বাকি দুটিতে ফেল করতে পারে। নীতির জন্য তিনটিতেই পাস করা দরকার।",
+       "en": "Three kinds of doubt are worth separating. Was the result measured correctly? Would it appear again with new people? Would it hold in another place, at full scale and with ordinary staff? A study can pass the first test and fail the other two. Policy needs all three."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "অর্থনীতিবিদেরা বাস্তব প্রণোদনা (incentive) পছন্দ করেন: অংশগ্রহণকারীরা নিজেদের পছন্দ অনুযায়ী টাকা পান। বইয়ে উদ্ধৃত একটি পর্যালোচনা বলছে, টাকা দিলে উত্তরের এলোমেলো ভাব কমে, কিন্তু মানুষ তাতে পুরোপুরি যুক্তিবাদী হয়ে যায় না (পৃ. ৭৯)।",
+       "en": "Economists like real incentives: participants are paid according to their choices. A review cited in the book finds that payment mostly makes answers less noisy. It does not make people rational (p. 79)."
+      },
+      {
+       "bn": "টাকা উল্টো ফলও দিতে পারে। মানুষ যেটিকে কর্তব্য মনে করে, তার জন্য টাকা দিলে কর্তব্যবোধ দুর্বল হতে পারে। একে বলে ভেতরের তাগিদ সরে যাওয়া (crowding out) (পৃ. ৮৩–৮৪)।",
+       "en": "Payment can also backfire. Offering money for something people see as a duty may weaken the duty. This is called crowding out (pp. 83–84)."
+      },
+      {
+       "bn": "পরীক্ষাগারে নিয়ন্ত্রণ বেশি। মাঠ-পরীক্ষায় (field experiment) বাস্তবতা বেশি, কারণ মানুষ নিজের চেনা পরিবেশে কাজ করে। লটারির মতো দৈবভাবে ভাগ করা (random assignment) হয় বলেই একটি কারণ আর একটি ফল বলা যায়।",
+       "en": "A laboratory gives control. A field experiment gives realism, because people act in their usual setting. Random assignment is what allows us to say that one thing caused another."
+      },
+      {
+       "bn": "পুনরাবৃত্তি (replication) মানে নতুন মানুষ নিয়ে গবেষণাটি আবার করা। পূর্বপরিকল্পিত বিশ্লেষণ (pre-analysis plan) মানে তথ্য দেখার আগেই কী পরীক্ষা করা হবে তা লিখে রাখা।",
+       "en": "Replication means doing a study again with new people. A pre-analysis plan means writing down the test before seeing the data."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি মন্ত্রণালয় ফরমে ২০টি ছোট পরিবর্তন পরীক্ষা করল। ধরুন, কোনোটিই কাজের নয়। প্রতিটি প্রচলিত ৫% মাত্রায় যাচাই করা হলো। তবু কাকতালে অন্তত একটি সফল দেখানোর সম্ভাবনা ১ − ০.৯৫²⁰, অর্থাৎ প্রায় ৬৪%। প্রতিবেদনে শুধু সফলটি দেখালে তা বিভ্রান্ত করবে। যাচাইয়ের মাত্রা ২০ দিয়ে ভাগ করে ০.২৫% করলে যেকোনো ভুয়া সাফল্যের সম্ভাবনা নেমে আসে প্রায় ৫%-এ।",
+       "en": "A ministry tries 20 small changes to a form. Suppose none of them works. Each is tested at the usual 5% level. The chance that at least one looks successful by luck is 1 − 0.95²⁰, which is about 64%. A report that shows only the winner would mislead. If the test level is divided by 20, to 0.25%, the chance of any false success falls to about 5%."
+      },
+      {
+       "bn": "এবার ধরুন ১০০টি ধারণা পরীক্ষা হলো, সত্যিই কাজ করে ২০টি। নমুনা বড় হলে এবং সত্যিকারের প্রভাবের ৫০% ধরা পড়লে আমরা ১০টি প্রকৃত সাফল্য পাই। বাকি ৮০টি থেকে আসে ৪টি ভুয়া সাফল্য। অর্থাৎ ১৪টির মধ্যে ১০টি আসল, প্রায় ৭১%। নমুনা ছোট হলে, আর মাত্র ২০% ধরা পড়লে, আসল ৪টি, ভুয়াও ৪টি: যেন টস করা।",
+       "en": "Now suppose 100 ideas are tested and 20 truly work. With large samples that detect 50% of true effects, we find 10 true successes. The other 80 ideas give 4 false ones. So 10 of 14 successes are real, about 71%. With small samples that detect only 20%, there are 4 true and 4 false: a coin toss."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "অবস্থা কতটা খারাপ? একটি প্রকল্পে মনোবিজ্ঞানের ১০০টি গবেষণা আবার করা হয়; ৩৬% ক্ষেত্রে আবার তাৎপর্যপূর্ণ ফল মেলে। আরেকটিতে অর্থনীতির ১৮টি পরীক্ষাগার-গবেষণা আবার করা হয়; সফল হয় ১১টি, আর প্রভাবের আকার ছিল গড়ে মূল গবেষণার ৬৬%। অর্থনীতির ফল ভালো, তবে নমুনা ছোট।",
+       "en": "How bad is the record? One project repeated 100 psychology studies and 36% gave a significant result again. Another repeated 18 laboratory studies in economics and 11 succeeded, with effects on average 66% of the original size. Economics did better, but the sample was small."
+      },
+      {
+       "bn": "মস্তিষ্কের স্ক্যান ও জিন কি অর্থনীতির কাজে লাগে? সমালোচকেরা বলেন, অর্থনীতির বিষয় পছন্দ, মস্তিষ্কের কোষ নয়। সমর্থকেরা আশা করেন, মডেল আরও ভালো হবে। বইটি দুই পক্ষের কথাই তুলে ধরে এবং জিনভিত্তিক দাবি নিয়ে সতর্ক থাকে (পৃ. ১০৫–১১৩)।",
+       "en": "Do brain scans and genes help economics? Critics say economics is about choices, not brain cells. Supporters expect better models. The book reports both sides and is careful about claims from genetics (pp. 105–113)."
+      },
+      {
+       "bn": "কার আচরণ? অনেক গবেষণা ধনী দেশের শিক্ষার্থীদের নিয়ে। গ্লোবাল প্রেফারেন্স সার্ভে এ ঘাটতি কিছুটা মেটায়; এতে আছেন ৭৬টি দেশের ৮০,০০০ মানুষ।",
+       "en": "Whose behaviour? Many studies use students in rich countries. The Global Preference Survey helps by covering 80,000 people in 76 countries."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোনটি কাজ করেছে শুধু তা নয়, মোট কতটি ফল যাচাই করা হয়েছে তা-ও জিজ্ঞেস করুন।",
+       "en": "Ask how many outcomes were tested, not only which one worked."
+      },
+      {
+       "bn": "পরীক্ষামূলক প্রকল্প জাতীয় কর্মসূচি হলে প্রভাব কমবে ধরে নিন, আর ছোট সংখ্যাটি ধরেই বাজেট করুন।",
+       "en": "Expect effects to shrink when a pilot becomes a national programme, and budget for the smaller figure."
+      },
+      {
+       "bn": "যেসব পরীক্ষা ব্যর্থ হয়েছে সেগুলোও প্রকাশ করুন। পরের দপ্তরের টাকা বাঁচবে।",
+       "en": "Publish the trials that failed. They save the next office money."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশের নিজস্ব শক্ত প্রমাণ আছে। তানোরে ৩৮০টি এলাকার ১৮,২৫৪টি পরিবার নিয়ে একটি পরীক্ষায় দেখা যায়, শুধু উদ্বুদ্ধ করে স্বাস্থ্যসম্মত ল্যাট্রিনের মালিকানা তাৎপর্যপূর্ণভাবে বাড়েনি। এর সঙ্গে ৭৫% ভর্তুকি দিলে ভর্তুকি পাওয়া পরিবারে তা ২২ শতাংশ-বিন্দু বাড়ে, আর ভর্তুকি না পাওয়া প্রতিবেশীদের মধ্যে বাড়ে ৮.৫ শতাংশ-বিন্দু। তুলনা করার দল না থাকলে উদ্বুদ্ধকরণ কর্মসূচি হয়তো অকারণেই প্রশংসা পেত।",
+       "en": "Bangladesh has its own strong evidence. In Tanore, a trial in 380 communities with 18,254 households found that motivation alone did not significantly raise ownership of hygienic latrines. Adding a 75% subsidy raised it by 22 percentage points among subsidised households, and by 8.5 points among their neighbours who got no subsidy. Without a comparison group, the motivation campaign might have been praised for nothing."
+      },
+      {
+       "bn": "পছন্দ নিয়ে তুলনাযোগ্য তথ্য তুলনায় কম। গ্লোবাল প্রেফারেন্স সার্ভে বাংলাদেশে ৯৯৯ জনের সাক্ষাৎকার নেয় এবং তিনটি পার্বত্য জেলা বাদ রাখে। তাই এটি সব জনগোষ্ঠীর কথা বলতে পারে না।",
+       "en": "Comparable data on preferences are thinner. The Global Preference Survey interviewed 999 people in Bangladesh and left out three hill districts, so it cannot speak for every group."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "J-PAL, sanitation trial in Bangladesh",
+      "u": "https://www.povertyactionlab.org/evaluation/bolstering-coverage-improved-sanitation-bangladesh?lang=en"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Camerer, C. et al. (2016), \"Evaluating replicability of laboratory experiments in economics\", Science 351(6280), 1433–1436.",
+       "en": "Camerer, C. et al. (2016), \"Evaluating replicability of laboratory experiments in economics\", Science 351(6280), 1433–1436."
+      },
+      {
+       "bn": "Open Science Collaboration (2015), \"Estimating the reproducibility of psychological science\", Science 349.",
+       "en": "Open Science Collaboration (2015), \"Estimating the reproducibility of psychological science\", Science 349."
+      },
+      {
+       "bn": "Falk, A. et al. (2018), \"Global Evidence on Economic Preferences\", Quarterly Journal of Economics 133(4), 1645–1692.",
+       "en": "Falk, A. et al. (2018), \"Global Evidence on Economic Preferences\", Quarterly Journal of Economics 133(4), 1645–1692."
+      },
+      {
+       "bn": "Guiteras, R., Levinsohn, J. and Mobarak, A. M. (2015), study in Science, as summarised by J-PAL.",
+       "en": "Guiteras, R., Levinsohn, J. and Mobarak, A. M. (2015), study in Science, as summarised by J-PAL."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "পুনরাবৃত্তি",
+      "en": "Replication"
+     },
+     "meaning": {
+      "bn": "নতুন মানুষ নিয়ে গবেষণা আবার করা।",
+      "en": "Doing a study again with new people."
+     }
+    },
+    {
+     "term": {
+      "bn": "দৈব বণ্টন",
+      "en": "Random assignment"
+     },
+     "meaning": {
+      "bn": "কে কর্মসূচি পাবে তা দৈবভাবে ঠিক করা।",
+      "en": "Using chance to decide who gets a programme."
+     }
+    },
+    {
+     "term": {
+      "bn": "পরিসংখ্যানগত ক্ষমতা",
+      "en": "Statistical power"
+     },
+     "meaning": {
+      "bn": "সত্যিকারের প্রভাব ধরা পড়ার সম্ভাবনা।",
+      "en": "The chance of detecting a true effect."
+     }
+    },
+    {
+     "term": {
+      "bn": "ভেতরের তাগিদ সরে যাওয়া",
+      "en": "Crowding out"
+     },
+     "meaning": {
+      "bn": "টাকা দেওয়ায় কর্তব্যবোধ কমে যাওয়া।",
+      "en": "Payment weakening a sense of duty."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রকাশনা পক্ষপাত",
+      "en": "Publication bias"
+     },
+     "meaning": {
+      "bn": "ব্যর্থতার চেয়ে সাফল্যের গবেষণা বেশি প্রকাশ পাওয়া।",
+      "en": "Success gets published more often than failure."
+     }
+    }
+   ],
+   "related": [
+    "x-exper",
+    "x-impact",
+    "x-stats"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapters 5 and 6, pp. 75–120.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "reference-points-loss-aversion-and-defaults",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "তুলনার বিন্দু, ক্ষতিভীতি ও পূর্বনির্ধারিত বিকল্প",
+    "en": "Reference points, loss aversion and defaults"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "125–148",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "৩০,০০০ টাকা বেতন সুখবর হতে পারে, দুঃসংবাদও হতে পারে। নির্ভর করে আগে আপনি ২৫,০০০ পেতেন, নাকি ৩৫,০০০। মানুষ সাধারণত চূড়ান্ত অঙ্ক দেখে না, একটি তুলনার বিন্দু (reference point) থেকে কতটা বদলাল তা দেখে। একে বলে তুলনানির্ভরতা (reference dependence)। আবার সমান অঙ্কের লাভের চেয়ে ক্ষতি মনে বেশি লাগে। একে বলে ক্ষতিভীতি (loss aversion)। বেশির ভাগ মানুষের উপকার করে এমন সংস্কারও কেন অজনপ্রিয় হয়, এ দুটি ধারণা তা বুঝতে সাহায্য করে।",
+       "en": "A salary of Tk 30,000 can be good news or bad news. It depends on whether you earned 25,000 or 35,000 before. People tend to judge outcomes as changes from a reference point, not as final amounts. This is reference dependence. They also tend to feel a loss more strongly than a gain of the same size, which is loss aversion. Together these two ideas help explain why reforms that make most people better off can still be unpopular."
+      },
+      {
+       "bn": "তুলনার বিন্দু স্থির নয়। অভ্যাস, খবর ও অন্যের সঙ্গে তুলনায় তা সরে। প্রথম বছরে যে ভর্তুকি ছিল উপহার, পঞ্চম বছরে তা অধিকার হয়ে যায়; তখন তুলে নিলে সেটি ক্ষতি বলেই গোনা হয়। তাই সংস্কারে শুধু শেষ হিসাবের অঙ্ক নয়, কখন করা হচ্ছে আর কী ভাষায় বলা হচ্ছে, তা-ও গুরুত্বপূর্ণ।",
+       "en": "The reference point is not fixed. It moves with habit, news and comparison. A subsidy that was a gift in its first year becomes a right by its fifth, and taking it away then counts as a loss. This is why timing and wording matter in reform, and not only the final sums."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "তুলনার বিন্দু প্রায়ই বর্তমান অবস্থা। তবে এটি কোনো লক্ষ্য বা প্রত্যাশাও হতে পারে (পৃ. ১২৫–১৩১)।",
+       "en": "The reference point is often the present situation. It can also be a goal or an expectation (pp. 125–131)."
+      },
+      {
+       "bn": "দূরত্ব বাড়লে সংবেদনশীলতা কমে। ১০০ থেকে ২০০ টাকায় যাওয়া যত বড় মনে হয়, ১০,১০০ থেকে ১০,২০০ টাকায় যাওয়া তত নয়।",
+       "en": "Sensitivity falls with distance. The step from Tk 100 to Tk 200 feels larger than the step from Tk 10,100 to Tk 10,200."
+      },
+      {
+       "bn": "যেমন আছি তেমন থাকাই নিরাপদ মনে হয়, কারণ প্রতিটি পরিবর্তনে কিছু ছাড়তে হয়। একে বলে স্থিতাবস্থার প্রতি ঝোঁক (status quo bias)। এ কারণেই পূর্বনির্ধারিত বিকল্প (default), অর্থাৎ কিছু না করলে যা কার্যকর হয়, এত শক্তিশালী (পৃ. ১৩২–১৩৪)।",
+       "en": "Staying put feels safe, because every change involves giving something up. This is status quo bias. It makes the default, the option that applies if you do nothing, unusually powerful (pp. 132–134)."
+      },
+      {
+       "bn": "মানুষ কোনো জিনিস ছাড়তে যত দাম চায়, সেটি পেতে তত দাম দিতে রাজি হয় না। একে বলে মালিকানার প্রভাব (endowment effect)। বইয়ের তথ্যে পরিবেশের ক্ষেত্রে এই ব্যবধান ৬ গুণের বেশি, সাধারণ পণ্যে প্রায় ১.৫ গুণ (পৃ. ১৩৮)।",
+       "en": "People ask for more to give a thing up than they would pay to get it. This is the endowment effect. For environmental goods the book reports a gap of more than 6 times, and about 1.5 times for ordinary goods (p. 138)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি সংস্কারে পরিবারের মাসিক বিদ্যুৎ বিল বাড়ল ৩০০ টাকা, আর নগদ সহায়তা এল ৪০০ টাকা। টাকার হিসাবে পরিবারের লাভ ১০০ টাকা। ধরুন, লাভের চেয়ে ক্ষতির ওজন ২ গুণ। দুটি পরিবর্তন আলাদা করে জানালে পরিবারের অনুভূতি +৪০০ − ২ × ৩০০ = −২০০। একই বিলে এক লাইনে দেখালে পরিবার দেখে ১০০ টাকা লাভ।",
+       "en": "A reform raises a family's monthly electricity bill by Tk 300 and pays the family Tk 400 in cash support. In money the family gains Tk 100. Suppose losses weigh 2 times as much as gains. If the two changes are announced separately, the family feels +400 − 2 × 300 = −200. If they appear as one line on the same bill, the family sees a gain of 100."
+      },
+      {
+       "bn": "ফলটি নির্ভর করে ওজনের ওপর। আলাদা ঘোষণা খারাপ লাগবে শুধু ওজন ৪০০ ÷ ৩০০, অর্থাৎ প্রায় ১.৩৩-এর বেশি হলে। নিচে আলোচিত ছোট হিসাবগুলো এর কাছাকাছি। তাই সংস্কারের দলের উচিত বার্তাটি পরীক্ষা করে দেখা, ধরে নেওয়া নয়। সৎভাবে একসঙ্গে জানানো মানে দুটি সংখ্যাই দেখানো, সঙ্গে নিট ফল। দাম বাড়ার কথা লুকালে তা হবে প্রতারণা।",
+       "en": "The result depends on the weight. The separate announcement feels bad only if the weight is above 400 ÷ 300, or about 1.33. That is close to the lower estimates discussed below, so the reform team should test the message, not assume it. Honest bundling shows both numbers and the net result. Hiding the price rise would be deception."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "ক্ষতিভীতি কতটা প্রবল? ১৫০টি প্রবন্ধের ৬০৭টি হিসাব নিয়ে করা একটি সমন্বিত বিশ্লেষণে (meta-analysis) গড় ওজন ১.৯৫৫। টাকা নিয়ে করা একটি গবেষণার কথাও বইটি বলে, যেখানে ওজন মাত্র ১.২৫ থেকে ১.৬৭ (পৃ. ১৪৪)। মানুষ, টাকার অঙ্ক ও পদ্ধতিভেদে এটি বদলায়।",
+       "en": "How strong is loss aversion? A meta-analysis of 607 estimates from 150 articles gives an average weight of 1.955. The book also cites work on money where the weight is only 1.25 to 1.67 (p. 144). It varies with people, stakes and method."
+      },
+      {
+       "bn": "মালিকানার প্রভাব কি সত্যি, নাকি পরীক্ষাগারের সৃষ্টি? সমালোচকেরা দেখান, নির্দেশনা পরিষ্কার হলে এবং কেনাবেচার অভিজ্ঞতা থাকলে এটি কমে। বইটি এসব সংশয় পর্যালোচনা করেও প্রমাণকে জোরালো মনে করে (পৃ. ১৩৯–১৪৭)।",
+       "en": "Is the endowment effect real or a product of the laboratory? Critics find that it shrinks with clear instructions and trading experience. The book reviews the doubts and still finds the evidence convincing (pp. 139–147)."
+      },
+      {
+       "bn": "পূর্বনির্ধারিত বিকল্প কি সব সময় কাজ করে? ৫৮টি গবেষণার পর্যালোচনায় গড় প্রভাব বড়। তবে কয়েকটি গবেষণায় কোনো প্রভাব মেলেনি, আর দুটিতে মিলেছে উল্টো ফল।",
+       "en": "Do defaults always work? A review of 58 studies finds a large average effect, but several studies found nothing and two found the opposite."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সংস্কারের আগে জানুন, প্রতিটি পক্ষ কোন অবস্থাকে শুরুর বিন্দু ধরে।",
+       "en": "Before a reform, ask what each group sees as its starting point."
+      },
+      {
+       "bn": "প্রতিটি ফরমের পূর্বনির্ধারিত বিকল্পকে নীতিগত সিদ্ধান্ত হিসেবে দেখুন। প্রকাশ্যে ঠিক করুন, আর তা থেকে বেরিয়ে আসা সহজ রাখুন।",
+       "en": "Treat the default on every form as a policy decision. Choose it openly and make leaving it easy."
+      },
+      {
+       "bn": "পরিবেশের ক্ষতির দাম ধরার সময় বলুন, মানুষ কত দিতে রাজি তা জিজ্ঞেস করা হয়েছে, নাকি কত পেলে মেনে নেবে তা। দুই উত্তরে কয়েক গুণ ফারাক হতে পারে।",
+       "en": "In valuing environmental damage, state whether people were asked what they would pay or what they would accept. The answers can differ several times over."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "মানুষ কোন বিন্দু থেকে তুলনা করে, মূল্যস্ফীতি তার পরীক্ষা নেয়। ২০২৬ সালের সেপ্টেম্বর পর্যন্ত বারো মাসের গড় মূল্যস্ফীতি ছিল ৮.৬৫%। এ সময়ে কারও মজুরি ৫% বাড়লে তিনি আসলে প্রায় ৩.৪% কম কিনতে পারেন, যদিও বেতনের কাগজে লাভ দেখায়। মজুরি আলোচনায় দুটি সংখ্যাই টেবিলে থাকা উচিত।",
+       "en": "Inflation tests what people use as a reference point. Average inflation over the twelve months to September 2026 was 8.65%. A worker whose pay rose by 5% in that time can buy about 3.4% less, although the pay slip shows a gain. Wage talks should put both numbers on the table."
+      },
+      {
+       "bn": "ভর্তুকি ও ট্যারিফ সংস্কারে ক্ষতিভীতি সবচেয়ে বেশি টের পাওয়া যায়। দাম বাড়ার আগে সহায়তা দেওয়া এবং একটি সাধারণ পরিবারের নিট ফল দেখানোয় খরচ সামান্য। এ দেশে তা কাজ করে কি না, আগে কয়েকটি জেলায় পরীক্ষা করা উচিত।",
+       "en": "Subsidy and tariff reform is where loss aversion bites hardest. Paying support before the price rise, and showing the net effect for a typical family, costs little. Whether it works here should be tested in a few districts first."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "Bangladesh Bank, Monthly Economic Trends, October 2026",
+      "u": "https://www.bb.org.bd/pub/monthly/econtrds/etoct26.pdf"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Brown, A., Imai, T., Vieider, F. and Camerer, C. (2024), \"Meta-analysis of Empirical Estimates of Loss Aversion\", Journal of Economic Literature 62(2), 485–516.",
+       "en": "Brown, A., Imai, T., Vieider, F. and Camerer, C. (2024), \"Meta-analysis of Empirical Estimates of Loss Aversion\", Journal of Economic Literature 62(2), 485–516."
+      },
+      {
+       "bn": "Jachimowicz, J., Duncan, S., Weber, E. and Johnson, E. (2019), meta-analysis of default effects, Behavioural Public Policy.",
+       "en": "Jachimowicz, J., Duncan, S., Weber, E. and Johnson, E. (2019), meta-analysis of default effects, Behavioural Public Policy."
+      },
+      {
+       "bn": "Kahneman, D., Knetsch, J. and Thaler, R. (1991), \"Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias\", Journal of Economic Perspectives 5(1), 193–206.",
+       "en": "Kahneman, D., Knetsch, J. and Thaler, R. (1991), \"Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias\", Journal of Economic Perspectives 5(1), 193–206."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "তুলনার বিন্দু",
+      "en": "Reference point"
+     },
+     "meaning": {
+      "bn": "যে অবস্থা থেকে লাভ-ক্ষতি গোনা হয়।",
+      "en": "The level from which gains and losses are counted."
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্ষতিভীতি",
+      "en": "Loss aversion"
+     },
+     "meaning": {
+      "bn": "সমান লাভের চেয়ে ক্ষতির ওজন বেশি।",
+      "en": "A loss weighs more than an equal gain."
+     }
+    },
+    {
+     "term": {
+      "bn": "মালিকানার প্রভাব",
+      "en": "Endowment effect"
+     },
+     "meaning": {
+      "bn": "নিজের হলে জিনিসের দাম বেশি মনে হওয়া।",
+      "en": "Valuing a thing more once it is ours."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থিতাবস্থার প্রতি ঝোঁক",
+      "en": "Status quo bias"
+     },
+     "meaning": {
+      "bn": "যা আছে তা-ই রাখার টান।",
+      "en": "A pull towards leaving things as they are."
+     }
+    },
+    {
+     "term": {
+      "bn": "পূর্বনির্ধারিত বিকল্প",
+      "en": "Default"
+     },
+     "meaning": {
+      "bn": "কিছু না করলে যা কার্যকর হয়।",
+      "en": "What applies if you do nothing."
+     }
+    }
+   ],
+   "related": [
+    "t-pt",
+    "x-cpb",
+    "x-public",
+    "x-cba"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapter 7, pp. 125–148.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "judging-probability",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "সম্ভাবনা বিচার: সহজ নিয়ম ও তার ভুল",
+    "en": "Judging probability: rules of thumb and their errors"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "151–179",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "কর্মকর্তা, চিকিৎসক, বিনিয়োগকারী, সবাইকে বিচার করতে হয় কিছু ঘটার সম্ভাবনা কত। সূত্র ধরে হিসাব করেন কম মানুষ। বেশির ভাগই ব্যবহার করেন সহজ নিয়ম (heuristic)। টভারস্কি ও কানেমান (১৯৭৪) বলেন, এসব নিয়মে পরিশ্রম কম, সাধারণত কাজও হয়, তবে ভুলও হয়, আর সেই ভুল বারবার একই দিকে যায়। যে ভুল বারবার হয় তা আগে থেকে আঁচ করা যায়। তাই ভুল ধরার ব্যবস্থাও বানানো যায়।",
+       "en": "Officials, doctors and investors all have to judge how likely something is. Few do it with a formula. Most use heuristics, which are quick rules of thumb. Tversky and Kahneman (1974) describe them as economical and usually effective, but also as a source of errors that repeat in the same direction. An error that repeats can be predicted, so systems can be built to catch it."
+      },
+      {
+       "bn": "এখানে দুটি দক্ষতা লাগে। একটি হলো, যা জানি তা থেকে সম্ভাবনা বিচার করা। অন্যটি হলো, নতুন তথ্য এলে সেই বিচার ঠিক পরিমাণে বদলানো। ভুল দুই দিকেই হতে পারে। কখনো আমরা পুরোনো বিশ্বাস আঁকড়ে থাকি, আবার কখনো চোখে লাগার মতো একটি ঘটনা আগের সব জানা কথা ভুলিয়ে দেয়। বইটি দুই ধরনের ভুল নিয়েই আলোচনা করে এবং দেখায়, প্রশিক্ষণ ও অভিজ্ঞতায় এগুলো পুরোপুরি দূর হয় না (পৃ. ১৬০–১৬৬)।",
+       "en": "Two skills are involved. One is judging a probability from what we already know. The other is changing that judgement by the right amount when new facts arrive. We can fail in both directions. Sometimes we cling to an old belief, and sometimes a single vivid case makes us forget everything we knew. The book treats both failures, and shows that training and experience do not fully remove them (pp. 160–166)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "প্রতিনিধিত্ব (representativeness): কোনো ঘটনা কতটা চেনা ছাঁচের, তা দেখি; সেটি কতটা সচরাচর ঘটে, ভুলে যাই (পৃ. ১৬৮–১৭০)।",
+       "en": "Representativeness: we ask how typical a case looks and forget how common it is (pp. 168–170)."
+      },
+      {
+       "bn": "সহজে মনে আসা (availability): যা চট করে মনে পড়ে তা-ই বেশি ঘটে বলে মনে হয়। খবরে একটি দুর্যোগ দেখলে পরেরটির ভয় বাড়ে (পৃ. ১৭০–১৭১)।",
+       "en": "Availability: what comes to mind easily feels frequent. A disaster in the news raises our fear of the next one (pp. 170–171)."
+      },
+      {
+       "bn": "নোঙর প্রভাব (anchoring): প্রথম শোনা সংখ্যা পরের অনুমানকে নিজের দিকে টানে, সংখ্যাটি মনগড়া হলেও (পৃ. ১৭১–১৭২)।",
+       "en": "Anchoring: a first number pulls later estimates towards it, even if it is arbitrary (pp. 171–172)."
+      },
+      {
+       "bn": "মূল হার উপেক্ষা (base-rate neglect): নতুন তথ্যে সাড়া দিই, কিন্তু জিনিসটি শুরুতেই কত বিরল ছিল তা ভুলে যাই। বেইজের নিয়ম (Bayes' rule) দিয়ে দুটি ঠিকভাবে মেলানো যায় (পৃ. ১৬০–১৬৪)।",
+       "en": "Base-rate neglect: we react to new evidence and ignore how rare the thing was to begin with. Bayes' rule is the correct way to combine the two (pp. 160–164)."
+      },
+      {
+       "bn": "অতিরিক্ত আত্মবিশ্বাসের (overconfidence) তিন রূপ: নিজেকে আসলের চেয়ে ভালো ভাবা, অন্যদের চেয়ে ভালো ভাবা, আর নিজের অনুমানকে আসলের চেয়ে নিখুঁত ভাবা (পৃ. ১৭৬–১৭৭)।",
+       "en": "Overconfidence has three forms: thinking we are better than we are, better than others, or more exact than we are (pp. 176–177)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি কর কার্যালয়ে ১,০০০টি রিটার্ন জমা পড়েছে। ধরুন, এর ৫%, অর্থাৎ ৫০টিতে বড় অঙ্কের আয় গোপন আছে। নতুন একটি কম্পিউটার-সংকেত এগুলোর ৮০% ধরে, অর্থাৎ ৪০টি। আবার ৯৫০টি সৎ রিটার্নের ১০%-ও ভুল করে চিহ্নিত করে, সংখ্যায় ৯৫টি।",
+       "en": "A tax office has 1,000 returns. Suppose 5% of them, or 50, seriously under-report. A new computer flag catches 80% of these, so 40 are flagged. It also flags 10% of the 950 honest returns by mistake, which is 95."
+      },
+      {
+       "bn": "কর্মকর্তার সামনে একটি চিহ্নিত রিটার্ন। বড় অঙ্কের আয় গোপন থাকার সম্ভাবনা কত? অনেকে বলবেন ৮০%। তার বদলে গুনে দেখুন: চিহ্নিত ১৩৫টির মধ্যে ৪০টি, অর্থাৎ প্রায় ৩০%। চিহ্নিত করদাতাদের প্রায় ৭০% সৎ। সংকেতটি তবু কাজের, কারণ এটি সম্ভাবনা ৫% থেকে ৩০%-এ তোলে। তবে এটি খতিয়ে দেখার কারণ, অপরাধের প্রমাণ নয়। সংখ্যাগুলো বানানো।",
+       "en": "An officer sees a flagged return. How likely is serious under-reporting? Many would say 80%. Count the cases instead: 40 out of 135 flagged returns, or about 30%. About 70% of flagged taxpayers are honest. The flag is still useful, because it raises the chance from 5% to 30%. But it is a reason to look, not proof of guilt. The figures are invented."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "মানুষ কি এ কাজে দুর্বল, নাকি প্রশ্নই ঠিকমতো করা হয় না? গের্ড গিগারেনৎসার দ্বিতীয়টির পক্ষে। ভেবার, বিন্ডার ও ক্রাউসের (২০১৮) উদ্ধৃত প্রমাণ তাঁকে আংশিক সমর্থন করে: সংখ্যা গুনে দেখালে প্রায় ২৪% মানুষ এমন অঙ্ক ঠিক করেন, শতাংশে দিলে করেন প্রায় ৪%। গুনে দেখালে লাভ হয়, তবু বেশির ভাগ মানুষ ভুল করেন।",
+       "en": "Are people bad at this, or are the questions badly put? Gerd Gigerenzer argues for the second. Evidence reviewed by Weber, Binder and Krauss (2018) supports him in part: about 24% solve such problems when numbers are given as counts, against about 4% with percentages. Counts help, yet most people still go wrong."
+      },
+      {
+       "bn": "মানুষ কি ইচ্ছা করে নিজেকে ভুল বোঝায়? কিছু মডেল বলে, আত্মবিশ্বাসী ধারণা ভালো লাগে, কাজে উৎসাহও দেয়। লেখকের সংশয় আছে। তাঁর মতে, যা অতিরিক্ত আত্মবিশ্বাস মনে হয় তার একটি অংশ আসে মানুষ সম্ভাবনাকে কীভাবে ওজন দেয় তা থেকে (পৃ. ১৭৩–১৭৯)।",
+       "en": "Do people fool themselves on purpose? Some models say confident beliefs feel good and help motivation. The author has doubts, and suggests that part of what looks like overconfidence comes from how people weigh probabilities (pp. 173–179)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ঝুঁকি গুনে লিখুন: \"প্রতি ১০০ জনে ৩ জন\", আর প্রতিবার একই ভিত্তি রাখুন।",
+       "en": "Write risks as counts: \"3 in every 100\", with the same base each time."
+      },
+      {
+       "bn": "সভার আগে সবার আলাদা অনুমান নিয়ে রাখুন, যাতে প্রথম বক্তার সংখ্যা নোঙর না হয়ে যায়।",
+       "en": "Collect independent estimates before a meeting, so that the first speaker's number does not become the anchor."
+      },
+      {
+       "bn": "প্রকল্পের সময় ও খরচ ধরতে আগে দেখুন একই রকম প্রকল্পে কত লেগেছে, তারপর সমন্বয় করুন।",
+       "en": "For project time and cost, start from what similar projects took, then adjust."
+      },
+      {
+       "bn": "পূর্বাভাসের হিসাব রাখুন, পরে মিলিয়ে দেখুন। অতিরিক্ত আত্মবিশ্বাস কমানোর সহজ ও সস্তা উপায় হলো নিজের ভুল নিজে দেখা।",
+       "en": "Keep a record of forecasts and check them later. Seeing past errors is a cheap and simple check on overconfidence."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "জনবল কম থাকলে ঝুঁকিভিত্তিক নিরীক্ষা ও স্বয়ংক্রিয় যাচাই আকর্ষণীয় মনে হয়। উদাহরণটি দেখায়, এমন ব্যবস্থার সঙ্গে কী প্রকাশ করা দরকার: চিহ্নিত ফাইলের কতগুলোতে সত্যিই সমস্যা মেলে। এই সংখ্যা না থাকলে সৎ করদাতা ও উপকারভোগীরা সন্দেহভাজন বনে যেতে পারেন।",
+       "en": "Risk-based audit and automated screening are attractive where staff are few. The example shows what to publish with any such tool: how many flagged files turn out to be real problems. Without that number, honest taxpayers and beneficiaries may be treated as suspects."
+      },
+      {
+       "bn": "স্বাস্থ্য পরীক্ষা ও পরীক্ষার ফলাফলেও একই সতর্কতা দরকার; একটি অস্বাভাবিক নম্বর যতটা বলে মনে হয়, আসলে ততটা বলে না। বিশ্বব্যাংকের ২০১৫ সালের প্রতিবেদন দেখায়, উন্নয়নকর্মীরাও এমন ভুল করেন। তাই যাচাইয়ের তালিকা জনগণের পাশাপাশি দপ্তরের জন্যও থাকা উচিত।",
+       "en": "The same care applies to health screening and to exam results, where one unusual score says less than it seems. The World Bank's 2015 report shows that development staff make such errors too, so checklists should cover offices as well as the public."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "World Bank, World Development Report 2015",
+      "u": "https://www.worldbank.org/en/publication/wdr2015"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Tversky, A. and Kahneman, D. (1974), \"Judgment under Uncertainty: Heuristics and Biases\", Science 185, 1124–1131.",
+       "en": "Tversky, A. and Kahneman, D. (1974), \"Judgment under Uncertainty: Heuristics and Biases\", Science 185, 1124–1131."
+      },
+      {
+       "bn": "Weber, P., Binder, K. and Krauss, S. (2018), study on natural frequencies, Frontiers in Psychology 9:1833.",
+       "en": "Weber, P., Binder, K. and Krauss, S. (2018), study on natural frequencies, Frontiers in Psychology 9:1833."
+      },
+      {
+       "bn": "World Bank (2015), World Development Report 2015: Mind, Society, and Behavior.",
+       "en": "World Bank (2015), World Development Report 2015: Mind, Society, and Behavior."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সহজ নিয়ম",
+      "en": "Heuristic"
+     },
+     "meaning": {
+      "bn": "কঠিন প্রশ্নের চটজলদি উত্তর খোঁজার নিয়ম।",
+      "en": "A quick rule of thumb for a hard question."
+     }
+    },
+    {
+     "term": {
+      "bn": "মূল হার",
+      "en": "Base rate"
+     },
+     "meaning": {
+      "bn": "নতুন তথ্যের আগে কোনো কিছু কতটা সচরাচর ঘটে।",
+      "en": "How common something is before new evidence."
+     }
+    },
+    {
+     "term": {
+      "bn": "বেইজের নিয়ম",
+      "en": "Bayes' rule"
+     },
+     "meaning": {
+      "bn": "নতুন তথ্য দিয়ে সম্ভাবনা হালনাগাদ করার নিয়ম।",
+      "en": "The rule for updating a probability with evidence."
+     }
+    },
+    {
+     "term": {
+      "bn": "নোঙর প্রভাব",
+      "en": "Anchoring"
+     },
+     "meaning": {
+      "bn": "প্রথম সংখ্যার দিকে ঝুঁকে পড়া।",
+      "en": "Being pulled towards a first number."
+     }
+    },
+    {
+     "term": {
+      "bn": "অতিরিক্ত আত্মবিশ্বাস",
+      "en": "Overconfidence"
+     },
+     "meaning": {
+      "bn": "নিজের দক্ষতা বা নির্ভুলতায় বেশি ভরসা।",
+      "en": "Trusting one's skill or accuracy too much."
+     }
+    }
+   ],
+   "related": [
+    "x-stats",
+    "x-health",
+    "x-bdrev"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapter 8, pp. 151–179.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "decisions-under-risk",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "ঝুঁকির মধ্যে সিদ্ধান্ত: প্রত্যাশিত উপযোগ থেকে প্রসপেক্ট তত্ত্ব",
+    "en": "Decisions under risk: from expected utility to prospect theory"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "181–216",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "ঝুঁকি (risk) মানে ফল অজানা, কিন্তু সম্ভাবনা জানা। যেমন লটারি, বা ভালোভাবে মাপা বন্যার হার। সবচেয়ে সহজ পরামর্শ: প্রতিটি ফলকে তার সম্ভাবনা দিয়ে গুণ করে যোগ করুন। এটিই প্রত্যাশিত মান (expected value)। অথচ মানুষ একই সপ্তাহে বিমাও কেনে, লটারির টিকিটও কেনে। গড় হিসাবে দুটিতেই যত টাকা যায় তার চেয়ে কম ফেরে। এটি ব্যাখ্যা করতে যেসব তত্ত্ব তৈরি হয়েছে, এ বিষয়টি সেগুলো নিয়ে।",
+       "en": "Risk means that the outcome is unknown but the chances are known, as with a lottery or a well-measured flood rate. The simplest advice is to multiply each outcome by its probability and add up. This is expected value. Yet people buy insurance and lottery tickets in the same week. The first costs more than it pays back on average, and so does the second. This topic follows the theories built to explain that."
+      },
+      {
+       "bn": "তিনটি স্তর আলাদা রাখলে বুঝতে সুবিধা হয়। প্রথমটি তথ্য: কী ঘটতে পারে, আর কত ঘন ঘন। দ্বিতীয়টি হলো প্রতিটি ফলের দাম একজন মানুষের কাছে কত। তৃতীয়টি হলো প্রতিটি সম্ভাবনা মনে কতটা জোরে লাগে। পুরোনো তত্ত্ব ঝুঁকি এড়ানোর পুরো ব্যাখ্যা রাখে দ্বিতীয় স্তরে। নতুন তত্ত্ব তৃতীয় স্তরটিও ব্যবহার করে। এ কারণেই তা একসঙ্গে বিমা ও লটারি দুটিরই ব্যাখ্যা দিতে পারে।",
+       "en": "It helps to keep three layers apart. The first is the facts: what can happen and how often. The second is the value a person puts on each result. The third is how strongly each chance is felt. Older theory places all of risk aversion in the second layer. Newer theory uses the third as well, and that is what lets it explain insurance and lotteries together."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "প্রত্যাশিত উপযোগ (expected utility) টাকার জায়গায় বসায় ব্যক্তির কাছে টাকার মূল্য। ধনী হলে বাড়তি এক টাকার গুরুত্ব কমে; তাই ঝুঁকি এড়াতে মানুষ টাকা দিতে রাজি হয় (পৃ. ১৮৪–১৯১)।",
+       "en": "Expected utility replaces money with its value to the person. If an extra taka matters less when you are rich, you will pay to avoid risk (pp. 184–191)."
+      },
+      {
+       "bn": "প্রসপেক্ট তত্ত্ব (prospect theory) দুটি জিনিস বদলায়। ফলকে দেখা হয় একটি তুলনার বিন্দু থেকে লাভ বা ক্ষতি হিসেবে। সম্ভাবনা পায় সিদ্ধান্তের ওজন (decision weight): ছোট সম্ভাবনা বেশি ওজন পায়, বড় সম্ভাবনা কম। বইয়ে এই বদল ঘটে মোটামুটি এক-তৃতীয়াংশে (পৃ. ১৯৬)।",
+       "en": "Prospect theory changes two things. Outcomes are gains or losses from a reference point. Probabilities get decision weights: small chances are overweighted and large ones underweighted. In the book the switch comes at roughly one third (p. 196)."
+      },
+      {
+       "bn": "দুটি মিলে তৈরি হয় চার ঘরের ছক (fourfold pattern) (পৃ. ২০৬)। লাভের সম্ভাবনা কম হলে, বা ক্ষতির সম্ভাবনা বেশি হলে মানুষ ঝুঁকি নেয়। লাভের সম্ভাবনা বেশি হলে, বা ক্ষতির সম্ভাবনা কম হলে ঝুঁকি এড়ায়।",
+       "en": "Together they give a fourfold pattern (p. 206). People take risks for unlikely gains and likely losses. They avoid risks for likely gains and unlikely losses."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একজন কৃষকের বন্যায় ৫০,০০০ টাকা হারানোর সম্ভাবনা ২%। বছরে গড় ক্ষতি ১,০০০ টাকা। বিমার খরচ ১,৪০০ টাকা, গড় হিসাবে লোকসান। এবার ধরুন, ২% সম্ভাবনা মনে হয় ৫%-এর মতো। তখন ঝুঁকিটি ২,৫০০ টাকার খরচ বলে মনে হয়, আর কৃষক খুশি মনে বিমা কেনেন।",
+       "en": "A farmer faces a 2% chance of losing Tk 50,000 to flood. The average loss is Tk 1,000 a year. Insurance costs Tk 1,400, so on average it is a bad deal. Now suppose a 2% chance feels like 5%. The risk then feels like a cost of Tk 2,500, and the farmer buys gladly."
+      },
+      {
+       "bn": "একই কৃষকের কর নিয়ে মামলা আছে। আদালতে ১০,০০০ টাকা হারানোর সম্ভাবনা ৯০%, অথবা এখনই ৮,৫০০ টাকা দিয়ে মিটিয়ে ফেলা যায়। আদালতে গড় ক্ষতি ৯,০০০ টাকা, তাই মিটিয়ে ফেলাই ভালো। কিন্তু ৯০% যদি ৭৫%-এর মতো লাগে, আদালতের ক্ষতি মনে হয় ৭,৫০০ টাকা, আর কৃষক মামলা চালিয়ে যান। একই মানুষ প্রথম ক্ষেত্রে সাবধানী, দ্বিতীয়টিতে বেপরোয়া। অনুভূত ওজনগুলো বোঝানোর জন্য ধরা।",
+       "en": "The same farmer has a tax dispute. There is a 90% chance of losing Tk 10,000 in court, or Tk 8,500 can be paid now to settle. The average court loss is Tk 9,000, so settling is better. But if 90% feels like 75%, court feels like Tk 7,500, and the farmer fights on. One person looks cautious in the first case and reckless in the second. The felt weights are chosen for illustration."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "প্রথম দিকের পরীক্ষাগারের বাইরে কি তত্ত্বটি টেকে? ২০২০ সালের একটি গবেষণায় ১৯টি দেশের ৪,০৯৮ জনকে মূল প্রশ্নগুলো আবার করা হয়। ৯৪% প্রশ্নে আগের ফল মেলে, যদিও প্রভাব অনেক ক্ষেত্রে ১৯৭৯ সালের চেয়ে দুর্বল।",
+       "en": "Does it hold outside the first laboratories? A 2020 study repeated the original questions with 4,098 people in 19 countries. It confirmed 94% of the items, though effects were often weaker than in 1979."
+      },
+      {
+       "bn": "তুলনার বিন্দু কোনটি? তত্ত্বটি তা বলে না। নিয়ম না থাকলে পরে প্রায় যেকোনো পছন্দেরই ব্যাখ্যা দেওয়া যায়। বইটি একে বড় খোলা প্রশ্ন হিসেবে দেখে (পৃ. ২০৯–২১০)।",
+       "en": "What is the reference point? The theory does not say. Without a rule, almost any choice can be explained afterwards. The book treats this as a central open question (pp. 209–210)."
+      },
+      {
+       "bn": "বর্ণনা, নাকি পরামর্শ? বিপক্ষের প্রমাণ তুলে ধরার পরও ব্লাইখরোট প্রসপেক্ট তত্ত্বকে হাতে থাকা সেরা বর্ণনামূলক মডেল বলেন (পৃ. ২১৬)। এটি মানুষের পছন্দের বর্ণনা দেয়; ভালো পছন্দের পথনির্দেশ নয়।",
+       "en": "Description or advice? Bleichrodt calls prospect theory \"the best descriptive model available\" (p. 216), after listing evidence against it. It describes choices; it is not a guide to good ones."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "বহু মানুষের মধ্যে ঝুঁকি ছড়িয়ে যায় এমন সরকারি প্রকল্পে সাধারণত প্রত্যাশিত মান দিয়ে শুরু করাই ঠিক। ব্যক্তির ভয় সরকারি মূল্যায়নে ঢোকাবেন না।",
+       "en": "For public projects spread over many people, expected value is usually the right starting point. Do not copy private fears into public appraisal."
+      },
+      {
+       "bn": "একই তথ্য লাভ হিসেবেও দেখান, ক্ষতি হিসেবেও। তাতে সিদ্ধান্ত বদলে গেলে বুঝবেন, কাজটি করছে উপস্থাপনার ধরন।",
+       "en": "Show the same facts as gains and as losses. If the choice changes, the frame is doing the work."
+      },
+      {
+       "bn": "ঝুঁকি বাড়িয়ে চলার দিকে নজর রাখুন। প্রায় নিশ্চিত ক্ষতির মুখে মানুষ ও প্রতিষ্ঠান তা এড়াতে জুয়া খেলতে পারে।",
+       "en": "Watch for escalation. People and agencies facing a near-certain loss may gamble to avoid it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে বর্ষা মৌসুমের সূচকভিত্তিক বিমা (index insurance) নিয়ে একটি দৈব-বণ্টন পরীক্ষায় দেখা যায়, দাম কমলে চাহিদা বাড়ে; আর কেনার সময় ছাড় পরে টাকা ফেরতের চেয়ে অনেক ভালো কাজ করে। বিমা করা কৃষকেরা বেশি জমিতে চাষ করেন এবং উপকরণে বেশি খরচ করেন। অর্থাৎ ঝুঁকি শুধু মনের শান্তি নয়, উৎপাদনও আটকে রাখছিল।",
+       "en": "A randomised trial of index insurance for the monsoon season in Bangladesh found that demand responded to price, and that a discount at purchase worked much better than a rebate later. Insured farmers planted more land and spent more on inputs. Risk was holding back production, not only peace of mind."
+      },
+      {
+       "bn": "তাই নতুন যেকোনো শস্যবিমার নকশার প্রশ্নটি ব্যবহারিক: কেনার দিন কৃষক যে দাম দেন তা কমান, আর কখন বিমার টাকা মিলবে না তা পরিষ্কার করে বলুন।",
+       "en": "For any new crop insurance, the design question is therefore practical: cut the price the farmer pays on the day, and explain clearly when the policy does not pay."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "Hill et al. (2019), index insurance trial in Bangladesh",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/31007349/"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Tversky, A. and Kahneman, D. (1992), \"Advances in Prospect Theory: Cumulative Representation of Uncertainty\", Journal of Risk and Uncertainty 5(4), 297–323.",
+       "en": "Tversky, A. and Kahneman, D. (1992), \"Advances in Prospect Theory: Cumulative Representation of Uncertainty\", Journal of Risk and Uncertainty 5(4), 297–323."
+      },
+      {
+       "bn": "Ruggeri, K. et al. (2020), multi-country replication of prospect theory, Nature Human Behaviour 4(6), 622–633.",
+       "en": "Ruggeri, K. et al. (2020), multi-country replication of prospect theory, Nature Human Behaviour 4(6), 622–633."
+      },
+      {
+       "bn": "Hill, R. V. et al. (2019), \"Ex ante and ex post effects of hybrid index insurance in Bangladesh\", Journal of Development Economics 136, 1–17.",
+       "en": "Hill, R. V. et al. (2019), \"Ex ante and ex post effects of hybrid index insurance in Bangladesh\", Journal of Development Economics 136, 1–17."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রত্যাশিত মান",
+      "en": "Expected value"
+     },
+     "meaning": {
+      "bn": "সম্ভাবনা দিয়ে ওজন করা গড় ফল।",
+      "en": "The average outcome, weighted by probability."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রত্যাশিত উপযোগ",
+      "en": "Expected utility"
+     },
+     "meaning": {
+      "bn": "একই গড়, তবে ব্যক্তির কাছে মূল্য ধরে।",
+      "en": "The same average, using value to the person."
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝুঁকিবিমুখতা",
+      "en": "Risk aversion"
+     },
+     "meaning": {
+      "bn": "সমান গড়ের বাজির চেয়ে নিশ্চিত অঙ্ক পছন্দ করা।",
+      "en": "Preferring a sure amount to a gamble with the same average."
+     }
+    },
+    {
+     "term": {
+      "bn": "সিদ্ধান্তের ওজন",
+      "en": "Decision weight"
+     },
+     "meaning": {
+      "bn": "সিদ্ধান্তে একটি সম্ভাবনা যতটা গুরুত্ব পায়।",
+      "en": "How much a probability counts in a choice."
+     }
+    },
+    {
+     "term": {
+      "bn": "সূচকভিত্তিক বিমা",
+      "en": "Index insurance"
+     },
+     "meaning": {
+      "bn": "বৃষ্টির মতো কোনো সূচক সীমা পেরোলে টাকা দেয়।",
+      "en": "Pays when a measure such as rainfall crosses a limit."
+     }
+    }
+   ],
+   "related": [
+    "t-pt",
+    "x-financial",
+    "x-agri",
+    "x-incl"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapter 9, pp. 181–216.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "ambiguity-when-chances-are-unknown",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "অস্পষ্টতা: যখন সম্ভাবনাই অজানা",
+    "en": "Ambiguity: when the chances are unknown"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "219–244",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "ঝুঁকিতে (risk) সম্ভাবনা জানা থাকে। অস্পষ্টতায় (ambiguity) থাকে না। নতুন কোনো ভাইরাস ছড়ানোর, কিংবা ২০৪০ সালে কোনো নদীর বাঁধ ভাঙার সঠিক সম্ভাবনা কেউ বলতে পারে না। বেশির ভাগ বড় নীতি-সিদ্ধান্তই এই দ্বিতীয় ধরনের। ১৯৬১ সালে ড্যানিয়েল এলসবার্গ রঙিন বল নিয়ে সহজ একটি চিন্তা-পরীক্ষায় দেখান, অনেক মানুষ অজানা সম্ভাবনার বাজির চেয়ে জানা সম্ভাবনার বাজি পছন্দ করে, আর প্রচলিত তত্ত্ব দিয়ে তা ব্যাখ্যা করা যায় না।",
+       "en": "With risk, the chances are known. With ambiguity they are not. Nobody can state the exact probability that a new virus will spread, or that a river will break its bank in 2040. Most important policy decisions are of this second kind. In 1961 Daniel Ellsberg used a simple thought experiment with coloured balls to show that many people prefer a bet with known odds to one with unknown odds, in a way that standard theory cannot explain."
+      },
+      {
+       "bn": "সব অজানা এক রকম নয়। কিছু আসে খোদ দৈব থেকে, যেমন ছক্কার পরের দান। কিছু আসে জ্ঞানের ঘাটতি থেকে, যেমন পুরোনো একটি সেতুর অবস্থা। দ্বিতীয় ধরনের অজানা অনেক সময় সমীক্ষা করে কমানো যায়। তাই আমরা কোন ধরনের অজানার সামনে আছি, শুরুতেই সেই প্রশ্ন করা ভালো (পৃ. ২৩০)।",
+       "en": "Not all unknowns are alike. Some come from chance itself, such as the next throw of a die. Others come from missing knowledge, such as the condition of an old bridge. The second kind can often be reduced by study. Asking which kind we face is a good first step (p. 230)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "প্রচলিত উত্তর হলো ব্যক্তিনিষ্ঠ প্রত্যাশিত উপযোগ (subjective expected utility): নিজের সেরা অনুমানে একটি সম্ভাবনা ধরুন, তারপর সেটি জানা আছে ধরে কাজ করুন (পৃ. ২১৯–২২৩)।",
+       "en": "The standard answer is subjective expected utility: form your own best probability, then act as if it were known (pp. 219–223)."
+      },
+      {
+       "bn": "অস্পষ্টতাবিমুখতা (ambiguity aversion) মানে অজানা সম্ভাবনা এড়াতে বাড়তি দাম দেওয়া। মানুষ কেন শেয়ার কম রাখে, বা রাখলেও চেনা কোম্পানির শেয়ারই রাখে, এটি তার একটি সম্ভাব্য কারণ (পৃ. ২২৭)।",
+       "en": "Ambiguity aversion means paying extra to avoid unknown odds. It is one reason suggested for why people hold few shares, or mostly shares of firms they know (p. 227)."
+      },
+      {
+       "bn": "অনিশ্চয়তার উৎসও গুরুত্বপূর্ণ। যে বিষয়ে নিজেকে দক্ষ মনে হয়, সেখানে মানুষ অজানা সম্ভাবনা প্রায়ই মেনে নেয়; অন্যত্র এড়িয়ে চলে (পৃ. ২২৯–২৩০)।",
+       "en": "The source matters. People often accept unknown odds in a field where they feel competent, and avoid them elsewhere (pp. 229–230)."
+      },
+      {
+       "bn": "সম্ভাবনার একটি পরিসর নিয়ে কাজ করার কয়েকটি নিয়ম আছে। সবচেয়ে সাবধানী নিয়ম ম্যাক্সমিন (maxmin) শুধু সবচেয়ে খারাপ অবস্থাটি দেখে। অন্যগুলো খারাপ ও ভালো অবস্থা মিলিয়ে দেখে (পৃ. ২৩১–২৩৮)।",
+       "en": "Several rules handle a range of probabilities. The most cautious, maxmin, looks only at the worst case. Others mix the worst and the best case (pp. 231–238)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি জেলাকে বন্যা থেকে বাজার বাঁচাতে হবে। শক্ত দেয়ালের খরচ ৩০ কোটি টাকা, তাতে ক্ষতি ঠেকে। হালকা দেয়ালের খরচ ১০ কোটি টাকা, কিন্তু বন্যা হলে ক্ষতি হবে ৮০ কোটি টাকার। বিশেষজ্ঞরা শুধু একমত যে দেয়ালের আয়ুষ্কালে বন্যার সম্ভাবনা ১০% থেকে ৪০%-এর মধ্যে।",
+       "en": "A district must protect a market from flood. A strong wall costs Tk 30 crore and stops the damage. A light wall costs Tk 10 crore, but a flood would then cause Tk 80 crore of damage. Experts agree only that the chance of flood over the wall's life is between 10% and 40%."
+      },
+      {
+       "bn": "হালকা দেয়ালের প্রত্যাশিত খরচ ১০ যোগ ৮০ গুণ সম্ভাবনা। সম্ভাবনা ১০% হলে ১৮ কোটি, ৪০% হলে ৪২ কোটি। ২৫%-এ এটি শক্ত দেয়ালের ৩০ কোটির সমান। তাই যাঁর সেরা অনুমান ২০%, তিনি নেবেন হালকা দেয়াল, খরচ ২৬ কোটি। যিনি সবচেয়ে খারাপ অবস্থা দেখেন, তিনি নেবেন শক্তটি। এখন দরকারি প্রশ্নটি ছোট: সম্ভাবনা কি ২৫%-এর ওপরে, নাকি নিচে? সাধারণ সমীক্ষার চেয়ে ঠিক এ প্রশ্নে নদী-সমীক্ষা বেশি কাজের।",
+       "en": "The expected cost of the light wall is 10 plus 80 times the chance. That is 18 crore at 10% and 42 crore at 40%. It equals the strong wall's 30 crore at 25%. So the officer with a best guess of 20% picks the light wall, at 26 crore. The officer who looks at the worst case picks the strong one. The useful question is now narrow: is the chance above or below 25%? A river study aimed at that point is worth more than a general one."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "সাবধানতা কি যুক্তিসংগত? কেউ বলেন, সামঞ্জস্যপূর্ণ মানুষকে একটি সেরা সম্ভাবনা ধরেই এগোতে হবে। অন্যরা বলেন, না জানার কথা মেনে নেওয়াই যুক্তিসংগত, জানার ভান করা নয়। বইটি দুই পক্ষের যুক্তিই তুলে ধরে (পৃ. ২২৭–২২৯)।",
+       "en": "Is caution rational? Some say a consistent person must act on one best probability. Others reply that admitting ignorance is reasonable, and that pretending to know is not. The book sets out both cases (pp. 227–229)."
+      },
+      {
+       "bn": "কোন মডেল মেলে? বইয়ে উদ্ধৃত পরীক্ষাগুলো প্রসপেক্ট তত্ত্বের একটি রূপের পক্ষে; শুধু সবচেয়ে খারাপ অবস্থা ভেবে চলার লক্ষণ সামান্য (পৃ. ২৩৯–২৪০)। তবে শেষে সতর্কতা আছে: কোনো মডেলই মানুষের পছন্দ নিখুঁতভাবে বর্ণনা করতে পারে না (পৃ. ২৪৪)।",
+       "en": "Which model fits? The tests reported in the book favour a version of prospect theory, with little sign of pure worst-case thinking (pp. 239–240). But it ends with a warning: \"No model perfectly describes preferences\" (p. 244)."
+      },
+      {
+       "bn": "বিমা কি অস্পষ্টতা কমায়, নাকি বাড়ায়? ব্রায়ান (২০১৯) মালাউই ও কেনিয়ার পরীক্ষা বিশ্লেষণ করেন। যেসব কৃষক অস্পষ্টতা অপছন্দ করেন, আংশিক বিমা তাঁদের ঝুঁকি কমাবে কি না, তা বুঝতে তাঁরা হিমশিম খান।",
+       "en": "Does insurance reduce ambiguity or add to it? Bryan (2019) studied trials in Malawi and Kenya. Farmers who dislike ambiguity struggled to judge whether partial insurance would lower their risk."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "একটি পরিসর জানান, কারণসহ। একটিমাত্র সংখ্যা আড়াল করে আমরা কত কম জানি।",
+       "en": "Report a range and the reason for it. A single number hides how little is known."
+      },
+      {
+       "bn": "সিদ্ধান্ত বদলানোর বিন্দু (switching point), অর্থাৎ কত সম্ভাবনায় সিদ্ধান্ত বদলাবে তা বের করুন, আর গবেষণার টাকা সেখানেই খরচ করুন।",
+       "en": "Find the switching point, the probability at which the decision would change, and spend research money there."
+      },
+      {
+       "bn": "পরে বদলানো যায় এমন পদক্ষেপ বেছে নিন। মহামারি নিয়ে বার্গার ও সহলেখকেরা (২০২১) কাছাকাছি পরামর্শ দেন: পথ খোলা রাখুন, নানা অবস্থায় টেকে এমন সিদ্ধান্ত নিন, আর কতটা নিশ্চিত তা জানান।",
+       "en": "Prefer steps that can be adjusted later. Berger and co-authors (2021) give similar advice for pandemics: keep options open, prefer robust choices and say how certain you are."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সম্ভাবনা পরিষ্কার হওয়ার আগেই কাজ করতে হয়, ঘূর্ণিঝড়ের সতর্কতা প্রতিবছর সেই শিক্ষা দেয়। রেড ক্রস ও রেড ক্রিসেন্টের তথ্য অনুযায়ী, ২০২৪ সালের মে মাসে ঘূর্ণিঝড় রিমালের আগে ১৯টি জেলায় প্রায় ৮০৭,০০০ মানুষ ৯,৪২৪টি আশ্রয়কেন্দ্রে যান। সতর্কতা বেশি কড়া হলে একটি দিন নষ্ট হয়। বেশি দুর্বল হলে প্রাণ যায়। শুধু পূর্বাভাস নয়, এই পার্থক্যই আগেভাগে ব্যবস্থা নেওয়ার যুক্তি।",
+       "en": "Cyclone warning is a yearly lesson in acting before the odds are clear. Before Cyclone Remal in May 2024, about 807,000 people moved to 9,424 shelters in 19 districts, according to the Red Cross and Red Crescent. A warning that turns out to be too strong costs a day. One that is too weak costs lives. That difference, not the forecast alone, justifies early action."
+      },
+      {
+       "bn": "বাঁধ ও নিষ্কাশনের মতো দীর্ঘস্থায়ী কাজেও একই পদ্ধতি দরকার: পরিসর, সিদ্ধান্ত বদলানোর বিন্দু এবং পরে কাঠামো উঁচু করার পরিকল্পনা প্রকাশ করুন।",
+       "en": "Long-lived works such as embankments and drainage deserve the same method: publish the range, the switching point and the plan for raising the structure later."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "IFRC, Cyclone Remal operation update",
+      "u": "https://reliefweb.int/report/bangladesh/bangladesh-cyclone-remal-operation-update-2-emergency-appeal-no-mdrbd035"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Ellsberg, D. (1961), \"Risk, Ambiguity, and the Savage Axioms\", Quarterly Journal of Economics 75, 643–669.",
+       "en": "Ellsberg, D. (1961), \"Risk, Ambiguity, and the Savage Axioms\", Quarterly Journal of Economics 75, 643–669."
+      },
+      {
+       "bn": "Berger, L. et al. (2021), \"Rational policymaking during a pandemic\", PNAS.",
+       "en": "Berger, L. et al. (2021), \"Rational policymaking during a pandemic\", PNAS."
+      },
+      {
+       "bn": "Bryan, G. (2019), study of ambiguity aversion and insurance, Journal of the European Economic Association 17(5), 1428–1469.",
+       "en": "Bryan, G. (2019), study of ambiguity aversion and insurance, Journal of the European Economic Association 17(5), 1428–1469."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অস্পষ্টতা",
+      "en": "Ambiguity"
+     },
+     "meaning": {
+      "bn": "যে অনিশ্চয়তায় সম্ভাবনাও অজানা।",
+      "en": "Uncertainty where the probabilities are unknown."
+     }
+    },
+    {
+     "term": {
+      "bn": "অস্পষ্টতাবিমুখতা",
+      "en": "Ambiguity aversion"
+     },
+     "meaning": {
+      "bn": "অজানার চেয়ে জানা সম্ভাবনা পছন্দ করা।",
+      "en": "Preferring known odds to unknown odds."
+     }
+    },
+    {
+     "term": {
+      "bn": "ম্যাক্সমিন নিয়ম",
+      "en": "Maxmin rule"
+     },
+     "meaning": {
+      "bn": "সবচেয়ে খারাপ অবস্থাটি যেখানে তুলনায় ভালো, সেটি বাছা।",
+      "en": "Choosing the option with the best worst case."
+     }
+    },
+    {
+     "term": {
+      "bn": "মজবুত সিদ্ধান্ত",
+      "en": "Robust choice"
+     },
+     "meaning": {
+      "bn": "নানা অবস্থায় মোটামুটি ভালো ফল দেয় এমন সিদ্ধান্ত।",
+      "en": "One that does fairly well across many cases."
+     }
+    },
+    {
+     "term": {
+      "bn": "সিদ্ধান্ত বদলানোর বিন্দু",
+      "en": "Switching point"
+     },
+     "meaning": {
+      "bn": "যে সম্ভাবনায় সেরা সিদ্ধান্ত বদলে যায়।",
+      "en": "The probability at which the best choice changes."
+     }
+    }
+   ],
+   "related": [
+    "x-bdclim",
+    "x-climate",
+    "x-financial"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapter 10, pp. 219–244.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "time-preference-and-present-bias",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "সময়ের পছন্দ ও বর্তমানপ্রীতি",
+    "en": "Time preference and present bias"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "247–272",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "সঞ্চয়, লেখাপড়া, ব্যায়াম ও জলবায়ু নীতির চেহারা এক: খরচ এখন, লাভ পরে। পরের লাভকে কতটা গুরুত্ব দেওয়া উচিত? উত্তর দেয় ছাড়ের হার (discount rate), অর্থাৎ বছরে যে হারে ভবিষ্যতের লাভের মূল্য কমিয়ে ধরা হয়। বিষয়টির দুই ভাগ। একটি হলো সরকারের কোন হার ব্যবহার করা উচিত। অন্যটি হলো মানুষের পরিকল্পনা ভালো হলেও কেন তা এত ঘন ঘন বাস্তবে হয় না।",
+       "en": "Saving, schooling, exercise and climate policy share one shape: a cost now and a benefit later. How much weight should later get? A discount rate answers that. It is the yearly rate at which future benefits are marked down. This topic has two halves. One is what rate a government should use. The other is why people with sensible plans so often fail to carry them out."
+      },
+      {
+       "bn": "দুই ভাগের জন্য হাতিয়ারও আলাদা। সরকারের হার অনেকটাই নৈতিক সিদ্ধান্ত, কারণ এতে জড়িত এমন মানুষ যাঁরা এখনো জন্মাননি। পরিবারের হার হলো আচরণ সম্পর্কে একটি তথ্য। দ্বিতীয়টি দিয়ে প্রথমটি ঠিক করলে আজকের অধৈর্যই ভবিষ্যৎ প্রজন্মের ভাগ্য ঠিক করে দেবে।",
+       "en": "The two halves need different tools. The government's rate is partly an ethical choice about people not yet born. A household's rate is a fact about behaviour. Using the second to settle the first would let today's impatience decide the fate of future generations."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "স্থির হারে ছাড় (constant discounting) ধরলে প্রতি বাড়তি বছরে গুরুত্ব একই অনুপাতে কমে। আজকের পরিকল্পনা কালও ঠিক মনে হয় (পৃ. ২৪৮–২৫৫)।",
+       "en": "Under constant discounting, each extra year of delay lowers the weight by the same share. A plan made today still looks right tomorrow (pp. 248–255)."
+      },
+      {
+       "bn": "বাস্তবের পছন্দ আলাদা। বইয়ে উদ্ধৃত একটি সমন্বিত বিশ্লেষণে মানুষের মাপা গড় হার ৩৩% (পৃ. ২৫১)। যেসব সরকার হার ঠিক করে, তাদের বেশির ভাগ নেয় ২% থেকে ৫%-এর মধ্যে (পৃ. ২৪৯)।",
+       "en": "Real choices look different. A meta-analysis cited in the book finds an average measured rate of 33% (p. 251). Most governments that set a rate choose something between 2% and 5% (p. 249)."
+      },
+      {
+       "bn": "বর্তমানপ্রীতি (present bias) মানে যা এখন নয়, তার ওপর বাড়তি একটি কাটছাঁট। β-δ মডেলে ভবিষ্যতের প্রতিটি লাভকে আগে ১-এর ছোট একটি সংখ্যা β দিয়ে গুণ করা হয়, তারপর সাধারণ নিয়মে ছাড় দেওয়া হয় (পৃ. ২৬০–২৬২)।",
+       "en": "Present bias adds a special penalty for anything that is not now. In the β-δ model every future benefit is first multiplied by β, a number below 1, and then discounted as usual (pp. 260–262)."
+      },
+      {
+       "bn": "কেউ কেউ জানেন যে তিনি কথা রাখতে পারবেন না। তাঁদের বলা হয় আত্মসচেতন (sophisticated); তাঁরা নিজেকে বাঁধার উপায় (commitment) চাইতে পারেন। সরলবিশ্বাসী (naive) মানুষ ভাবেন, কাল সব বদলে যাবে (পৃ. ২৬৫–২৬৯)।",
+       "en": "Some people know they will slip. They are called sophisticated, and they may want commitment. The naive believe that tomorrow will be different (pp. 265–269)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "স্কুলের বেতনের জন্য ১,০০০ টাকা সরিয়ে রাখলে এক মাস পরে চড়া সুদের ঋণ এড়িয়ে পরিবারের ১,২০০ টাকা বাঁচবে। ধরুন, β হলো ০.৭, আর কোনো ছাড় নেই। এ মাসে পরিবার তুলনা করে এখনকার ১,০০০ টাকা খরচ আর ০.৭ × ১,২০০ = ৮৪০। তাই জমায় না। কিন্তু আগামী মাসের কথা জিজ্ঞেস করলে দুটিই ভবিষ্যতের: ০.৭ × ১,০০০ = ৭০০ বনাম ৮৪০। পরিবার আন্তরিকভাবেই হ্যাঁ বলে। পরের মাসে আবার প্রথম হিসাবটি ফিরে আসে, আবারও জমানো হয় না।",
+       "en": "Putting Tk 1,000 aside for school fees will save a family Tk 1,200 a month later, by avoiding a costly loan. Suppose β is 0.7 and there is no other discounting. This month the family compares a cost of 1,000 now with 0.7 × 1,200 = 840. It does not save. But asked about next month, both sides are in the future: 0.7 × 1,000 = 700 against 840. It says yes, with full sincerity. Next month the first sum returns, and again it does not save."
+      },
+      {
+       "bn": "আজই যদি পরিবার রাজি হয় যে আগামী মাসের টাকা আপনা-আপনি আলাদা হয়ে যাবে, ভালো পরিকল্পনাটি টিকে যায়। রাষ্ট্রের বেলায় হার বাছাইয়ের জোরও তেমন। ৫০ বছর পরের ১,০০০ কোটি টাকার লাভের আজকের মূল্য ২% হারে প্রায় ৩৭২ কোটি টাকা, কিন্তু ৫% হারে মাত্র প্রায় ৮৭ কোটি টাকা।",
+       "en": "If the family can agree today that next month's money will be set aside automatically, the good plan survives. For the state the choice of rate has a similar force. A benefit of Tk 1,000 crore in 50 years is worth about Tk 372 crore today at 2%, but only about Tk 87 crore at 5%."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "মাপা হারগুলোর মানে কী? ফ্রেডেরিক, লোয়েনস্টাইন ও ও'ডনাহিউ (২০০২) দেখান, গবেষণাভেদে হারের তফাত অনেক। তাঁরা জোর দেন, বর্তমানের প্রতি টানকে এখন টাকা চাওয়ার অন্য কারণ, যেমন অনিশ্চয়তা, থেকে আলাদা রাখতে হবে।",
+       "en": "What do the measured rates mean? Frederick, Loewenstein and O'Donoghue (2002) find very wide variation across studies. They stress that a taste for the present should be kept apart from other reasons to prefer money now, such as uncertainty."
+      },
+      {
+       "bn": "উঁচু হার কি পক্ষপাত, নাকি দারিদ্র্য? যে পরিবারের হাতে বাড়তি টাকা নেই, তাদের কাছে এখনকার টাকার দাম বেশি হওয়া ঠিকই হতে পারে।",
+       "en": "Is a high rate a bias or poverty? A family with no spare cash may be right to value money now."
+      },
+      {
+       "bn": "মানুষ কি নিজেকে বাঁধতে চায়? ফিলিপাইনের একটি ব্যাংকের পরীক্ষায় যাঁদের তালাবদ্ধ সঞ্চয় হিসাবের প্রস্তাব দেওয়া হয়, তাঁদের ২৮.৪% তা নেন। এক বছর পর প্রস্তাব পাওয়া মানুষের গড় জমা নিয়ন্ত্রণ দলের তুলনায় ৮১ শতাংশ-বিন্দু বেশি বাড়ে। তবে বেশির ভাগ মানুষ না বলেছিলেন।",
+       "en": "Do people want commitment? In a Philippine bank trial 28.4% of those offered a locked savings account accepted it. After a year, average balances among those offered it had risen by 81 percentage points relative to the control group. Most people still said no."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "টাকা হাতে আসার মুহূর্তেই খরচের সুযোগ দিন। কেনিয়ায় ফসল তোলার ঠিক পরে অল্প সময়ের ছোট ছাড় পরের ছাড়ের চেয়ে সার ব্যবহার বেশি বাড়ায়।",
+       "en": "Move the cost to the moment money arrives. In Kenya, a small time-limited discount right after harvest raised fertiliser use more than a later one."
+      },
+      {
+       "bn": "প্রতিটি দীর্ঘমেয়াদি প্রকল্পে ব্যবহৃত ছাড়ের হার প্রকাশ করুন, আর কম ও বেশি হারে ফল কী হয় তা-ও দেখান।",
+       "en": "Publish the discount rate used for each long-term project, and show the result at a lower and a higher rate."
+      },
+      {
+       "bn": "নিজেকে বাঁধার ব্যবস্থা ঐচ্ছিক রাখুন। জরুরি প্রয়োজনে বের হওয়ার পথও রাখুন, কারণ দরিদ্র পরিবারে সত্যিকারের বিপদ আসে।",
+       "en": "Offer commitment as a choice. Keep an emergency exit, because poor families face real shocks."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সর্বজনীন পেনশন স্কিমগুলো ঠিক সেই সিদ্ধান্তই চায় যা নিয়ে এ বিষয়: টাকা এখন, লাভ কয়েক দশক পরে। জাতীয় পেনশন কর্তৃপক্ষ জানায়, ২০২৬ সালের ২৩ নভেম্বর পর্যন্ত চারটি স্কিমে নিবন্ধিত মানুষ ৩৮০,৪১৬ জন। নিবন্ধন প্রথম ধাপ মাত্র; নিয়মিত জমা দেওয়া আরও কঠিন।",
+       "en": "The universal pension schemes ask for exactly the choice this topic studies: pay now, benefit decades later. The National Pension Authority reported 380,416 people registered in four schemes on 23 November 2026. Registration is only the first step; steady payment is harder."
+      },
+      {
+       "bn": "পরীক্ষা করে দেখার মতো ধারণা: বেতনের দিনে আপনা-আপনি জমা, পরের বেতন বাড়লে জমা বাড়ানোর অঙ্গীকার, আর কৃষক পরিবারের জন্য ফসল তোলার পরে জমার তারিখ। সারা দেশে চালুর আগে প্রতিটি কয়েকটি উপজেলায় লটারির মাধ্যমে পরীক্ষা করা যায়।",
+       "en": "Ideas worth testing are automatic payment on pay day, a pledge to raise the amount after the next pay rise, and payment dates set after harvest for farm families. Each can be tried by lottery in a few upazilas before national use."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "National Pension Authority, Bangladesh",
+      "u": "https://www.upension.gov.bd/"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Frederick, S., Loewenstein, G. and O'Donoghue, T. (2002), \"Time Discounting and Time Preference: A Critical Review\", Journal of Economic Literature 40(2), 351–401.",
+       "en": "Frederick, S., Loewenstein, G. and O'Donoghue, T. (2002), \"Time Discounting and Time Preference: A Critical Review\", Journal of Economic Literature 40(2), 351–401."
+      },
+      {
+       "bn": "Ashraf, N., Karlan, D. and Yin, W. (2006), study of a commitment savings product in the Philippines, Quarterly Journal of Economics 121(2), 635–672.",
+       "en": "Ashraf, N., Karlan, D. and Yin, W. (2006), study of a commitment savings product in the Philippines, Quarterly Journal of Economics 121(2), 635–672."
+      },
+      {
+       "bn": "Duflo, E., Kremer, M. and Robinson, J. (2011), study of fertiliser use in Kenya, American Economic Review 101(6), 2350–2390.",
+       "en": "Duflo, E., Kremer, M. and Robinson, J. (2011), study of fertiliser use in Kenya, American Economic Review 101(6), 2350–2390."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ছাড়ের হার",
+      "en": "Discount rate"
+     },
+     "meaning": {
+      "bn": "বছরে যে হারে ভবিষ্যৎ লাভের মূল্য কমিয়ে ধরা হয়।",
+      "en": "The yearly rate at which future benefits are marked down."
+     }
+    },
+    {
+     "term": {
+      "bn": "বর্তমান মূল্য",
+      "en": "Present value"
+     },
+     "meaning": {
+      "bn": "ভবিষ্যতের অঙ্কের আজকের দাম।",
+      "en": "What a future amount is worth today."
+     }
+    },
+    {
+     "term": {
+      "bn": "বর্তমানপ্রীতি",
+      "en": "Present bias"
+     },
+     "meaning": {
+      "bn": "এই মুহূর্তকে বাড়তি গুরুত্ব দেওয়া।",
+      "en": "Extra weight on the present moment."
+     }
+    },
+    {
+     "term": {
+      "bn": "সময়ে সামঞ্জস্য",
+      "en": "Time consistency"
+     },
+     "meaning": {
+      "bn": "সময় এলে পরিকল্পনায় স্থির থাকা।",
+      "en": "Keeping to a plan when the time comes."
+     }
+    },
+    {
+     "term": {
+      "bn": "নিজেকে বাঁধা",
+      "en": "Commitment"
+     },
+     "meaning": {
+      "bn": "নিজের পরের পছন্দ আগেই সীমিত করা।",
+      "en": "Limiting one's own later choices."
+     }
+    }
+   ],
+   "related": [
+    "x-cba",
+    "x-personal",
+    "x-incl"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapter 11, pp. 247–272.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  },
+  {
+   "slug": "nudges-and-public-policy",
+   "type": "topic",
+   "chapter": null,
+   "title": {
+    "bn": "নাজ বা মৃদু ঠেলা ও সরকারি নীতি",
+    "en": "Nudges and public policy"
+   },
+   "authors": "Han Bleichrodt",
+   "bookPages": "275–291",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "নাজ (nudge) বা মৃদু ঠেলা মানে কিছু নিষিদ্ধ না করে, দামও তেমন না বদলে, শুধু পছন্দের উপস্থাপন বদলানো। যেমন ফরম নতুন করে সাজানো, মনে করিয়ে দেওয়া বা উপযুক্ত পূর্বনির্ধারিত বিকল্প রাখা। এর পেছনের ধারণা উদার অভিভাবকত্ব (libertarian paternalism): মানুষকে উপকারী দিকে নিন, কিন্তু না বলার স্বাধীনতা রাখুন (পৃ. ২৭৫–২৭৬)। সস্তা বলেই নাজ জনপ্রিয় হয়। কঠিন প্রশ্ন হলো, এতে কতটা কাজ হয়, আর অন্যের জন্য কোনটি ভালো তা ঠিক করবে কে।",
+       "en": "A nudge changes how a choice is presented without banning anything or changing prices much. Reordering a form, sending a reminder or setting a sensible default are examples. The idea behind it is libertarian paternalism: guide people towards what helps them, but leave them free to say no (pp. 275–276). Nudges became popular because they are cheap. The harder questions are how much they achieve, and who decides what is good for others."
+      },
+      {
+       "bn": "নিরপেক্ষ ফরম বলে কিছু নেই। তালিকায় কিছু একটা আগে থাকবেই, আর ঘর ফাঁকা রাখলেও কিছু একটা ঘটবেই। তাই প্রশ্নটি প্রভাব থাকবে কি থাকবে না, তা নয়। প্রশ্ন হলো, প্রভাবটি ভেবেচিন্তে রাখা হয়েছে, নাকি না ভেবেই থেকে গেছে।",
+       "en": "There is no neutral form. Something must come first on the list, and something must happen when a box is left empty. So the choice is not between influence and no influence. It is between influence that was thought about and influence that was not."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "পূর্বনির্ধারিত বিকল্প ও আপনা-আপনি ধাপ মানুষের জড়তাকে কাজে লাগায়। বইয়ে বর্ণিত পেনশন পরিকল্পনায় মানুষ আগেই রাজি হন যে প্রতিবার বেতন বাড়লে বেশি জমাবেন। চার বছরে গড় সঞ্চয় বেতনের ৩.৫% থেকে ১৩.৬% হয় (পৃ. ২৭৭)।",
+       "en": "Defaults and automatic steps use inertia. In the pension plan described in the book, people agreed in advance to save more after each pay rise. Average saving went from 3.5% to 13.6% of pay in four years (p. 277)."
+      },
+      {
+       "bn": "সামাজিক তথ্য জানায় অন্যরা কী করছে। এতে লাভ হতে পারে, আবার যাঁরা অনেক পিছিয়ে তাঁদের মনোবলও ভাঙতে পারে (পৃ. ২৭৮)।",
+       "en": "Social information tells people what others do. It can help, and it can also discourage those who are far behind (p. 278)."
+      },
+      {
+       "bn": "মনে করিয়ে দেওয়া ও সহজ ধাপ ছোট বাধা সরায়। বুস্ট (boost) বা সক্ষমতা বাড়ানো মানে একটি দক্ষতা শেখানো, যেমন ঝুঁকি পড়তে পারা, যাতে মানুষ নিজেই ভালো সিদ্ধান্ত নেয় (পৃ. ২৮৭)।",
+       "en": "Reminders and simpler steps remove small obstacles. Boosts teach a skill, such as reading a risk, so that the person can choose well alone (p. 287)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি শহর চায় তার ৫০,০০০ পরিবারের আরও বেশি অংশ সময়মতো সেবার ফি দিক। এখন দেয় ৪০%। সবাইকে খুদে বার্তা পাঠাতে লাগে জনপ্রতি ২ টাকা, মোট ১০০,০০০ টাকা। এতে সময়মতো ফি দেওয়া ১.৪ শতাংশ-বিন্দু বাড়লে আরও ৭০০ পরিবার সময়মতো দেয়, প্রতিটিতে খরচ প্রায় ১৪৩ টাকা।",
+       "en": "A city wants more of its 50,000 households to pay a service fee on time. Today 40% do. A text message to everyone costs Tk 2 each, Tk 100,000 in all. If it raises on-time payment by 1.4 percentage points, 700 more households pay on time, at about Tk 143 each."
+      },
+      {
+       "bn": "সময়মতো দিলে ১০০ টাকা ছাড় দিলে হার হয়তো ৫ শতাংশ-বিন্দু, অর্থাৎ ২,৫০০ পরিবার বাড়বে। কিন্তু ছাড় পাবে সময়মতো দেওয়া সবাই, অর্থাৎ ২২,৫০০ পরিবার; খরচ ২,২৫০,০০০ টাকা। প্রতি বাড়তি পরিবারে ৯০০ টাকা। টাকার তুলনায় বার্তাই লাভজনক, তবে ছাড়ের নাগাল বেশি। লক্ষ্য যদি হয় আরও ২,০০০ পরিবার, শুধু বার্তায় হবে না। \"সস্তা\" আর \"যথেষ্ট\" দুটি আলাদা পরীক্ষা। ছাড়ের প্রভাবটি অনুমান করে নেওয়া।",
+       "en": "A rebate of Tk 100 for paying on time may raise the rate by 5 points, or 2,500 households. But it goes to everyone who pays on time, 22,500 households, and costs Tk 2,250,000. That is Tk 900 for each extra payer. The message is better value; the rebate reaches further. If the target is 2,000 more payers, the message alone will not do. \"Cheap\" and \"enough\" are different tests. The rebate effect is assumed."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "প্রভাব কত বড়? ডেলাভিনিয়া ও লিনোস (২০২২) প্রকাশিত গবেষণার সঙ্গে যুক্তরাষ্ট্রের দুটি নাজ ইউনিটের ১২৬টি পরীক্ষার তুলনা করেন; তাতে মানুষ ছিলেন ২ কোটি ৩০ লাখের বেশি। প্রকাশিত গবেষণায় গড় বৃদ্ধি ৮.৭ শতাংশ-বিন্দু। নাজ ইউনিট পায় ১.৪।",
+       "en": "How large are the effects? DellaVigna and Linos (2022) compared published papers with 126 trials by two US nudge units, covering over 23 million people. Papers reported an average gain of 8.7 percentage points. The nudge units found 1.4."
+      },
+      {
+       "bn": "গড়ে আদৌ কোনো প্রভাব আছে কি? ২০২২ সালের একটি সমন্বিত বিশ্লেষণে ছোট থেকে মাঝারি প্রভাব মেলে। একই সাময়িকীর একটি জবাবে প্রকাশনা পক্ষপাত বাদ দেওয়ার পর কোনো প্রমাণ টেকেনি। কিছু নাজ কাজ করে, তবে ঢালাও আশ্বাস দেওয়া যায় না।",
+       "en": "Is there any average effect? A 2022 meta-analysis found a small to medium one. A reply in the same journal corrected for publication bias and found no evidence that remained. Some nudges work, but no general promise holds."
+      },
+      {
+       "bn": "কার পছন্দ? সাগডেনের মতো সমালোচকেরা মনে করেন না যে বিশেষজ্ঞরা আমাদের পছন্দের পেছনের \"আসল\" ইচ্ছা খুঁজে বের করতে পারেন। প্রভাব আড়ালে থাকলে মানুষের স্বাধীন সিদ্ধান্ত নিয়ে হাউসম্যান উদ্বিগ্ন (পৃ. ২৮৭–২৮৮)।",
+       "en": "Whose preferences? Critics such as Sugden doubt that experts can find the \"true\" wishes behind our choices. Hausman worries about autonomy when influence is hidden (pp. 287–288)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "বাধা যদি মনোযোগ বা কাগজপত্র হয়, নাজ ব্যবহার করুন। বাধা যদি টাকা বা নাগাল হয়, দাম, নিয়ম বা সেবা দিয়ে সমাধান করুন।",
+       "en": "Use a nudge when the obstacle is attention or paperwork. Use prices, rules or services when it is money or access."
+      },
+      {
+       "bn": "আগে পরীক্ষা করুন, প্রভাব ফিকে হয় কি না দেখতে যথেষ্ট সময় মাপুন, আর কার ক্ষতি হচ্ছে তা দেখুন।",
+       "en": "Test first, measure for long enough to see fading, and check who is harmed."
+      },
+      {
+       "bn": "প্রকাশ্যতার পরীক্ষা দিন: যে নাজ জনসমক্ষে ব্যাখ্যা করতে পারবেন না, তা ব্যবহার করবেন না।",
+       "en": "Pass the publicity test: if you would not explain the nudge in public, do not use it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে যত্ন করে করা একটি পরীক্ষা আগেই আছে। জাতীয় রাজস্ব বোর্ডের সঙ্গে গবেষকেরা ঢাকার ৩২,৪৩২টি প্রতিষ্ঠানের মধ্যে ১৬,২৫২টিতে চিঠি পাঠান। ২০১২ সালে এসব প্রতিষ্ঠানের মাত্র ৯.৩% ভ্যাট দিয়েছিল। প্রতিবেশী প্রতিষ্ঠানের ভ্যাট দেওয়ার কথা জানালে ভ্যাট দেওয়ার সম্ভাবনা ৩.৪ শতাংশ-বিন্দু বাড়ে, তবে শুধু সেসব এলাকায় যেখানে অন্তত ১৫% আগে থেকেই দিত। অন্য এলাকায় তাৎপর্যপূর্ণ প্রভাব মেলেনি।",
+       "en": "Bangladesh already has a careful test. With the National Board of Revenue, researchers sent letters to 16,252 of 32,432 firms in Dhaka, where only 9.3% had paid VAT in 2012. Telling firms about their neighbours' payment raised the chance of paying by 3.4 percentage points, but only in areas where at least 15% already paid. Elsewhere there was no significant effect."
+      },
+      {
+       "bn": "শিক্ষাটি হলো, প্রতিবেশীর উদাহরণ দিতে হলে প্রতিবেশীকে ভালো উদাহরণ হতে হয়। যেখানে কম লোক নিয়ম মানে, সেখানে বার্তাটি উল্টো জানায় যে না দেওয়াই স্বাভাবিক। সেখানে আগে দরকার সহজ নিবন্ধন, ভালো সেবা ও ন্যায্য প্রয়োগ।",
+       "en": "The lesson is that a peer message needs good peers. Where few comply, the message tells people that not paying is normal. There, easier registration, better service and fair enforcement should come first."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "Chetty, Mobarak and Singhal (2014), IGC policy brief with the NBR",
+      "u": "https://www.theigc.org/sites/default/files/2014/09/Chetty-Et-Al-2014-Policy-Brief.pdf"
+     }
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য উৎস",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "DellaVigna, S. and Linos, E. (2022), \"RCTs to Scale\", Econometrica 90(1), 81–116.",
+       "en": "DellaVigna, S. and Linos, E. (2022), \"RCTs to Scale\", Econometrica 90(1), 81–116."
+      },
+      {
+       "bn": "Mertens, S. et al. (2022), \"The effectiveness of nudging\", PNAS 119(1), doi 10.1073/pnas.2107346118.",
+       "en": "Mertens, S. et al. (2022), \"The effectiveness of nudging\", PNAS 119(1), doi 10.1073/pnas.2107346118."
+      },
+      {
+       "bn": "Maier, M. et al. (2022), \"No evidence for nudging after adjusting for publication bias\", PNAS, doi 10.1073/pnas.2200300119.",
+       "en": "Maier, M. et al. (2022), \"No evidence for nudging after adjusting for publication bias\", PNAS, doi 10.1073/pnas.2200300119."
+      },
+      {
+       "bn": "Chetty, R., Mobarak, A. M. and Singhal, M. (2014), International Growth Centre policy brief on VAT in Bangladesh.",
+       "en": "Chetty, R., Mobarak, A. M. and Singhal, M. (2014), International Growth Centre policy brief on VAT in Bangladesh."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নাজ বা মৃদু ঠেলা",
+      "en": "Nudge"
+     },
+     "meaning": {
+      "bn": "সব বিকল্প খোলা রেখে উপস্থাপনে বদল।",
+      "en": "A change in presentation that keeps all options open."
+     }
+    },
+    {
+     "term": {
+      "bn": "পছন্দের বিন্যাস",
+      "en": "Choice architecture"
+     },
+     "meaning": {
+      "bn": "বিকল্পগুলো কীভাবে সাজানো ও দেখানো হয়।",
+      "en": "How options are arranged and shown."
+     }
+    },
+    {
+     "term": {
+      "bn": "উদার অভিভাবকত্ব",
+      "en": "Libertarian paternalism"
+     },
+     "meaning": {
+      "bn": "না বলার স্বাধীনতা রেখে পথ দেখানো।",
+      "en": "Guiding people while leaving them free to refuse."
+     }
+    },
+    {
+     "term": {
+      "bn": "সক্ষমতা বাড়ানো",
+      "en": "Boost"
+     },
+     "meaning": {
+      "bn": "দক্ষতা শেখানো, যাতে মানুষ নিজেই ভালো বেছে নেয়।",
+      "en": "Teaching a skill so people choose better alone."
+     }
+    },
+    {
+     "term": {
+      "bn": "শতাংশ-বিন্দু",
+      "en": "Percentage point"
+     },
+     "meaning": {
+      "bn": "দুই শতাংশের ব্যবধান: ৪০% থেকে ৪৫% মানে ৫ শতাংশ-বিন্দু।",
+      "en": "The gap between two percentages: 40% to 45% is 5 points."
+     }
+    }
+   ],
+   "related": [
+    "x-public",
+    "x-bdrev",
+    "x-welfare"
+   ],
+   "source": "Bleichrodt, Han (2025) Behavioural Economics: Advanced Economic Policy and Theory, first published 2025 (no edition stated), Cham: Palgrave Macmillan, Chapter 12, pp. 275–291.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-031-69166-9"
+  }
+ ]
+}
