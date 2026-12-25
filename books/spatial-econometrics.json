@@ -1,0 +1,1724 @@
+{
+ "slug": "spatial-econometrics",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "স্থানিক অর্থমিতি: ক্রস-সেকশন উপাত্ত থেকে স্থানিক প্যানেল",
+  "en": "Spatial Econometrics: From Cross-Sectional Data to Spatial Panels"
+ },
+ "authors": "J. Paul Elhorst",
+ "year": 2014,
+ "edition": "1st edition, SpringerBriefs in Regional Science",
+ "publisher": "Springer, Heidelberg",
+ "isbn": "978-3-642-40339-2",
+ "doi": "https://doi.org/10.1007/978-3-642-40340-8",
+ "licence": {
+  "name": "Publisher’s page",
+  "url": "https://doi.org/10.1007/978-3-642-40340-8",
+  "attribution": "© The Author(s) 2014. All rights reserved by the publisher.",
+  "note": {
+   "bn": "এই পাতাগুলো নিজের কাঠামো, নিজের ভাষা ও নতুন উদাহরণে লেখা। বইয়ের লেখা, সারণি বা চিত্র এখানে তোলা হয়নি। লেখক বা প্রকাশক এই নোট অনুমোদন করেননি।",
+   "en": "These pages use their own structure, words and examples. No text, table or figure from the book is reproduced. The author and publisher have not endorsed them."
+  }
+ },
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "এই বইয়ের বিষয় জায়গাভিত্তিক উপাত্ত। জেলা, শহর বা দেশ একে অন্যকে প্রভাবিত করে, কিন্তু সাধারণ পরিসংখ্যান প্রায়ই তা উপেক্ষা করে। এই সম্পর্ককে হিসাবে নেয় এমন মডেলগুলো জে. পল এলহর্স্ট ব্যাখ্যা করেন, সবচেয়ে বেশি জোর দেন ফল কীভাবে পড়তে হয় তার ওপর। তিনি তিন প্রজন্মের মডেল দেখান: এক সময়ের উপাত্তের মডেল, একই জায়গাকে কয়েক বছর ধরে দেখার মডেল, আর স্বল্প ও দীর্ঘমেয়াদি প্রভাব আলাদা করার গতিশীল মডেল।",
+   "en": "This book is about data that come from places. Districts, towns and countries affect each other, and ordinary statistics usually ignores it. J. Paul Elhorst explains the models that take such links into account, and above all how to read their results. He moves through three generations: models for one point in time, models that follow the same places over several years, and dynamic models that separate short-run from long-run effects."
+  },
+  {
+   "bn": "বইজুড়ে তিনটি কথা ফিরে আসে। সহগ মানেই প্রভাব নয়, তাই প্রত্যক্ষ ও পরোক্ষ প্রভাব আলাদা করে বের করতে হয়। সবচেয়ে বেশি ব্যবহৃত মডেলগুলো বেশি সংকীর্ণ, স্থানিক ডারবিন ও ডারবিন ত্রুটি মডেল আরও মনোযোগ পাওয়ার যোগ্য। আর কে কার প্রতিবেশী, সেই ছক একটি অনুমান, তার পক্ষে যুক্তি দরকার। বইটি ছোট ও কারিগরি, এবং অমীমাংসিত সমস্যা নিয়ে খোলামেলা। নিচের আটটি বিষয়-পাতায় বিষয়গুলো নিজেদের ভাষায় বোঝানো হয়েছে, সঙ্গে আছে নতুন উদাহরণ, অন্য সূত্র ও বাংলাদেশ নিয়ে মন্তব্য।",
+   "en": "Three messages run through the book. A coefficient is not yet an effect, so direct and indirect effects must be worked out. The models most often used are too narrow, and the spatial Durbin and Durbin error models deserve more attention. And the table that says who is whose neighbour is an assumption that needs a reason. The book is short, technical and frank about unsolved problems. The eight topic pages below explain its subjects in our own words, with new examples, other sources and notes on Bangladesh."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "অর্থনীতি, ভূগোল বা পরিসংখ্যানের যেসব শিক্ষার্থী রিগ্রেশনের গোড়ার কথা জানেন, যেসব কর্মকর্তা জেলা বা উপজেলার উপাত্ত নিয়ে কাজ করেন, আর যেসব প্রশিক্ষণার্থীকে পরামর্শকের স্থানিক গবেষণা যাচাই করতে হয়। মূল বইয়ে ম্যাট্রিক্স বীজগণিত আছে। এই পাতাগুলো পড়তে লাগে শুধু সহজ পাটিগণিত আর কয়েকটি প্রতীকের সঙ্গে একটু ধৈর্য।",
+  "en": "Students of economics, geography or statistics who know basic regression, officers who work with district or upazila data, and trainees who must judge a consultant's spatial study. The book itself uses matrix algebra. These pages need only simple arithmetic and patience with a few symbols."
+ },
+ "summary": [
+  {
+   "bn": "ভূমিকায় বলা হয়, স্থানের জন্য আলাদা পদ্ধতি কেন লাগে। দুটি জায়গা একই মুহূর্তে একে অন্যকে প্রভাবিত করতে পারে, সময়ের দুটি বিন্দু তা পারে না (পৃ. ১)।",
+   "en": "The introduction explains why space needs its own methods. Two places can influence each other at the same moment, which two points in time cannot do (p. 1)."
+  },
+  {
+   "bn": "দ্বিতীয় অধ্যায় এক সময়ের উপাত্ত নিয়ে। এখানে তিন ধরনের মিথস্ক্রিয়ার কথা আসে: ফলাফলের মধ্যে, বৈশিষ্ট্যের মধ্যে ও ত্রুটিপদের মধ্যে। মডেলগুলোকে এক পরিবারে সাজানো হয়। এরপর আসে ভার ম্যাট্রিক্স, হিসাবের পদ্ধতি এবং প্রত্যক্ষ ও পরোক্ষ প্রভাব। সিদ্ধান্ত, মনোযোগ সরানো দরকার স্থানিক ডারবিন ও স্থানিক ডারবিন ত্রুটি মডেলের দিকে, যদিও দুটির মধ্যে বেছে নেওয়া কঠিন (পৃ. ৩৩)।",
+   "en": "Chapter 2 deals with data for one period. It names three kinds of interaction, among outcomes, among characteristics and among errors, and arranges the models in one family. It then discusses the weights matrix, methods of estimation, and direct and indirect effects. It concludes that attention should shift to the spatial Durbin model and the spatial Durbin error model, while admitting that choosing between them is difficult (p. 33)."
+  },
+  {
+   "bn": "তৃতীয় অধ্যায়ে সময় যোগ হয়। একই জায়গাকে কয়েক বছর দেখলে জায়গাগুলোর স্থায়ী পার্থক্য আর এক বছরের অভিন্ন ধাক্কা সরিয়ে ফেলা যায়। বেশির ভাগ স্থানিক উপাত্তে এলহর্স্ট দৈব প্রভাবের চেয়ে স্থির প্রভাব পছন্দ করেন (পৃ. ৫৬) এবং মডেল বাছাইয়ের জন্য পরীক্ষার ধাপ দেন। জায়গাভেদে বদলানো সহগ, দেশের ভেতরে থাকা অঞ্চল, আর স্থানীয় বাজেটের খাতের মতো সমীকরণ-ব্যবস্থাও এ অধ্যায়ে আছে।",
+   "en": "Chapter 3 adds time. Following the same places over several years makes it possible to remove fixed differences between places and shocks common to a year. Elhorst prefers fixed to random effects for most spatial data (p. 56) and sets out a testing procedure for choosing a model. The chapter also covers coefficients that vary by place, regions grouped within countries, and systems of equations such as the parts of a local budget."
+  },
+  {
+   "bn": "চতুর্থ অধ্যায় গতিশীল প্যানেল নিয়ে, যেখানে গত বছরের ফলাফলও গুরুত্ব পায়। এসব মডেল স্বল্প ও দীর্ঘমেয়াদি প্রভাব আলাদা করে দেয়, তবে শুধু মডেলটি স্থিতিশীল হলে (পৃ. ১১০)। অধ্যায়টি হিসাবের পদ্ধতিগুলোর তুলনা করে এবং শেষে জানায়, অনেক সমস্যা এখনো রয়ে গেছে (পৃ. ১১৬)। লেখক পদ্ধতিগুলো দেখান আমেরিকার উপাত্ত দিয়ে। সেসব উদাহরণ এখানে তোলা হয়নি।",
+   "en": "Chapter 4 turns to dynamic panels, where last year's outcome matters too. These models give separate short-run and long-run effects, but only when they are stable (p. 110). The chapter compares the available estimation methods and ends by noting that many problems remain (p. 116). The author illustrates the methods with American data. We do not repeat those examples here."
+  }
+ ],
+ "summarySource": {
+  "bn": "বইয়ের চারটি অধ্যায় (পৃ. ১–১১৭) পড়ে নিজের ভাষায় লেখা।",
+  "en": "Written in our own words after reading all four chapters (pp. 1–117)."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "ভূমিকা",
+    "en": "Introduction"
+   },
+   "authors": "J. Paul Elhorst",
+   "startPage": 1
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "ক্রস-সেকশন উপাত্তের রৈখিক স্থানিক নির্ভরতা মডেল",
+    "en": "Linear Spatial Dependence Models for Cross-Section Data"
+   },
+   "authors": "J. Paul Elhorst",
+   "startPage": 5
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "স্থানিক প্যানেল উপাত্তের মডেল",
+    "en": "Spatial Panel Data Models"
+   },
+   "authors": "J. Paul Elhorst",
+   "startPage": 37
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "গতিশীল স্থানিক প্যানেল: মডেল, পদ্ধতি ও অনুমিতি",
+    "en": "Dynamic Spatial Panels: Models, Methods and Inferences"
+   },
+   "authors": "J. Paul Elhorst",
+   "startPage": 95
+  }
+ ],
+ "pages": [
+  {
+   "slug": "why-location-matters",
+   "type": "topic",
+   "title": {
+    "bn": "অবস্থান কেন জরুরি: স্থানিক নির্ভরতা ও তিন ধরনের মিথস্ক্রিয়া",
+    "en": "Why location matters: spatial dependence and three kinds of interaction"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "1–10",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "রিগ্রেশন শেখানোর সময় সাধারণত ধরে নেওয়া হয়, প্রতিটি পর্যবেক্ষণ অন্যটির থেকে আলাদা। পর্যবেক্ষণগুলো যদি জায়গা হয়, তাহলে কথাটা মানা কঠিন। মানুষ এক জেলা থেকে অন্য জেলায় কাজে যায়, বন্যা উপজেলার সীমানা মানে না, আর এক পৌরসভা পাশের পৌরসভার করের হার খেয়াল করে। জায়গার সঙ্গে জায়গার এই সম্পর্ককে মডেলের ভেতরে আনে যে শাখা, তার নাম স্থানিক অর্থমিতি (spatial econometrics)।",
+       "en": "Most regression courses assume that each observation stands alone. That is hard to believe when the observations are places. Workers commute across district lines, a flood ignores an upazila boundary, and a council watches what the council next door charges. Spatial econometrics is the part of econometrics that puts these links between places into the model."
+      },
+      {
+       "bn": "আনসেলিন দুটি সমস্যাকে আলাদা করেন। স্থানিক নির্ভরতা (spatial dependence) মানে, এক জায়গায় যা ঘটে তার সঙ্গে অন্য জায়গার ঘটনার সম্পর্ক আছে (Anselin 1988, পৃ. ১১)। স্থানিক ভিন্নতা (spatial heterogeneity) মানে, সম্পর্কটাই জায়গাভেদে বদলে যায়, যেমন ধনী উত্তর আর গরিব দক্ষিণে (Anselin 1988, পৃ. ৯)। এলহর্স্টের বই মূলত প্রথমটি নিয়ে, দ্বিতীয়টি আসে প্যানেল উপাত্তের অধ্যায়ে।",
+       "en": "Anselin separates two problems. Spatial dependence means that what happens at one point is related to what happens elsewhere (Anselin 1988, p. 11). Spatial heterogeneity means that the relationship itself changes from place to place, for example between a rich north and a poor south (Anselin 1988, p. 9). Elhorst's book is mainly about the first problem and returns to the second in its panel chapter."
+      },
+      {
+       "bn": "স্থানকে সময়ের আরেক রূপ ভাবলে ভুল হবে। অতীত বর্তমানকে প্রভাবিত করে, কিন্তু বর্তমান অতীতকে বদলাতে পারে না। অথচ পাশাপাশি দুটি জায়গা একই সময়ে একে অন্যকে প্রভাবিত করতে পারে (পৃ. ১)। প্রভাব দুদিকেই চলে বলে সময়ক্রমের (time series) চেনা পদ্ধতিগুলো এখানে হুবহু চালানো যায় না।",
+       "en": "Space is also not just another version of time. The past can shape the present, but the present cannot change the past. Two neighbouring places can affect each other at the same moment (p. 1). This two-way traffic is why the usual time-series tools cannot simply be copied."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে: তিনটি পথ",
+      "en": "How it works: three channels"
+     },
+     "l": [
+      {
+       "bn": "অন্তর্জাত মিথস্ক্রিয়া (endogenous interaction): এক জায়গার ফলাফল অন্য জায়গার ফলাফলের ওপর নির্ভর করে (পৃ. ৭)। পাশের শহর গৃহকর কমিয়েছে বলে এই শহরও কমাল।",
+       "en": "Endogenous interaction: the outcome in one place depends on the outcome in other places (p. 7). One town cuts its property tax because the next town did."
+      },
+      {
+       "bn": "বহির্জাত মিথস্ক্রিয়া (exogenous interaction): এক জায়গার ফলাফল অন্য জায়গার বৈশিষ্ট্যের ওপর নির্ভর করে (পৃ. ৮)। এক উপজেলায় নতুন সেতু হলে পাশের উপজেলায় ফসলের দাম বাড়ে।",
+       "en": "Exogenous interaction: the outcome in one place depends on the characteristics of other places (p. 8). A new bridge in one upazila raises farm prices in the next."
+      },
+      {
+       "bn": "ত্রুটিপদের পারস্পরিক সম্পর্ক (correlated errors): যা মাপা হয়নি, যেমন মাটি বা আবহাওয়া, তা কাছাকাছি জায়গায় একই রকম (পৃ. ৮)। মানচিত্রে নকশা দেখা যায়, কিন্তু কোনো জায়গা অন্যটিকে প্রভাবিত করছে না।",
+       "en": "Correlated errors: things we did not measure, such as soil or weather, are similar in nearby places (p. 8). There is a pattern on the map, but no place is influencing another."
+      },
+      {
+       "bn": "পূর্ণ মডেলে তিনটিই একসঙ্গে থাকে: Y = δWY + αι + Xβ + WXθ + u, যেখানে u = λWu + ε (পৃ. ৮)। W এমন একটি ছক, যা বলে দেয় কে কার প্রতিবেশী। তাই WY হলো প্রতিবেশীদের গড় ফলাফল। δ, θ ও λ এই তিনটি সহগ পর্যায়ক্রমে তিনটি পথকে মাপে।",
+       "en": "The full model writes all three at once: Y = δWY + αι + Xβ + WXθ + u, with u = λWu + ε (p. 8). W is a table that says who is whose neighbour, so WY is the average outcome of the neighbours. The three coefficients δ, θ and λ measure the three channels in turn."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "ধরা যাক নদীর ধারে একসারিতে চারটি কাল্পনিক জেলা, প্রতিটি শুধু পাশেরটিকে ছুঁয়ে আছে। দারিদ্র্যের হার ১০, ১২, ৩০ ও ৩২ শতাংশ, গড় ২১। এবার প্রতিটি জেলার প্রতিবেশীদের গড় বের করি। প্রথমটির একটিই প্রতিবেশী, তাই মান ১২। দ্বিতীয়টির প্রতিবেশীদের হার ১০ ও ৩০, তাই মান ২০। বাকি দুটির মান ২২ ও ৩০। কম হারের পাশে কম গড়, বেশি হারের পাশে বেশি গড়।",
+       "en": "Take four imaginary districts in a row along a river, each touching only the next one. Their poverty rates are 10, 12, 30 and 32 per cent. The average is 21. Now find each district's neighbour average. The first has one neighbour, so its value is 12. The second has neighbours at 10 and 30, so its value is 20. The other two are 22 and 30. Low rates sit beside low averages, and high beside high."
+      },
+      {
+       "bn": "মোরানের আই (Moran's I) এই নকশাকে এক সংখ্যায় বলে। প্রতিটি জেলার হার গড় থেকে কত দূরে, তাকে প্রতিবেশীদের গড় দূরত্ব দিয়ে গুণ করে যোগ করুন, তারপর দূরত্বের বর্গের যোগফল দিয়ে ভাগ করুন: ২১৬ ÷ ৪০৪ = ০.৫৩। এবার একই চারটি সংখ্যা সাজান ১০, ৩২, ১২, ৩০ এভাবে। গড় বা বিস্তার কিছুই বদলাল না, কিন্তু মোরানের আই হলো −৪০২ ÷ ৪০৪ = −১.০০। সাধারণ গড়ের সারণি দেখে এই দুই দেশকে আলাদা করা যাবে না, মানচিত্র দেখে যাবে।",
+       "en": "Moran's I sums this up. Multiply each district's gap from the mean by its neighbours' average gap, add the results and divide by the sum of squared gaps: 216 ÷ 404 = 0.53. Now shuffle the same four numbers to 10, 32, 12, 30. The mean and the spread do not change, but Moran's I becomes −402 ÷ 404 = −1.00. An ordinary table of averages cannot tell these two countries apart. A map can."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "মানচিত্রের নকশা দেখে বলা যায় না, কোন পথে তা তৈরি হলো। গিবনস ও ওভারম্যান এখানে প্রতিফলন সমস্যার (reflection problem) কথা তোলেন। প্রতিবেশীরা একে অন্যের মতো হলে বোঝা খুব কঠিন, তারা একে অন্যের ফলাফল অনুকরণ করছে, একে অন্যের বৈশিষ্ট্যে সাড়া দিচ্ছে, নাকি সবার পেছনে একই লুকানো কারণ আছে। তাঁদের মতে, সাধারণ প্রতিবেশ-মডেলে শুধু প্রতিবেশীদের বৈশিষ্ট্যের মোট প্রভাবটুকুই জানা যায় (Gibbons and Overman 2010, পৃ. ৯)। তাঁরা চান বাইরে থেকে আসা বিশ্বাসযোগ্য পরিবর্তন, আরও চতুর সূত্র নয়। এলহর্স্ট আপত্তিটি গুরুত্ব দেন, তবে মডেলগুলো ছাড়েন না। তিনি চান, মডেলগুলোর তুলনা ও ব্যাখ্যা আরও যত্নে করা হোক।",
+       "en": "A pattern on a map does not say which channel made it. Gibbons and Overman build on the \"reflection problem\": if neighbours resemble each other, it is very hard to know whether they copy each other's outcomes, respond to each other's characteristics, or share a hidden cause. In a plain neighbourhood model, they write, \"only the overall effect of neighbours' characteristics is identified\" (Gibbons and Overman 2010, p. 9). They want a credible source of outside variation, not a cleverer formula. Elhorst takes the point seriously but keeps the models, and asks for them to be compared and interpreted with more care."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "রিগ্রেশনের আগে মানচিত্র আঁকুন। প্রতিবেশীরা একই রকম হলে সাধারণ নিয়মে পাওয়া আদর্শ ত্রুটি (standard error) সম্ভবত বাস্তবের চেয়ে ছোট।",
+       "en": "Draw the map before running the regression. If neighbours look alike, the usual standard errors are probably too optimistic."
+      },
+      {
+       "bn": "মডেল বাছার আগে ভাবুন কোন পথটি বিশ্বাসযোগ্য। অনুকরণ, উপচে পড়া প্রভাব আর একই পরিবেশ, এই তিন ক্ষেত্রে নীতিও তিন রকম হবে।",
+       "en": "Ask which channel is plausible before choosing a model. Imitation, spillover and shared conditions call for different policies."
+      },
+      {
+       "bn": "কোনো কর্মসূচিকে শুধু তার নিজের সীমানার ভেতরে বিচার করলে লাভ কম বা বেশি করে দেখা হতে পারে।",
+       "en": "A programme judged only inside its own boundary may be undervalued or overvalued."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "BBS (2024), Poverty Map of Bangladesh 2022, p. 5",
+      "u": "https://docs.wfp.org/api/documents/WFP-0000164137/download"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ পরিসংখ্যান ব্যুরো এখন ৬৪টি জেলা এবং ৫৯০টি উপজেলা ও মহানগর থানার দারিদ্র্যের হিসাব প্রকাশ করে (BBS 2024, পৃ. ৫)। ফলে ওপরের সহজ হিসাবটি আসল উপাত্ত দিয়েই করা যায়। যেকোনো পরিকল্পনা দপ্তরের প্রথম কাজ হতে পারে প্রতিটি উপজেলাকে আশপাশের উপজেলার গড়ের সঙ্গে মেলানো। কেন এমন গুচ্ছ তৈরি হলো, সে প্রশ্ন আসবে তার পরে।",
+       "en": "The Bangladesh Bureau of Statistics now publishes poverty estimates for 64 districts and 590 upazilas and metropolitan thanas (BBS 2024, p. 5). That makes the simple exercise above possible with real data. A first step for any planning office is to compare each upazila with the average of the upazilas around it, and only then ask why clusters exist."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1",
+       "en": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1"
+      },
+      {
+       "bn": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012.",
+       "en": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024.",
+       "en": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্থানিক নির্ভরতা",
+      "en": "Spatial dependence"
+     },
+     "meaning": {
+      "bn": "এক জায়গার ঘটনার সঙ্গে অন্য জায়গার ঘটনার সম্পর্ক।",
+      "en": "A link between what happens in one place and what happens in others."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থানিক ল্যাগ",
+      "en": "Spatial lag"
+     },
+     "meaning": {
+      "bn": "কোনো জায়গার প্রতিবেশীদের মধ্যে একটি চলকের ভারিত গড়।",
+      "en": "The weighted average of a variable over a place's neighbours."
+     }
+    },
+    {
+     "term": {
+      "bn": "মোরানের আই",
+      "en": "Moran's I"
+     },
+     "meaning": {
+      "bn": "মানচিত্রে একই রকম মান পাশাপাশি জড়ো হয়েছে কি না, তা জানানোর সূচক।",
+      "en": "A number showing whether similar values cluster on the map."
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-ols",
+    "x-cross",
+    "x-urban"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 1 and Sections 2.1–2.2, pp. 1–10.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  },
+  {
+   "slug": "spatial-weights-matrix",
+   "type": "topic",
+   "title": {
+    "bn": "স্থানিক ভার ম্যাট্রিক্স: কে কার প্রতিবেশী",
+    "en": "The spatial weights matrix: deciding who is a neighbour"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "10–20",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "প্রতিটি স্থানিক মডেলকে একটি প্রশ্নের উত্তর দিতে হয়: কে কাকে প্রভাবিত করতে পারে, আর কতটা জোরে? উত্তরটি লেখা থাকে একটি বর্গাকার ছকে, যার নাম স্থানিক ভার ম্যাট্রিক্স (spatial weights matrix) বা W। প্রতিটি সারি এমন এক জায়গা যে প্রভাব পায়, প্রতিটি স্তম্ভ এমন এক জায়গা যে প্রভাব পাঠায়। ঘরগুলোর সংখ্যা আগে থেকে জানা, কখনো ঋণাত্মক নয়, আর কোনো জায়গা নিজের প্রতিবেশী নয় বলে কর্ণের ঘরগুলো শূন্য (পৃ. ১১)।",
+       "en": "Every spatial model needs an answer to one question: who can affect whom, and how strongly? The answer is written in a square table called the spatial weights matrix, or W. Each row is a place that receives influence and each column a place that sends it. Its entries are fixed numbers that are never negative, and the diagonal is zero, because no place is its own neighbour (p. 11)."
+      },
+      {
+       "bn": "W একটি অনুমান, গবেষণার ফল নয়। উপাত্ত নিজে থেকে এটি বলে দেয় না। আনসেলিনের মতে, এটি ঠিক করা এই শাখার সবচেয়ে কঠিন ও বিতর্কিত প্রশ্নগুলোর একটি (Anselin 1988, পৃ. ২০)। কথাটা আজও খাটে।",
+       "en": "W is an assumption, not a finding. The data do not hand it over. Anselin called its specification \"one of the more difficult and controversial methodological issues\" in the field (Anselin 1988, p. 20), and that is still a fair description."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে তৈরি হয়",
+      "en": "How it is built"
+     },
+     "l": [
+      {
+       "bn": "সীমানা-সংলগ্নতা (contiguity): যাদের সীমানা এক, তারা পায় ১, বাকিরা ০। উচ্চতর ক্রমে প্রতিবেশীর প্রতিবেশীও ঢোকে (পৃ. ১০)।",
+       "en": "Contiguity: places that share a border get 1, all others 0. Higher orders add neighbours of neighbours (p. 10)."
+      },
+      {
+       "bn": "বিপরীত দূরত্ব (inverse distance): দূরত্ব যত বাড়ে, ভার তত কমে। একটা দূরত্বের পর ভার শূন্য ধরা হতেও পারে, না-ও পারে (পৃ. ১০)।",
+       "en": "Inverse distance: the weight falls as distance grows, with or without a cut-off (p. 10)."
+      },
+      {
+       "bn": "নিকটতম প্রতিবেশী (nearest neighbours): প্রত্যেকের প্রতিবেশীর সংখ্যা সমান, তারা যত দূরেই থাকুক (পৃ. ১০)।",
+       "en": "Nearest neighbours: every place gets the same number of neighbours, however far away they are (p. 10)."
+      },
+      {
+       "bn": "ব্লক (block): একই দলের সব জায়গা, যেমন এক বিভাগের সব জেলা, একে অন্যের প্রতিবেশী (পৃ. ১০)।",
+       "en": "Blocks: all places in one group, such as a division, count as neighbours of each other (p. 10)."
+      }
+     ]
+    },
+    {
+     "id": "scale",
+     "h": {
+      "bn": "মাপ ঠিক করা কেন জরুরি",
+      "en": "Why scaling matters"
+     },
+     "p": [
+      {
+       "bn": "গবেষকেরা সাধারণত প্রতিটি সারিকে তার যোগফল দিয়ে ভাগ করেন, তখন WY হয়ে যায় প্রতিবেশীদের সাধারণ গড়। একে বলে সারি-স্বাভাবিকীকরণ (row normalisation)। এতে সুবিধা আছে, কিন্তু ক্ষতিও আছে। বিপরীত দূরত্বের ক্ষেত্রে ভার আর দূরত্বের সম্পর্ক ভেঙে যায়, তাই ভার দেখে আর বলা যায় না দূরত্বের সঙ্গে প্রভাব কতটা কমছে (পৃ. ১২)। বিকল্প হলো পুরো ছককে একটিমাত্র সংখ্যা দিয়ে ভাগ করা, সেটি তার বৃহত্তম বৈশিষ্ট্যমূল (characteristic root)। এতে সব অনুপাত ঠিক থাকে (পৃ. ১২–১৩)।",
+       "en": "Researchers usually divide each row by its total, so that WY becomes a simple average of the neighbours. This row normalisation is handy, but it is not harmless. With inverse distances, it breaks the link between weight and distance, so the weights can no longer be read as distance decay (p. 12). The alternative is to divide the whole table by one number, its largest characteristic root, which keeps all the proportions (pp. 12–13)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সড়কপথে যুক্ত তিনটি কাল্পনিক শহর। A ও B-এর দূরত্ব ১০ কিলোমিটার, A ও C-এর ২০, B ও C-এর ২৫। বিপরীত দূরত্ব ০.১০, ০.০৫ ও ০.০৪। A-র সারির যোগফল ০.১৫, B-র ০.১৪, C-র ০.০৯। অর্থাৎ C সবচেয়ে বিচ্ছিন্ন।",
+       "en": "Three imaginary towns are linked by road. A and B are 10 km apart, A and C 20 km, B and C 25 km. The inverse distances are 0.10, 0.05 and 0.04. Town A's row adds up to 0.15, B's to 0.14 and C's to 0.09, so C is clearly the most isolated."
+      },
+      {
+       "bn": "সারি-স্বাভাবিকীকরণের পর A-র ভার B-র ওপর ০.৬৭ আর C-র ওপর ০.৩৩। C-র ভার A-র ওপর ০.৫৬ আর B-র ওপর ০.৪৪। এখন সব সারির যোগফল ১, তাই মনে হয় C-ও A-র মতোই যুক্ত। আরও মুশকিল, A আর C-র মাঝের একই রাস্তা এক দিকে ০.৩৩, অন্য দিকে ০.৫৬। বৃহত্তম মূল ০.১৩১ দিয়ে ভাগ করলে রাস্তাটি দুই দিকেই ০.৩৮ থাকে, আর সারির যোগফল হয় ১.১৫, ১.০৭ ও ০.৬৯। C দূরেই থাকে, যেমনটা হওয়ার কথা।",
+       "en": "Row normalisation gives A the weights 0.67 on B and 0.33 on C. It gives C the weights 0.56 on A and 0.44 on B. Every row now adds up to 1, so C looks as well connected as A. Worse, the road between A and C counts 0.33 in one direction and 0.56 in the other. Dividing by the largest root, 0.131, keeps that road at 0.38 both ways and leaves the row totals at 1.15, 1.07 and 0.69. C is still remote, as it should be."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "ভুল W কতটা ক্ষতি করে? সমালোচকেরা বলেন, সেটা যাচাই করারই উপায় নেই। গিবনস ও ওভারম্যানের সন্দেহ, W ঠিক আছে কি না তা কখনো পরীক্ষা করা যাবে কি না (Gibbons and Overman 2010, পৃ. ১২)। লেসেজ অতটা চিন্তিত নন: কাছাকাছি ধরনের ম্যাট্রিক্স, যেমন ছয় বা আট নিকটতম প্রতিবেশী, কাছাকাছি ফলই দেয় (LeSage 2014, পৃ. ১৯)। এলহর্স্ট কৃত্রিম উপাত্তের গবেষণা থেকে জানান, ভুল W হিসাবকে অনেকটা বিকৃত করতে পারে, তবে স্থানিক নির্ভরতা জোরালো হলে তার আশঙ্কা কম (পৃ. ২০)। তাঁর পরামর্শ, কয়েকটি ম্যাট্রিক্স দিয়ে হিসাব করে মিলিয়ে দেখুন, যেমন বেইজীয় মডেল-সম্ভাবনা (Bayesian model probability) দিয়ে (পৃ. ১৯)। হ্যালেক ভেগা ও এলহর্স্ট আরও এগিয়ে দূরত্বের সঙ্গে প্রভাব কমার হারটিই উপাত্ত থেকে বের করেন। শুধু X-এর স্থানিক ল্যাগ আছে এমন মডেলে কাজটি সহজ (Halleck Vega and Elhorst 2015, পৃ. ৩৪৮)।",
+       "en": "How much harm does a wrong W do? Critics answer that nobody can check it. Gibbons and Overman doubt that the assumption of a correct W can ever be tested (Gibbons and Overman 2010, p. 12). LeSage is calmer: similar matrices, such as six or eight nearest neighbours, give similar results (LeSage 2014, p. 19). Elhorst reports simulation work showing that a wrong W can distort estimates badly, but that this is unlikely when spatial dependence is strong (p. 20). He suggests re-estimating with several matrices and comparing them, for example by Bayesian model probabilities (p. 19). Halleck Vega and Elhorst go further and estimate the rate of distance decay itself, which is easy in a model with spatial lags of X only (Halleck Vega and Elhorst 2015, p. 348)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "দুটি জায়গা কেন প্রতিবেশী তা লিখে রাখুন: সীমানা, সড়ক, নদী, শ্রমবাজার, নাকি একই প্রশাসন।",
+       "en": "Write down why two places are neighbours: a border, a road, a river, a labour market or a shared administration."
+      },
+      {
+       "bn": "অন্তত দুটি যুক্তিসংগত ম্যাট্রিক্স দিয়ে ফল দেখান। যে সিদ্ধান্ত শুধু একটিতেই টেকে, সেটি দুর্বল।",
+       "en": "Report results for at least two reasonable matrices. A conclusion that lives in only one of them is weak."
+      },
+      {
+       "bn": "মনে রাখুন, সীমানা মানুষের টানা। এককের আকার বা আকৃতি বদলালে মাপা সম্পর্কটাও বদলে যেতে পারে (Anselin 1988, পৃ. ২৬)।",
+       "en": "Remember that boundaries are human choices. Changing the size or shape of the units can change the measured link itself (Anselin 1988, p. 26)."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "BBS (2024), Poverty Map of Bangladesh 2022, p. 5",
+      "u": "https://docs.wfp.org/api/documents/WFP-0000164137/download"
+     },
+     "p": [
+      {
+       "bn": "৫৯০টি উপজেলা ও মহানগর থানা নিয়ে (BBS 2024, পৃ. ৫) W বানালে তাতে থাকবে ৫৯০টি সারি ও ৫৯০টি স্তম্ভ, অর্থাৎ ৩৪৮,১০০টি ঘর, যার বেশির ভাগই শূন্য। নদীর দেশে শুধু সীমানা দেখে প্রতিবেশী ঠিক করলে ভুল হতে পারে। চওড়া নদীর দুই পাড়ের দুই উপজেলা মানচিত্রে লেগে আছে, কিন্তু সেতু না থাকলে যেতে কয়েক ঘণ্টা লাগে। সড়ক ও ফেরিপথের সময় অনেক ক্ষেত্রেই মানচিত্রের দাগের চেয়ে ভালো মাপ। এতে নতুন সেতু হলে কী বদলায়, সে প্রশ্নও তোলা যায়।",
+       "en": "With 590 upazilas and metropolitan thanas (BBS 2024, p. 5), W would have 590 rows and 590 columns, or 348,100 cells, most of them zero. A shared border may be a poor guide in a river country. Two upazilas on opposite banks of a wide river touch on the map, yet a trip between them may take hours without a bridge. Travel time by road and ferry is often a better measure than a line on the map, and it lets an analyst ask what a new bridge changes."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1",
+       "en": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1"
+      },
+      {
+       "bn": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012.",
+       "en": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012."
+      },
+      {
+       "bn": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32.",
+       "en": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32."
+      },
+      {
+       "bn": "Halleck Vega, S. and Elhorst, J. P. (2015). The SLX Model. Journal of Regional Science 55(3), 339–363. doi:10.1111/jors.12188",
+       "en": "Halleck Vega, S. and Elhorst, J. P. (2015). The SLX Model. Journal of Regional Science 55(3), 339–363. doi:10.1111/jors.12188"
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024.",
+       "en": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ভার ম্যাট্রিক্স",
+      "en": "Weights matrix (W)"
+     },
+     "meaning": {
+      "bn": "কোন জায়গা কার সঙ্গে কতটা যুক্ত, তা লেখা ছক।",
+      "en": "The table that states which places are linked and how strongly."
+     }
+    },
+    {
+     "term": {
+      "bn": "সারি-স্বাভাবিকীকরণ",
+      "en": "Row normalisation"
+     },
+     "meaning": {
+      "bn": "প্রতিটি সারিকে তার যোগফল দিয়ে ভাগ করা, যাতে যোগফল এক হয়।",
+      "en": "Dividing each row by its total so that it adds up to one."
+     }
+    },
+    {
+     "term": {
+      "bn": "দূরত্বজনিত ক্ষয়",
+      "en": "Distance decay"
+     },
+     "meaning": {
+      "bn": "দূরত্ব বাড়ার সঙ্গে প্রভাব কমে আসা।",
+      "en": "The weakening of influence as distance grows."
+     }
+    },
+    {
+     "term": {
+      "bn": "পরিবর্তনযোগ্য এলাকা-একক সমস্যা",
+      "en": "Modifiable areal unit problem"
+     },
+     "meaning": {
+      "bn": "মানচিত্র অন্যভাবে ভাগ করলে ফল বদলে যাওয়ার সমস্যা।",
+      "en": "Results that change when the map is divided differently."
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-math",
+    "x-transport",
+    "x-urban"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 2, Sections 2.3–2.6, pp. 10–20.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  },
+  {
+   "slug": "model-family-and-choice",
+   "type": "topic",
+   "title": {
+    "bn": "মডেলের পরিবার ও বাছাইয়ের উপায়",
+    "en": "The model family and how to choose between its members"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "7–10, 27–34, 57–67",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "তিনটি পথ বোঝা হয়ে গেলে মডেলগুলো এক পরিবারের সদস্যের মতো সাজানো যায়। সবচেয়ে বড় মডেলে তিনটি পথই আছে। একটা একটা করে পথ বন্ধ করলে ছোট মডেল পাওয়া যায়, প্রতিটির আলাদা নাম। এলহর্স্ট এই পরিবারকে সাজিয়েছেন সাধারণ থেকে সরল মডেলের দিকে যাওয়া একটি মানচিত্র হিসেবে (পৃ. ৯–১০)।",
+       "en": "Once the three channels of interaction are clear, the models line up like members of one family. Start with the largest member, which contains all three channels, and switch channels off one at a time. Each switch gives a smaller model with its own name. Elhorst sets out this family as a map with arrows from the general to the simple (pp. 9–10)."
+      },
+      {
+       "bn": "বাছাইটা জরুরি, কারণ একেক সদস্য একেক প্রশ্নের উত্তর দেয়। কোনোটি শুধু যা মাপা হয়নি তার নকশা দেখায়। কোনোটি উপচে পড়া প্রভাব (spillover) ধরতে পারে, অর্থাৎ এক জায়গার বদলে অন্য জায়গার ফলাফল নড়ে কি না তা দেখায়।",
+       "en": "The choice matters because each member answers a different question. Some can only describe patterns in what we failed to measure. Others can detect a spillover, meaning that a change in one place moves the outcome in another."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে: প্রধান সদস্যেরা",
+      "en": "How it works: the main members"
+     },
+     "l": [
+      {
+       "bn": "সাধারণ ন্যূনতম বর্গ (OLS): কোনো মিথস্ক্রিয়া নেই।",
+       "en": "OLS: no interaction at all."
+      },
+      {
+       "bn": "স্থানিক ল্যাগ মডেল (SAR): শুধু WY আছে। সব প্রভাব ছড়ায় ফলাফলের মধ্য দিয়ে।",
+       "en": "SAR, the spatial lag model: only WY. Everything spreads through the outcome."
+      },
+      {
+       "bn": "স্থানিক ত্রুটি মডেল (SEM): শুধু Wu আছে। নকশা আছে, কিন্তু X-এর কোনো উপচে পড়া প্রভাব নেই।",
+       "en": "SEM, the spatial error model: only Wu. There is a pattern, but no spillover from X."
+      },
+      {
+       "bn": "এসএলএক্স মডেল (SLX): শুধু WX আছে। প্রতিবেশীর বৈশিষ্ট্য সরাসরি কাজ করে।",
+       "en": "SLX: only WX. Neighbours' characteristics matter directly."
+      },
+      {
+       "bn": "স্থানিক ডারবিন মডেল (SDM): WY ও WX একসঙ্গে।",
+       "en": "SDM, the spatial Durbin model: WY and WX together."
+      },
+      {
+       "bn": "স্থানিক ডারবিন ত্রুটি মডেল (SDEM): WX ও Wu একসঙ্গে।",
+       "en": "SDEM, the spatial Durbin error model: WX and Wu together."
+      }
+     ]
+    },
+    {
+     "id": "steps",
+     "h": {
+      "bn": "পরীক্ষার ধাপ",
+      "en": "A testing procedure"
+     },
+     "p": [
+      {
+       "bn": "এলহর্স্টের পরামর্শ, দুই দিক থেকে এগোন। প্রথমে সাধারণ মডেল হিসাব করে ল্যাগ্রাঞ্জ গুণক পরীক্ষা (Lagrange multiplier test) দিয়ে দেখুন, স্থানিক ল্যাগ বা স্থানিক ত্রুটি বাদ পড়েছে কি না (পৃ. ৩০)। পড়ে থাকলে স্থানিক ডারবিন মডেল হিসাব করে দুটি সরলীকরণ পরীক্ষা করুন। θ = 0 হলে সেটি ল্যাগ মডেলে নেমে আসে। θ + δβ = 0 হলে নেমে আসে ত্রুটি মডেলে (পৃ. ৬৩)। দুই ধরনের পরীক্ষার ফল না মিললে ডারবিন মডেলই রাখুন, কারণ বাকি দুটিই এর ভেতরে আছে (পৃ. ৬৪)।",
+       "en": "Elhorst suggests working from both ends. First estimate the plain model and use Lagrange multiplier tests, classic and robust, to see whether a spatial lag or a spatial error is missing (p. 30). If either is, estimate the spatial Durbin model and test two simplifications. If θ = 0, it shrinks to the lag model. If θ + δβ = 0, it shrinks to the error model (p. 63). When the two kinds of test disagree, keep the Durbin model, because it contains both of the others (p. 64)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "ধরা যাক বিদ্যালয়ে ভর্তি নিয়ে এক গবেষণায় ব্যাখ্যাকারী চলক দুটি। লগ-সম্ভাবনা (log-likelihood) ডারবিন মডেলে −২১০.০, ল্যাগ মডেলে −২১৬.৫, ত্রুটি মডেলে −২১১.২। সংখ্যাগুলো বানানো। সম্ভাবনা অনুপাতের (likelihood ratio) মান হলো ব্যবধানের দ্বিগুণ। ল্যাগ মডেলে ২ × ৬.৫ = ১৩.০, ত্রুটি মডেলে ২ × ১.২ = ২.৪। প্রতিটি সরলীকরণে দুটি সহগ বাদ যায়, তাই কাই-বর্গ (chi-squared) বণ্টনের ৫ শতাংশ সীমামান ৫.৯৯।",
+       "en": "Suppose a study of school enrolment has two explanatory variables. The log-likelihoods are −210.0 for the Durbin model, −216.5 for the lag model and −211.2 for the error model. These figures are invented. The likelihood ratio statistic is twice the gap. For the lag model it is 2 × 6.5 = 13.0. For the error model it is 2 × 1.2 = 2.4. Each simplification removes two coefficients, so the 5 per cent critical value of the chi-squared distribution is 5.99."
+      },
+      {
+       "bn": "১৩.০ সংখ্যাটি ৫.৯৯-এর বেশি, তাই ল্যাগ মডেল বাতিল। ২.৪ তার কম, তাই ত্রুটি মডেল বাতিল হয় না। বলিষ্ঠ (robust) LM পরীক্ষাও ত্রুটি মডেলের দিকে ইঙ্গিত করলে সেটি নেওয়া যায়। এর বাস্তব অর্থ বড়: ভর্তির হার গুচ্ছবদ্ধ দেখায় না-মাপা অভিন্ন পরিবেশের কারণে। এক এলাকার স্কুল পাশের এলাকায় ভর্তি বাড়ায়, উপাত্তে এমন ইঙ্গিত নেই।",
+       "en": "Since 13.0 is above 5.99, the lag model is rejected. Since 2.4 is below it, the error model is not. If the robust LM test also points to the error model, we may use it. The practical message is large: enrolment looks clustered because of unmeasured shared conditions, and the data give no sign that one area's schools raise enrolment next door."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "শুরু হবে কোথা থেকে? এলহর্স্টের সিদ্ধান্ত, মনোযোগ ল্যাগ ও ত্রুটি মডেল থেকে সরিয়ে ডারবিন ও ডারবিন ত্রুটি মডেলে নেওয়া দরকার। তবে তিনি মানেন, এই দুটিকে আলাদা করা কঠিন (পৃ. ৩৩)। লেসেজ এই জোড়ার ব্যাপারে একমত এবং একটি নিয়ম দেন: প্রভাব প্রতিবেশীতেই থেমে গেলে ডারবিন ত্রুটি মডেল, পুরো ব্যবস্থায় ছড়ালে ডারবিন মডেল (LeSage 2014, পৃ. ১৯–২০)। পরে হ্যালেক ভেগা ও এলহর্স্ট বলেন, তত্ত্ব অন্য কিছু না বললে SLX দিয়ে শুরু করুন (Halleck Vega and Elhorst 2015, পৃ. ৩৪১)। গিবনস ও ওভারম্যান সতর্ক করেন, ল্যাগ ও SLX মডেলের তফাত শুধু উচ্চতর ক্রমের পদে, তাই প্রায়ই দুটিকে আলাদা করা কঠিন (Gibbons and Overman 2010, পৃ. ৭)। সবচেয়ে বড় মডেলও নিরাপদ আশ্রয় নয়। তিনটি পথ একসঙ্গে রাখলে মডেলে সহগের সংখ্যা উপাত্তের তুলনায় বেশি হয়ে যায় (পৃ. ৩৩)।",
+       "en": "Where should one begin? Elhorst concludes that attention should move from the lag and error models to the Durbin and Durbin error models, and admits that telling these two apart is hard (p. 33). LeSage agrees on the pair and offers a rule: use the Durbin error model when spillovers stop at the neighbours, and the Durbin model when they travel on through the whole system (LeSage 2014, pp. 19–20). Halleck Vega and Elhorst later recommend starting with SLX unless theory points elsewhere (Halleck Vega and Elhorst 2015, p. 341). Gibbons and Overman warn that the lag and SLX models differ only in higher-order terms and \"will often be hard to tell apart\" (Gibbons and Overman 2010, p. 7). The largest model is not a safe refuge either: with all three channels, it tends to be overparameterised (p. 33)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রশ্ন দেখে মডেল বাছুন। প্রশ্ন উপচে পড়া প্রভাব নিয়ে হলে ত্রুটি মডেল তার উত্তর দিতে পারে না।",
+       "en": "Choose the model by the question. If the question is about spillovers, an error model cannot answer it."
+      },
+      {
+       "bn": "পরামর্শকের কাছে বাদ দেওয়া মডেলগুলো আর পরীক্ষার ফলও দেখতে চান।",
+       "en": "Ask consultants to show the rejected models too, with the test results."
+      },
+      {
+       "bn": "উপাত্তের সঙ্গে মডেল ভালো মিললেই কারণ-ফলাফল প্রমাণ হয় না।",
+       "en": "A good statistical fit does not prove cause and effect."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "BBS (2024), Poverty Map of Bangladesh 2022, pp. 2 and 11",
+      "u": "https://docs.wfp.org/api/documents/WFP-0000164137/download"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালে জাতীয় দারিদ্র্যের হার নেমে আসে ১৮.৭ শতাংশে (BBS 2024, পৃ. ২)। দারিদ্র্য মানচিত্র দিয়ে এই গড়ের নিচের ছবিটা দেখা যায়। তবে একটি সতর্কতা দরকার। মানচিত্রের স্থানীয় হারগুলো মডেল থেকে পাওয়া হিসাব, আর সেই মডেলেই প্রতিটি উপজেলার জন্য একটি অভিন্ন প্রভাব ধরা আছে (BBS 2024, পৃ. ১১)। হিসাব করা সংখ্যার ওপর আবার স্থানিক মডেল চালালে আসল প্রভাব আর হিসাবের তৈরি নকশা মিশে যেতে পারে। তাই স্কুলে ভর্তি বা কর আদায়ের মতো সরাসরি গোনা ফলাফলে মডেল পরীক্ষা করা বেশি নিরাপদ।",
+       "en": "National poverty fell to 18.7 per cent in 2022 (BBS 2024, p. 2), and the poverty map lets analysts look below that average. One caution applies. The map's local figures are model estimates, and the model already includes a shared effect for each upazila (BBS 2024, p. 11). Running a spatial model on estimated figures can mix real spillovers with patterns created by the estimation. It is safer to test the models on directly counted outcomes, such as school enrolment or tax receipts."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012.",
+       "en": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012."
+      },
+      {
+       "bn": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32.",
+       "en": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32."
+      },
+      {
+       "bn": "Halleck Vega, S. and Elhorst, J. P. (2015). The SLX Model. Journal of Regional Science 55(3), 339–363. doi:10.1111/jors.12188",
+       "en": "Halleck Vega, S. and Elhorst, J. P. (2015). The SLX Model. Journal of Regional Science 55(3), 339–363. doi:10.1111/jors.12188"
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024.",
+       "en": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্থানিক ডারবিন মডেল",
+      "en": "Spatial Durbin model"
+     },
+     "meaning": {
+      "bn": "যে মডেলে ফলাফল ও ব্যাখ্যাকারী চলক দুটিরই স্থানিক ল্যাগ আছে।",
+      "en": "A model with spatial lags of both the outcome and the explanatory variables."
+     }
+    },
+    {
+     "term": {
+      "bn": "অন্তর্ভুক্ত মডেল",
+      "en": "Nested model"
+     },
+     "meaning": {
+      "bn": "বড় মডেলে শর্ত বসিয়ে পাওয়া ছোট মডেল।",
+      "en": "A smaller model obtained by restricting a larger one."
+     }
+    },
+    {
+     "term": {
+      "bn": "সম্ভাবনা অনুপাত পরীক্ষা",
+      "en": "Likelihood ratio test"
+     },
+     "meaning": {
+      "bn": "সরল মডেলটি প্রায় সমান ভালো মেলে কি না, তার পরীক্ষা।",
+      "en": "A test of whether a simpler model fits almost as well."
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-ols",
+    "x-cross",
+    "x-stats"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 2, pp. 7–10 and 27–34; Chapter 3, pp. 57–67.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  },
+  {
+   "slug": "direct-and-indirect-effects",
+   "type": "topic",
+   "title": {
+    "bn": "প্রত্যক্ষ ও পরোক্ষ প্রভাব: উপচে পড়া প্রভাব ঠিকভাবে পড়া",
+    "en": "Direct and indirect effects: reading spillovers correctly"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "20–25",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "সাধারণ রিগ্রেশনে সহগটাই প্রভাব। অনেক স্থানিক মডেলে তা নয়। ধরুন, সড়ক প্রকল্পে এক জেলার আয় বাড়ল, সেই আয় পাশের জেলার আয় বাড়াল, আর তার কিছুটা আবার প্রথম জেলায় ফিরে এল। সহগ দেখায় শুধু প্রথম ধাক্কাটুকু, পরের প্রতিধ্বনিগুলো নয়।",
+       "en": "In an ordinary regression, the coefficient is the effect. In many spatial models it is not. If a road programme raises income in one district, and income there raises income next door, part of the gain comes back to where it started. The coefficient shows only the first push, before any of these echoes."
+      },
+      {
+       "bn": "এলহর্স্ট তাই লেসেজ ও পেসের পথ ধরে দুটি সংখ্যা দেন। প্রত্যক্ষ প্রভাব (direct effect) হলো, নিজের X বদলালে নিজের ফলাফলে গড়ে যতটা বদল আসে। পরোক্ষ প্রভাব (indirect effect) বা উপচে পড়া প্রভাব হলো, তাতে অন্য জায়গায় গড়ে যতটা বদল আসে (পৃ. ২১–২২)। দুটির যোগফল মোট প্রভাব।",
+       "en": "Elhorst follows LeSage and Pace in reporting two numbers instead. The direct effect is the average change in a place's own outcome when its own X changes. The indirect effect, or spillover, is the average change in other places (pp. 21–22). Their sum is the total effect."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "k-তম চলকের সব প্রভাব থাকে একটি ছকে: (I − δW)⁻¹(Iβ + Wθ) (পৃ. ২১)। কর্ণের ঘরগুলোর গড় হলো প্রত্যক্ষ প্রভাব। বাকি ঘরগুলোর সারি-যোগফলের গড় পরোক্ষ প্রভাব।",
+       "en": "For variable k, all effects sit in one table: (I − δW)⁻¹(Iβ + Wθ) (p. 21). The average of the diagonal is the direct effect. The average row sum of the rest is the indirect effect."
+      },
+      {
+       "bn": "স্থানীয় প্রভাব (local spillover) আসে θ থেকে। W যাদের সরাসরি যুক্ত করে, শুধু তাদের কাছেই পৌঁছায় (পৃ. ২১)।",
+       "en": "Local spillovers come from θ. They reach only the places that W links directly (p. 21)."
+      },
+      {
+       "bn": "বৈশ্বিক প্রভাব (global spillover) আসে δ থেকে। এটি এক প্রতিবেশী থেকে আরেক প্রতিবেশীতে যেতে যেতে যুক্ত সব জায়গা ছুঁয়ে ফেলে (পৃ. ২১)।",
+       "en": "Global spillovers come from δ. They pass from neighbour to neighbour until every connected place is touched (p. 21)."
+      },
+      {
+       "bn": "প্রতি দফায় δ দিয়ে গুণ হয় বলে প্রতিধ্বনি মিলিয়ে যায়। δ = 0.4 হলে দফাগুলোর মান ১, ০.৪, ০.১৬, ০.০৬৪ এভাবে কমে।",
+       "en": "The echoes die out because each round is multiplied by δ. With δ = 0.4, the rounds are worth 1, 0.4, 0.16, 0.064 and so on."
+      },
+      {
+       "bn": "এই প্রভাবগুলোর আদর্শ ত্রুটি সাধারণত বের করা হয় কম্পিউটারে বারবার নমুনা টেনে, অনেক সময় ১,০০০ বার (পৃ. ২৫)।",
+       "en": "Standard errors for these effects are usually found by simulation, often with 1,000 draws (p. 25)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "তিনটি কাল্পনিক জেলা A, B ও C একসারিতে আছে। A ও C শুধু B-কে ছুঁয়ে আছে, B ছুঁয়ে আছে দুটিকেই, তাই B প্রত্যেককে অর্ধেক করে ভার দেয়। ধরা যাক δ = 0.4, β = 2, θ = 0.5। শুধু A-তে X এক একক বাড়লে A-র লাভ ২.৩১, B-র ০.৭৭, C-র ০.৩১, যদিও C আর A পাশাপাশি নয়।",
+       "en": "Three imaginary districts A, B and C lie in a row. A and C touch only B, while B touches both, so B gives each a weight of one half. Take δ = 0.4, β = 2 and θ = 0.5. When X rises by one unit in A alone, A gains 2.31, B gains 0.77 and C gains 0.31, although C does not touch A."
+      },
+      {
+       "bn": "তিন জেলার গড়ে প্রত্যক্ষ প্রভাব ২.৪১, পরোক্ষ ১.৭৫, মোট ৪.১৭। কেউ β = 2 দেখেই থেমে গেলে অর্ধেকের বেশি লাভ চোখ এড়িয়ে যাবে। হিসাব মেলানোর সহজ উপায় আছে: সারি-স্বাভাবিক ভারে মোট প্রভাব (β + θ) ÷ (1 − δ) = ২.৫ ÷ ০.৬ = ৪.১৭।",
+       "en": "Averaging over the three districts, the direct effect is 2.41, the indirect effect 1.75 and the total 4.17. Someone who read β = 2 as the whole story would miss more than half of the benefit. There is a quick check: with row-normalised weights, the total is (β + θ) ÷ (1 − δ) = 2.5 ÷ 0.6 = 4.17."
+      },
+      {
+       "bn": "এবার দুটি সরল মডেল দেখি। θ = 0 ধরলে ল্যাগ মডেলে প্রত্যক্ষ প্রভাব ২.২৫, পরোক্ষ ১.০৮। δ = 0 ধরলে SLX মডেলে ঠিক ২ ও ০.৫। শুধু দ্বিতীয় ক্ষেত্রেই সহগ দেখে সরাসরি প্রভাব পড়া যায়।",
+       "en": "Now compare two simpler models. Set θ = 0 and the lag model gives 2.25 direct and 1.08 indirect. Set δ = 0 and the SLX model gives exactly 2 and 0.5. Only in the second case can the effects be read straight from the coefficients."
+      }
+     ]
+    },
+    {
+     "id": "average",
+     "h": {
+      "bn": "গড় যা আড়াল করে",
+      "en": "What the average hides"
+     },
+     "p": [
+      {
+       "bn": "প্রতিটি জায়গার প্রভাব আলাদা, প্রকাশিত সংখ্যাগুলো কেবল গড় (পৃ. ২১)। আমাদের উদাহরণে মাঝের জেলায় X এক একক বাড়লে তার নিজের ফলাফল বাড়ে ২.৬২, দুই প্রান্তের জেলায় ২.৩১। কারণ মাঝের জেলা দুই দিক থেকে প্রতিধ্বনি পায়। সে প্রত্যেক প্রতিবেশীকে দেয় আরও ১.৫৫। প্রান্তের জেলার প্রতিবেশী একটিই, তাই তার সুফল ছড়ায় কম। একটিমাত্র প্রকল্পের টাকা থাকলে মাঝের জেলাতেই মোট লাভ সবচেয়ে বেশি: ৫.৭১, আর প্রান্তের জেলায় ৩.৩৯।",
+       "en": "Every place has its own effects, and the published figures are only averages (p. 21). In our example, one more unit of X in the middle district raises its own outcome by 2.62, against 2.31 at either end, because the middle district receives echoes from two sides. It also passes 1.55 to each neighbour. An end district has only one neighbour, so its gains spread less. If only one project can be paid for, the middle district gives the largest total gain: 5.71, compared with 3.39 at an end."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "ল্যাগ মডেলে একটি লুকানো শর্ত আছে: পরোক্ষ ও প্রত্যক্ষ প্রভাবের অনুপাত সব চলকের জন্য এক (পৃ. ২৩)। ওপরের উদাহরণে সড়ক, স্কুল বা বৃষ্টি, সবার জন্যই তা হতো ০.৪৮। এটা মেনে নেওয়া কঠিন। SLX, SDM ও SDEM-এ এই শর্ত নেই। লেসেজের মতে, বৈশ্বিক প্রভাব স্থানীয় প্রভাবের চেয়ে কমই দেখা যাওয়ার কথা (LeSage 2014, পৃ. ১৫)। হ্যালেক ভেগা ও এলহর্স্টও মনে করেন, বৈশ্বিক প্রভাবের পক্ষে যুক্তি দেওয়া প্রায়ই বেশি কঠিন (Halleck Vega and Elhorst 2015, পৃ. ৩৪৬)। তাই δ রাখলে বলতে হবে, প্রতিধ্বনি কেন থামে না।",
+       "en": "The lag model carries a hidden restriction: the ratio of indirect to direct effect is the same for every variable (p. 23). In the example above it would be 0.48 for roads, schools and rainfall alike, which is hard to defend. SLX, SDM and SDEM do not impose this. LeSage adds that \"Global spillover phenomena should be rarer than local spillovers\" (LeSage 2014, p. 15), and Halleck Vega and Elhorst find global ones often harder to justify (Halleck Vega and Elhorst 2015, p. 346). A model with δ should therefore be backed by a story about why the echo keeps going."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রকল্প বিচারের সময় পাশের এলাকার লাভও গুনুন। এই লাভ জাতীয় বাজেট থেকে খরচ দেওয়ার যুক্তি হতে পারে।",
+       "en": "Count the gains next door when judging a project. They may justify paying for it from the national budget."
+      },
+      {
+       "bn": "পরোক্ষ প্রভাব ঋণাত্মক হলে সতর্ক হোন: এক এলাকা হয়তো আরেক এলাকার ক্ষতি করে লাভ করছে।",
+       "en": "A negative indirect effect is a warning that one area may be gaining at another's cost."
+      },
+      {
+       "bn": "শুধু সহগের সারণি নয়, প্রত্যক্ষ, পরোক্ষ ও মোট প্রভাব এবং তাদের ত্রুটির সীমা চেয়ে নিন।",
+       "en": "Always ask for direct, indirect and total effects with their margins of error, not only a table of coefficients."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "BBS (2024), Poverty Map of Bangladesh 2022, p. 2",
+      "u": "https://docs.wfp.org/api/documents/WFP-0000164137/download"
+     },
+     "p": [
+      {
+       "bn": "দারিদ্র্য মানচিত্রের প্রতিবেদন বলছে, কার্যকর নীতি বানাতে এলাকাভেদে বৈষম্য বোঝা অত্যন্ত জরুরি (BBS 2024, পৃ. ২)। দরিদ্র মানুষ কোথায় থাকেন তা জানা কাজের অর্ধেক। বাকি অর্ধেক হলো প্রকল্পের সুফল কত দূর যায় তা জানা। সেতু, অর্থনৈতিক অঞ্চল বা হাসপাতালের প্রকল্প প্রস্তাবে একটি বাড়তি ঘর রাখা যায়: পাশের উপজেলায় সম্ভাব্য প্রভাব কী, আর তা ভালো না মন্দ।",
+       "en": "The poverty map report says that understanding spatial disparities \"is crucial for formulating effective policies\" (BBS 2024, p. 2). Knowing where the poor live is one half of the job. The other half is knowing how far a project's benefit travels. For a bridge, an economic zone or a hospital, the appraisal form could add one line for expected effects in adjoining upazilas, with a plus or a minus sign."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32.",
+       "en": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32."
+      },
+      {
+       "bn": "Halleck Vega, S. and Elhorst, J. P. (2015). The SLX Model. Journal of Regional Science 55(3), 339–363. doi:10.1111/jors.12188",
+       "en": "Halleck Vega, S. and Elhorst, J. P. (2015). The SLX Model. Journal of Regional Science 55(3), 339–363. doi:10.1111/jors.12188"
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024.",
+       "en": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রত্যক্ষ প্রভাব",
+      "en": "Direct effect"
+     },
+     "meaning": {
+      "bn": "প্রতিধ্বনিসহ নিজের ফলাফলে গড় বদল।",
+      "en": "The average change in a place's own outcome, echoes included."
+     }
+    },
+    {
+     "term": {
+      "bn": "পরোক্ষ প্রভাব",
+      "en": "Indirect effect"
+     },
+     "meaning": {
+      "bn": "অন্য জায়গায় পৌঁছানো গড় বদল।",
+      "en": "The average change passed on to other places."
+     }
+    },
+    {
+     "term": {
+      "bn": "বৈশ্বিক উপচে পড়া প্রভাব",
+      "en": "Global spillover"
+     },
+     "meaning": {
+      "bn": "যে প্রভাব নিকট প্রতিবেশী ছাড়িয়ে যায় এবং ফিরেও আসে।",
+      "en": "An effect that travels beyond immediate neighbours and feeds back."
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-impact",
+    "x-cba",
+    "x-urban"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 2, Section 2.7, pp. 20–25.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  },
+  {
+   "slug": "estimation-and-software",
+   "type": "topic",
+   "title": {
+    "bn": "স্থানিক মডেলের হিসাব: পদ্ধতি ও সফটওয়্যার",
+    "en": "Estimating spatial models: methods and software"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "17–20, 26–27, 43–53",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "স্থানিক ল্যাগ WY সমীকরণের ডান দিকে থাকে, অথচ সেটি তৈরি এমন ফলাফল দিয়ে, যা একই সঙ্গে ব্যাখ্যা করা হচ্ছে। আমার ফলাফল আপনারটিকে প্রভাবিত করে, আপনারটি আমারটিকে। তাই স্থানিক ল্যাগ ত্রুটিপদের সঙ্গে জড়িয়ে থাকে। এ অবস্থায় সাধারণ ন্যূনতম বর্গ (ordinary least squares) পদ্ধতি ভুল উত্তর দেয়, আর নমুনা বাড়লেও সেই ভুল যায় না (Anselin 1988, পৃ. ৫৮–৫৯; LeSage 1998, পৃ. ৩২)।",
+       "en": "The spatial lag WY sits on the right-hand side of the equation, but it is made of outcomes that are being explained at the same time. My outcome affects yours and yours affects mine. The spatial lag is therefore tied to the error term, and ordinary least squares gives a wrong answer that does not improve as the sample grows (Anselin 1988, pp. 58–59; LeSage 1998, p. 32)."
+      },
+      {
+       "bn": "ক্ষতি কতটা, তা মডেলের ওপর নির্ভর করে। শুধু ত্রুটিপদে স্থানিক সম্পর্ক থাকলে সহগ গড়ে ঠিকই থাকে, তবে হিসাব আর দক্ষ (efficient) থাকে না (Anselin 1988, পৃ. ৫৯)। শুধু WX যোগ করলে, যেমন SLX মডেলে, সাধারণ ন্যূনতম বর্গ আগের মতোই চলে।",
+       "en": "The damage depends on the model. If only the errors are spatially related, the coefficients remain right on average, but the estimates are not efficient (Anselin 1988, p. 59). If only WX is added, as in SLX, ordinary least squares works as usual."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে: তিন ধরনের পদ্ধতি",
+      "en": "How it works: three families of method"
+     },
+     "l": [
+      {
+       "bn": "সর্বোচ্চ সম্ভাবনা (maximum likelihood) পদ্ধতি এমন সহগ খোঁজে, যাতে দেখা মানচিত্রটি পাওয়ার সম্ভাবনা সবচেয়ে বেশি। একটি সংশোধনী পদ δ-কে বৈধ সীমার মধ্যে রাখে। কোয়াসি-এমএল (quasi-ML) ত্রুটিপদের স্বাভাবিক বণ্টনের শর্ত শিথিল করে।",
+       "en": "Maximum likelihood (ML) finds the coefficients under which the observed map is most probable. A correction term keeps δ inside its valid range. Quasi-ML relaxes the assumption of normal errors."
+      },
+      {
+       "bn": "সহায়ক চলক (instrumental variables) ও জিএমএম (GMM) পদ্ধতি WY-এর বদলে X, WX ও পরের ল্যাগ থেকে পাওয়া পূর্বাভাস বসায়। এতে অন্য অন্তর্জাত চলকও সামলানো যায়, তবে δ বৈধ সীমার বাইরে চলে যেতে পারে (পৃ. ১৭–১৮)।",
+       "en": "Instrumental variables and GMM replace WY with predictions built from X, WX and further lags. They can deal with other endogenous variables too, but δ may land outside its valid range (pp. 17–18)."
+      },
+      {
+       "bn": "বেইজীয় (Bayesian) পদ্ধতি আগের ধারণাকে উপাত্তের সঙ্গে মিলিয়ে ফল থেকে বহু নমুনা টানে। এর বাড়তি সুবিধা, প্রতিটি সম্ভাব্য W বা মডেলের জন্য একটি সম্ভাবনা পাওয়া যায় (পৃ. ১৯)।",
+       "en": "Bayesian methods combine prior beliefs with the data and draw many samples from the result. Their extra gift is a probability for each candidate W or model (p. 19)."
+      }
+     ]
+    },
+    {
+     "id": "steps",
+     "h": {
+      "bn": "সর্বোচ্চ সম্ভাবনার ভেতরের ধাপ",
+      "en": "Inside the maximum likelihood routine"
+     },
+     "p": [
+      {
+       "bn": "শুনতে জটিল হলেও ধাপগুলো সহজ (পৃ. ৪৫–৪৬)। প্রথমে X দিয়ে Y-এর রিগ্রেশন, তারপর X দিয়ে WY-এর রিগ্রেশন, আর দুটির অবশিষ্টাংশ (residual) রেখে দিন। এরপর শুধু δ-এর নানা মান খুঁজে দেখুন, কোনটিতে সম্ভাবনা সবচেয়ে বেশি। এই খোঁজে চূড়া একটাই, তাই উত্তরও একটাই। শেষে সেই δ থেকে β ও ত্রুটির ভেদাঙ্ক বের করুন। খুব বড় মানচিত্রে খোঁজের ধীর অংশটুকু আনুমানিক পদ্ধতিতে করা হয়। তাতে একেকবার চালালে শেষের দশমিকগুলো একটু বদলাতে পারে।",
+       "en": "The routine is simpler than it sounds (pp. 45–46). First regress Y on X, then regress WY on X, and keep the two sets of leftovers. Next search over δ alone for the value that makes the likelihood largest. This search has a single peak, so the answer is unique. Finally, compute β and the error variance from that δ. For very large maps, the slow part of the search is approximated numerically, which can change the last decimals from one run to the next."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "আমরা নিজেরা একটি পরীক্ষা করেছি। ভাবুন ১০ × ১০ ছকে ১০০টি গ্রাম, যাদের বাহু এক তারা প্রতিবেশী। y = 0.4Wy + 1 + x + ε সূত্রে ফলাফল বানানো হলো, ε নেওয়া হলো আদর্শ স্বাভাবিক বণ্টন থেকে, আর কাজটি করা হলো ২,০০০ বার। আসল উত্তর জানা, তাই পদ্ধতিগুলোকে নম্বর দেওয়া যায়।",
+       "en": "We built a test of our own. Imagine 100 villages on a 10 by 10 grid, where each village's neighbours are those sharing an edge. We created outcomes from y = 0.4Wy + 1 + x + ε, with ε drawn from a standard normal distribution, and repeated this 2,000 times. We know the truth, so we can mark the methods."
+      },
+      {
+       "bn": "δ-এর গড় হিসাব সাধারণ ন্যূনতম বর্গে ০.৫৫, সর্বোচ্চ সম্ভাবনায় ০.৩৮। আসল মান ০.৪০। প্রথম পদ্ধতি স্থানিক সম্পর্ককে এক-তৃতীয়াংশের বেশি বাড়িয়ে দেখিয়েছে। দ্বিতীয়টি সামান্য কম দেখিয়েছে, ছোট নমুনায় এমন হতে পারে। x-এর সহগ দুটিতেই প্রায় ঠিক, ০.৯৯ ও ১.০০। বিপদটা এখানেই চাপা পড়ে। মোট প্রভাব β ÷ (1 − δ), আসলে ১.৬৭, অথচ ০.৫৫ ও ০.৯৯ ধরলে দাঁড়ায় ২.২০।",
+       "en": "The average estimate of δ was 0.55 with ordinary least squares and 0.38 with maximum likelihood. The true value is 0.40. Least squares overstated the spatial link by more than a third, while ML was slightly low, as can happen in a small sample. Both got the coefficient on x almost exactly right, at 0.99 and 1.00. That hides the trouble: the total effect is β ÷ (1 − δ), which is 1.67 in truth but 2.20 if one trusts 0.55 and 0.99."
+      }
+     ]
+    },
+    {
+     "id": "software",
+     "h": {
+      "bn": "সফটওয়্যার",
+      "en": "Software"
+     },
+     "p": [
+      {
+       "bn": "২০১৪ সালে হাতে ছিল মূলত Stata, GeoDa, R ও Matlab (পৃ. ২৬)। এখন R-এর spatialreg প্যাকেজে সর্বোচ্চ সম্ভাবনা পদ্ধতিতে ল্যাগ, ত্রুটি ও মিশ্র মডেল হিসাব করা যায়, Durbin অপশন দিয়ে WX যোগ করা যায়, আর impacts ফাংশন দিয়ে প্রত্যক্ষ, পরোক্ষ ও মোট প্রভাব পাওয়া যায়। এর নির্দেশিকা বলছে, সহগ ঠিকভাবে বুঝতে এই ধাপটি দরকার (Bivand, spatialreg manual, impacts)।",
+       "en": "In 2014 the choice was mainly Stata, GeoDa, R and Matlab (p. 26). In R today, the spatialreg package fits lag, error and combined models by maximum likelihood, adds WX through its \"Durbin\" option, and has a function called impacts for direct, indirect and total effects. Its manual says that this step \"is needed in order to interpret the regression coefficients correctly\" (Bivand, spatialreg manual, impacts)."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "X-এর পরের ল্যাগগুলো কি সত্যিই সহায়ক চলক হতে পারে? গিবনস ও ওভারম্যানের সন্দেহ আছে। W ভুল হলে ওই ল্যাগগুলো নিজেরাই ফলাফলকে প্রভাবিত করতে পারে। আবার এগুলো WX-এর সঙ্গে খুব মেলে বলে নতুন তথ্য দেয় সামান্য (Gibbons and Overman 2010, পৃ. ১০–১১)। এলহর্স্টের উত্তর ব্যবহারিক: সমস্যা দেখে পদ্ধতি বাছুন, আর অন্য ব্যাখ্যাকারী চলক অন্তর্জাত হলে সহায়ক চলক বা জিএমএম নিন (পৃ. ১৮)।",
+       "en": "Can further lags of X really serve as instruments? Gibbons and Overman doubt it. If W is wrong, those lags may affect the outcome directly, and since they are very similar to WX, they carry little new information (Gibbons and Overman 2010, pp. 10–11). Elhorst's answer is practical: choose the method by the problem, and use IV or GMM when other explanatory variables are endogenous (p. 18)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সাধারণ ন্যূনতম বর্গে হিসাব করা স্থানিক ল্যাগ মডেল গ্রহণ করবেন না।",
+       "en": "Never accept a spatial lag model estimated by ordinary least squares."
+      },
+      {
+       "bn": "বিনা মূল্যের সফটওয়্যারই যথেষ্ট। অভাব পরিষ্কার ও মানচিত্রে বসানো উপাত্তের।",
+       "en": "Free software is enough. The scarce input is clean, mapped data."
+      },
+      {
+       "bn": "কোড ও W ফাইল সংরক্ষণ করুন, যাতে অন্যেরা কাজটি আবার করে দেখতে পারেন।",
+       "en": "Keep the code and the W file, so that others can repeat the work."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "BBS (2024), Poverty Map of Bangladesh 2022, p. 5",
+      "u": "https://docs.wfp.org/api/documents/WFP-0000164137/download"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে জেলা পর্যায়ের গবেষণায় বছরে পর্যবেক্ষণ মাত্র ৬৪টি (BBS 2024, পৃ. ৫), আমাদের পরীক্ষার ১০০ গ্রামের চেয়েও কম। তাই δ-এর হিসাবে অনিশ্চয়তা থাকবে। উপজেলা পর্যায়ের বা কয়েক বছরের উপাত্ত নিলে সুবিধা হয়। সফটওয়্যার বিনা মূল্যের, তাই পরিসংখ্যান বা পরিকল্পনা দপ্তরে ছোট একটি দলকে R শেখাতে খরচ বেশি নয়।",
+       "en": "A district study in Bangladesh has only 64 observations per year (BBS 2024, p. 5), fewer than the 100 villages in our test, so estimates of δ will be uncertain. Upazila data or several years of data help. Training a small team in R within a statistics or planning office would cost little, because the software is free."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1",
+       "en": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1"
+      },
+      {
+       "bn": "LeSage, J. P. (1998). Spatial Econometrics. University of Toledo, text circulated for review, December 1998.",
+       "en": "LeSage, J. P. (1998). Spatial Econometrics. University of Toledo, text circulated for review, December 1998."
+      },
+      {
+       "bn": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012.",
+       "en": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012."
+      },
+      {
+       "bn": "Bivand, R. spatialreg: Spatial Regression Analysis. R package manual, version 1.3-4, pages “ML_models”, “SLX” and “impacts”. CRAN.",
+       "en": "Bivand, R. spatialreg: Spatial Regression Analysis. R package manual, version 1.3-4, pages “ML_models”, “SLX” and “impacts”. CRAN."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024.",
+       "en": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "যুগপৎ প্রভাবজনিত পক্ষপাত",
+      "en": "Simultaneity bias"
+     },
+     "meaning": {
+      "bn": "দুটি ফলাফল একে অন্যকে নির্ধারণ করলে হিসাবে যে ভুল ঢোকে।",
+      "en": "Error that arises when two outcomes determine each other."
+     }
+    },
+    {
+     "term": {
+      "bn": "সর্বোচ্চ সম্ভাবনা",
+      "en": "Maximum likelihood"
+     },
+     "meaning": {
+      "bn": "যে সহগে দেখা উপাত্ত পাওয়ার সম্ভাবনা সবচেয়ে বেশি, তা বেছে নেওয়া।",
+      "en": "Choosing the coefficients that make the observed data most probable."
+     }
+    },
+    {
+     "term": {
+      "bn": "সহায়ক চলক",
+      "en": "Instrumental variable"
+     },
+     "meaning": {
+      "bn": "যে চলক কারণটিকে নাড়ায়, কিন্তু ফলাফলকে সরাসরি প্রভাবিত করে না।",
+      "en": "A variable that shifts the cause but does not affect the outcome directly."
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-ols",
+    "x-iv",
+    "x-math"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 2, pp. 17–20 and 26–27; Chapter 3, pp. 43–53.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  },
+  {
+   "slug": "spatial-panels-fixed-random-effects",
+   "type": "topic",
+   "title": {
+    "bn": "স্থানিক প্যানেল: একই জায়গাকে বছরের পর বছর দেখা",
+    "en": "Spatial panels: following the same places over time"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "37–61",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "এক বছরের উপাত্তে এক জায়গার সঙ্গে আরেক জায়গার তুলনা হয়, অথচ জায়গাগুলোর মধ্যে এমন পার্থক্য আছে যা মাপা যায় না। কোনোটি উপকূলে, কোনোটি সীমান্তে, কোনোটিতে লেখাপড়ার পুরোনো ঐতিহ্য। এসব বৈশিষ্ট্য ফলাফলকে প্রভাবিত করলে আর মডেলের বাইরে থেকে গেলে হিসাবে পক্ষপাত (bias) ঢোকে। স্থানিক প্যানেলে (spatial panel) একই জায়গাগুলোকে কয়েক বছর ধরে দেখা হয়, তাই প্রতিটি জায়গাকে তার নিজের অতীতের সঙ্গে মেলানো যায়।",
+       "en": "A single year of data compares places with each other, and places differ in ways we cannot measure. One lies on the coast, another at the border, a third has a long tradition of schooling. If such features affect the outcome and are left out, the results are biased. A spatial panel observes the same places in several years, so each place can be compared with its own past."
+      },
+      {
+       "bn": "মূল কাজটা করে দুই ধরনের নিয়ন্ত্রণ। স্থান-প্রভাব (spatial effects) প্রতিটি জায়গাকে আলাদা ধ্রুবক দেয় এবং সেই জায়গার যা কিছু বদলায় না, তা শুষে নেয়। সময়-প্রভাব (time effects) প্রতিটি বছরকে আলাদা ধ্রুবক দেয় এবং যা সব জায়গায় একসঙ্গে আঘাত করে, যেমন মন্দা বা নতুন জাতীয় আইন, তা শুষে নেয় (পৃ. ৩৮)।",
+       "en": "Two sets of controls do most of the work. Spatial effects give each place its own intercept and absorb everything about it that does not change. Time effects give each year its own intercept and absorb everything that hits all places at once, such as a recession or a new national law (p. 38)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "স্থির প্রভাব (fixed effects) পদ্ধতিতে প্রতিটি জায়গার ধ্রুবক একটি অজানা সংখ্যা। কাজের সময় প্রতিটি চলককে ওই জায়গার নিজের গড় থেকে কত দূরে, সেভাবে মাপা হয়, তারপর সেই ব্যবধানের ওপর স্থানিক মডেল বসানো হয়।",
+       "en": "Fixed effects treat each place's intercept as an unknown number. In practice, every variable is measured as a gap from the place's own average over time, and the usual spatial model is fitted to the gaps."
+      },
+      {
+       "bn": "দৈব প্রভাব (random effects) পদ্ধতিতে ধ্রুবকগুলো একটি বণ্টন থেকে টানা মান। জায়গায় জায়গায় পার্থক্যের কতটা কাজে লাগানো হবে, তা ঠিক করে ০ থেকে ১-এর মধ্যে একটি ভার। ভার ০ হলে এটিই স্থির প্রভাব পদ্ধতি (পৃ. ৫৪)।",
+       "en": "Random effects treat the intercepts as draws from one distribution. A weight between 0 and 1 decides how much of the difference between places is used. At 0, the method becomes fixed effects (p. 54)."
+      },
+      {
+       "bn": "হাউসম্যান পরীক্ষা (Hausman test) দেখে, দুই পদ্ধতির উত্তরে পার্থক্য খুব বেশি কি না। বেশি হলে দৈব প্রভাব বাতিল (পৃ. ৫৭)।",
+       "en": "The Hausman test asks whether the two sets of answers differ too much. If they do, random effects are rejected (p. 57)."
+      },
+      {
+       "bn": "গড় বাদ দিলে কিছু তথ্য খরচ হয়। শুধু স্থান-প্রভাব থাকলে ত্রুটির ভেদাঙ্ককে (variance) T ÷ (T − 1) দিয়ে গুণ করতে হয়। স্থান ও সময় দুই প্রভাবই থাকলে আর নমুনা বড় হলে সব সহগেই সংশোধন লাগে (পৃ. ৪৮)।",
+       "en": "Removing averages uses up information. With place effects only, the error variance must be multiplied by T ÷ (T − 1). With both place and time effects and large samples, all coefficients need a correction (p. 48)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "দুটি কাল্পনিক জেলাকে তিন বছর দেখা হলো। A জেলায় সেচ (x) বাড়ে ১ থেকে ২, তারপর ৩, আর ফসলের আয় (y) ১০ থেকে ১১, তারপর ১২। B জেলার মাটি খারাপ। সেখানে x হলো ৪, ৫, ৬ আর y হলো ৪, ৫, ৬। ছয়টি বিন্দু একসঙ্গে নিয়ে একটি রেখা টানলে ঢাল হয় −১.৩১। মনে হবে সেচ দিলে কৃষক গরিব হয়!",
+       "en": "Two imaginary districts are observed for three years. In district A, irrigation (x) rises from 1 to 2 to 3 and crop income (y) from 10 to 11 to 12. In district B, which has poor soil, x goes 4, 5, 6 and y goes 4, 5, 6. Pool all six points and fit one line: its slope is −1.31. Irrigation seems to make farmers poorer."
+      },
+      {
+       "bn": "এবার প্রতিটি জেলার নিজের গড় বাদ দিন। দুই জেলাতেই x হয় −১, ০, ১ আর y হয় −১, ০, ১। ঢাল ঠিক +১। প্রথম উত্তর ভুল ছিল, কারণ B জেলায় সেচ বেশি, আবার মাটিও খারাপ। তথ্য খরচের সংশোধনও এখানে দরকারি: তিন বছরের উপাত্তে ভেদাঙ্ক গুণ হয় ১.৫ দিয়ে, কুড়ি বছরের উপাত্তে মাত্র ১.০৫-এর মতো।",
+       "en": "Now subtract each district's own average. In both districts x becomes −1, 0, 1 and y becomes −1, 0, 1. The slope is exactly +1. The first answer was wrong because district B irrigates more and also has poor soil. The correction for lost information matters here too: with three years the variance is multiplied by 1.5, but with twenty years only by about 1.05."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "স্থির, না দৈব? দৈব প্রভাবে তথ্য বাঁচে, আর যে চলক কখনো বদলায় না, যেমন সাগর থেকে দূরত্ব, তাও রাখা যায়। কিন্তু ধরে নিতে হয়, জায়গাগুলো দৈব নমুনার মতো এবং তাদের লুকানো বৈশিষ্ট্যের সঙ্গে X-এর সম্পর্ক নেই (পৃ. ৫৫)। এলহর্স্টের যুক্তি, স্থানিক গবেষণায় সাধারণত একটানা এলাকার সব একক থাকে। প্রতিটি জায়গা তখন শুধু নিজেরই প্রতিনিধি, তাই স্থির প্রভাবই সাধারণত বেশি মানানসই (পৃ. ৫৬)। এর মূল্য হলো, যা কখনো বদলায় না তার প্রভাব আর জানা যায় না।",
+       "en": "Fixed or random? Random effects save information and allow variables that never change, such as distance to the sea. But they assume that places are like a random sample and that their hidden features are unrelated to X (p. 55). Elhorst argues that spatial studies usually cover every unit of an unbroken area, so each place represents only itself, and fixed effects are generally more suitable (p. 56). The price is that nothing can be said about features that never change."
+      },
+      {
+       "bn": "সময়-প্রভাব নিয়ে আরেকটি কথা আছে। এটি বাদ দিলে স্থানিক সহগ ০.৪৫ পর্যন্ত বেড়ে যেতে পারে, কারণ জাতীয় ধাক্কাকে তখন প্রতিবেশীর প্রভাব বলে মনে হয় (পৃ. ৫৯)। আর গিবনস ও ওভারম্যান মনে করিয়ে দেন, ব্যবধান নেওয়া বা স্থির প্রভাব বসালেই প্রতিফলন সমস্যা মেটে না (Gibbons and Overman 2010, পৃ. ১৩)।",
+       "en": "Time effects raise a second issue. Leaving them out can push the spatial coefficient up by as much as 0.45, because a national shock looks like neighbours influencing each other (p. 59). And Gibbons and Overman note that differencing and fixed effects do not by themselves solve the reflection problem (Gibbons and Overman 2010, p. 13)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিবছর একই জায়গার একই সূচক সংগ্রহ করুন। একটি বড় জরিপের চেয়ে নিয়মিত ধারাবাহিক উপাত্ত বেশি কাজের।",
+       "en": "Collect the same indicators for the same places every year. A steady series is worth more than one large survey."
+      },
+      {
+       "bn": "এক বছরের উপাত্তে বানানো ক্রমতালিকা দেখে সাবধান থাকুন। তাতে নীতির চেয়ে মাটি আর ইতিহাসের ছাপ বেশি থাকতে পারে।",
+       "en": "Be wary of rankings from one year of data. They may reflect soil and history, not policy."
+      },
+      {
+       "bn": "জেলা-উপজেলার সীমানা বছরভেদে তুলনীয় রাখুন, বদল হলে লিখে রাখুন।",
+       "en": "Keep district boundaries comparable over time, or record every change."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "Al Mamun et al. (2024), PLoS ONE 19(3), using the official Yearbook of Agricultural Statistics",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10942088"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে এ রকম প্যানেল উপাত্ত এখনই আছে। একটি প্রকাশিত গবেষণায় সরকারি কৃষি পরিসংখ্যান বর্ষগ্রন্থ থেকে ৬৪ জেলার ধানের জমি, উৎপাদন ও ফলন নেওয়া হয়েছে, ২০০৬–০৭ থেকে ২০১৯–২০ পর্যন্ত (Al Mamun et al. 2024)। অর্থাৎ ১৪ বছর, প্রতি মৌসুমে ৮৯৬টি জেলা-বছরের তথ্য। গবেষণাটি জেলাগুলোর মানচিত্র আঁকে ও দলে ভাগ করে। এর যতটুকু আমরা পড়তে পেরেছি, তাতে উপচে পড়া প্রভাবের হিসাব নেই। তাই ধানের ফলন নিয়ে স্থানিক প্যানেল মডেল স্বাভাবিক পরের কাজ হতে পারে।",
+       "en": "Bangladesh already has panels of this kind. One published study takes rice area, output and yield for 64 districts from 2006–07 to 2019–20 out of the official Yearbook of Agricultural Statistics (Al Mamun et al. 2024). That is 14 years, or 896 district-year records for each season. The study maps and groups the districts. The part of it we could read does not estimate spillovers, so a spatial panel model of rice yields would be a natural next piece of work."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012.",
+       "en": "Gibbons, S. and Overman, H. G. (2010). Mostly Pointless Spatial Econometrics? SERC Discussion Paper 61, October 2010, London School of Economics. Page numbers are from this version. Later published in Journal of Regional Science 52(2), 2012."
+      },
+      {
+       "bn": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1",
+       "en": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1"
+      },
+      {
+       "bn": "Al Mamun, M. A. et al. (2024). Spatiotemporal mapping of rice acreage and productivity growth in Bangladesh. PLoS ONE 19(3), e0300648. doi:10.1371/journal.pone.0300648",
+       "en": "Al Mamun, M. A. et al. (2024). Spatiotemporal mapping of rice acreage and productivity growth in Bangladesh. PLoS ONE 19(3), e0300648. doi:10.1371/journal.pone.0300648"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্থির প্রভাব",
+      "en": "Fixed effects"
+     },
+     "meaning": {
+      "bn": "প্রতিটি জায়গার আলাদা ধ্রুবক, যা তার অপরিবর্তনীয় সব বৈশিষ্ট্য সরিয়ে দেয়।",
+      "en": "A separate intercept for each place, removing all it has that never changes."
+     }
+    },
+    {
+     "term": {
+      "bn": "দৈব প্রভাব",
+      "en": "Random effects"
+     },
+     "meaning": {
+      "bn": "একটি সাধারণ বণ্টন থেকে টানা মান হিসেবে ধরা ধ্রুবক।",
+      "en": "Intercepts treated as draws from a common distribution."
+     }
+    },
+    {
+     "term": {
+      "bn": "হাউসম্যান পরীক্ষা",
+      "en": "Hausman test"
+     },
+     "meaning": {
+      "bn": "দৈব প্রভাবের ওপর ভরসা করা যায় কি না, তা দেখানোর তুলনা।",
+      "en": "A comparison that shows whether random effects can be trusted."
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-spatial",
+    "x-ols",
+    "x-agri"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 3, Sections 3.1–3.5, pp. 37–61.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  },
+  {
+   "slug": "varying-coefficients-multilevel-systems",
+   "type": "topic",
+   "title": {
+    "bn": "জায়গাভেদে ভিন্ন সাড়া: পরিবর্তনশীল সহগ, স্তর ও সমীকরণ-ব্যবস্থা",
+    "en": "When places respond differently: varying coefficients, levels and systems"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "67–88",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "একটিমাত্র সহগ বলে, নীতি সব জায়গায় সমান কাজ করে। এমনটা কমই হয়। সারের ভর্তুকি শুকনো জেলায় কাজে লাগতে পারে, বন্যাপ্রবণ জেলায় কোনো ফল না-ও দিতে পারে। এটাই স্থানিক ভিন্নতা (spatial heterogeneity), স্থানিক দুই সমস্যার দ্বিতীয়টি (Anselin 1988, পৃ. ৯)। প্রথমটির সঙ্গে একে গুলিয়ে ফেলা সহজ। ভিন্ন ভিন্ন জায়গার ওপর এক নিয়ম চাপালে ভুলগুলো মানচিত্রে জড়ো হয়, আর দেখতে স্থানিক নির্ভরতার মতো লাগে (LeSage 1998, পৃ. ১৭–১৮)।",
+       "en": "A single coefficient says that a policy works equally well everywhere. That is rarely true. A fertiliser subsidy may matter in a dry district and do nothing in a flooded one. This is spatial heterogeneity, the second of the two spatial problems (Anselin 1988, p. 9). It is easily confused with the first. If one rule is forced on places that differ, the errors will cluster on the map and look like spatial dependence (LeSage 1998, pp. 17–18)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে: তিনটি পথ",
+      "en": "How it works: three responses"
+     },
+     "l": [
+      {
+       "bn": "সহগকে বদলাতে দিন। প্রতিটি জায়গাকে আলাদা সমীকরণ দিন, অথবা সোয়ামির মডেলের মতো সহগগুলোকে একটি সাধারণ গড়ের চারপাশে দৈব মান ধরুন (পৃ. ৬৮)। আলাদা সমীকরণ কাজে লাগে শুধু বছর অনেক আর জায়গা কম হলে (পৃ. ৭১)। মাঝামাঝি পথ হলো একই রকম জায়গাগুলোকে দলে ভাগ করে প্রতি দলকে একটি সমীকরণ দেওয়া (পৃ. ৭২)।",
+       "en": "Let coefficients vary. Give every place its own equation, or treat the coefficients as random draws around a common mean, as in Swamy's model (p. 68). Separate equations are useful only when there are many years and few places (p. 71). A middle way is to group similar places and give each group one equation (p. 72)."
+      },
+      {
+       "bn": "স্তরকে মান্য করুন। অঞ্চল থাকে দেশের ভেতরে, একই প্রতিষ্ঠান ভাগ করে নেয়। বহুস্তর মডেলে (multilevel model) দুই স্তরই সমীকরণে জায়গা পায় (পৃ. ৭৮)।",
+       "en": "Respect levels. Regions sit inside countries and share their institutions. A multilevel model gives both levels a place in the equation (p. 78)."
+      },
+      {
+       "bn": "একসঙ্গে হিসাব করুন। কয়েকটি ফলাফল একসঙ্গে ঠিক হলে, যেমন পৌরসভার বাজেটের নানা খাত, তাদের সমীকরণও একসঙ্গে হিসাব করা যায়, প্রতিটিতে আলাদা স্থানিক ল্যাগ রেখে (পৃ. ৮১)। এগুলোর নাম স্থানিক এসইউআর (spatial SUR, seemingly unrelated regressions) মডেল।",
+       "en": "Estimate a system. When several outcomes are decided together, such as the parts of a council budget, their equations can be estimated jointly, each with its own spatial lag (p. 81). These are spatial SUR models, short for seemingly unrelated regressions."
+      }
+     ]
+    },
+    {
+     "id": "local",
+     "h": {
+      "bn": "মানচিত্রকে ঠিক করতে দেওয়া",
+      "en": "Letting the map choose"
+     },
+     "p": [
+      {
+       "bn": "আরেকটি পথ এলহর্স্টের বইয়ের বাইরে। প্রতিটি জায়গাকে ঘিরে আলাদা রিগ্রেশন করা হয়, কাছের পর্যবেক্ষণ পায় বেশি ভার। এর নাম ভৌগোলিক ভারযুক্ত রিগ্রেশন (geographically weighted regression)। লেসেজ যেসব স্থানীয় রৈখিক পদ্ধতির কথা বলেন, এটি তার একটি (LeSage 1998, পৃ. ১২৭)। ফল হিসেবে পাওয়া যায় সহগের একটি মানচিত্র। খুঁজে দেখার জন্য পদ্ধতিটি ভালো। কিন্তু পাশাপাশি রিগ্রেশনগুলোর বেশির ভাগ উপাত্ত এক, তাই মসৃণ নকশা সহজেই দেখা দেয়, সেটাকে প্রমাণ ধরা ঠিক নয়।",
+       "en": "Another route, outside Elhorst's book, is to fit a separate regression around each place and give nearby observations more weight. This is geographically weighted regression, one of the locally linear methods LeSage describes (LeSage 1998, p. 127). Its result is a map of coefficients. It is a good way to explore, but neighbouring regressions share most of their data, so smooth patterns appear easily and should not be taken as proof."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন দুটি উদাহরণ",
+      "en": "Two new worked examples"
+     },
+     "p": [
+      {
+       "bn": "আগে স্তরের উদাহরণ। ধরুন প্রতিটি জেলার ১০টি উপজেলায় জরিপ হলো, আর একই জেলার দুই উপজেলার লুকানো কারণগুলোর পারস্পরিক সম্পর্ক ০.২। জেলা পর্যায়ে ঠিক হওয়া নীতির ক্ষেত্রে হিসাবের ভেদাঙ্ক সাধারণ সূত্রের চেয়ে ১ + ৯ × ০.২ = ২.৮ গুণ বড়। তাই আসল আদর্শ ত্রুটি দেখানো ত্রুটির প্রায় ১.৬৭ গুণ। প্রতিবেদনে t-মান ২.৫ লেখা থাকলে আসলে তা ১.৫, অর্থাৎ ফলটি আর তাৎপর্যপূর্ণ নয়। দল উপেক্ষা করলে আদর্শ ত্রুটি বেশি ছোট হয়ে যায়, এলহর্স্ট এ কথাই বলেন (পৃ. ৭৮)।",
+       "en": "Levels first. Imagine a survey of 10 upazilas in each district, and suppose the hidden factors of two upazilas in the same district have a correlation of 0.2. For a policy set at district level, the variance of the estimate is larger than the simple formula says by a factor of 1 + 9 × 0.2 = 2.8. The true standard error is therefore about 1.67 times the reported one. A result with a reported t-value of 2.5 really has a t-value of 1.5, and is no longer significant. This is what Elhorst means when he says that ignoring the grouping makes standard errors too small (p. 78)."
+      },
+      {
+       "bn": "এবার বাজেট। এক পৌরসভার হাতে ১০০ আছে, খাত তিনটি: সড়ক, স্কুল ও স্বাস্থ্য। পাশের পৌরসভাগুলো সড়ক ভালো করায় এখানকার ভোটাররাও তা চান, তাই সড়কে খরচ বাড়ে ৬। বাজেট বাঁধা, তাই স্কুল ও স্বাস্থ্য মিলিয়ে ৬ কমাতেই হবে, ধরা যাক ৪ ও ২। তিন সাড়ার যোগফল ৬ − ৪ − ২ = ০। সমীকরণ একটা একটা করে হিসাব করলে এই শর্ত চোখ এড়িয়ে যায়। একসঙ্গে করলে শর্তটি বসানো যায়।",
+       "en": "Now a budget. A town has 100 to spend on roads, schools and health. When the neighbouring towns improve their roads, voters here expect the same, so road spending rises by 6. The budget is fixed, so schools and health together must lose 6, say 4 and 2. The three responses add up to 6 − 4 − 2 = 0. Estimating the equations one at a time would miss this. A system can impose it."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "এক পরিষদ আরেক পরিষদের খরচ দেখে চলে কেন? দুটি তত্ত্ব দুই রকম চিহ্ন দেয়। বাসিন্দারা পাশের শহরের সেবা নিতে পারলে, প্রতিবেশীর খরচ বাড়লে নিজের পরিষদ কম খরচ করতে পারে। তখন সম্পর্ক ঋণাত্মক। আর ভোটাররা অন্যদের সঙ্গে তুলনা করে নিজের পরিষদকে বিচার করলে, যাকে বলে মাপকাঠি-প্রতিযোগিতা (yardstick competition), সম্পর্ক ধনাত্মক (পৃ. ৮২)। হিসাবের চিহ্নটাই তাই তত্ত্বের ছোট একটি পরীক্ষা। দ্বিতীয় বিতর্ক খরচ নিয়ে। সমৃদ্ধ মডেলে অনেক বছরের উপাত্ত লাগে। এলহর্স্ট সতর্ক করেন, একটানা এলাকার সব একক নিয়ে কাজ করলে দৈব প্রভাবের মতো দৈব সহগও মানানসই না হতে পারে (পৃ. ৭৭)।",
+       "en": "Why do councils copy each other's spending? Two theories give opposite signs. If residents can use the services of the next town, a council may spend less when its neighbours spend more, so the interaction is negative. If voters judge their council by comparing it with others, called yardstick competition, the interaction is positive (p. 82). The sign of the estimate is therefore a small test of theory. The second debate is about cost. Richer models need many years of data, and Elhorst warns that random coefficients, like random effects, may not suit data covering every unit of an unbroken area (p. 77)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "পরীক্ষামূলক প্রকল্প বড় করার আগে দেখুন, এলাকার ধরনভেদে তার প্রভাব আলাদা কি না।",
+       "en": "Before scaling up a pilot, ask whether its effect differs by type of area."
+      },
+      {
+       "bn": "নীতি জেলা পর্যায়ে ঠিক হলে প্রমাণ হিসেবে জেলা গুনুন, পরিবার নয়।",
+       "en": "When a policy is decided at district level, count districts as the evidence, not households."
+      },
+      {
+       "bn": "বাজেটের খাতগুলো একসঙ্গে দেখুন। এক খাতে বাড়া মানে আরেক খাতে কমা।",
+       "en": "Study budget heads together. More for one head is less for another."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "BBS (2024), Poverty Map of Bangladesh 2022, p. 5",
+      "u": "https://docs.wfp.org/api/documents/WFP-0000164137/download"
+     },
+     "p": [
+      {
+       "bn": "দেশে স্তরগুলো স্পষ্ট: ৬৪টি জেলার ভেতরে ৫৯০টি উপজেলা ও মহানগর থানা (BBS 2024, পৃ. ৫), গড়ে জেলাপ্রতি নয়টির কিছু বেশি। অনেক সিদ্ধান্ত হয় উপজেলার ওপরের স্তরে, তাই প্রথম উদাহরণটি এখানকার বাস্তবতার কাছাকাছি। বাজেটের উদাহরণ থেকেও গবেষণার একটি প্রশ্ন আসে: স্থানীয় কর ও খরচ ঠিক করতে পাশাপাশি পৌরসভাগুলো কি একে অন্যকে অনুসরণ করে? উত্তর পেলে বোঝা যাবে, ভোটাররা তুলনা করেন কি না, আর পৌরসভার হিসাব প্রকাশ করলে ভালো কাজের চাপ বাড়বে কি না।",
+       "en": "The country has clear levels: 590 upazilas and metropolitan thanas inside 64 districts (BBS 2024, p. 5), a little over nine per district on average. Many decisions are taken above the upazila, so the first example is close to real life here. The budget example suggests a study too: do neighbouring municipalities follow each other in setting local taxes and spending? The answer would show whether local voters compare, and whether publishing municipal accounts could raise the pressure to perform."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1",
+       "en": "Anselin, L. (1988). Spatial Econometrics: Methods and Models. Dordrecht: Kluwer. doi:10.1007/978-94-015-7799-1"
+      },
+      {
+       "bn": "LeSage, J. P. (1998). Spatial Econometrics. University of Toledo, text circulated for review, December 1998.",
+       "en": "LeSage, J. P. (1998). Spatial Econometrics. University of Toledo, text circulated for review, December 1998."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024.",
+       "en": "Bangladesh Bureau of Statistics (2024). Poverty Map of Bangladesh 2022: Small Area Estimation, District and Upazila Results. Dhaka, December 2024."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "দৈব সহগ",
+      "en": "Random coefficients"
+     },
+     "meaning": {
+      "bn": "যে সহগ একটি সাধারণ গড়ের চারপাশে ওঠানামা করে।",
+      "en": "Coefficients that vary around a common average."
+     }
+    },
+    {
+     "term": {
+      "bn": "বহুস্তর মডেল",
+      "en": "Multilevel model"
+     },
+     "meaning": {
+      "bn": "বড় এককের ভেতরে থাকা ছোট এককের মডেল।",
+      "en": "A model for units grouped inside larger units."
+     }
+    },
+    {
+     "term": {
+      "bn": "মাপকাঠি-প্রতিযোগিতা",
+      "en": "Yardstick competition"
+     },
+     "meaning": {
+      "bn": "প্রতিবেশী সরকারের সঙ্গে তুলনা করে ভোটারদের নিজের সরকারকে বিচার করা।",
+      "en": "Voters judging their government by comparing it with its neighbours."
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-spatial",
+    "t-fis",
+    "x-public"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 3, Sections 3.7–3.9, pp. 67–88.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  },
+  {
+   "slug": "dynamic-spatial-panels",
+   "type": "topic",
+   "title": {
+    "bn": "গতিশীল স্থানিক প্যানেল: স্বল্পমেয়াদ, দীর্ঘমেয়াদ ও স্থিতিশীলতা",
+    "en": "Dynamic spatial panels: short run, long run and stability"
+   },
+   "authors": "J. Paul Elhorst",
+   "bookPages": "95–117",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "প্রভাব পড়তে সময় লাগে। নতুন সড়ক এ বছর ব্যবসা বদলায়, পরের বছর বিনিয়োগ, দশ বছর পরে মানুষের বসতি। এর মধ্যে বদলটা অন্য জায়গাতেও ছড়ায়। গতিশীল স্থানিক প্যানেল (dynamic spatial panel) সময় ও স্থান, দুই পথের চলাকে এক সমীকরণে ধরে। এলহর্স্টের বইয়ে এটি তৃতীয় ও নতুনতম প্রজন্মের মডেল (পৃ. ২)।",
+       "en": "Effects take time. A new road changes trade this year, investment next year and settlement ten years later. Meanwhile the change is spreading to other places. A dynamic spatial panel follows both movements, through time and across space, in one equation. It is the third and newest generation of models in Elhorst's book (p. 2)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মূল সমীকরণ Yₜ = τYₜ₋₁ + δWYₜ + ηWYₜ₋₁ + Xₜβ₁ + WXₜβ₂ + vₜ (পৃ. ১০৬)। τ হলো অভ্যাস, অর্থাৎ গত বছরের কতটা থেকে যায়। δ হলো প্রতিবেশীদের এ বছরের প্রভাব, আর η প্রতিবেশীদের গত বছরের প্রভাব।",
+       "en": "The core equation is Yₜ = τYₜ₋₁ + δWYₜ + ηWYₜ₋₁ + Xₜβ₁ + WXₜβ₂ + vₜ (p. 106). The coefficient τ is habit: how much of last year stays. δ is this year's influence from neighbours, and η is the influence of the neighbours' last year."
+      },
+      {
+       "bn": "এখান থেকে দুই ধরনের প্রভাব মেলে (পৃ. ১০৬)। স্বল্পমেয়াদে (I − δW)⁻¹(β₁ + β₂W)। দীর্ঘমেয়াদে, সময় ও স্থানের সব প্রতিধ্বনি থিতিয়ে গেলে, [(1 − τ)I − (δ + η)W]⁻¹(β₁ + β₂W)। প্রতিটি প্রত্যক্ষ ও পরোক্ষ অংশে ভাগ হয়, তাই এক মডেল থেকে চারটি উত্তর পাওয়া যায়।",
+       "en": "Two sets of effects follow (p. 106). In the short run they are (I − δW)⁻¹(β₁ + β₂W). In the long run, after all echoes in time and space have settled, they are [(1 − τ)I − (δ + η)W]⁻¹(β₁ + β₂W). Each splits into a direct and an indirect part, so one model gives four answers."
+      },
+      {
+       "bn": "দীর্ঘমেয়াদি প্রভাব থাকে শুধু ব্যবস্থাটি স্থিতিশীল হলে। সাধারণ ক্ষেত্রে, সারি-স্বাভাবিক ভার আর ধনাত্মক সহগ থাকলে, এর মানে τ + δ + η < 1 (পৃ. ১১০)। অভ্যাস জোরালো হলে প্রতিবেশীর জোরালো প্রভাবের জায়গা কমে (পৃ. ৯৮)।",
+       "en": "The long run exists only if the system is stable. In the usual case, with row-normalised weights and positive coefficients, this means τ + δ + η < 1 (p. 110). Strong habit leaves less room for strong neighbour effects (p. 98)."
+      },
+      {
+       "bn": "শর্ত না মিললে একটি উপায় হলো প্রতিটি জায়গার মান থেকে প্রতিবেশীদের গড় বাদ দিয়ে সেই ব্যবধান নিয়ে মডেল করা। একে বলে স্থানিক প্রথম ব্যবধান (spatial first-differencing)। যে অভিন্ন ওঠানামা ব্যবস্থাটিকে অস্থির করেছিল, তা এতে সরে যায় (পৃ. ১১০)।",
+       "en": "When the condition fails, one remedy is to subtract from each place the average of its neighbours and model the gaps. This is called spatial first-differencing, and it removes the common movement that made the system unstable (p. 110)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "আবার একসারিতে তিনটি কাল্পনিক জেলা, মাঝেরটি দুই প্রতিবেশীকে অর্ধেক করে ভার দেয়। ধরা যাক τ = 0.5, δ = 0.2, η = 0.1, β₁ = 1, β₂ = 0.2। X সব জায়গায় এক একক বেড়ে সেখানেই থাকল। প্রথম বছরে ফলাফল বাড়ে ১.২ ÷ ০.৮ = ১.৫, এর ১.০৬ প্রত্যক্ষ আর ০.৪৪ পরোক্ষ। দীর্ঘমেয়াদে বাড়ে ১.২ ÷ ০.২ = ৬, সমান দুই ভাগে ৩ ও ৩।",
+       "en": "Return to three imaginary districts in a row, where the middle one gives half its weight to each neighbour. Take τ = 0.5, δ = 0.2, η = 0.1, β₁ = 1 and β₂ = 0.2. Suppose X rises by one unit everywhere and stays up. In the first year the outcome rises by 1.2 ÷ 0.8 = 1.5, of which 1.06 is direct and 0.44 indirect. In the long run it rises by 1.2 ÷ 0.2 = 6, split evenly into 3 and 3."
+      },
+      {
+       "bn": "শেষ ফলের মতো পথটাও জরুরি। দুই বছর পরে লাভ ২.৬৩, তিন বছরে ৩.৪৭, পাঁচ বছরে ৪.৫৮। প্রথম বছরেই মূল্যায়ন করলে চূড়ান্ত লাভের মাত্র চার ভাগের এক ভাগ ধরা পড়বে, উপচে পড়া প্রভাবের বেশির ভাগই বাদ যাবে। এবার η বাড়িয়ে ০.১ থেকে ০.২৫ করুন। τ + δ + η দাঁড়ায় ০.৯৫, আর দীর্ঘমেয়াদি প্রভাব ৬ থেকে লাফিয়ে হয় ২৪। স্থিতিশীলতার সীমার কাছে গেলে একটি সহগের ছোট ভুলেও উত্তর বিপুল বদলে যায়।",
+       "en": "The path matters as much as the end. After two years the gain is 2.63, after three 3.47, after five 4.58. An evaluation held in year one would report a quarter of the final benefit and miss most of the spillover. Now raise η from 0.1 to 0.25. The sum τ + δ + η becomes 0.95, and the long-run effect jumps from 6 to 24. Near the edge of stability, a small error in one coefficient changes the answer enormously."
+      }
+     ]
+    },
+    {
+     "id": "debate",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "মডেল কতটা সরল করা উচিত? β₂ = 0 বা δ = 0 ধরলে হিসাব সহজ হয়। কিন্তু প্রথমটিতে সব চলকের পরোক্ষ ও প্রত্যক্ষ প্রভাবের অনুপাত এক হয়ে যায়, দ্বিতীয়টিতে স্বল্পমেয়াদে বৈশ্বিক প্রভাব আর থাকে না (পৃ. ১০৭)। এলহর্স্টের মনে হয়, সবচেয়ে কম বাধা দেয় η = 0, তবে তিনি আরও প্রমাণ চান (পৃ. ১০৭)। হিসাবেরও নিজস্ব ফাঁদ আছে। স্থান-প্রভাব থাকলে গত বছরের ফলাফল ত্রুটিপদের সঙ্গে জড়িয়ে যায়। এর নাম নিকেল পক্ষপাত (Nickell bias), বছরের সংখ্যা বাড়লে তবেই এটি কমে (পৃ. ১০১)। সংশোধিত সর্বোচ্চ সম্ভাবনা, জিএমএম ও বেইজীয় পদ্ধতি এখন আছে, তবে সব সমস্যা মেটেনি (পৃ. ১১৬)।",
+       "en": "How much should the model be simplified? Setting β₂ = 0 or δ = 0 makes estimation easier, but the first forces the same ratio of indirect to direct effects on every variable and the second rules out global spillovers in the short run (p. 107). To Elhorst, η = 0 seems the least restrictive choice, though he asks for more evidence (p. 107). Estimation has its own trap. With place effects, last year's outcome is tied to the error term, and the resulting Nickell bias shrinks only as the number of years grows (p. 101). Corrected maximum likelihood, GMM and Bayesian methods now exist, but not all problems are solved (p. 116)."
+      },
+      {
+       "bn": "এক বছরের উপাত্ত কি গতির কথা কিছু বলে? লেসেজের পরামর্শ, এক সময়ের উপাত্তে পাওয়া প্রভাবকে দুটি স্থির অবস্থার তুলনা হিসেবে পড়ুন, তাৎক্ষণিক প্রভাব হিসেবে নয় (LeSage 2014, পৃ. ১৮)।",
+       "en": "Does a single year of data say anything about dynamics? LeSage suggests reading cross-section spillovers as a comparison of two resting points, not as instant effects (LeSage 2014, p. 18)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতির জন্য শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রভাব কোন গতিতে আসবে তা ভেবে মূল্যায়নের তারিখ ঠিক করুন, আর কয়েক বছর পরে আবার দেখার ব্যবস্থা রাখুন।",
+       "en": "Fix the evaluation date to the expected path of effects, and plan a second look some years later."
+      },
+      {
+       "bn": "স্বল্প ও দীর্ঘমেয়াদি প্রভাব আলাদা করে চান, নিজের এলাকার জন্য এবং প্রতিবেশীর জন্যও।",
+       "en": "Ask for short-run and long-run effects separately, for the place itself and for its neighbours."
+      },
+      {
+       "bn": "সহগগুলোর যোগফল একের কাছাকাছি হলে খুব বড় দীর্ঘমেয়াদি সংখ্যাকে সন্দেহের চোখে দেখুন।",
+       "en": "Treat very large long-run figures with suspicion if the coefficients add up to nearly one."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের প্রেক্ষাপট",
+      "en": "Relevance to Bangladesh"
+     },
+     "own": true,
+     "src": {
+      "t": "Al Mamun et al. (2024), PLoS ONE 19(3), using the official Yearbook of Agricultural Statistics",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10942088"
+     },
+     "p": [
+      {
+       "bn": "আল মামুন ও সহলেখকেরা (Al Mamun et al. 2024) যে সরকারি ধান-উপাত্ত ব্যবহার করেছেন, তাতে ৬৪ জেলার ১৪ বছরের তথ্য আছে। নতুন জাতের বীজ অনেক সময় এক কৃষক থেকে আরেক কৃষকে ছড়ায়। তাই অভ্যাস, প্রতিবেশী ও সময় তিনটিই এখানে কাজ করে, আর গতিশীল মডেল এ প্রশ্নের সঙ্গে ভালো মেলে। তবে ১৪ বছর কম সময়। পক্ষপাতের মাত্রা ১ ÷ ১৪, অর্থাৎ প্রায় ৭ শতাংশের কাছাকাছি, তাই সংশোধিত পদ্ধতি দরকার। বড় প্রকল্পে শুরুর অবস্থার তথ্য আর প্রতিবছরের উপজেলা-উপাত্ত রাখলে পরে এসব প্রভাব মাপা যাবে।",
+       "en": "The official rice series used by Al Mamun et al. (2024) covers 14 years for 64 districts. A new seed variety often moves from farmer to farmer, so habit, neighbours and time are all at work, and a dynamic model fits the question well. But 14 years is short. The bias is of the order of 1 ÷ 14, or about 7 per cent, so a corrected method is needed. For large projects, a baseline and yearly upazila data from the start would let such effects be measured later."
+      }
+     ]
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত সূত্র",
+      "en": "Sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer.",
+       "en": "Elhorst, J. P. (2014). Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. SpringerBriefs in Regional Science. Heidelberg: Springer."
+      },
+      {
+       "bn": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32.",
+       "en": "LeSage, J. P. (2014). What Regional Scientists Need to Know about Spatial Econometrics. The Review of Regional Studies 44(1), 13–32."
+      },
+      {
+       "bn": "Al Mamun, M. A. et al. (2024). Spatiotemporal mapping of rice acreage and productivity growth in Bangladesh. PLoS ONE 19(3), e0300648. doi:10.1371/journal.pone.0300648",
+       "en": "Al Mamun, M. A. et al. (2024). Spatiotemporal mapping of rice acreage and productivity growth in Bangladesh. PLoS ONE 19(3), e0300648. doi:10.1371/journal.pone.0300648"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্বল্পমেয়াদি প্রভাব",
+      "en": "Short-run effect"
+     },
+     "meaning": {
+      "bn": "স্থানিক প্রতিধ্বনিসহ একই সময়ের মধ্যে আসা বদল।",
+      "en": "The change in the same period, spatial echoes included."
+     }
+    },
+    {
+     "term": {
+      "bn": "দীর্ঘমেয়াদি প্রভাব",
+      "en": "Long-run effect"
+     },
+     "meaning": {
+      "bn": "সব সমন্বয় শেষ হওয়ার পরের বদল।",
+      "en": "The change after all adjustments have finished."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থিতিশীলতার শর্ত",
+      "en": "Stability condition"
+     },
+     "meaning": {
+      "bn": "যে সীমা মানলে প্রতিধ্বনি অসীমভাবে বাড়তে পারে না।",
+      "en": "The limit that keeps echoes from growing without end."
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-spatial",
+    "x-ts",
+    "x-dev"
+   ],
+   "source": "Elhorst, J. Paul (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels. 1st edition. SpringerBriefs in Regional Science. Heidelberg: Springer. Chapter 4, pp. 95–117.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-642-40340-8"
+  }
+ ]
+}

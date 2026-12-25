@@ -18,6 +18,25 @@
    "licence": "CC BY-NC 4.0",
    "file": "books/the-london-consensus.json",
    "pages": 18
+  },
+  {
+   "slug": "spatial-econometrics",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "স্থানিক অর্থমিতি: ক্রস-সেকশন উপাত্ত থেকে স্থানিক প্যানেল",
+    "en": "Spatial Econometrics: From Cross-Sectional Data to Spatial Panels"
+   },
+   "authors": "J. Paul Elhorst",
+   "year": 2014,
+   "publisher": "Springer, Heidelberg",
+   "field": {
+    "bn": "অর্থমিতি",
+    "en": "Econometrics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/spatial-econometrics.json",
+   "pages": 8
   }
  ]
 }
