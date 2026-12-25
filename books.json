@@ -56,6 +56,25 @@
    "licence": "All rights reserved",
    "file": "books/behavioural-economics-bleichrodt.json",
    "pages": 9
+  },
+  {
+   "slug": "climate-adaptation-handbook",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "জলবায়ু পরিবর্তনে অভিযোজনের অর্থনীতি: রাউটলেজ হ্যান্ডবুক",
+    "en": "Routledge Handbook of the Economics of Climate Change Adaptation"
+   },
+   "authors": "Anil Markandya, Ibon Galarraga and Elisa Sainz de Murieta (eds)",
+   "year": 2014,
+   "publisher": "Routledge, London and New York",
+   "field": {
+    "bn": "পরিবেশ অর্থনীতি",
+    "en": "Environmental economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/climate-adaptation-handbook.json",
+   "pages": 13
   }
  ]
 }

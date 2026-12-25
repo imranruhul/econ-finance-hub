@@ -1,0 +1,3184 @@
+{
+ "slug": "climate-adaptation-handbook",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "জলবায়ু পরিবর্তনে অভিযোজনের অর্থনীতি: রাউটলেজ হ্যান্ডবুক",
+  "en": "Routledge Handbook of the Economics of Climate Change Adaptation"
+ },
+ "authors": "Anil Markandya, Ibon Galarraga and Elisa Sainz de Murieta (eds)",
+ "year": 2014,
+ "edition": "1st edition",
+ "publisher": "Routledge, London and New York",
+ "isbn": "978-0-415-63311-6",
+ "doi": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "কার্বন নিঃসরণ দ্রুত কমলেও জলবায়ুর কিছু পরিবর্তন আর ঠেকানো যাবে না। মানুষ, প্রতিষ্ঠান ও সরকার কীভাবে তার সঙ্গে খাপ খাইয়ে নেবে, তাতে কত খরচ, আর ভবিষ্যৎ অস্পষ্ট থাকলে ভালো সিদ্ধান্ত কীভাবে নেওয়া যায়, সেটিই এ বইয়ের প্রশ্ন। অনিল মার্কান্ডিয়া, ইবন গালারাগা ও এলিসা সাইনস দে মুরিয়েতা অর্থনীতিবিদ ও নীতি গবেষকদের একত্র করে ২১টি অধ্যায়ে এর উত্তর খুঁজেছেন।",
+   "en": "Even if emissions fall fast, some climate change is already on its way. This handbook asks how people, firms and governments can adapt to it, what that costs, and how to choose well when the future is unclear. Anil Markandya, Ibon Galarraga and Elisa Sainz de Murieta brought together economists and policy researchers to answer in 21 chapters."
+  },
+  {
+   "bn": "প্রথম ভাগে আছে মূল অর্থনৈতিক ধারণা। দ্বিতীয় ভাগে অনিশ্চয়তা, ন্যায্যতা, বাট্টাকরণ ও মডেল। তৃতীয় ভাগে প্রকৃতি, জ্বালানি, পানি, কৃষি, উপকূল, স্বাস্থ্য ও বন্যা। শেষ ভাগে দ্রুত বর্ধনশীল, নিম্ন আয়ের ও ধনী দেশ, প্রযুক্তি এবং দুর্যোগঝুঁকি। বইয়ের তথ্য মোটামুটি ২০১৪ সালের, তাই দরকারি জায়গায় এই পাতাগুলোতে নতুন সূত্র যোগ করা হয়েছে।",
+   "en": "The first part sets out the basic economics. The second deals with uncertainty, fairness, discounting and models. The third looks at nature, energy, water, farming, coasts, health and floods. The last covers fast-growing, low-income and rich countries, technology and disaster risk. The figures date from about 2014, so these pages add newer sources where they matter."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "পানি, কৃষি, স্বাস্থ্য, জ্বালানি বা স্থানীয় সরকার খাতে যাঁরা প্রকল্প তৈরি বা মূল্যায়ন করেন সেই কর্মকর্তা, পরিবেশ ও সরকারি অর্থনীতির শিক্ষার্থী, এবং কারিগরি নির্দেশিকা পড়ার আগে সহজ একটি শুরু চান এমন প্রশিক্ষণার্থী। ব্যষ্টিক অর্থনীতির প্রাথমিক ধারণা আর বর্তমান মূল্যের (present value) ধারণা থাকলেই চলবে।",
+  "en": "Officials who prepare or appraise projects in water, farming, health, energy or local government; students of environmental and public economics; and trainees who need a clear start before reading technical guidance. Basic microeconomics and the idea of present value are enough."
+ },
+ "summary": [
+  {
+   "bn": "অভিযোজন (adaptation) মানে নিজেদের কাজের ধরন বদলানো, যাতে বদলে যাওয়া জলবায়ু কম ক্ষতি করে, আর সুযোগ থাকলে তা কাজে লাগানো। বইটি একে অর্থনৈতিক সিদ্ধান্ত হিসেবে দেখে। প্রতিটি পদক্ষেপের খরচ আছে, লাভও আছে। লাভের বড় অংশ হলো এড়ানো ক্ষতি, আর যা-ই করা হোক কিছু ক্ষতি থেকেই যাবে। অভিযোজনের অনেকটাই ব্যক্তিগত: যে কৃষক বীজ বদলান, লাভ তাঁরই। কিন্তু বন্যার সতর্কবার্তা, গবেষণা বা বাঁধের সুফল সবাই ভাগ করে নেয়। বাজার এগুলো যথেষ্ট জোগায় না, তাই রাষ্ট্রকে এগিয়ে আসতে হয়।",
+   "en": "Adaptation means changing what we do so that a changing climate hurts less, or helps where it can. The book treats it as an economic choice. Each step has a cost and a benefit, the benefit is mostly damage avoided, and some damage will remain whatever we do. Much adaptation is private: a farmer who changes seed gains directly. Other parts, such as flood warnings, research and embankments, are shared, so markets supply too little and the state has to act."
+  },
+  {
+   "bn": "সবচেয়ে কঠিন সমস্যা অনিশ্চয়তা। একটি জেলায় জলবায়ু কত দ্রুত বদলাবে, কিংবা ৫০ বছর পর সেখানকার মানুষ কীভাবে বাঁচবে, আমরা জানি না। লেখকেরা তাই এমন পদক্ষেপ পছন্দ করেন, যা নানা রকম ভবিষ্যতে মোটামুটি কাজ করে, পরে বদলানো যায় এবং আজও কিছু সুফল দেয়। বন্দর, সেতু বা বাঁধের মতো দীর্ঘস্থায়ী কাজই কঠিন, কারণ একবার ভুল হলে তার জের চলে কয়েক দশক।",
+   "en": "The hardest problem is uncertainty. We do not know how fast the climate will change in one district, or how people will live there in 50 years. The authors therefore prefer choices that work tolerably well in many futures, that can be changed later, and that bring gains today. Long-lived works such as ports, bridges and dams are the difficult cases, because a mistake lasts for decades."
+  },
+  {
+   "bn": "টাকার অঙ্কই একমাত্র মাপকাঠি নয়। মোট লাভের মতোই জরুরি প্রশ্ন, কে লাভ পেল আর কে খরচ দিল। যে যোগফল গরিব মানুষের ক্ষতি আড়াল করে, তা ভুল পথ দেখাতে পারে। ভবিষ্যতের মানুষ কতটা গুরুত্ব পাবে, তা ঠিক করে বাট্টার হার (discount rate)। বড় মডেল খরচ ও ক্ষতির মোটামুটি মাত্রা বোঝায়, নিখুঁত পূর্বাভাস দেয় না।",
+   "en": "Money is not the only measure. Who gains and who pays matters as much as the total, and a sum that hides losses for the poor can mislead. The choice of discount rate decides how much weight people in the future receive. Large models help to show orders of magnitude, but they are not precise forecasts."
+  },
+  {
+   "bn": "খাতভিত্তিক অধ্যায়গুলো ভিন্ন পথে প্রায় একই জায়গায় পৌঁছায়। সুস্থ প্রতিবেশব্যবস্থা (ecosystem) দেয়াল আর পাম্পের পাশে থেকে কাজ করতে পারে। পানির জোগান যত জরুরি, পানি ভাগের নিয়মও ততটাই। কৃষক নিজে থেকেই মানিয়ে নেন, তবে তাঁর গবেষণা, ঋণ ও বিমা দরকার। ঘনবসতির উপকূলে সুরক্ষা সাধারণত লাভজনক। আগাম সতর্কতা ও মৌলিক জনস্বাস্থ্যসেবা বড় সুফল দেয়, আর বিদ্যুৎব্যবস্থাকে চরম দুর্যোগের জন্য তৈরি থাকতে হয়।",
+   "en": "The sector chapters reach similar conclusions by different roads. Healthy ecosystems can work beside walls and pumps. Water rules matter as much as water supply. Farmers adjust on their own, but need research, credit and insurance. On crowded coasts protection usually pays. Early warning and basic public health give large returns, and power systems must be ready for extreme events."
+  },
+  {
+   "bn": "শেষ বার্তাটি উন্নয়ন ও প্রতিষ্ঠান নিয়ে। দরিদ্র দেশের মৌলিক সেবায় পুরোনো ঘাটতি আছে, তার ওপর যোগ হয়েছে নতুন জলবায়ুঝুঁকি। অথচ এ সমস্যার জন্য তাদের দায় সামান্য। তাই বাইরের সহায়তা শুধু অনুদান নয়, ন্যায্যতারও প্রশ্ন। ভালো অভিযোজনের বড় অংশই আসলে জলবায়ুর কথা মাথায় রেখে করা ভালো উন্নয়ন। এর জন্য চাই স্থানীয় ও জাতীয় সরকারের স্পষ্ট দায়িত্ব, আর এমন বাজেট, যা দুর্যোগ আসার আগেই প্রস্তুত থাকে।",
+   "en": "The final message is about development and institutions. Poor countries face an old gap in basic services as well as new climate risk, and they did little to cause it, so outside support is a matter of fairness as well as aid. Good adaptation is mostly good development done with the climate in mind. It needs clear roles for local and national government, and a budget that prepares for disasters before they arrive."
+  }
+ ],
+ "summarySource": {
+  "bn": "২১টি অধ্যায় (পৃ. ৩–৪৩৬) পড়ে নিজের ভাষায় লেখা। বইটির সর্বস্বত্ব সংরক্ষিত, তাই হাবে শুধু বিষয়ভিত্তিক পাতা আছে, বইয়ের লেখা, সারণি বা চিত্র নেই।",
+  "en": "Based on all 21 chapters, pp. 3–436, in our own words. The book is under full copyright, so the hub carries topic pages and no text, tables or figures from it."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "জলবায়ু পরিবর্তনে অভিযোজনের অর্থনীতি: ভূমিকা",
+    "en": "An introduction to the economics of adaptation to climate change"
+   },
+   "authors": "Elisa Sainz de Murieta, Ibon Galarraga and Anil Markandya",
+   "startPage": 3,
+   "page": "what-adaptation-economics-asks"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "অভিযোজন অর্থনীতির বর্তমান জ্ঞান",
+    "en": "State of the art on the economics of adaptation"
+   },
+   "authors": "Clemens Heuson, Erik Gawel and Paul Lehmann",
+   "startPage": 27,
+   "page": "what-adaptation-economics-asks"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "অভিযোজনে আন্তর্জাতিক সহযোগিতা",
+    "en": "International cooperation on adaptation to climate change"
+   },
+   "authors": "Jonathan Pickering and Dirk Rübbelke",
+   "startPage": 56,
+   "page": "international-adaptation-finance"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "অভিযোজন ও প্রশমনের সমন্বয় এবং রেড প্লাসের জটিলতা",
+    "en": "Synergies between adaptation and mitigation and the complexity of REDD+"
+   },
+   "authors": "Asbjørn Aaheim and Jorge H. García",
+   "startPage": 79,
+   "page": "nature-based-adaptation-and-forests"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "কর্মসূচি ও প্রকল্প মূল্যায়নে জলবায়ু পরিবর্তন: অনিশ্চয়তার কৌশল",
+    "en": "Incorporating climate change into adaptation programmes and project appraisal: Strategies for uncertainty"
+   },
+   "authors": "Anil Markandya",
+   "startPage": 97,
+   "page": "deciding-under-uncertainty"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "বণ্টনগত প্রভাব: দেশের ভেতরে, দেশে দেশে ও প্রজন্মে প্রজন্মে ন্যায্যতা",
+    "en": "Distributional impacts: Intra-national, international and inter-temporal aspects of equity in adaptation"
+   },
+   "authors": "Alistair Hunt and Julia Ferguson",
+   "startPage": 120,
+   "page": "fairness-who-pays-who-gains"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "বাট্টাকরণ",
+    "en": "Discounting"
+   },
+   "authors": "Ben Groom",
+   "startPage": 138,
+   "page": "discounting-the-future"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "প্রশমন ও অভিযোজন কৌশলে অর্থনৈতিক মডেলের ভূমিকা",
+    "en": "The role of economic modelling for climate change mitigation and adaptation strategies"
+   },
+   "authors": "Francesco Bosello",
+   "startPage": 169,
+   "page": "modelling-and-costing-adaptation"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "প্রতিবেশভিত্তিক অভিযোজন",
+    "en": "Ecosystem-based adaptation"
+   },
+   "authors": "Elena Ojea",
+   "startPage": 193,
+   "page": "nature-based-adaptation-and-forests"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "জলবায়ু পরিবর্তন ও জ্বালানি খাত: প্রভাব ও অভিযোজন",
+    "en": "Climate change and the energy sector: Impacts and adaptation"
+   },
+   "authors": "Alberto Ansuategi",
+   "startPage": 213,
+   "page": "energy-and-technology"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "কৃষির জন্য পানি: নীতির দৃষ্টিতে অভিযোজন",
+    "en": "Water for agriculture: Some thoughts on adaptation to climate change from a policy perspective"
+   },
+   "authors": "Luis Garrote, Ana Iglesias and Alberto Garrido",
+   "startPage": 228,
+   "page": "water-agriculture-and-food"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "কৃষিতে অভিযোজন",
+    "en": "Adaptation in agriculture"
+   },
+   "authors": "Doan Nainggolan, Mette Termansen and Marianne Zandersen",
+   "startPage": 244,
+   "page": "water-agriculture-and-food"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "উপকূলে অভিযোজন",
+    "en": "Adaptation in coastal areas"
+   },
+   "authors": "Iñigo J. Losada and Pedro Díaz-Simal",
+   "startPage": 261,
+   "page": "coasts-and-flood-risk"
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "জলবায়ু অভিযোজন ও মানুষের স্বাস্থ্য",
+    "en": "Climate change adaptation and human health"
+   },
+   "authors": "Aline Chiabai and Joseph V. Spadaro",
+   "startPage": 273,
+   "page": "protecting-health"
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "জলবায়ুর প্রভাব ও অভিযোজন মডেলে বহুখাতভিত্তিক দৃষ্টি",
+    "en": "Multi-sectoral perspective in modelling of climate impacts and adaptation"
+   },
+   "authors": "Miles Perry and Juan Carlos Ciscar",
+   "startPage": 301,
+   "page": "modelling-and-costing-adaptation"
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "বন্যাঝুঁকি ব্যবস্থাপনা: জল-অর্থনৈতিক পদ্ধতিতে প্রতিরোধের মূল্যায়ন",
+    "en": "Flood risk management: Assessment for prevention with hydro-economic approaches"
+   },
+   "authors": "Sébastien Foudi and Nuria Osés-Eraso",
+   "startPage": 317,
+   "page": "coasts-and-flood-risk"
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "দ্রুত বর্ধনশীল দেশ ও অভিযোজন",
+    "en": "Fast-growing countries and adaptation"
+   },
+   "authors": "Yan Zheng and Jiahua Pan",
+   "startPage": 337,
+   "page": "development-cities-and-local-government"
+  },
+  {
+   "n": 18,
+   "title": {
+    "bn": "নিম্ন আয়ের দেশে অভিযোজনের অর্থনীতি",
+    "en": "Economics of adaptation in low-income countries"
+   },
+   "authors": "Rodney Lunduka, Saleemul Huq, Muyeye Chambwera, Mintewab Bezabih and Corinne Baulcomb",
+   "startPage": 360,
+   "page": "development-cities-and-local-government"
+  },
+  {
+   "n": 19,
+   "title": {
+    "bn": "উন্নত দেশে আঞ্চলিক ও স্থানীয় অভিযোজন নীতি",
+    "en": "Regional and local climate change adaptation policies in developed countries"
+   },
+   "authors": "Valentine van Gameren",
+   "startPage": 380,
+   "page": "development-cities-and-local-government"
+  },
+  {
+   "n": 20,
+   "title": {
+    "bn": "অভিযোজনে প্রযুক্তির ভূমিকা",
+    "en": "The role of technology in adaptation"
+   },
+   "authors": "John M. Callaway",
+   "startPage": 395,
+   "page": "energy-and-technology"
+  },
+  {
+   "n": 21,
+   "title": {
+    "bn": "দুর্যোগঝুঁকি ব্যবস্থাপনা ও চরম ঘটনায় অভিযোজন: জাতীয় অর্থনৈতিক ও রাজস্ব নীতির কেন্দ্রে",
+    "en": "Disaster risk management and adaptation to extreme events: Placing disaster risk management at the heart of national economic and fiscal policy"
+   },
+   "authors": "Tom Mitchell, Reinhard Mechler and Katie Peters",
+   "startPage": 417,
+   "page": "disaster-risk-and-public-finance"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "what-adaptation-economics-asks",
+   "type": "topic",
+   "title": {
+    "bn": "অভিযোজন অর্থনীতির প্রশ্ন: ব্যক্তির সিদ্ধান্ত ও রাষ্ট্রের ভূমিকা",
+    "en": "What adaptation economics asks: private choice and the public role"
+   },
+   "authors": "Elisa Sainz de Murieta, Ibon Galarraga, Anil Markandya, Clemens Heuson, Erik Gawel, Paul Lehmann and John M. Callaway",
+   "bookPages": "3–55, 395–416",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "অভিযোজন (adaptation) হলো আচরণ, যন্ত্রপাতি বা নিয়মে এমন পরিবর্তন, যা বদলে যাওয়া জলবায়ুর ক্ষতি কমায় বা নতুন সুযোগ কাজে লাগায়। প্রশমন (mitigation) আলাদা জিনিস, তাতে নিঃসরণ কমানো হয়। প্রশমনের সুফল পায় সারা পৃথিবী, তাই প্রতিটি দেশ অন্যের অপেক্ষায় থাকতে চায়। অভিযোজনের সুফল বেশির ভাগই স্থানীয়, অনেক সময় একেবারে ব্যক্তিগত (পৃ. ৩২–৩৩)।",
+       "en": "Adaptation is any change in behaviour, equipment or rules that lowers the harm from a changing climate or uses a new opportunity. It differs from mitigation, which cuts emissions. The benefits of mitigation are shared by the whole world, so every country is tempted to wait for others. The benefits of adaptation are mostly local, and often private (pp. 32–33)."
+      },
+      {
+       "bn": "কাজটা বুঝতে দুটি ধারণা কাজে লাগে। অভিযোজন ঘাটতি (adaptation deficit) মানে কোনো এলাকা আজকের জলবায়ুর জন্যই ঠিকমতো তৈরি নয়। অপ-অভিযোজন (maladaptation) মানে এমন পদক্ষেপ, যা অন্য জায়গায় বা পরে ঝুঁকি বাড়ায়, কিংবা মানুষকে ভুল পথে আটকে ফেলে (পৃ. ৪–৫)।",
+       "en": "Two ideas help to define the task. An adaptation deficit means a place is not well prepared even for today's climate. Maladaptation means a step that raises risk elsewhere or later, or locks people into a bad path (pp. 4–5)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতিবিদেরা তিনটি অঙ্ক তুলনা করেন: কিছু না করলে ক্ষতি, ব্যবস্থা নেওয়ার খরচ, আর তারপরও যে ক্ষতি থেকে যায়। লক্ষ্য ক্ষতি শূন্যে নামানো নয়। আরও এক টাকা খরচে যখন এক টাকার কম ক্ষতি এড়ানো যায়, সেখানেই থামতে হয়। বইটি সতর্ক করে, থেকে যাওয়া ক্ষতি দীর্ঘমেয়াদি মোট প্রভাবের দুই-তৃতীয়াংশ পর্যন্ত হতে পারে (পৃ. ৯)।",
+       "en": "Economists compare three amounts: damage with no action, the cost of acting, and the damage that remains afterwards. The aim is not zero damage. It is to stop where one more unit of spending avoids less than it costs. The book warns that remaining damage could be as much as two-thirds of long-term impacts (p. 9)."
+      },
+      {
+       "bn": "ব্যক্তিগত পদক্ষেপে প্রত্যেকে নিজের খরচ আর লাভ মিলিয়ে দেখেন। কিন্তু নালার মতো যৌথ জিনিসে আগে সব ব্যবহারকারীর লাভ যোগ করতে হয়, তারপর খরচের সঙ্গে তুলনা (পৃ. ৩৫)। কঠিন ব্যবস্থা (hard measures) মানে নির্মাণকাজ। নরম ব্যবস্থা (soft measures) হলো নিয়ম, তথ্য ও প্রশিক্ষণ, এগুলো পরে বদলানো সহজ (পৃ. ১১–১২)। সময়ও জরুরি। প্রতিষ্ঠান শুরুতে শুধু দৈনন্দিন উপকরণ বদলাতে পারে, পরে ভবন ও যন্ত্র। তাই দীর্ঘ মেয়াদের অভিযোজনে নিট লাভ সাধারণত বেশি (পৃ. ৩৯৯–৪০৮)।",
+       "en": "For a private step, each person weighs personal cost and gain. For a shared step, such as a drain, the gains of all users must be added before comparing them with the cost (p. 35). Hard measures are built things. Soft measures are rules, information and training, and are easier to undo (pp. 11–12). Time also matters: a firm can first change only its daily inputs, and later its buildings and machines, so adaptation in the long run usually gives a larger net gain (pp. 399–408)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "ধরুন, একটি বাজারে ২০০টি দোকান, প্রায় প্রতিবছর পানি ওঠে। একটি দোকানের তাক উঁচু করতে মালিকের বছরে খরচ ১,৫০০ টাকা, তাতে ৪,০০০ টাকার ক্ষতি এড়ানো যায়। লাভ ২,৫০০ টাকা। এ জন্য সরকারের টাকা লাগে না, লাগে শুধু ভালো তথ্য।",
+       "en": "Picture a market with 200 shops that floods most years. Raising the shelves in one shop costs its owner Tk 1,500 a year and avoids Tk 4,000 of loss. The owner gains Tk 2,500 and needs no help from the state, only good information."
+      },
+      {
+       "bn": "একটি প্রধান নালা হলে প্রতি দোকানে আরও ৫,০০০ টাকার ক্ষতি এড়ানো যেত, কিন্তু বছরে খরচ ৬,০০,০০০ টাকা। একা কোনো মালিক তা বানাবেন না। অথচ সব দোকান মিলিয়ে লাভ ১০,০০,০০০ টাকা, অর্থাৎ খরচের চেয়ে ৪,০০,০০০ টাকা বেশি। দোকানপ্রতি বছরে ৩,০০০ টাকা ফি নিলেই খরচ উঠে আসে। সংখ্যাগুলো শেখানোর জন্য বানানো।",
+       "en": "A main drain would avoid a further Tk 5,000 of loss per shop, but costs Tk 600,000 a year. No single owner would build it. Together the shops gain Tk 1,000,000, so the drain is worth Tk 400,000 more than it costs. A yearly fee of Tk 3,000 per shop would pay for it. The numbers are invented for teaching."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "এখনকার জলবায়ু দিয়ে শুরু করুন। কোনো জলবায়ু মডেল খোলার আগে গত বছরের গরম, বৃষ্টি ও ঝড়ের ক্ষতির তালিকা করুন।",
+       "en": "Start with the climate you have. List last year's losses from heat, rain and storms before opening any climate model."
+      },
+      {
+       "bn": "প্রতিটি ক্ষতির জন্য জিজ্ঞেস করুন, কে একা ঠেকাতে পারতেন আর কার অন্যদের দরকার ছিল। এই একটি প্রশ্নই ব্যক্তিগত ও সরকারি কাজ আলাদা করে দেয়।",
+       "en": "For each loss, ask who could prevent it alone and who needs others. This single question separates private steps from public ones."
+      },
+      {
+       "bn": "তুলনার ভিত্তি স্পষ্ট করুন। আজকের সঙ্গে নয়, প্রকল্প না হলে যা ঘটত তার সঙ্গে তুলনা করতে হবে, কারণ শহর আর আয়ও বদলাবে (পৃ. ৮)।",
+       "en": "Set a clear baseline. A project should be compared with what would happen without it, not with today, because towns and incomes will change too (p. 8)."
+      },
+      {
+       "bn": "খরচ-সুফল বিশ্লেষণকে সিদ্ধান্তের একটি উপাদান হিসেবে নিন, পাশে রাখুন ন্যায্যতা ও নিরাপত্তা (পৃ. ১০)।",
+       "en": "Use cost-benefit results as one input to the decision, beside fairness and safety (p. 10)."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "রাষ্ট্র কতটা করবে? ব্যক্তিগত পদক্ষেপ বাজার সামলাতে পারে। তবে তথ্যের অভাব, দুর্বল ঋণব্যবস্থা, বৈষম্য আর অস্পষ্ট অধিকার বহু মানুষকে আটকে রাখে (পৃ. ৩৯–৪১, ৪৬–৪৮)।",
+       "en": "How much should the state do? Markets may handle private steps, but missing information, weak credit, inequality and unclear rights hold many people back (pp. 39–41, 46–48)."
+      },
+      {
+       "bn": "অভিযোজন আর প্রশমন কি প্রতিদ্বন্দ্বী? একটি নির্দিষ্ট সময়ে দুটির টাকা আসে একই বাজেট থেকে। কিন্তু সময় গড়ালে একটি অন্যটির সহায়ক, কারণ উষ্ণতা কম হলে অভিযোজন সস্তা ও কার্যকর হয় (পৃ. ৩২)।",
+       "en": "Do adaptation and mitigation compete? At one moment they share the same budget. Over time they support each other, because less warming makes adaptation cheaper and more likely to work (p. 32)."
+      },
+      {
+       "bn": "সব জায়গা কি মানিয়ে নিতে পারবে? আইপিসিসি বলছে, কিছু প্রাকৃতিক ও মানবিক ব্যবস্থা এখনই সীমায় ঠেকেছে। যে সীমা সরানো সম্ভব, তার বড় কারণ টাকার অভাব।",
+       "en": "Can every place adapt? The IPCC finds that some natural and human systems already face limits, and that lack of finance is a main reason for the limits that could be moved."
+      }
+     ],
+     "src": {
+      "t": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+      "u": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আগে আজকের দুর্বলতা সারান। জলবায়ু যেদিকেই যাক, এর সুফল মিলবে।",
+       "en": "Fix today's weak points first; they bring gains whatever the climate does."
+      },
+      {
+       "bn": "সুফল যেখানে সবার, সরকারি টাকা সেখানে দিন। সুফল যেখানে ব্যক্তির, সেখানে দিন তথ্য ও ন্যায্য নিয়ম।",
+       "en": "Spend public money where benefits are shared, and give information and fair rules where they are private."
+      },
+      {
+       "bn": "প্রতিটি প্রকল্পে দেখুন, ক্ষতি প্রতিবেশী বা পরের বছরের ঘাড়ে চাপছে কি না।",
+       "en": "Check every project for harm moved to neighbours or to later years."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "যৌথ ব্যবস্থা কী করতে পারে, বাংলাদেশ তার উদাহরণ। বিশ্বব্যাংকের হিসাবে ১৯৭০ সালের পর ঘূর্ণিঝড়ে মৃত্যু ১০০ গুণ কমেছে। এর পেছনে আছে বাঁধ, আশ্রয়কেন্দ্র, সতর্কবার্তা ও ৭৬,০০০-এর বেশি স্বেচ্ছাসেবক। ব্যক্তির একার চেষ্টায় এ ব্যবস্থা গড়া যেত না। তবু ঘূর্ণিঝড়ে গড়ে বছরে প্রায় ১ বিলিয়ন ডলারের ক্ষতি হয়। অর্থাৎ জীবন বাঁচানোর কাজ যত এগিয়েছে, ঘর, ফসল ও আয় বাঁচানোর কাজ তত এগোয়নি। আমার মতে, পরের বড় সুফল আসবে ছোট যৌথ কাজ থেকে, যেমন স্থানীয় নালা বা গুদাম, যা ব্যবহারকারীর ফি আর রক্ষণাবেক্ষণের স্পষ্ট দায়িত্বে চলবে।",
+       "en": "Bangladesh shows what shared goods can do. The World Bank reports that cyclone deaths have fallen 100-fold since 1970, with embankments, shelters, warnings and over 76,000 volunteers. Private action alone could not have built that system. Yet average cyclone losses are still about US$1 billion a year, so protecting lives has moved faster than protecting homes, crops and income. In my view the next gains lie in small shared works, such as local drains and storage, run with user fees and clear maintenance duties."
+      }
+     ],
+     "src": {
+      "t": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh",
+      "u": "https://www.worldbank.org/en/news/feature/2022/10/31/key-highlights-country-climate-and-development-report-for-bangladesh"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+       "en": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers"
+      },
+      {
+       "bn": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh",
+       "en": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অবশিষ্ট ক্ষতি",
+      "en": "Residual damage"
+     },
+     "meaning": {
+      "bn": "সব যুক্তিসংগত ব্যবস্থা নেওয়ার পরও যে ক্ষতি থেকে যায়",
+      "en": "Harm that remains after all sensible steps are taken"
+     }
+    },
+    {
+     "term": {
+      "bn": "গণদ্রব্য",
+      "en": "Public good"
+     },
+     "meaning": {
+      "bn": "যে সেবা একসঙ্গে অনেকে ভোগ করে, কাউকে বাদ রাখা কঠিন",
+      "en": "A good many people use at once and from which it is hard to exclude anyone"
+     }
+    },
+    {
+     "term": {
+      "bn": "অভিযোজন ঘাটতি",
+      "en": "Adaptation deficit"
+     },
+     "meaning": {
+      "bn": "বর্তমান জলবায়ুর জন্যই প্রস্তুতির যে ঘাটতি",
+      "en": "The gap in readiness for the climate we already have"
+     }
+    },
+    {
+     "term": {
+      "bn": "অপ-অভিযোজন",
+      "en": "Maladaptation"
+     },
+     "meaning": {
+      "bn": "যে পদক্ষেপ শেষ পর্যন্ত ঝুঁকি বাড়ায়",
+      "en": "A response that ends up raising risk"
+     }
+    }
+   ],
+   "related": [
+    "x-climate",
+    "x-public",
+    "x-env",
+    "t-ext"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 1 (Elisa Sainz de Murieta, Ibon Galarraga and Anil Markandya), pp. 3–26; Chapter 2 (Clemens Heuson, Erik Gawel and Paul Lehmann), pp. 27–55; Chapter 20 (John M. Callaway), pp. 395–416. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "deciding-under-uncertainty",
+   "type": "topic",
+   "title": {
+    "bn": "ভবিষ্যৎ অনিশ্চিত হলে সিদ্ধান্ত",
+    "en": "Deciding when the future is uncertain"
+   },
+   "authors": "Anil Markandya and John M. Callaway",
+   "bookPages": "97–119, 395–416",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "ঝুঁকি (risk) মানে সম্ভাবনাগুলো জানা। অনিশ্চয়তা (uncertainty) মানে সম্ভাবনাটাই অজানা (পৃ. ৯৯)। স্থানীয় জলবায়ু পরিবর্তন মূলত অনিশ্চিত। নিঃসরণ নিয়ে সন্দেহ থেকে আসে বৈশ্বিক উষ্ণতা নিয়ে সন্দেহ, তা থেকে স্থানীয় বৃষ্টি, বন্যা ও ফসল নিয়ে সন্দেহ। প্রতি ধাপে বিস্তার বাড়ে। তাই পরিকল্পনাবিদের যেখানে একটি সংখ্যা দরকার, সেখানেই পরিসর সবচেয়ে চওড়া (পৃ. ৯৯–১০২)।",
+       "en": "Risk means we know the chances. Uncertainty means we do not (p. 99). Local climate change is mostly uncertain. Doubt about emissions feeds doubt about global warming, which feeds doubt about local rain, floods and crops. Each step adds to the spread, so the range is widest where the planner needs a number (pp. 99–102)."
+      },
+      {
+       "bn": "নিশ্চিত হওয়া পর্যন্ত বসে থাকা কোনো পরিকল্পনা নয়। প্রশ্নটা তাই বদলে যায়: কোন সিদ্ধান্ত নিলে নানা রকম ভবিষ্যতেই মানিয়ে চলা যাবে?",
+       "en": "Waiting for certainty is not a plan. The question becomes: which choice will we be able to live with in many different futures?"
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বইটি দুই ধরনের পরিস্থিতি আলাদা করে। প্রথমটিতে জলবায়ু একটি সাধারণ প্রকল্পের বাড়তি ঝুঁকি, যেমন স্কুল ভবন। তখন বাছাই করে দেখা হয়, প্রকল্পটি কতটা সংবেদনশীল, আর বাড়তি ঝুঁকি মেনে নেওয়া যায় কি না। ঝুঁকিপূর্ণ প্রকল্পেই শুধু গভীর বিশ্লেষণ লাগে (পৃ. ১০৪–১০৭)। দ্বিতীয়টিতে জলবায়ু পরিবর্তনই প্রকল্পের কারণ, যেমন সমুদ্রপ্রাচীর। তখন খোঁজা হয় টেকসই বিকল্প, বদলানোর সুযোগ আর শেখার মূল্য (পৃ. ১০৭–১০৯)।",
+       "en": "The book separates two cases. In the first, climate is an extra risk to an ordinary project, such as a school. Staff screen the project: is it sensitive, and is the added risk acceptable? Only risky projects need deeper study (pp. 104–107). In the second, the project exists because of climate change, such as a sea wall. Then planners look for robust choices, room to change and the value of learning (pp. 107–109)."
+      },
+      {
+       "bn": "সম্ভাবনা নিয়ে একমত হওয়া না গেলে কিছু সহজ নিয়ম কাজে লাগে। ম্যাক্সিমিন (maximin) সেই বিকল্প বাছে, যার সবচেয়ে খারাপ ফলটি তুলনায় কম খারাপ। ন্যূনতম সর্বোচ্চ আফসোস (minimax regret) বাছে এমন বিকল্প, যাতে ভবিষ্যৎ যা-ই হোক আফসোস সবচেয়ে কম থাকে (পৃ. ১০৯–১১১)। বিশ্বব্যাংকের একটি পর্যালোচনাও প্রায় একই কথা বলে: একক সেরা পদ্ধতি নেই। প্রকল্প কত দিন টিকবে, খরচ কত আর ঝুঁকি কতটা, তা দেখেই পদ্ধতি বাছতে হবে।",
+       "en": "When nobody can agree on probabilities, simple rules help. Maximin picks the option whose worst result is least bad. Minimax regret picks the option that would leave the smallest regret, whichever future arrives (pp. 109–111). A World Bank review reaches a similar view: no single method is best, and the choice should depend on how long the project lasts, what it costs and how exposed it is."
+      }
+     ],
+     "src": {
+      "t": "Hallegatte, S. and others (2012) Investment decision making under deep uncertainty, World Bank Policy Research Working Paper 6193",
+      "u": "https://hdl.handle.net/10986/12028"
+     }
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি জেলায় সেতু বানাতে হবে। সব অঙ্ক কোটি টাকায় এবং কাল্পনিক। নিচু সেতুর খরচ ৪০। উঁচু সেতুর ৬০। শক্ত ভিতের নিচু সেতু ৪৫, পরে ১২ খরচ করে উঁচু করা যায়। বন্যা মৃদু থাকলে কোনোটির ক্ষতি নেই। তীব্র হলে সাধারণ নিচু সেতুর ক্ষতি ৫০।",
+       "en": "A district must build a bridge. All figures are in Tk crore and invented. A low bridge costs 40. A high bridge costs 60. A low bridge with strong foundations costs 45 and can be raised later for 12. If floods stay mild, none is damaged. If they become severe, the plain low bridge suffers 50 of damage."
+      },
+      {
+       "bn": "মৃদু ভবিষ্যতে মোট খরচ দাঁড়ায় ৪০, ৬০ ও ৪৫। তীব্র ভবিষ্যতে ৯০, ৬০ ও ৫৭। এবার প্রতিটিকে একই ভবিষ্যতের সেরা বিকল্পের সঙ্গে মেলান। সবচেয়ে বড় আফসোস নিচু সেতুতে ৩৩, উঁচুতে ২০, আর নমনীয় সেতুতে মাত্র ৫। সম্ভাবনা না জেনেও নমনীয় সেতু জেতে। তীব্র বন্যার সম্ভাবনা প্রায় ১৩ শতাংশ ছাড়ালে নিচু সেতুর চেয়ে এর প্রত্যাশিত খরচও কম।",
+       "en": "Total cost in the mild future is 40, 60 and 45. In the severe future it is 90, 60 and 57. Compare each with the best choice in the same future. The largest regret is 33 for the low bridge, 20 for the high one and 5 for the flexible one. The flexible bridge wins without any probability. It also has a lower expected cost than the low bridge once the chance of severe floods passes about 13%."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "আগেভাগে যাচাই করুন। ধারণাটি প্রথম লেখার সময়ই জলবায়ুঝুঁকি দেখা উচিত, নকশা শেষ হওয়ার পরে নয় (পৃ. ১০৫)।",
+       "en": "Screen early. Climate risk should be checked when the idea is first written down, not after the design is finished (p. 105)."
+      },
+      {
+       "bn": "প্রকল্প বুঝে পরিশ্রম করুন। বেশির ভাগের জন্য দ্রুত যাচাই যথেষ্ট। বিস্তারিত বিশ্লেষণ রাখুন সেখানে, জলবায়ু যেখানে সত্যিই বড় ব্যাপার (পৃ. ১০৫)।",
+       "en": "Keep the effort in proportion. A quick check is enough for most projects, and detailed study is saved for those where climate really matters (p. 105)."
+      },
+      {
+       "bn": "সহজ ভাষায় দুই-তিনটি সম্ভাব্য ভবিষ্যৎ লিখুন, তারপর প্রতিটি বিকল্প সব কটিতে পরীক্ষা করুন। এক পাতার ছোট সারণি অনেক সময় লম্বা প্রতিবেদনের চেয়ে বেশি কাজে লাগে।",
+       "en": "Write two or three plausible futures in plain words, then test every option in each of them. A small table on one page is often more useful than a long report."
+      },
+      {
+       "bn": "আবার দেখার একটি তারিখ ঠিক করুন, কারণ অনিশ্চয়তার মধ্যে নেওয়া সিদ্ধান্ত কখনো শেষ কথা নয়।",
+       "en": "Set a date to look again, because a decision made under uncertainty is never final."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "সম্ভাবনা বসানো উচিত কি? কেউ কেউ জলবায়ু দৃশ্যপটে সম্ভাবনা বসান। বইয়ের প্রযুক্তি অধ্যায়ের মতে, এমন সম্ভাবনার ভিত দুর্বল (পৃ. ৪১২–৪১৩)।",
+       "en": "Probabilities or not? Some analysts attach chances to climate scenarios. The book's chapter on technology says such probabilities rest on weak ground (pp. 412–413)."
+      },
+      {
+       "bn": "সাবধানতা কি সব সময় ভালো? সবচেয়ে খারাপ অবস্থা ধরে নিয়ম করলে এমন ঘটনায় টাকা নষ্ট হতে পারে, যা কখনো ঘটবে না।",
+       "en": "Is caution always wise? Rules built on the worst case can waste scarce money on events that never come."
+      },
+      {
+       "bn": "অপেক্ষা কি বিনা খরচে হয়? দেরি করলে নতুন জ্ঞান আসে, কিন্তু তত দিন মানুষ ঝুঁকিতে থাকে। কঠিন ও জরুরি ক্ষেত্র হলো কয়েক দশক টিকবে এমন অবকাঠামো (পৃ. ১১৭)।",
+       "en": "Is waiting free? Delay gives new knowledge, but people stay exposed in the meantime. The hard and urgent case is infrastructure that lasts for decades (p. 117)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "একাধিক জলবায়ু মডেল ব্যবহার করুন, একটি গড় নয়, পুরো পরিসর দেখান (পৃ. ১০১–১০২)।",
+       "en": "Use several climate models and show the full range, not one average (pp. 101–102)."
+      },
+      {
+       "bn": "পরে উন্নত করার সুযোগ রাখতে এখন সামান্য বেশি খরচ করুন।",
+       "en": "Pay a little extra now for the option to upgrade later."
+      },
+      {
+       "bn": "কোন লক্ষণ দেখলে পরের ধাপ শুরু হবে, যেমন মাপা পানির উচ্চতা, তা আগেই লিখে রাখুন।",
+       "en": "Write down in advance which signs, such as measured water levels, will trigger the next step."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ বদ্বীপ পরিকল্পনা ২১০০ এ চিন্তাকে আগেই গ্রহণ করেছে, নাম দিয়েছে অভিযোজনমূলক বদ্বীপ ব্যবস্থাপনা (adaptive delta management)। এর ২০৩০ সাল পর্যন্ত বিনিয়োগ পরিকল্পনায় আছে ৮০টি প্রকল্প, খরচ প্রায় ৩৭.৫ বিলিয়ন ডলার। আমার মন্তব্য, ধারণাটি প্রকল্প প্রস্তাবের ফরমেও আসা দরকার। প্রতিটি বড় কাজের প্রস্তাবে লেখা যেতে পারে, কোন কোন ভবিষ্যৎ ধরে পরীক্ষা হয়েছে, পরে কী যোগ করা যাবে এবং কত খরচে। কাগজপত্রে এটুকু বদলই খুব দামি ভুল ঠেকাতে পারে।",
+       "en": "The Bangladesh Delta Plan 2100 already adopts this way of thinking under the name adaptive delta management. Its investment plan to 2030 lists 80 projects costing about US$37.5 billion. My comment is that the idea should reach the project form itself. For each large work, the proposal could state which futures were tested, what could be added later and at what cost. That is a modest change in paperwork which may prevent very costly mistakes."
+      }
+     ],
+     "src": {
+      "t": "General Economics Division, Bangladesh Planning Commission: Bangladesh Delta Plan 2100, finance and investment",
+      "u": "https://gedkp.gov.bd/wp-content/uploads/2023/02/BDP-2100-finance-and-investment.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Hallegatte, S. and others (2012) Investment decision making under deep uncertainty, World Bank Policy Research Working Paper 6193",
+       "en": "Hallegatte, S. and others (2012) Investment decision making under deep uncertainty, World Bank Policy Research Working Paper 6193"
+      },
+      {
+       "bn": "General Economics Division, Bangladesh Planning Commission: Bangladesh Delta Plan 2100, finance and investment",
+       "en": "General Economics Division, Bangladesh Planning Commission: Bangladesh Delta Plan 2100, finance and investment"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "টেকসই বিকল্প",
+      "en": "Robust choice"
+     },
+     "meaning": {
+      "bn": "যা নানা রকম ভবিষ্যতেই গ্রহণযোগ্য ফল দেয়",
+      "en": "One that performs acceptably in many futures"
+     }
+    },
+    {
+     "term": {
+      "bn": "বিকল্প-মূল্য",
+      "en": "Option value"
+     },
+     "meaning": {
+      "bn": "পরে সিদ্ধান্ত নেওয়ার সুযোগ হাতে রাখার মূল্য",
+      "en": "What it is worth to keep the freedom to decide later"
+     }
+    },
+    {
+     "term": {
+      "bn": "আফসোস",
+      "en": "Regret"
+     },
+     "meaning": {
+      "bn": "যা বেছেছেন আর যে ভবিষ্যৎ এল তার জন্য সেরা বিকল্প, এ দুইয়ের ব্যবধান",
+      "en": "The gap between what you chose and the best choice for the future that came"
+     }
+    },
+    {
+     "term": {
+      "bn": "কম-আফসোসের পদক্ষেপ",
+      "en": "Low-regret step"
+     },
+     "meaning": {
+      "bn": "জলবায়ু যেমনই হোক, যা করা লাভজনক",
+      "en": "A step worth taking under almost any climate"
+     }
+    }
+   ],
+   "related": [
+    "x-cba",
+    "x-climate",
+    "x-forecast",
+    "t-pfm"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 5 (Anil Markandya), pp. 97–119; Chapter 20 (John M. Callaway), pp. 395–416. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "fairness-who-pays-who-gains",
+   "type": "topic",
+   "title": {
+    "bn": "ন্যায্যতা: কে খরচ দেয়, কে সুফল পায়",
+    "en": "Fairness: who pays and who gains"
+   },
+   "authors": "Alistair Hunt, Julia Ferguson, Rodney Lunduka, Saleemul Huq, Muyeye Chambwera, Mintewab Bezabih and Corinne Baulcomb",
+   "bookPages": "120–137, 360–379",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "একটি প্রকল্প মোট আয় বাড়িয়েও সবচেয়ে গরিব মানুষকে আরও খারাপ অবস্থায় ফেলতে পারে। আনুভূমিক সমতা (horizontal equity) চায়, একই অবস্থার মানুষ একই আচরণ পাক। উল্লম্ব সমতা (vertical equity) প্রশ্ন তোলে, সচ্ছল মানুষ কম সচ্ছলদের জন্য কী করবে (পৃ. ১২১)। ন্যায্যতা প্রক্রিয়ারও ব্যাপার: কার কথা শোনা হলো, সিদ্ধান্ত নিল কে (পৃ. ১২১–১২২)।",
+       "en": "A project can raise total income and still leave the poorest worse off. Horizontal equity asks that people in similar positions be treated alike. Vertical equity asks what better-off people owe to those with less (p. 121). Fairness is also about process: who was heard, and who decided (pp. 121–122)."
+      },
+      {
+       "bn": "জলবায়ু পরিবর্তন এ প্রশ্নগুলোকে আরও তীক্ষ্ণ করে। সবচেয়ে ঝুঁকিতে থাকা মানুষের টাকা, জমি ও কথা বলার সুযোগ প্রায়ই সবচেয়ে কম। সমস্যাটি তৈরিতে তাঁদের দায়ও সবচেয়ে কম।",
+       "en": "Climate change sharpens these questions. The people most exposed often have the least money, land and voice, and they did the least to cause the problem."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "লক্ষ্য কী হবে, তা নিয়ে চিন্তাবিদেরা একমত নন। উপযোগবাদী (utilitarian) সবার কল্যাণ যোগ করেন। জন রলস অগ্রাধিকার দেন সবচেয়ে পিছিয়ে থাকা মানুষকে। অমর্ত্য সেন দেখেন, মানুষ কী করতে ও কী হতে পারছে (পৃ. ১২২)। একই প্রকল্পগুলো একেক দৃষ্টিতে একেক ক্রমে সাজতে পারে।",
+       "en": "Thinkers disagree about the goal. A utilitarian adds up everyone's wellbeing. John Rawls gives priority to the worst off. Amartya Sen looks at what people are able to do and be (p. 122). Each view can rank the same projects differently."
+      },
+      {
+       "bn": "বাস্তবে হাতিয়ার তিনটি। প্রথমটি একটি সারণি, যাতে প্রতিটি গোষ্ঠীর লাভ ও ক্ষতি আলাদা দেখানো হয়। দ্বিতীয়টি বণ্টন-ভার (distributional weight), যেখানে গরিব পরিবারের এক টাকাকে ধনীর এক টাকার চেয়ে বেশি ধরা হয়। এই ভার নিয়ে বিতর্ক আছে, তাই ভার দিয়ে ও না দিয়ে দুভাবেই ফল দেখানো ভালো (পৃ. ১৩৫)। তৃতীয়টি অংশীজন বিশ্লেষণ, যেখানে প্রতিটি গোষ্ঠী নিজের খরচ ও লাভ জানায়, এমনকি যার কোনো দাম নেই সেটিও (পৃ. ৩৬৪–৩৬৯)।",
+       "en": "In practice there are three tools. The first is a table that shows gains and losses for each group. The second is distributional weights, which count a taka for a poor family as more than a taka for a rich one. The weights are open to dispute, so results should be shown with and without them (p. 135). The third is a stakeholder study, in which each group states its own costs and gains, including those with no price (pp. 364–369)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি শহরের দুটি বন্যা প্রকল্পের একটি করার সামর্থ্য আছে। দুটিরই খরচ সাধারণ কর থেকে ৫০ কোটি টাকা। প্রকল্প A বাণিজ্যিক এলাকা বাঁচায়, মালিকদের ১০০ কোটি টাকা রক্ষা হয়। প্রকল্প B নদীতীরের বসতি বাঁচায়, রক্ষা হয় ৭০ কোটি টাকা। সরল যোগফলে A জেতে, নিট লাভ ৫০, অন্যটির ২০।",
+       "en": "A town can afford one of two flood projects, each costing Tk 50 crore from general taxes. Project A protects a business area and saves its owners Tk 100 crore. Project B protects a riverbank settlement and saves Tk 70 crore. On plain totals A wins, with a net gain of 50 against 20."
+      },
+      {
+       "bn": "এবার ধরুন শহরের গড় আয় মাসে ২০,০০০ টাকা। ব্যবসায়ীদের আয় ৪০,০০০, বসতির পরিবারের ১০,০০০ টাকা। সহজ একটি ভার হলো গড় আয়কে গোষ্ঠীর আয় দিয়ে ভাগ করা, তাতে পাওয়া যায় ০.৫ ও ২। ভার দিলে A-র লাভ ৫০, ঠিক খরচের সমান, কিছুই বাড়তি থাকে না। B-র লাভ ১৪০, খরচ বাদে ৯০। ক্রম উল্টে গেল। ভারটি একটি মূল্যবোধের সিদ্ধান্ত, আর সারণিটি নেতাদের তা চোখে দেখায়।",
+       "en": "Now suppose average income in the town is Tk 20,000 a month. Business owners earn Tk 40,000 and settlement families Tk 10,000. A simple weight divides average income by group income, giving 0.5 and 2. The weighted gain of A is 50, exactly its cost, so nothing is left. The weighted gain of B is 140, or 90 after cost. The ranking turns around. The weight is a value judgement, and the table lets leaders see it."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "আগে গোষ্ঠীগুলোর নাম লিখুন। আয়, লিঙ্গ, বয়স, জমির মালিকানা ও এলাকা দিয়ে শুরু করা যায়।",
+       "en": "Name the groups first. Income, gender, age, land ownership and place are a good start."
+      },
+      {
+       "bn": "প্রকল্প না হলে প্রতিটি গোষ্ঠী কীভাবে সামলাত, জিজ্ঞেস করুন। বইয়ে যুক্তরাজ্যের একটি গবেষণায় নিম্ন আয়ের পরিবারের খরচ বেশি পড়েছে, কারণ সুরক্ষা বা মেরামতের জন্য তাদের ঋণ নিতে হয় (পৃ. ১৩৩–১৩৪)।",
+       "en": "Ask how each group would cope without the project. In one British study in the book, low-income households paid more, because they had to borrow for protection or repair (pp. 133–134)."
+      },
+      {
+       "bn": "মনে রাখুন, ভাগের নিয়মই ফল ঠিক করে। সমান ভাগ, ক্ষতি অনুযায়ী ভাগ আর সবচেয়ে গরিবকে অগ্রাধিকার, একেকটিতে একেক এলাকা লাভবান হয় (পৃ. ১২৭)।",
+       "en": "Remember that the rule for sharing decides the result. Equal shares, shares by damage and priority for the poorest each favour different places (p. 127)."
+      },
+      {
+       "bn": "সরল যোগফল ও ভার দেওয়া যোগফল পাশাপাশি দেখান, আর ভার কে ঠিক করেছেন তা লিখুন।",
+       "en": "Report the plain total and the weighted total side by side, and say who chose the weights."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "ভার, নাকি ক্ষতিপূরণ? কেউ বলেন, মোট লাভ যেটিতে বেশি সেটি বেছে ক্ষতিগ্রস্তদের ক্ষতিপূরণ দিন। সমালোচকেরা বলেন, ক্ষতিপূরণের প্রতিশ্রুতি প্রায়ই মেলে, টাকা মেলে কম।",
+       "en": "Weights or transfers? Some prefer to choose the project with the largest total and then compensate losers. Critics reply that the compensation is often promised and rarely paid."
+      },
+      {
+       "bn": "মানুষকে কী জিজ্ঞেস করা উচিত? গরিব দেশে ক্ষতি এড়াতে কত দেবেন, তার চেয়ে ক্ষতির বদলে কত নেবেন, এ প্রশ্নই বেশি মানানসই, কারণ ক্ষতিটা তাঁরা ঘটাননি (পৃ. ৩৭০–৩৭১)।",
+       "en": "What should people be asked? For poor countries, how much they would accept for a loss may fit better than how much they would pay to avoid it, since they did not cause the harm (pp. 370–371)."
+      },
+      {
+       "bn": "বিপদ কত বড়? ২০১৫ সালে বিশ্বব্যাংকের একটি গবেষণা সতর্ক করে, অন্তর্ভুক্তিমূলক ও জলবায়ু-সচেতন উন্নয়ন না হলে ২০৩০ সালের মধ্যে জলবায়ু পরিবর্তন ১০০ মিলিয়নের বেশি মানুষকে দারিদ্র্যে ঠেলে দিতে পারে।",
+       "en": "How large is the danger? A World Bank study in 2015 warned that climate change could push more than 100 million people into poverty by 2030 without inclusive and climate-aware development."
+      }
+     ],
+     "src": {
+      "t": "GFDRR and World Bank (2015) Managing the impacts of climate change on poverty (Shock Waves report)",
+      "u": "https://www.gfdrr.org/managing-impacts-climate-change-poverty"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিটি মূল্যায়নে আয়, লিঙ্গ ও এলাকাভেদে লাভ-ক্ষতির সারণি চান।",
+       "en": "Ask for a gains-and-losses table by income group, gender and place in every appraisal."
+      },
+      {
+       "bn": "পরিবারগুলো নিজেরা টিকে থাকতে যা খরচ করছে তা ধরুন। প্রকল্পের কাগজে এটি প্রায়ই থাকে না।",
+       "en": "Count what households already spend on coping, because it is often missing from project papers."
+      },
+      {
+       "bn": "সবচেয়ে ঝুঁকিতে থাকা মানুষকে বিকল্প বাছাইয়ের আগে আনুন, পরে নয়।",
+       "en": "Bring the most vulnerable people in before options are chosen, not after."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বিশ্বব্যাংকের ধারণা, জলবায়ু পরিবর্তনে আগামী ৩০ বছরে বাংলাদেশে ১৩.৩ মিলিয়ন পর্যন্ত মানুষ দেশের ভেতরে স্থানান্তরিত হতে পারে। সংস্থাটির পরামর্শ, এমন সামাজিক সুরক্ষা দরকার যা দুর্যোগের পর দ্রুত বাড়ানো যায়। ঘর ছাড়াও একটি খরচ, আর তা পড়ে গরিব পরিবারের ওপর। খুব কম প্রকল্প মূল্যায়নেই এর হিসাব থাকে। আমার প্রস্তাব, জলবায়ু প্রকল্পে ন্যায্যতা নিয়ে একটি ছোট সংযুক্তি থাকুক: কে সুরক্ষা পাচ্ছে, কে জমি বা মাছ ধরার সুযোগ হারাচ্ছে, কে খরচ দিচ্ছে, অভিযোগ মিটবে কীভাবে। খরচ সামান্য, কিন্তু কঠিন সিদ্ধান্তগুলো চোখে পড়বে।",
+       "en": "The World Bank expects climate change could create up to 13.3 million internal migrants in Bangladesh within 30 years, and it advises social protection that can expand quickly after a shock. Moving is itself a cost that falls on poor families, and few project appraisals record it. My suggestion is a short equity annex for climate projects: who is protected, who loses land or fishing access, who pays, and how complaints are settled. It would cost little and make hard choices visible."
+      }
+     ],
+     "src": {
+      "t": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh",
+      "u": "https://www.worldbank.org/en/news/feature/2022/10/31/key-highlights-country-climate-and-development-report-for-bangladesh"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "GFDRR and World Bank (2015) Managing the impacts of climate change on poverty (Shock Waves report)",
+       "en": "GFDRR and World Bank (2015) Managing the impacts of climate change on poverty (Shock Waves report)"
+      },
+      {
+       "bn": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh",
+       "en": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "উল্লম্ব সমতা",
+      "en": "Vertical equity"
+     },
+     "meaning": {
+      "bn": "ভিন্ন সামর্থ্যের মানুষের মধ্যে ন্যায্য আচরণ",
+      "en": "Fair treatment between people with different means"
+     }
+    },
+    {
+     "term": {
+      "bn": "বণ্টন-ভার",
+      "en": "Distributional weight"
+     },
+     "meaning": {
+      "bn": "যে সংখ্যা কিছু গোষ্ঠীর লাভকে অন্যদের চেয়ে বেশি গুরুত্ব দেয়",
+      "en": "A number that counts gains to some groups more than to others"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রক্রিয়াগত ন্যায়",
+      "en": "Procedural justice"
+     },
+     "meaning": {
+      "bn": "সিদ্ধান্ত নেওয়ার পদ্ধতিতে ন্যায্যতা",
+      "en": "Fairness in how decisions are made"
+     }
+    },
+    {
+     "term": {
+      "bn": "অংশীজন",
+      "en": "Stakeholder"
+     },
+     "meaning": {
+      "bn": "যিনি লাভ বা ক্ষতি পান, কিংবা সিদ্ধান্ত নেন",
+      "en": "Anyone who gains, loses or decides"
+     }
+    }
+   ],
+   "related": [
+    "x-welfare",
+    "x-dev",
+    "x-cba",
+    "t-gini"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 6 (Alistair Hunt and Julia Ferguson), pp. 120–137; Chapter 18 (Rodney Lunduka, Saleemul Huq, Muyeye Chambwera, Mintewab Bezabih and Corinne Baulcomb), pp. 360–379. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "discounting-the-future",
+   "type": "topic",
+   "title": {
+    "bn": "বাট্টাকরণ: ভবিষ্যতের গুরুত্ব কতটা?",
+    "en": "Discounting: how much does the future count?"
+   },
+   "authors": "Elisa Sainz de Murieta, Ibon Galarraga, Anil Markandya and Ben Groom",
+   "bookPages": "3–26, 138–168",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "একটি বাঁধের টাকা দিতে হয় আজ, অথচ সবচেয়ে বড় ক্ষতিটা হয়তো ঠেকাবে ৫০ বছর পর। দুটির তুলনা করতে অর্থনীতিবিদেরা বাট্টার হার (discount rate) দিয়ে ভবিষ্যতের অঙ্ককে বর্তমান মূল্যে (present value) আনেন। হার বেশি হলে দূর ভবিষ্যৎ প্রায় মূল্যহীন দেখায়। হার কম হলে তা গুরুত্ব পায়। দীর্ঘস্থায়ী জলবায়ু প্রকল্পে এই একটি সংখ্যাই সিদ্ধান্ত বদলে দিতে পারে।",
+       "en": "An embankment is paid for today, but may prevent its largest losses 50 years from now. To compare the two, economists turn future amounts into present value with a discount rate. A high rate makes the distant future look almost worthless. A low rate gives it weight. For long-lived climate projects this one number can decide the answer."
+      },
+      {
+       "bn": "প্রশ্নটি কিছুটা কারিগরি, কিছুটা নৈতিক। আমাদের নাতি-নাতনিরা কতটা ধনী বা গরিব হবে, সেটি যেমন ভাবতে হয়, তেমনি যারা এখনো জন্মায়নি তাদের নিয়ে আমাদের কতটা ভাবা উচিত, সেটিও।",
+       "en": "The question is partly technical and partly moral. It asks how richer or poorer our grandchildren will be, and also how much we should care about people who are not yet born."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সাধারণ সূচনা হলো র‍্যামজি সূত্র (Ramsey rule): সামাজিক বাট্টার হার = ρ + ηg (পৃ. ১৩৯, ১৪২)। এখানে ρ হলো নিছক অধৈর্য, g মাথাপিছু আয়ের প্রবৃদ্ধি, আর η দেখায় মানুষ ধনী হলে বাড়তি এক টাকার মূল্য কত দ্রুত কমে। ভবিষ্যতের মানুষ ধনী হলে তখনকার এক টাকা আজকের এক টাকার চেয়ে কম দরকারি।",
+       "en": "The usual starting point is the Ramsey rule: social discount rate = ρ + ηg (pp. 139, 142). Here ρ is pure impatience, g is the growth of income per person, and η shows how fast an extra taka loses value as people become richer. If the future is richer, a taka then matters less than a taka now."
+      },
+      {
+       "bn": "ভবিষ্যতের হার নিয়ে সন্দেহও গুরুত্বপূর্ণ। হার বেশি বা কম যেকোনোটি হতে পারলে দূর ভবিষ্যতে কম হারের হিসাবটাই বড় হয়ে ওঠে। তাই সময়ের সঙ্গে সঠিক হার কমতে থাকে (পৃ. ১৪৯)। কয়েকটি সরকার এ কারণে ক্রমহ্রাসমান হার ব্যবহার করে। যুক্তরাজ্য ২০২৬ সালের অক্টোবরে নির্দেশিকা বদলে প্রথম ৩০ বছরের জন্য ৩ শতাংশ, ৩১ থেকে ৭৫ বছরের জন্য ২.৫ শতাংশ এবং ৭৬ থেকে ১২৫ বছরের জন্য ২.২৫ শতাংশ ঠিক করেছে। বইয়ে যে ৩.৫ শতাংশ শুরুর হারের কথা আছে, এটি তার জায়গা নিয়েছে।",
+       "en": "Doubt about future rates matters too. If the rate may turn out high or low, the low case dominates far ahead, so the right rate falls with time (p. 149). Several governments therefore use falling rates. The UK revised its guidance in October 2026 to 3% for the first 30 years, 2.5% for years 31 to 75 and 2.25% for years 76 to 125. It replaced the 3.5% starting rate that the book describes."
+      }
+     ],
+     "src": {
+      "t": "HM Treasury (2026) Green Book supplementary guidance: discounting",
+      "u": "https://assets.publishing.service.gov.uk/media/6ae0b34016428df537606216/Green_Book_supplementary_guidance_-_discounting.pdf"
+     }
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "ধরুন, একটি প্রকল্প ৫০তম বছরে ১০০ কোটি টাকার ক্ষতি ঠেকাবে। যুক্তরাজ্যের নতুন হারে এর বর্তমান মূল্য প্রায় ২৫.১ কোটি টাকা। স্থির ৬ শতাংশে প্রায় ৫.৪ কোটি। ১০ শতাংশে মাত্র ০.৮৫ কোটির মতো। ১০ কোটি টাকার প্রকল্প প্রথম হিসাবে টেকে, বাকি দুটিতে বাদ পড়ে। নদীতে কিছুই বদলায়নি, বদলেছে শুধু হার।",
+       "en": "Suppose a project will prevent a loss of Tk 100 crore in year 50. With the new UK schedule its present value is about Tk 25.1 crore. At a constant 6% it is about Tk 5.4 crore. At 10% it is only about Tk 0.85 crore. A project that costs Tk 10 crore passes the first test and fails the other two. Nothing about the river has changed, only the rate."
+      },
+      {
+       "bn": "এবার সূত্রটি কাজে লাগাই। ρ = ১ শতাংশ, η = ১.৫ আর প্রবৃদ্ধি ৪ শতাংশ হলে হার ১ + ১.৫ × ৪ = ৭ শতাংশ। জলবায়ুর ক্ষতি বা জনসংখ্যার বার্ধক্যে প্রবৃদ্ধি ১ শতাংশে নামলে হার নেমে আসে ২.৫ শতাংশে। তাই দ্রুত বর্ধনশীল দেশের আজ উঁচু হার লাগলেও দূর ভবিষ্যতের জন্য অনেক কম হার লাগতে পারে।",
+       "en": "Now use the rule. With ρ = 1%, η = 1.5 and growth of 4%, the rate is 1 + 1.5 × 4 = 7%. If climate damage or an ageing population cuts growth to 1%, it falls to 2.5%. A fast-growing country may therefore need a high rate today and a much lower one for the far future."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "সরকারি হারটি খুঁজুন, তারিখও দেখুন। নির্দেশিকা বদলায়, অথচ হিসাবের পুরোনো ছকে আগের হারই থেকে যেতে পারে।",
+       "en": "Find the official rate and check its date. Guidance changes, and an old rate may still sit in a spreadsheet template."
+      },
+      {
+       "bn": "দাম আর হার একই ভিত্তিতে রাখুন। ভবিষ্যতের অঙ্কে মূল্যস্ফীতি বাদ দিলে হার থেকেও তা বাদ দিতে হবে।",
+       "en": "Keep prices and rates consistent. If future amounts leave out inflation, the rate must leave it out too."
+      },
+      {
+       "bn": "পরিবেশবান্ধব প্রকল্পকে সুবিধা দিতে হার কমাবেন না। প্রকৃতি দুর্লভ হতে থাকলে সময়ের সঙ্গে তার মূল্য বাড়িয়ে দেখান, হার সবার জন্য একই রাখুন।",
+       "en": "Do not lower the rate just to help a green project. If nature is becoming scarcer, show that by raising its value over time, and use the same rate for everything."
+      },
+      {
+       "bn": "কোন হারে নিট সুফল শূন্য হয়, তা বের করুন। তাহলে পাঠক নিজেই বুঝবেন, প্রকল্পটি টায়টায় টিকছে কি না।",
+       "en": "Find the rate at which the net benefit becomes zero. Readers can then judge for themselves whether the project is a close call."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "নীতিবোধ, না বাজার? এক পক্ষ নৈতিক যুক্তি থেকে হার ঠিক করে, পায় ২ শতাংশের কম। আরেক পক্ষ বাজারের মুনাফা দেখে পায় প্রায় ৬ শতাংশ (পৃ. ৯)।",
+       "en": "Ethics or markets? One camp sets the rate from moral reasoning and gets less than 2%. Another looks at market returns and gets about 6% (p. 9)."
+      },
+      {
+       "bn": "সব দেশের জন্য কি এক হার? বইয়ে ভারতের সরকারি হার ১০ শতাংশ আর চীনের ৮ শতাংশ, ইউরোপের চেয়ে অনেক বেশি (পৃ. ১৪৩)।",
+       "en": "One rate for all countries? The book reports official rates of 10% in India and 8% in China, far above those in Europe (p. 143)."
+      },
+      {
+       "bn": "বিমার মতো প্রকল্প কি আলাদা? যে প্রকল্প দুঃসময়ে সবচেয়ে বেশি কাজে লাগে, তার মূল্য গড় মুনাফার চেয়ে বেশি। তবে জলবায়ু প্রকল্প তেমন আচরণ করে কি না, তা নিয়ে গবেষকেরা একমত নন (পৃ. ১৬৩)।",
+       "en": "Does insurance change the answer? A project that pays most when times are bad is worth more than its average return suggests, though researchers disagree on whether climate projects behave that way (p. 163)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোন হার ব্যবহার হয়েছে তা প্রকাশ করুন, অন্তত একটি কম ও একটি বেশি হারে পরীক্ষা করুন।",
+       "en": "Publish the rate used and test at least one lower and one higher rate."
+      },
+      {
+       "bn": "সুফল ৩০ বছরের বেশি দূরে হলে সময়ের সঙ্গে কমে এমন হার ভাবুন।",
+       "en": "For benefits beyond about 30 years, consider a rate that falls with time."
+      },
+      {
+       "bn": "মূল্যবোধের সিদ্ধান্ত হিসাবের ছকে লুকিয়ে রাখবেন না, খুলে বলুন।",
+       "en": "Do not hide a value judgement inside a spreadsheet; state it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ বদ্বীপ পরিকল্পনার দৃষ্টি ২১০০ সাল পর্যন্ত। তাই বাট্টার হার এখানে ছোট ব্যাপার নয়। পরিকল্পনার লক্ষ্য বছরে জিডিপির প্রায় ২.৫ শতাংশ বিনিয়োগ, যার বড় অংশ এমন কাজে যা এখনো জন্মায়নি এমন মানুষের কাজে লাগবে। যুক্তরাজ্যের হার হুবহু নেওয়া ঠিক হবে না, কারণ প্রত্যাশিত প্রবৃদ্ধি ও সরকারি টাকার খরচ আলাদা। আমার প্রস্তাব, দীর্ঘস্থায়ী প্রকল্পের নিট সুফল প্রচলিত হারে একবার, আর ক্রমহ্রাসমান হারে আরেকবার দেখানো হোক। ক্রম বদলে গেলে সিদ্ধান্তদাতাদের তা জানানো উচিত।",
+       "en": "The Bangladesh Delta Plan looks ahead to 2100, so the discount rate is not a small detail. The plan aims to invest about 2.5% of GDP a year, much of it in works that will serve people not yet born. UK rates should not simply be copied, because expected growth and the cost of public money differ. My suggestion is to report the net benefit of long-lived projects at the usual rate and again at a falling rate. If the ranking changes, decision makers should be told."
+      }
+     ],
+     "src": {
+      "t": "General Economics Division, Bangladesh Planning Commission: Bangladesh Delta Plan 2100, finance and investment",
+      "u": "https://gedkp.gov.bd/wp-content/uploads/2023/02/BDP-2100-finance-and-investment.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "HM Treasury (2026) Green Book supplementary guidance: discounting",
+       "en": "HM Treasury (2026) Green Book supplementary guidance: discounting"
+      },
+      {
+       "bn": "General Economics Division, Bangladesh Planning Commission: Bangladesh Delta Plan 2100, finance and investment",
+       "en": "General Economics Division, Bangladesh Planning Commission: Bangladesh Delta Plan 2100, finance and investment"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "বর্তমান মূল্য",
+      "en": "Present value"
+     },
+     "meaning": {
+      "bn": "ভবিষ্যতের কোনো অঙ্ক আজ যতটা মূল্যবান",
+      "en": "What a future amount is worth today"
+     }
+    },
+    {
+     "term": {
+      "bn": "সামাজিক বাট্টার হার",
+      "en": "Social discount rate"
+     },
+     "meaning": {
+      "bn": "সমাজ যে বার্ষিক হারে পরের সুফলের মূল্য কমিয়ে ধরে",
+      "en": "The yearly rate at which society lowers the value of later gains"
+     }
+    },
+    {
+     "term": {
+      "bn": "নিছক সময়-পছন্দ",
+      "en": "Pure time preference"
+     },
+     "meaning": {
+      "bn": "আয় বৃদ্ধির কথা বাদ দিয়ে শুধু অধৈর্য",
+      "en": "Impatience alone, apart from any growth in income"
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্রমহ্রাসমান হার",
+      "en": "Declining rate"
+     },
+     "meaning": {
+      "bn": "যত দূরের বছর, তত কম হার",
+      "en": "A rate that is lower for more distant years"
+     }
+    }
+   ],
+   "related": [
+    "x-cba",
+    "x-climate",
+    "x-public",
+    "t-solow"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 1 (Elisa Sainz de Murieta, Ibon Galarraga and Anil Markandya), pp. 3–26; Chapter 7 (Ben Groom), pp. 138–168. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "modelling-and-costing-adaptation",
+   "type": "topic",
+   "title": {
+    "bn": "মডেল ও খরচের হিসাব: কী বলে, কী বলে না",
+    "en": "Models and cost estimates: what they can and cannot tell us"
+   },
+   "authors": "Francesco Bosello, Miles Perry and Juan Carlos Ciscar",
+   "bookPages": "169–192, 301–316",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "জলবায়ু পরিবর্তনে কত ক্ষতি হবে, আর তা সামলাতে কত খরচ করা উচিত? পরীক্ষাগারে এর উত্তর মেলে না, তাই গবেষকেরা মডেল ব্যবহার করেন। মডেল প্রথমে জলবায়ুর গতিপথকে ভৌত প্রভাবের সঙ্গে জোড়ে, যেমন কম ফলন বা উঁচু সমুদ্র। তারপর জোড়ে দাম, কাজ ও আয়ের সঙ্গে।",
+       "en": "How much will climate change cost, and how much should we spend to limit it? No experiment can answer this, so researchers use models. A model links a climate path to physical effects such as lower yields or higher seas, and then to prices, jobs and income."
+      },
+      {
+       "bn": "বইটির পরামর্শ, ফলগুলোকে মোটামুটি মাত্রা হিসেবে পড়ুন (পৃ. ১৮৫)। কোন অঞ্চল ও খাত বেশি ঝুঁকিতে, আর অপেক্ষার চেয়ে ব্যবস্থা নেওয়া ভালো কি না, তা এগুলো দেখাতে পারে। একটি জেলার রাস্তা কত উঁচু হবে, তা বলতে পারে না।",
+       "en": "The book's advice is to read the results as orders of magnitude (p. 185). They can show which regions and sectors are most exposed, and whether acting is better than waiting. They cannot tell a district how high to build a road."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "নিচ থেকে ওপরে (bottom-up) মডেল একেকটি খাত বিস্তারিত দেখায়: ফসল, নদী, উপকূল। ওপর থেকে নিচে (top-down) মডেল পুরো অর্থনীতি দেখায়, তবে কম বিস্তারিত। দুটি জুড়লে উভয় সুবিধা মেলে, যদিও জোড়ার কাজ কঠিন (পৃ. ১৭২–১৭৫)। ক্ষতি-ফাংশন (damage function) তাপমাত্রা বৃদ্ধিকে আয়ের কত অংশ হারাবে সেই হিসাবে বদলায়। এটিই সবচেয়ে গুরুত্বপূর্ণ, আবার সবচেয়ে সন্দেহজনক অংশ (পৃ. ১৭৫–১৭৬)।",
+       "en": "Bottom-up models describe sectors in detail: crops, rivers, coasts. Top-down models describe the whole economy in less detail. Joining them gives both, though the links are difficult (pp. 172–175). A damage function turns a rise in temperature into a share of income lost. It is the most important and most doubtful part (pp. 175–176)."
+      },
+      {
+       "bn": "সাধারণ ভারসাম্য মডেল (general equilibrium model) এতে বাজারের প্রতিক্রিয়া যোগ করে। ফলন কমলে দাম বাড়ে, জমি ও শ্রমিক এক কাজ থেকে অন্য কাজে যায়, বাণিজ্য বদলায়। এতে স্থানীয় ক্ষতি নরম হতে পারে, ছড়িয়েও পড়তে পারে (পৃ. ৩০২, ৩১২–৩১৩)। পর্যালোচিত গবেষণায় উষ্ণতা ২°C-এর নিচে থাকলে ক্ষতি বিশ্ব জিডিপির বড়জোর ২ শতাংশের মতো, বেশি উষ্ণতায় ৫–২০ শতাংশ (পৃ. ১৮০)। প্রশমন ও অভিযোজন একসঙ্গে করলে খরচ সবচেয়ে কম (পৃ. ১৮৩)।",
+       "en": "General equilibrium models add market reactions. If harvests fall, prices rise, land and workers move, and trade changes. These reactions can soften a local loss or spread it (pp. 302, 312–313). In the studies reviewed, warming below 2°C costs at most about 2% of world GDP, while stronger warming costs 5–20% (p. 180). Using mitigation and adaptation together costs least (p. 183)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি ছোট দেশে জলবায়ুর ক্ষতি বছরে ১০০ একক হবে বলে ধরা হয়েছে। ১০ খরচ করলে ক্ষতি নামে ৬০-এ। ২০ খরচে ৪০-এ, ৩০ খরচে ৩০-এ, আর ৪০ খরচে ২৫-এ। এবার খরচ আর অবশিষ্ট ক্ষতি যোগ করুন। যোগফল ১০০, ৭০, ৬০, ৬০ ও ৬৫।",
+       "en": "A small country expects climate damage worth 100 units a year. Spending 10 cuts it to 60. Spending 20 cuts it to 40, spending 30 cuts it to 30, and spending 40 cuts it to 25. Add spending and remaining damage. The totals are 100, 70, 60, 60 and 65."
+      },
+      {
+       "bn": "সবচেয়ে ভালো মাত্রা ২০ থেকে ৩০-এর মধ্যে, তারপরও ৩০ থেকে ৪০ ক্ষতি থেকে যায়। এবার ধরুন ক্ষতি-ফাংশন ভুল ছিল, প্রতিটি ক্ষতি আসলে দ্বিগুণ। যোগফল দাঁড়ায় ২০০, ১৩০, ১০০, ৯০ ও ৯০। সেরা মাত্রা উঠে যায় ৩০ থেকে ৪০-এর মধ্যে। একটি সন্দেহজনক রেখাই বাজেট বদলে দিল। তবু দুই ক্ষেত্রেই ২০ থেকে ৩০ খরচ করা কিছু না করার চেয়ে অনেক ভালো। একজন মন্ত্রীর কাজে লাগে এমন ফল এটিই।",
+       "en": "The best level lies between 20 and 30, and a loss of 30 to 40 remains even then. Now suppose the damage function was wrong and every loss is twice as large. The totals become 200, 130, 100, 90 and 90. The best level moves up to between 30 and 40. One doubtful curve has changed the budget, yet in both cases spending 20 to 30 is far better than nothing. That is a result a minister can use."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "দুটি গবেষণা তুলনার আগে জলবায়ু-তথ্যের তারিখ আর দামের ভিত্তিবছর দেখে নিন।",
+       "en": "Check the date of the climate data and the base year of prices before comparing two studies."
+      },
+      {
+       "bn": "ফলটি বার্ষিক অঙ্ক, বর্তমান মূল্য, নাকি এককালীন খরচ, জিজ্ঞেস করুন। এগুলো মিশিয়ে ফেলাই সবচেয়ে সাধারণ ভুল।",
+       "en": "Ask whether the result is a yearly amount, a present value or a one-time cost. Mixing them is the most common mistake."
+      },
+      {
+       "bn": "বোঝা কার ঘাড়ে, দেখুন। পর্যালোচিত মডেলে উন্নয়নশীল দেশকে অভিযোজনে উন্নত দেশের ২ থেকে ৪ গুণ খরচ করতে হয় (পৃ. ১৮৪)।",
+       "en": "See who bears the burden. In the models reviewed, developing countries need to spend 2 to 4 times as much on adaptation as developed ones (p. 184)."
+      },
+      {
+       "bn": "একবারে একটি করে সন্দেহজনক অনুমান বদলান, আর দেখুন কোনটিতে উত্তর সবচেয়ে বেশি নড়ে। সেই বিষয়ে ভালো তথ্যের পেছনে টাকা খরচ করা সার্থক।",
+       "en": "Change one doubtful assumption at a time, and note which one moves the answer most. Better data on that point is worth paying for."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "মসৃণ গড় আকস্মিক আঘাত আড়াল করে। অনেক মডেল ধীর পরিবর্তন ভালো দেখায়, ঝড় দেখায় খারাপভাবে। তাই ক্ষতি কম দেখানোর আশঙ্কা থাকে।",
+       "en": "Smooth averages hide shocks. Many models show slow change well and storms badly, so they may understate losses."
+      },
+      {
+       "bn": "মানুষ কি অবাধে মানিয়ে নেয়? কিছু মডেল ধরে নেয় কৃষক নিখুঁত সিদ্ধান্ত নেন। কিছু মডেলে একেক ধরনের কৃষকের সামর্থ্য একেক রকম, আর তাতে ফল বদলায় (পৃ. ৩১১–৩১২)।",
+       "en": "Do people adjust freely? Some models assume that farmers choose perfectly. Others give each type of farmer a different ability to adapt, which changes results (pp. 311–312)."
+      },
+      {
+       "bn": "বৈশ্বিক যোগফল আলাদা কেন? ইউএনইপির হিসাবে ২০৩৫ সালে উন্নয়নশীল দেশের বার্ষিক প্রয়োজন মডেল ধরে ৩১০ বিলিয়ন ডলার, আর দেশগুলোর নিজস্ব পরিকল্পনা ধরে ৩৬৫ বিলিয়ন ডলার। তথ্যের মতো পদ্ধতিও গুরুত্বপূর্ণ।",
+       "en": "Why do global totals differ? UNEP put the needs of developing countries at US$310 billion a year in 2035 from models, and US$365 billion from countries' own plans. Method matters as much as data."
+      }
+     ],
+     "src": {
+      "t": "UNEP (2025) Adaptation Gap Report 2025",
+      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শিরোনামের সংখ্যাটি বলার আগে জিজ্ঞেস করুন, মডেলটি কী বাদ দিয়েছে।",
+       "en": "Ask what a model leaves out before quoting its headline number."
+      },
+      {
+       "bn": "পরিসর ব্যবহার করুন, আর পুরো পরিসরে টেকে এমন সিদ্ধান্ত খুঁজুন।",
+       "en": "Use ranges, and look for choices that hold across the range."
+      },
+      {
+       "bn": "জাতীয় মডেলের সঙ্গে স্থানীয় জরিপ রাখুন, গড়ের মধ্যে ছোট এলাকা হারিয়ে যায়।",
+       "en": "Pair national models with local surveys, because small places vanish in averages."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ নিয়ে একেক গবেষণা একেক প্রশ্নের উত্তর দেয়। বিশ্বব্যাংক বলছে, ২০৫০ সালের মধ্যে কৃষি জিডিপির এক-তৃতীয়াংশ হারাতে পারে, আর তীব্র বন্যায় জিডিপি ৯ শতাংশ পর্যন্ত কমতে পারে। মধ্য মেয়াদে প্রয়োজন কমপক্ষে ১২.৫ বিলিয়ন ডলার। প্রথম দুটি সম্ভাব্য ক্ষতি, তৃতীয়টি ব্যয়। এগুলো কখনো যোগ করা চলে না। আমার মন্তব্য, এমন হিসাবের একটি উন্মুক্ত তালিকা থাকলে ভালো হয়, যাতে বছর, দৃশ্যপট ও পদ্ধতি লেখা থাকবে। তাহলে কর্মকর্তারা সংখ্যাগুলো ঠিকভাবে উদ্ধৃত করতে পারবেন।",
+       "en": "Different studies of Bangladesh answer different questions. The World Bank says one-third of agricultural GDP may be lost by 2050 and that a severe flood could cut GDP by as much as 9%. It puts medium-term needs at a minimum of US$12.5 billion. The first two describe possible damage, while the third is spending. They should never be added together. My comment is that a public register of such estimates, listing year, scenario and method, would help officials to quote them correctly."
+      }
+     ],
+     "src": {
+      "t": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh",
+      "u": "https://www.worldbank.org/en/news/feature/2022/10/31/key-highlights-country-climate-and-development-report-for-bangladesh"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "UNEP (2025) Adaptation Gap Report 2025",
+       "en": "UNEP (2025) Adaptation Gap Report 2025"
+      },
+      {
+       "bn": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh",
+       "en": "World Bank (2022) Key highlights: Country Climate and Development Report for Bangladesh"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ক্ষতি-ফাংশন",
+      "en": "Damage function"
+     },
+     "meaning": {
+      "bn": "উষ্ণতার সঙ্গে হারানো আয়ের সম্পর্ক দেখানো সূত্র",
+      "en": "A formula linking warming to lost income"
+     }
+    },
+    {
+     "term": {
+      "bn": "সাধারণ ভারসাম্য",
+      "en": "General equilibrium"
+     },
+     "meaning": {
+      "bn": "যে পদ্ধতিতে সব বাজার একে অন্যের প্রতিক্রিয়ায় সাড়া দেয়",
+      "en": "An approach that lets all markets react to one another"
+     }
+    },
+    {
+     "term": {
+      "bn": "দৃশ্যপট",
+      "en": "Scenario"
+     },
+     "meaning": {
+      "bn": "ভবিষ্যৎ নিয়ে সংগতিপূর্ণ একটি কাহিনি, পূর্বাভাস নয়",
+      "en": "A consistent story about the future, not a forecast"
+     }
+    },
+    {
+     "term": {
+      "bn": "নিচ থেকে ওপরে মডেল",
+      "en": "Bottom-up model"
+     },
+     "meaning": {
+      "bn": "খাতের খুঁটিনাটি থেকে গড়া মডেল",
+      "en": "One built from sector details"
+     }
+    }
+   ],
+   "related": [
+    "x-forecast",
+    "x-climate",
+    "x-io",
+    "t-gdp"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 8 (Francesco Bosello), pp. 169–192; Chapter 15 (Miles Perry and Juan Carlos Ciscar), pp. 301–316. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "nature-based-adaptation-and-forests",
+   "type": "topic",
+   "title": {
+    "bn": "প্রকৃতিকে সঙ্গে নিয়ে: প্রতিবেশ, বন ও রেড প্লাস",
+    "en": "Working with nature: ecosystems, forests and REDD+"
+   },
+   "authors": "Asbjørn Aaheim, Jorge H. García and Elena Ojea",
+   "bookPages": "79–96, 193–212",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "প্রতিবেশভিত্তিক অভিযোজন (ecosystem-based adaptation) মানে মানুষের মানিয়ে নেওয়ার বড় পরিকল্পনায় জীবন্ত প্রকৃতি ও তার সেবাকে কাজে লাগানো (পৃ. ১৯৬)। ম্যানগ্রোভ ঝড়ের ঢেউ থামায়। জলাভূমি বন্যার পানি ধরে রাখে। গাছ শহর ঠান্ডা করে। দেয়ালের সঙ্গে তফাত, এরা মাছ, কাঠ, পরিষ্কার পানি আর বন্য প্রাণীর আশ্রয়ও দেয়।",
+       "en": "Ecosystem-based adaptation uses living systems, and the services they give, as part of a wider plan to help people adapt (p. 196). Mangroves slow storm waves. Wetlands store flood water. Trees cool a city. Unlike a wall, they also give fish, timber, clean water and a home for wildlife."
+      },
+      {
+       "bn": "বন জলবায়ু নীতির দুই অংশকে জোড়ে। দাঁড়িয়ে থাকা গাছ কার্বন ধরে রাখে, এটি প্রশমন। আবার মাটি, পানি ও আয় রক্ষা করে, এটি অভিযোজন। বইয়ের হিসাবে নিঃসরণের প্রায় ২০ শতাংশ এসেছিল বন উজাড় থেকে (পৃ. ৮০)।",
+       "en": "Forests link the two halves of climate policy. Standing trees hold carbon, which is mitigation, and protect soil, water and incomes, which is adaptation. Deforestation caused about 20% of emissions according to the book (p. 80)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রকৃতি আর নির্মাণকাজ তুলনা করতে দুটির জন্য একই প্রশ্ন করতে হয়: শুরুর খরচ, রক্ষণাবেক্ষণের খরচ, এড়ানো ক্ষতি, আর অন্য লাভ-ক্ষতি। প্রকৃতির খরচ প্রায়ই কম, বাড়তি সুফল বেশি। তবে বেড়ে উঠতে সময় লাগে, আর শক্তি সব সময় এক রকম থাকে না। বইটি একে প্রকৌশলের সঙ্গী মনে করে, পুরো বিকল্প নয় (পৃ. ২০৪–২০৬)।",
+       "en": "Planners compare nature with a built solution by asking the same questions of both: cost to set up, cost to maintain, damage avoided, and other gains or losses. Nature often has a lower cost and more side benefits, but it takes time to grow and its strength varies. The book treats it as a partner to engineering, not a full replacement (pp. 204–206)."
+      },
+      {
+       "bn": "রেড প্লাস (REDD+) বন টিকিয়ে রাখার জন্য টাকা দেয়। বন ব্যবহারকারীরা যা ছাড়ছেন, টাকাটা তা পুষিয়ে দেওয়ার কথা। বইয়ের মডেল দেখায়, পুরোপুরি সংরক্ষণ খুব কম ক্ষেত্রেই সেরা উত্তর। জাতীয় আয় ভালো দেখালেও ক্ষুদ্র কৃষক ক্ষতিতে পড়তে পারেন। তাই টেকসই ব্যবহার আর জ্ঞান ভাগ করা জরুরি (পৃ. ৯২–৯৫)।",
+       "en": "REDD+ pays for keeping forests standing. The payment should cover what forest users give up. The book's model shows that full protection is rarely the best answer. National income can look healthy while small farmers lose, so sustainable use and shared knowledge matter (pp. 92–95)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি উপকূলীয় ইউনিয়ন ২০ বছরের জন্য দুটি পরিকল্পনা তুলনা করছে। সব অঙ্ক কোটি টাকায় এবং কাল্পনিক। উঁচু বাঁধের খরচ ১০০, সঙ্গে বছরে ৩ রক্ষণাবেক্ষণ। নিচু বাঁধের খরচ ৬০, সামনে ম্যানগ্রোভ বেষ্টনীর ১৫। রক্ষণাবেক্ষণ বছরে ২, আর বেষ্টনী থেকে মাছ ও মধু আসে বছরে ৩।",
+       "en": "A coastal union compares two plans over 20 years. All figures are in Tk crore and invented. A high embankment costs 100, plus 3 a year for upkeep. A lower embankment costs 60, and a mangrove belt in front costs 15. Upkeep is 2 a year, and the belt gives fish and honey worth 3 a year."
+      },
+      {
+       "bn": "বাট্টা না ধরলে প্রথম পরিকল্পনার খরচ ১৬০। দ্বিতীয়টির ৭৫ + ৪০ − ৬০ = ৫৫। কিন্তু ছোট গাছ তেমন সুরক্ষা দেয় না। প্রথম ৮ বছর যদি বছরে ৫ বাড়তি ক্ষতি হয়, দ্বিতীয়টির খরচ দাঁড়ায় ৯৫। তবু সেটিই জেতে, তবে নিশ্চয়তা কমে। গরু-মহিষ বা চিংড়িঘের বেষ্টনী নষ্ট করলে সুবিধাটুকু আর থাকে না। তাই গাছ পাহারা দেওয়াও প্রকল্পের অংশ।",
+       "en": "Without discounting, the first plan costs 160. The second costs 75 + 40 − 60 = 55. But young trees protect poorly. If the union suffers extra damage of 5 a year for the first 8 years, the second plan costs 95. It still wins, with less certainty. If cattle or shrimp ponds destroy the belt, the advantage disappears, so guarding the trees is part of the project."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "এখন কী মানুষকে রক্ষা করছে, তার মানচিত্র করুন। অনেক শহর জলাভূমির মূল্য বোঝে তা ভরাট হওয়ার পর।",
+       "en": "Map what already protects people. Many towns learn the value of a wetland only after it has been filled."
+      },
+      {
+       "bn": "কারা এর ওপর নির্ভরশীল, জিজ্ঞেস করুন। মাছ, জ্বালানি বা পশুচারণের জন্য গরিব পরিবারই সবচেয়ে সরাসরি প্রকৃতিনির্ভর। তাই প্রতিবেশ সুস্থ থাকলে আগে লাভ তাদের, আবার প্রবেশ বন্ধ হলে আগে ক্ষতিও তাদের (পৃ. ২০৪)।",
+       "en": "Ask who depends on it. Poor families often rely most directly on fish, fuel and grazing, so they gain first from healthy ecosystems and lose first from closed ones (p. 204)."
+      },
+      {
+       "bn": "একই সেবা দুবার গুনবেন না। যেমন, পরিষ্কার পানির মূল্য ধরে আবার সেই পানিনির্ভর মাছের মূল্যও ধরা (পৃ. ২০৪)।",
+       "en": "Avoid counting the same service twice, for example valuing clean water and also the fish that need it (p. 204)."
+      },
+      {
+       "bn": "শুরুর বছরগুলোর পরিকল্পনা রাখুন। অস্থায়ী সুরক্ষা দিন, দেশি প্রজাতি বাছুন, আর কত গাছ বাঁচল তা প্রতিবছর গুনুন।",
+       "en": "Plan for the young years. Use temporary defences, choose local species, and set a yearly check on how many trees survive."
+      },
+      {
+       "bn": "প্রকল্পের টাকা ফুরালে জায়গাটি কে দেখবে, তা লিখে রাখুন।",
+       "en": "Write down who will manage the site when the project money ends."
+      },
+      {
+       "bn": "প্রাকৃতিক ও নির্মিত, দুই বিকল্পের তুলনা করুন একই মেয়াদে। দুটিতেই পাহারা, মেরামত আর মানুষের প্রবেশ বন্ধ হওয়ার ক্ষতি হিসাবে ধরুন, নইলে তুলনা একপেশে হয়ে যাবে।",
+       "en": "Compare the natural option with a built one over the same number of years, and include the cost of guards, repair and lost access in both."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "প্রমাণ কতটা শক্ত? খরচ-কার্যকারিতা নিয়ে বইটি অল্প গবেষণাই পেয়েছিল (পৃ. ২০৩)। পরের গবেষণা আরও মজবুত। ২০২০ সালের একটি বৈশ্বিক গবেষণার (লিংক বাংলাদেশ অংশে) হিসাবে ম্যানগ্রোভ বছরে ৬৫ বিলিয়ন ডলারের বেশি বন্যার ক্ষতি ঠেকায় এবং ১৫ মিলিয়নের বেশি মানুষকে রক্ষা করে।",
+       "en": "How strong is the evidence? The book found few studies of cost-effectiveness (p. 203). Later work is firmer. A 2020 global study, linked in the Bangladesh section, estimates that mangroves avoid over US$65 billion of flood damage a year and protect more than 15 million people."
+      },
+      {
+       "bn": "প্রকৃতি নিজে কি টিকবে? উষ্ণতা প্রতিবেশেরও ক্ষতি করে, তাই তাপমাত্রা বাড়লে তার সুরক্ষাও দুর্বল হয়।",
+       "en": "Will nature itself cope? Warming harms ecosystems too, so their protection weakens as temperatures rise."
+      },
+      {
+       "bn": "বনের মালিক কে? যাঁরা কাগজপত্র ছাড়া জমি ব্যবহার করেন, টাকা তাঁদের কাছে না-ও পৌঁছাতে পারে।",
+       "en": "Who owns the forest? Payments can miss people who use land without formal papers."
+      }
+     ],
+     "src": {
+      "t": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+      "u": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রকৃতিনির্ভর, নির্মাণনির্ভর ও মিশ্র বিকল্প একই সারণিতে তুলনা করুন।",
+       "en": "Compare green, grey and mixed options in the same table."
+      },
+      {
+       "bn": "শুধু চারা রোপণে নয়, পরিচর্যা ও পাহারাতেও টাকা দিন।",
+       "en": "Fund upkeep and guarding, not only planting."
+      },
+      {
+       "bn": "টাকা দেওয়ার আগে স্থানীয় মানুষের সঙ্গে ব্যবহারের অধিকার ঠিক করুন।",
+       "en": "Settle use rights with local people before payments begin."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২০ সালের ওই গবেষণা বলছে, ম্যানগ্রোভ যেসব দেশে সবচেয়ে বেশি মানুষকে রক্ষা করে, বাংলাদেশ তার একটি। এখানে বছরে সুফল ১ বিলিয়ন ডলারের বেশি। সুন্দরবন তাই শুধু বন নয়, সুরক্ষা অবকাঠামোও। আমার মতে, বাজেটেও একে সেভাবে দেখা উচিত: অবস্থা নথিভুক্ত করা, প্রতিবছর পরিচর্যার টাকা রাখা, আর আশপাশের প্রকল্প অনুমোদনের সময় হারানো সুরক্ষাকে খরচ হিসেবে ধরা। বাঁধের পাশে লাগানো বেষ্টনীরও বাঁধের মতোই রক্ষণাবেক্ষণ বরাদ্দ পাওয়া উচিত।",
+       "en": "The same 2020 study places Bangladesh among the countries where mangroves protect the most people, and puts the yearly benefit at over US$1 billion. The Sundarbans is therefore protective infrastructure as well as forest. In my view the budget should treat it like that: record its condition, set aside upkeep money each year, and count lost protection as a cost when nearby projects are approved. Planted belts beside embankments deserve the same maintenance line as the embankments."
+      }
+     ],
+     "src": {
+      "t": "Menéndez, P. and others (2020) The global flood protection benefits of mangroves, Scientific Reports",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7064529/"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+       "en": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers"
+      },
+      {
+       "bn": "Menéndez, P. and others (2020) The global flood protection benefits of mangroves, Scientific Reports",
+       "en": "Menéndez, P. and others (2020) The global flood protection benefits of mangroves, Scientific Reports"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রতিবেশ সেবা",
+      "en": "Ecosystem service"
+     },
+     "meaning": {
+      "bn": "প্রকৃতি থেকে মানুষ যে সুফল পায়",
+      "en": "A benefit people receive from nature"
+     }
+    },
+    {
+     "term": {
+      "bn": "রেড প্লাস",
+      "en": "REDD+"
+     },
+     "meaning": {
+      "bn": "বন ধ্বংসজনিত নিঃসরণ কমানো ও বন ভালোভাবে ব্যবস্থাপনার জন্য অর্থ প্রদান",
+      "en": "Payments to cut emissions from forest loss and to manage forests well"
+     }
+    },
+    {
+     "term": {
+      "bn": "সহ-সুফল",
+      "en": "Co-benefit"
+     },
+     "meaning": {
+      "bn": "মূল লক্ষ্যের বাইরে বাড়তি লাভ",
+      "en": "An extra gain beyond the main aim"
+     }
+    },
+    {
+     "term": {
+      "bn": "সুযোগ ব্যয়",
+      "en": "Opportunity cost"
+     },
+     "meaning": {
+      "bn": "যা ছেড়ে দিতে হলো তার মূল্য",
+      "en": "The value of what is given up"
+     }
+    }
+   ],
+   "related": [
+    "x-env",
+    "x-resource",
+    "x-green",
+    "t-ext"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 4 (Asbjørn Aaheim and Jorge H. García), pp. 79–96; Chapter 9 (Elena Ojea), pp. 193–212. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "water-agriculture-and-food",
+   "type": "topic",
+   "title": {
+    "bn": "পানি, কৃষি ও খাদ্য",
+    "en": "Water, farming and food"
+   },
+   "authors": "Luis Garrote, Ana Iglesias, Alberto Garrido, Doan Nainggolan, Mette Termansen and Marianne Zandersen",
+   "bookPages": "228–243, 244–260",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "জলবায়ুর আঘাত সবার আগে লাগে কৃষিতে। গরমে ফসলের মৌসুম ছোট হয়, বৃষ্টি আসে অসময়ে, নোনাপানি ভেতরে ঢোকে। উষ্ণতা ২–৩°C ছাড়ালে গ্রীষ্মমণ্ডলে ফলন সাধারণত কমে (পৃ. ২৫৪–২৫৫)। কৃষক বরাবরই আবহাওয়ার সঙ্গে মানিয়ে চলেছেন। প্রশ্ন হলো, এবার যথেষ্ট দ্রুত পারবেন কি না, আর অন্যদের কাছ থেকে তাঁর কী দরকার।",
+       "en": "Farming feels the climate first. Heat shortens the growing season, rain comes at the wrong time, and salt water moves inland. In the tropics yields tend to fall once warming passes 2–3°C (pp. 254–255). Farmers have always adjusted to weather. The question is whether they can do so fast enough, and what they need from others."
+      },
+      {
+       "bn": "সবকিছুর কেন্দ্রে পানি। বইয়ের পানি-অধ্যায় একটি আশার কথা বলে: নিখুঁত জলবায়ু পূর্বাভাস ছাড়াও ঝুঁকি কমানো যায় (পৃ. ২২৯)। কৃষক কতটা পানি পাবেন, তা বৃষ্টির মতো নিয়ম ও প্রতিষ্ঠানের ওপরও নির্ভর করে (পৃ. ২৩৩)।",
+       "en": "Water sits at the centre. The book's water chapter makes a hopeful point: vulnerability can be reduced even without accurate climate forecasts (p. 229). How much water a farmer can use depends on rules and institutions as well as rainfall (p. 233)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতিবিদেরা কৃষির ক্ষতি মাপেন দুভাবে। উৎপাদন ফাংশন (production function) পদ্ধতি ফসলের মডেল ব্যবহার করে এবং ধরে নেয় কৃষক তেমন কিছু বদলাবেন না, তাই ক্ষতি বেশি দেখায়। রিকার্ডীয় (Ricardian) পদ্ধতি গরম ও ঠান্ডা এলাকার জমির দাম তুলনা করে, তাতে পুরো মানিয়ে নেওয়া ধরা থাকে, তাই ক্ষতি কম দেখায়। দুটি মিলে একটি পরিসর দেয় (পৃ. ২৫৩)।",
+       "en": "Economists measure farm losses in two ways. The production function method uses crop models and usually assumes little change by farmers, so it tends to overstate losses. The Ricardian method compares land values in warm and cool places and includes full adjustment, so it tends to understate them. Together they give a range (p. 253)."
+      },
+      {
+       "bn": "আরও এক টাকার চেষ্টায় যখন এক টাকার ক্ষতি বাঁচে, অভিযোজন তখন যথেষ্ট হয়েছে (পৃ. ২৫৩–২৫৪)। কৃষক বাছেন বীজ, বপনের তারিখ ও ফসল। সরকার জোগায় গবেষণা, পরামর্শ, বিমার নিয়ম ও যোগাযোগ (পৃ. ২৫৫–২৫৬)। পানির ক্ষেত্রে নমনীয় বণ্টন হলে দুর্লভ পানি সবচেয়ে কাজের জায়গায় পৌঁছায় (পৃ. ২৩৮), তবে গরিব ব্যবহারকারী ও নদীকে রক্ষা করতে হবে।",
+       "en": "Adaptation goes far enough when one more taka of effort saves one taka of loss (pp. 253–254). Private farmers choose seed, dates and crops. Government supplies research, advice, insurance rules and networks (pp. 255–256). For water, flexible allocation helps scarce water reach its best use (p. 238), if poor users and rivers are protected."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি সেচ প্রকল্পে ১০০ একক পানি আছে। ধানচাষিরা ব্যবহার করেন ৮০, প্রতি এককে আয় ১০,০০০ টাকা। সবজিচাষিরা ২০, প্রতি এককে ২৫,০০০ টাকা। মোট আয় ১৩,০০,০০০ টাকা। খরার বছরে পানি আসে মাত্র ৭০ একক।",
+       "en": "An irrigation scheme has 100 units of water. Rice growers use 80 and earn Tk 10,000 per unit. Vegetable growers use 20 and earn Tk 25,000 per unit. Total income is Tk 1,300,000. In a dry year only 70 units arrive."
+      },
+      {
+       "bn": "সবার পানি ৩০ শতাংশ কমালে ধান পায় ৫৬, সবজি ১৪, আয় হয় ৯,১০,০০০ টাকা। সবজিচাষিরা যদি ধানচাষিদের কাছ থেকে ৬ একক ভাড়া নিতে পারেন, আয় হয় ১০,০০,০০০ টাকা। এককপ্রতি ভাড়া ১৫,০০০ টাকা হলে ধানচাষিরা পান ৯০,০০০ টাকা, অথচ সেই পানিতে নিজেরা আয় করতেন ৬০,০০০ টাকা। সবজিচাষিরা ওই ৯০,০০০ টাকা দিয়ে পান ১,৫০,০০০ টাকার ফসল। দুই পক্ষই লাভবান। সংখ্যাগুলো কাল্পনিক।",
+       "en": "If everyone is cut by 30%, rice gets 56 and vegetables 14, and income is Tk 910,000. If vegetable growers may rent 6 units from rice growers, income is Tk 1,000,000. At a rent of Tk 15,000 per unit, rice growers receive Tk 90,000 for water that would have earned them Tk 60,000. Vegetable growers gain Tk 150,000 of output for that same Tk 90,000. Both sides are better off. The numbers are invented."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "আগে কৃষকের কথা শুনুন। তাঁরা এমনিতেই তারিখ, বীজ ও ফসল বদলাচ্ছেন। কেন বদলাচ্ছেন বা পারছেন না, তাতেই আসল বাধা ধরা পড়ে।",
+       "en": "Listen to farmers first. They already change dates, seed and crops, and their reasons show where the real barrier lies."
+      },
+      {
+       "bn": "পানির নিয়ম বিচার করুন কয়েকটি মাপকাঠিতে: নমনীয়তা, অধিকারের নিরাপত্তা, দামের ঠিক সংকেত, অনুমানযোগ্য ফল, ন্যায্যতা ও জনস্বার্থ (পৃ. ২৩৮)।",
+       "en": "Judge a water rule by several tests: flexibility, secure rights, a fair price signal, predictable results, equity and public values (p. 238)."
+      },
+      {
+       "bn": "সব পানি সরানোর দরকার নেই। কম খরচে হাতবদল করা যায় এমন ছোট একটি অংশই অনেক সময় যথেষ্ট। যাঁরা পানি ছাড়েন, তাঁদের দাম দেওয়া উচিত (পৃ. ২৩৯)।",
+       "en": "Not all water needs to move. A small part that can be reassigned at low cost is often enough, and those who give up water should be paid (p. 239)."
+      },
+      {
+       "bn": "নতুন বীজ শুধু গবেষণাকেন্দ্রে নয়, ক্ষুদ্র কৃষকের জমিতেও পরীক্ষা করুন। ভালো ফলের সঙ্গে খারাপ ফলও জানান।",
+       "en": "Test new seed in the fields of small farmers, not only at research stations, and share the bad results as well as the good."
+      },
+      {
+       "bn": "নতুন পাম্প বা খালের অনুমোদনের আগে পুরো অববাহিকা দেখুন, কারণ এক জমিতে বাঁচানো পানিই হয়তো ভাটির কোনো গ্রাম এত দিন ব্যবহার করত।",
+       "en": "Check the whole basin before approving a new pump or canal, because water saved in one field may be the water that a downstream village was using."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "পানি কি কেনাবেচা হওয়া উচিত? এতে পানি ভালো কাজে যায়, কিন্তু বর্গাচাষি, প্রতিবেশী ও নদীর ক্ষতি হতে পারে। চিলি, অস্ট্রেলিয়া ও স্পেনের ফল একেক রকম (পৃ. ২৩৯–২৪১)।",
+       "en": "Should water be traded? Trade moves water to better uses, but can hurt tenants, neighbours and rivers. Chile, Australia and Spain show different results (pp. 239–241)."
+      },
+      {
+       "bn": "আরও সেচই কি সমাধান? আইপিসিসি বলছে, খরায় সেচ কাজে দেয়, কিন্তু এতে ভূগর্ভের পানি ফুরাতে পারে আর মাটিতে লবণ জমতে পারে।",
+       "en": "Is more irrigation the answer? The IPCC finds that it works against drought, yet it can drain groundwater and add salt to soil."
+      },
+      {
+       "bn": "বিমা কি পরিবর্তন আটকে রাখে? খারাপ বছরের পর বিমা কাজে লাগে। কিন্তু খুব সস্তা বিমা কৃষককে এমন ফসলে আটকে রাখতে পারে, যা ওই জমিতে আর মানায় না।",
+       "en": "Does insurance slow change? Cover helps after a bad year, but cheap cover may keep farmers in crops that no longer suit the land."
+      }
+     ],
+     "src": {
+      "t": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+      "u": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "বীজ ও মাটি নিয়ে সরকারি গবেষণায় টাকা দিন, বেসরকারি প্রতিষ্ঠান যথেষ্ট করবে না।",
+       "en": "Fund public research on seed and soil, because private firms will do too little."
+      },
+      {
+       "bn": "খরার নিয়ম খরা আসার আগেই ঠিক করুন।",
+       "en": "Agree on drought rules before the drought."
+      },
+      {
+       "bn": "পাম্পে ভর্তুকি দেওয়ার আগে ভূগর্ভের পানি মাপুন।",
+       "en": "Measure groundwater before subsidising pumps."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০১২ সালে এফএও ও আইএইএর একটি প্রকল্প প্রতিবেদন জানায়, উপকূলীয় বাংলাদেশে প্রায় ২.৯ মিলিয়ন হেক্টর জমি লবণাক্ততায় আক্রান্ত, আর অনেক জমি বছরে সাত মাস পড়ে থাকে। লবণসহিষ্ণু ফসল ও হিসাবি সেচের পরীক্ষায় কৃষকেরা দ্বিতীয় ফসল তুলতে পেরেছেন। সংখ্যাটি পুরোনো, ব্যবহারের আগে নতুন মৃত্তিকা জরিপ দেখা দরকার। আমার মন্তব্য, শুধু বীজে হবে না। খাল ও পুকুরে মিঠাপানি ধরে রাখতে হবে। আর জলকপাট কখন খুলবে, তা নিয়ে ধানচাষি ও চিংড়িচাষির মধ্যে স্থানীয় সমঝোতা চাই।",
+       "en": "An FAO and IAEA project report from 2012 said salinity affected about 2.9 million hectares in coastal Bangladesh, where much land lay idle for seven months of the year. Trials with salt-tolerant crops and careful irrigation let farmers grow a second crop. The figure is old, so newer soil surveys should be checked before use. My comment is that seed alone is not enough. Farmers also need fresh water stored in canals and ponds, and local agreement between crop and shrimp growers on when sluice gates open."
+      }
+     ],
+     "src": {
+      "t": "IAEA and FAO (2012) Rice crops in Bangladesh can grow in spite of salty soil",
+      "u": "https://www.iaea.org/newscenter/news/rice-crops-in-bangladesh-can-grow-and-support-family-nutrition-in-spite-of-salty-soil"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+       "en": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers"
+      },
+      {
+       "bn": "IAEA and FAO (2012) Rice crops in Bangladesh can grow in spite of salty soil",
+       "en": "IAEA and FAO (2012) Rice crops in Bangladesh can grow in spite of salty soil"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "রিকার্ডীয় পদ্ধতি",
+      "en": "Ricardian method"
+     },
+     "meaning": {
+      "bn": "জমির দামের পার্থক্য থেকে জলবায়ুর প্রভাব বোঝা",
+      "en": "Reading climate effects from differences in land value"
+     }
+    },
+    {
+     "term": {
+      "bn": "বণ্টন নিয়ম",
+      "en": "Allocation rule"
+     },
+     "meaning": {
+      "bn": "কে, কতটা, কখন পানি পাবে তার নিয়ম",
+      "en": "Who receives water, how much and when"
+     }
+    },
+    {
+     "term": {
+      "bn": "লবণাক্ততা",
+      "en": "Salinity"
+     },
+     "meaning": {
+      "bn": "মাটি বা পানিতে লবণের পরিমাণ",
+      "en": "Salt in soil or water"
+     }
+    },
+    {
+     "term": {
+      "bn": "কৃষি সম্প্রসারণ সেবা",
+      "en": "Extension service"
+     },
+     "meaning": {
+      "bn": "গবেষণার ফল কৃষকের কাছে পৌঁছানোর সরকারি পরামর্শসেবা",
+      "en": "Public advice that carries research to farmers"
+     }
+    }
+   ],
+   "related": [
+    "x-agri",
+    "x-resource",
+    "x-climate",
+    "t-el"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 11 (Luis Garrote, Ana Iglesias and Alberto Garrido), pp. 228–243; Chapter 12 (Doan Nainggolan, Mette Termansen and Marianne Zandersen), pp. 244–260. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "coasts-and-flood-risk",
+   "type": "topic",
+   "title": {
+    "bn": "উপকূল ও বন্যার ঝুঁকি",
+    "en": "Coasts and flood risk"
+   },
+   "authors": "Iñigo J. Losada, Pedro Díaz-Simal, Sébastien Foudi and Nuria Osés-Eraso",
+   "bookPages": "261–272, 317–334",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "বন্যার ঝুঁকির দুটি অংশ: পানি আসার সম্ভাবনা কত, আর এলে কী নষ্ট হবে। ঝুঁকি হলো বিপদ গুণ পরিণতি (পৃ. ৩২০–৩২১)। ফাঁকা মাঠে গভীর বন্যার ঝুঁকি কম। ভিড়ের বাজারে হাঁটুপানির ঝুঁকিও বড়।",
+       "en": "Flood risk has two parts: how likely the water is, and what it can destroy. Risk is hazard multiplied by consequences (pp. 320–321). A deep flood in an empty field is a small risk. A shallow one in a crowded market is a large risk."
+      },
+      {
+       "bn": "উপকূলের সমস্যা আরও একটি। সমুদ্র উঁচু হচ্ছে, আবার অনেক বদ্বীপ বসে যাচ্ছে। তাই আপেক্ষিক উচ্চতা বাড়ে বৈশ্বিক গড়ের চেয়ে দ্রুত (পৃ. ২৬২)। বইয়ে উদ্ধৃত একটি গবেষণায় বড় বন্দরনগরে প্রায় ৪০ মিলিয়ন মানুষ উপকূলীয় বন্যার ঝুঁকিতে, সম্পদের মূল্য ৩,০০০ বিলিয়ন ডলার (পৃ. ২৬৯)।",
+       "en": "Coasts face a further problem. The sea is rising, and many deltas are also sinking, so the relative rise is faster than the global average (p. 262). A study cited in the book found about 40 million people in large port cities exposed to coastal flooding, with assets worth US$3,000 billion (p. 269)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রকৌশলীরা বন্যা বোঝান প্রত্যাবর্তনকাল (return period) দিয়ে। ২০ বছরের বন্যা মানে যেকোনো একটি বছরে এর সম্ভাবনা ৫ শতাংশ, ঘড়ি ধরে আসে না। প্রতিটি মাত্রার বন্যার জন্য আগে গভীরতা, তারপর ক্ষতি হিসাব করা হয়। বার্ষিক সম্ভাবনার বিপরীতে ক্ষতি আঁকলে একটি রেখা মেলে। তার নিচের ক্ষেত্রফলই প্রত্যাশিত বার্ষিক ক্ষতি (expected annual damage) (পৃ. ৩২২–৩২৩)।",
+       "en": "Engineers describe floods by return period. A 20-year flood has a chance of 5% in any single year; it does not arrive on schedule. For each size of flood, analysts estimate depth, then damage. Plotting damage against yearly chance gives a curve. The area under it is the expected annual damage (pp. 322–323)."
+      },
+      {
+       "bn": "সুরক্ষার সুফল হলো ওই ক্ষেত্রফল যতটা কমল (পৃ. ৩২৯)। কাজটির পুরো আয়ুষ্কালের নির্মাণ ও রক্ষণাবেক্ষণ খরচের সঙ্গে তা তুলনা করা হয়। বিকল্প অনেক: প্রতিরক্ষা, ঘর উঁচু করা, সরে যাওয়া, সতর্ক করা, প্রাকৃতিক বাধা ফিরিয়ে আনা। যেখানে মানুষ বেশি, সেখানে সুরক্ষা সাধারণত লাভজনক (পৃ. ২৬৮)।",
+       "en": "The benefit of protection is the fall in that area (p. 329). It is compared with building and upkeep costs over the life of the works. Choices include protecting, raising buildings, moving back, warning people and restoring natural barriers. Where many people live, protection usually pays (p. 268)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "নদীতীরের একটি শহরে ৫ বছরের বন্যায় ক্ষতি ১০ কোটি টাকা, ২০ বছরের বন্যায় ৬০, আর ১০০ বছরের বন্যায় ২০০। বার্ষিক সম্ভাবনা ০.২, ০.০৫ ও ০.০১। রেখার নিচের খণ্ডগুলো ০.১৫ × ৩৫ = ৫.২৫, ০.০৪ × ১৩০ = ৫.২ এবং ০.০১ × ২০০ = ২। প্রত্যাশিত বার্ষিক ক্ষতি ১২.৪৫ কোটি টাকা।",
+       "en": "A riverside town loses Tk 10 crore in a 5-year flood, 60 in a 20-year flood and 200 in a 100-year flood. The yearly chances are 0.2, 0.05 and 0.01. The slices under the curve are 0.15 × 35 = 5.25, 0.04 × 130 = 5.2 and 0.01 × 200 = 2. Expected annual damage is Tk 12.45 crore."
+      },
+      {
+       "bn": "যে বাঁধ ২০ বছরের বন্যা পর্যন্ত সব ঠেকায়, তা প্রথম খণ্ডটি মুছে দেয়, বছরে ৫.২৫। বছরে খরচ ৩.৫ হলে শহরের লাভ ১.৭৫। কিন্তু মানুষ নিরাপদ ভেবে বাঁধের পেছনে ঘর তুলতে পারে। বিরল বন্যায় ক্ষতি অর্ধেক বাড়লে ওই খণ্ডগুলো ৭.২ থেকে হয় ১০.৮। মোট সাশ্রয় তখন মাত্র ১.৬৫, খরচের চেয়ে কম। বাঁধ লাভজনক হবে কি না, তা ঠিক করে ভূমি ব্যবহারের নিয়ম।",
+       "en": "An embankment that stops everything up to the 20-year flood removes the first slice, 5.25 a year. If it costs 3.5 a year, the town gains 1.75. But people may feel safe and build behind it. If damage in the rarer floods rises by half, those slices grow from 7.2 to 10.8. The total saving is then only 1.65, less than the cost. Land-use rules decide whether the wall pays."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "স্থানীয় তথ্য জোগাড় করুন। যেখানে পরিমাপক যন্ত্র নেই, সেখানে দেয়ালে পানির দাগ, স্কুল বন্ধের দিন আর পুরোনো ছবি কাজে লাগে।",
+       "en": "Gather local records. Water marks on walls, school closing days and old photographs help where gauges are missing."
+      },
+      {
+       "bn": "বইয়ের পাঁচ ধরনের কৌশল ভেবে দেখুন: এমনিতেই কাজে লাগে এমন পদক্ষেপ, ফিরিয়ে নেওয়া যায় এমন পদক্ষেপ, নিরাপত্তার বাড়তি জায়গা, নরম ব্যবস্থা, আর পরিকল্পনার মেয়াদ ছোট করা (পৃ. ২৬৫–২৬৬)।",
+       "en": "Consider the book's five kinds of strategy: steps that help anyway, steps that can be undone, extra safety margins, soft measures, and shorter planning periods (pp. 265–266)."
+      },
+      {
+       "bn": "নকশার সময়ই নিরাপত্তার বাড়তি জায়গা রাখুন। নতুন দেয়াল একটু উঁচু করতে যা লাগে, পরে ভেঙে গড়তে লাগে তার অনেক বেশি (পৃ. ২৬৫)।",
+       "en": "Add safety margins while the work is being designed. Raising a new wall a little costs far less than rebuilding it later (p. 265)."
+      },
+      {
+       "bn": "সমুদ্রের কাছে অনুমতি দিন সীমিত মেয়াদে, মাঝেমধ্যে পর্যালোচনা করুন। তাহলে প্রতিটি দালান চিরকাল রক্ষার দায় রাষ্ট্রের ঘাড়ে পড়বে না (পৃ. ২৬৬)।",
+       "en": "Give permits near the sea for limited periods and review them, so that the state is not bound to protect every building for ever (p. 266)."
+      },
+      {
+       "bn": "সুরক্ষা কী পারে না, মানুষকে তা জানান। বিনা সতর্কতায় ভেঙে পড়া দেয়াল কখনো কখনো দেয়াল না থাকার চেয়েও বিপজ্জনক। তাই মজবুত বাঁধের পেছনেও আশ্রয়কেন্দ্র ও মহড়া চালু রাখুন।",
+       "en": "Tell people what the defence cannot do. A wall that fails without warning can be more dangerous than no wall, so keep shelters and drills even behind a strong embankment."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "দেয়াল, না পানির জন্য জায়গা? আইপিসিসি সতর্ক করে, সমুদ্রপ্রাচীর কিছুদিন সুরক্ষা দেয়, কিন্তু দীর্ঘ মেয়াদে মানুষকে ঝুঁকিতে আটকে ফেলতে পারে।",
+       "en": "Walls or room for water? The IPCC warns that sea walls can protect for a time, yet lock in long-term exposure."
+      },
+      {
+       "bn": "রক্ষা, না সরে যাওয়া? কাগজে সরে যাওয়া সস্তা হতে পারে, কিন্তু মানুষ হারায় ঘর, কাজ ও প্রতিবেশী।",
+       "en": "Protect or move? Moving back can cost less on paper, while people lose homes, work and neighbours."
+      },
+      {
+       "bn": "বিরল দুর্যোগের হিসাব কীভাবে হবে? গড়ের আড়ালে এমন ঘটনা থাকতে পারে, যা থেকে শহরটি আর উঠে দাঁড়াতে পারবে না।",
+       "en": "How should rare disasters count? Averages can hide an event that a town could never recover from."
+      }
+     ],
+     "src": {
+      "t": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+      "u": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "দেয়াল কত উঁচু হবে ঠিক করার আগে ক্ষতির রেখা আঁকুন।",
+       "en": "Draw the damage curve before choosing the height of a wall."
+      },
+      {
+       "bn": "নতুন সুরক্ষার সঙ্গে ভূমি ব্যবহারের নিয়ম ও সতর্কবার্তা জুড়ে দিন।",
+       "en": "Tie new protection to land-use control and warnings."
+      },
+      {
+       "bn": "শুধু বৈশ্বিক সমুদ্রপৃষ্ঠ নয়, ভূমি বসে যাওয়াও ধরুন।",
+       "en": "Count subsidence, not only global sea level."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০১০ সালে বিশ্বব্যাংকের একটি গবেষণাপত্র ২০৫০ সালের মধ্যে সমুদ্রপৃষ্ঠ ২৭ সেন্টিমিটার উঁচু ও বাতাস ১০ শতাংশ জোরালো ধরে উপকূলীয় বাংলাদেশ বিশ্লেষণ করে। দেখা যায়, ১২৩টি পোল্ডারের ৫৯টির ওপর দিয়ে পানি উপচে পড়বে, আর আরও ৫,৫০০টি আশ্রয়কেন্দ্র লাগবে। আনুমানিক খরচ ২.৪ বিলিয়ন ডলারের বেশি, সঙ্গে বছরে ৫০ মিলিয়ন ডলারের বেশি। সম্ভাব্য ক্ষতির তুলনায় তা সামান্য। আমার মন্তব্য, নির্মাণের মতোই গুরুত্ব পাওয়া উচিত বার্ষিক রক্ষণাবেক্ষণের। অবহেলিত বাঁধ মিথ্যা নিরাপত্তার বোধ দেয়, আর ওপরের উদাহরণে দেখা গেল তার দাম কত।",
+       "en": "A World Bank paper of 2010 studied coastal Bangladesh with a 27 cm rise in sea level and winds 10% stronger by 2050. It found that 59 of 123 polders would be overtopped and that 5,500 more shelters would be needed. The estimated cost was over US$2.4 billion plus more than US$50 million a year, small beside the possible damage. My comment is that yearly upkeep deserves as much attention as construction. A neglected embankment may give false safety, which the example above shows to be costly."
+      }
+     ],
+     "src": {
+      "t": "Dasgupta, S. and others (2010) Vulnerability of Bangladesh to cyclones in a changing climate, World Bank Policy Research Working Paper 5280",
+      "u": "https://openknowledge.worldbank.org/handle/10986/3767"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+       "en": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers"
+      },
+      {
+       "bn": "Dasgupta, S. and others (2010) Vulnerability of Bangladesh to cyclones in a changing climate, World Bank Policy Research Working Paper 5280",
+       "en": "Dasgupta, S. and others (2010) Vulnerability of Bangladesh to cyclones in a changing climate, World Bank Policy Research Working Paper 5280"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রত্যাবর্তনকাল",
+      "en": "Return period"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট মাত্রার দুটি বন্যার মধ্যে গড় ব্যবধান",
+      "en": "The average gap between floods of a given size"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রত্যাশিত বার্ষিক ক্ষতি",
+      "en": "Expected annual damage"
+     },
+     "meaning": {
+      "bn": "সব মাত্রার বন্যা মিলিয়ে গড় বার্ষিক ক্ষতি",
+      "en": "Average yearly loss over all flood sizes"
+     }
+    },
+    {
+     "term": {
+      "bn": "ভূমি বসে যাওয়া",
+      "en": "Subsidence"
+     },
+     "meaning": {
+      "bn": "জমি ধীরে ধীরে নিচু হওয়া",
+      "en": "The slow sinking of land"
+     }
+    },
+    {
+     "term": {
+      "bn": "পোল্ডার",
+      "en": "Polder"
+     },
+     "meaning": {
+      "bn": "চারদিকে বাঁধ দেওয়া নিচু জমি",
+      "en": "Low land enclosed by embankments"
+     }
+    }
+   ],
+   "related": [
+    "x-cba",
+    "x-spatial",
+    "x-climate",
+    "x-urban"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 13 (Iñigo J. Losada and Pedro Díaz-Simal), pp. 261–272; Chapter 16 (Sébastien Foudi and Nuria Osés-Eraso), pp. 317–334. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "protecting-health",
+   "type": "topic",
+   "title": {
+    "bn": "উষ্ণ জলবায়ুতে স্বাস্থ্য রক্ষা",
+    "en": "Protecting health in a warmer climate"
+   },
+   "authors": "Aline Chiabai and Joseph V. Spadaro",
+   "bookPages": "273–300",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "জলবায়ু পরিবর্তন শরীরে পৌঁছায় নানা পথে। গরমে হৃদ্‌যন্ত্রে চাপ পড়ে। বন্যায় মানুষ আহত হয়, খাবার পানি নষ্ট হয়। মশা নতুন এলাকায় ছড়ায়। ফসল খারাপ হলে আসে ক্ষুধা (পৃ. ২৭৪–২৭৬)। এর বেশির ভাগই পুরোনো রোগ, যা আরও বেড়েছে। তাই হাতিয়ারও অনেকটাই জানা: নিরাপদ পানি, টিকা, সতর্কবার্তা আর সচল ক্লিনিক।",
+       "en": "Climate change reaches the body by several roads. Heat strains the heart. Floods injure people and spoil drinking water. Mosquitoes reach new places. Poor harvests cause hunger (pp. 274–276). Most of these are old illnesses made worse, so the tools are often known: clean water, vaccines, warnings and working clinics."
+      },
+      {
+       "bn": "বিশ্ব স্বাস্থ্য সংস্থার (WHO) ধারণা, ২০৩০ থেকে ২০৫০ সালের মধ্যে শুধু অপুষ্টি, ম্যালেরিয়া, ডায়রিয়া ও তাপজনিত চাপে বছরে প্রায় ২,৫০,০০০ বাড়তি মৃত্যু হবে। স্বাস্থ্যের সরাসরি ক্ষতির খরচ ২০৩০ সাল নাগাদ বছরে ২–৪ বিলিয়ন ডলারে পৌঁছাতে পারে।",
+       "en": "The WHO expects about 250,000 extra deaths a year between 2030 and 2050 from undernutrition, malaria, diarrhoea and heat stress alone. It says direct damage costs to health may reach US$2–4 billion a year by 2030."
+      }
+     ],
+     "src": {
+      "t": "World Health Organization: Climate change, fact sheet",
+      "u": "https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health"
+     }
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "স্বাস্থ্য মন্ত্রণালয়কে বাছাইয়ে সাহায্য করে তিনটি পদ্ধতি। খরচ-কার্যকারিতা বিশ্লেষণ (cost-effectiveness analysis) খরচকে স্বাস্থ্যফল দিয়ে ভাগ করে, যেমন এড়ানো মৃত্যু। খরচ-সুফল বিশ্লেষণ (cost-benefit analysis) ফলকে টাকায় মাপে, যাতে স্বাস্থ্যকে সড়কের সঙ্গে তুলনা করা যায়। বহু-মানদণ্ড বিশ্লেষণ (multi-criteria analysis) একাধিক লক্ষ্যে বিকল্পগুলোকে নম্বর দেয় (পৃ. ২৮১–২৮৪)।",
+       "en": "Three methods help a health ministry to choose. Cost-effectiveness analysis divides cost by a health result, such as deaths avoided. Cost-benefit analysis puts a money value on results so that health can be compared with roads. Multi-criteria analysis scores options against several goals (pp. 281–284)."
+      },
+      {
+       "bn": "জীবনের টাকার মূল্য ধরা সবচেয়ে বিতর্কিত ধাপ। পরিসংখ্যানগত জীবনের মূল্য (value of a statistical life) দেখায়, ঝুঁকি সামান্য কমাতে মানুষ কত দেয়। এটি কোনো ব্যক্তির দাম নয় (পৃ. ২৮৫–২৮৬)। স্বাস্থ্য অভিযোজনের শুরুর দিকের হিসাব ছিল বছরে প্রায় ২ বিলিয়ন ডলার, যার ৯০ শতাংশের বেশি ডায়রিয়ার জন্য (পৃ. ২৯২)। লেখকদের মতে, সংখ্যাগুলো বেশ কম (পৃ. ২৯৬)।",
+       "en": "Money values for life are the most disputed step. The value of a statistical life measures what people pay for small cuts in risk, not the worth of a person (pp. 285–286). Early estimates of the cost of health adaptation were about US$2 billion a year, over 90% of it for diarrhoea (p. 292). The authors believe these figures are too low (p. 296)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি শহর তাপপ্রবাহের প্রস্তুতি নিচ্ছে। সতর্কবার্তা ও বয়স্ক মানুষের বাড়ি বাড়ি খোঁজ নেওয়ার ব্যবস্থায় বছরে খরচ ২ কোটি টাকা, এড়ানো যায় ৪০টি মৃত্যু, অর্থাৎ মৃত্যুপ্রতি ৫ লাখ টাকা। হাসপাতালে বাড়তি শয্যার খরচ ৩ কোটি, এড়ানো যায় ৫০টি, অর্থাৎ ৬ লাখ টাকা। দুটি প্রায় সমান মনে হয়।",
+       "en": "A city plans for heat waves. A warning system with visits to older people costs Tk 2 crore a year and avoids 40 deaths, or Tk 5 lakh for each death avoided. Extra hospital beds cost Tk 3 crore and avoid 50, or Tk 6 lakh each. The two look similar."
+      },
+      {
+       "bn": "কিন্তু দুটি ব্যবস্থা একই মানুষদের অনেককে সাহায্য করে। একসঙ্গে খরচ ৫ কোটি টাকা, এড়ানো মৃত্যু ৭৫টি, ৯০টি নয়। সতর্কবার্তা চালু থাকলে শয্যা আরও মাত্র ৩৫টি মৃত্যু ঠেকায়, প্রতিটিতে খরচ প্রায় ৮.৬ লাখ টাকা। শহরের উচিত সতর্কবার্তা দিয়ে শুরু করা। তারপর দেখা, ওই দ্বিতীয় অঙ্কের টাকায় অন্য কোথাও, যেমন নিরাপদ পানিতে, আরও বেশি কাজ হয় কি না। সংখ্যাগুলো কাল্পনিক।",
+       "en": "But they help some of the same people. Together they cost Tk 5 crore and avoid 75 deaths, not 90. Once warnings exist, the beds avoid only 35 more deaths, at about Tk 8.6 lakh each. The city should start with warnings, then compare that second figure with what the money could do elsewhere, for example in safe water. The numbers are invented."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "কারা ঝুঁকিতে, খুঁজে বের করুন। ২০০৩ সালে ইউরোপের তাপপ্রবাহে ৩৫,০০০ মৃত্যু হয়েছিল বলে ধরা হয়। মৃতদের বেশির ভাগের বয়স ছিল ৭৫ বা তার বেশি। নিয়মিত খোঁজখবর নিলে অনেকেই বাঁচতেন (পৃ. ২৭৬)।",
+       "en": "Find out who is at risk. In the European heat wave of 2003, blamed for 35,000 deaths, most of those who died were aged 75 or older, and more social contact could have saved many (p. 276)."
+      },
+      {
+       "bn": "প্রশ্ন বুঝে পদ্ধতি বাছুন। দুটি টিকার তুলনায় প্রতিটি এড়ানো রোগীর খরচ জানাই যথেষ্ট। ক্লিনিকের সঙ্গে সড়কের তুলনায় লাগে টাকার মূল্য বা নম্বর।",
+       "en": "Choose the method to fit the question. To compare two vaccines, cost for each case avoided is enough. To compare a clinic with a road, money values or scoring are needed."
+      },
+      {
+       "bn": "গরিব ও সচ্ছল এলাকার ফল আলাদা দেখান, কারণ গড়ের আড়ালে ব্যবধান লুকিয়ে থাকে।",
+       "en": "Show results for poor and rich districts separately, because an average can hide a gap."
+      },
+      {
+       "bn": "স্বাস্থ্যসেবাকেও প্রস্তুত রাখুন। বন্যায় যে ক্লিনিকে বিদ্যুৎ নেই, পৌঁছানোর রাস্তা নেই, তা কারও কাজে আসে না।",
+       "en": "Prepare the health service itself. A clinic without power or road access in a flood cannot help anyone."
+      },
+      {
+       "bn": "সতর্কতা এলে কে কী করবে, আগেই ঠিক করুন। দায়িত্বপ্রাপ্ত দপ্তর, ফোন নম্বর আর প্রথম তিনটি কাজ লিখে রাখুন, গরমের মৌসুম শুরুর আগেই একবার মহড়া দিয়ে দেখুন।",
+       "en": "Agree in advance who acts when a warning comes. Name the office, the phone number and the first three tasks, and practise them before the hot season begins."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "আলাদা জলবায়ু কর্মসূচি, না মজবুত প্রাথমিক সেবা? স্বাস্থ্য অর্থনীতিবিদদের অনেকেই দ্বিতীয়টি চান, কারণ তা যেকোনো ভবিষ্যতে কাজে লাগে।",
+       "en": "Special climate programmes or stronger basic care? Many health economists prefer the second, because it helps in every future."
+      },
+      {
+       "bn": "সতর্কবার্তা কি কাজ করে? আইপিসিসির মতে, তাপ-স্বাস্থ্য কর্মপরিকল্পনা কার্যকর। তবে বার্তা পৌঁছাতে হবে তাঁদের কাছে, যাঁরা বাইরে কাজ করেন বা একা থাকেন।",
+       "en": "Do warnings work? The IPCC finds heat health action plans effective, but only if messages reach people who work outdoors or live alone."
+      },
+      {
+       "bn": "ধনী আর গরিবের জীবনের মূল্য কি আলাদা হতে পারে? আয়ভিত্তিক গবেষণায় গরিব দেশে মূল্য কম আসে। অনেকেই একে অন্যায্য বলে মানেন না।",
+       "en": "Can rich and poor lives carry different values? Studies based on income give lower values in poor countries, which many people reject as unfair."
+      }
+     ],
+     "src": {
+      "t": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+      "u": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সস্তা ও প্রমাণিত ব্যবস্থা দিয়ে শুরু করুন: পানি, স্যানিটেশন, টিকা ও সতর্কবার্তা।",
+       "en": "Start with cheap, proven measures: water, sanitation, vaccines and warnings."
+      },
+      {
+       "bn": "প্রতিটি বাড়তি কর্মসূচির বাড়তি ফল দেখুন, শুধু গড় নয়।",
+       "en": "Look at the added result of each extra programme, not only its average."
+      },
+      {
+       "bn": "আবহাওয়ার তথ্য ও রোগের প্রতিবেদন একই আগাম সতর্কব্যবস্থায় আনুন।",
+       "en": "Put weather data and disease reports into one early warning system."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৫ সালে বিশ্বব্যাংক জানায়, ১৯৮০ সালের পর বাংলাদেশে সর্বোচ্চ তাপমাত্রা ১.১°C বেড়েছে, আর মানুষের অনুভূত তাপমাত্রা বেড়েছে ৪.৫°C। তাদের হিসাবে ২০২৪ সালে গরমে নষ্ট হয়েছে ২৫০ মিলিয়ন কর্মদিবস, মূল্য ১.৭৮ বিলিয়ন ডলার পর্যন্ত, যা জিডিপির প্রায় ০.৪ শতাংশ। আমার মন্তব্য, গরম তাই শুধু স্বাস্থ্যের নয়, শ্রমেরও বিষয়। নির্মাণ, কৃষি ও পোশাকশ্রমিকের জন্য ছায়া, পানি, বিরতি ও বদলানো কর্মঘণ্টার খরচ এই ক্ষতির তুলনায় সামান্যই হতে পারে।",
+       "en": "The World Bank reported in 2025 that the highest temperatures in Bangladesh have risen by 1.1°C since 1980, while the temperature people feel has risen by 4.5°C. It estimated that heat cost 250 million workdays in 2024, worth up to US$1.78 billion or about 0.4% of GDP. My comment is that heat is therefore a labour issue as well as a health issue. Shade, water, rest breaks and shifted hours for building, farm and garment workers may cost little beside such losses."
+      }
+     ],
+     "src": {
+      "t": "World Bank (2025) Bangladesh faces health and economic risks from rising temperature",
+      "u": "https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "World Health Organization: Climate change, fact sheet",
+       "en": "World Health Organization: Climate change, fact sheet"
+      },
+      {
+       "bn": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+       "en": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers"
+      },
+      {
+       "bn": "World Bank (2025) Bangladesh faces health and economic risks from rising temperature",
+       "en": "World Bank (2025) Bangladesh faces health and economic risks from rising temperature"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "খরচ-কার্যকারিতা",
+      "en": "Cost-effectiveness"
+     },
+     "meaning": {
+      "bn": "প্রতি একক স্বাস্থ্যলাভে খরচ",
+      "en": "Cost for each unit of health gained"
+     }
+    },
+    {
+     "term": {
+      "bn": "বাড়তি খরচ",
+      "en": "Incremental cost"
+     },
+     "meaning": {
+      "bn": "আরও একটি পদক্ষেপ যোগ করার অতিরিক্ত খরচ",
+      "en": "The extra cost of adding one more step"
+     }
+    },
+    {
+     "term": {
+      "bn": "পরিসংখ্যানগত জীবনের মূল্য",
+      "en": "Value of a statistical life"
+     },
+     "meaning": {
+      "bn": "ঝুঁকি সামান্য কমাতে মানুষ যা দেয়, তা থেকে পাওয়া মূল্য",
+      "en": "Money value drawn from what people pay for small cuts in risk"
+     }
+    },
+    {
+     "term": {
+      "bn": "তাপজনিত চাপ",
+      "en": "Heat stress"
+     },
+     "meaning": {
+      "bn": "শরীর নিজেকে ঠান্ডা করতে না পারলে যে ক্ষতি",
+      "en": "Harm when the body cannot cool itself"
+     }
+    }
+   ],
+   "related": [
+    "x-health",
+    "x-cba",
+    "x-labour",
+    "t-el"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 14 (Aline Chiabai and Joseph V. Spadaro), pp. 273–300. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "energy-and-technology",
+   "type": "topic",
+   "title": {
+    "bn": "জ্বালানিব্যবস্থা ও প্রযুক্তির ভূমিকা",
+    "en": "Energy systems and the role of technology"
+   },
+   "authors": "Alberto Ansuategi and John M. Callaway",
+   "bookPages": "213–227, 395–416",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "জ্বালানি একদিকে জলবায়ু পরিবর্তনের কারণ, অন্যদিকে তার শিকার (পৃ. ২১৩)। গরমে শীতলীকরণের চাহিদা বাড়ে। নদীর পানি গরম বা কম হলে বিদ্যুৎকেন্দ্রের উৎপাদন কমে। ঝড়-বন্যায় লাইন ছিঁড়ে পড়ে, উপকেন্দ্র ডোবে (পৃ. ২১৬)। বিদ্যুৎ গেলে পানির পাম্প, হাসপাতাল আর ফোনও থেমে যায়।",
+       "en": "Energy is both a cause and a victim of climate change (p. 213). Heat raises demand for cooling. Warm or scarce river water limits power stations. Storms and floods bring down lines and drown substations (p. 216). When power fails, water pumps, hospitals and phones fail too."
+      },
+      {
+       "bn": "বইয়ে উদ্ধৃত একটি গবেষণা বলছে, ২১০০ সালের মধ্যে বিশ্বে ঘর গরম রাখার চাহিদা ৩৪ শতাংশ কমবে, আর শীতলীকরণের চাহিদা ৭২ শতাংশ বাড়বে (পৃ. ২১৬–২১৭)। বাড়তি চাপের বড় অংশ তাই পড়বে গরম দেশে।",
+       "en": "One study cited in the book expects world heating demand to fall by 34% and cooling demand to rise by 72% by 2100 (pp. 216–217). Hot countries therefore carry most of the extra load."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রযুক্তি মানে শুধু যন্ত্র নয়, উপকরণকে কাজের ফলে বদলানোর উপায়। স্বল্প মেয়াদে প্রতিষ্ঠান শুধু দৈনন্দিন উপকরণ বদলাতে পারে, যেমন জ্বালানি বা কাজের সময়। দীর্ঘ মেয়াদে যন্ত্র আর নকশাও বদলাতে পারে, তাই কম খরচে মানিয়ে নেয় (পৃ. ৩৯৯–৪০৮)। অন্য কারণে বাড়ানো দক্ষতাও জলবায়ুর ক্ষতি কমায়। নতুন প্রযুক্তি ধীরে ছড়ানোর কারণ সাধারণত উদ্ভাবনের অভাব নয়, বরং প্রতিষ্ঠান, ঋণ ও অভ্যাস (পৃ. ৪০৮–৪১০)।",
+       "en": "Technology is best seen as a way of turning inputs into useful results, not only as machines. In the short run a firm can change only daily inputs such as fuel or hours. In the long run it can change equipment and design as well, so it adapts at lower cost (pp. 399–408). Better efficiency made for other reasons also reduces climate damage. Slow uptake is usually about institutions, credit and habit rather than missing inventions (pp. 408–410)."
+      },
+      {
+       "bn": "জ্বালানি খাতে কঠিন ব্যবস্থা হলো উঁচু উপকেন্দ্র ও মজবুত খুঁটি। নরম ব্যবস্থা হলো ভালো পূর্বাভাস, নতুন নকশামান আর স্থান নির্বাচনের নিয়ম (পৃ. ২২১–২২২)। স্থানীয় গ্রিড আর চাহিদা ব্যবস্থাপনা (demand management) ঝুঁকি ছড়িয়ে দেয় (পৃ. ২২৩–২২৪)। এখনকার প্রধান বিপদ চরম দুর্যোগ (পৃ. ২২৪)।",
+       "en": "For energy, the options are hard steps, such as raised substations and stronger poles, and soft ones, such as better forecasts, new design standards and siting rules (pp. 221–222). Local grids and demand management spread the risk (pp. 223–224). Extreme events are the main present danger (p. 224)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি উপকেন্দ্র ডোবার সম্ভাবনা বছরে ১০ শতাংশ। ডুবলে মেরামতে সংস্থার খরচ ৪ কোটি টাকা, আর গ্রাহকের উৎপাদন নষ্ট হয় ২৬ কোটি টাকার। উপকেন্দ্র উঁচু করতে একবারে লাগে ৫ কোটি টাকা, তাতে সম্ভাবনা নামে ২ শতাংশে।",
+       "en": "A substation has a 10% chance of flooding each year. A flood costs the utility Tk 4 crore in repairs and costs its customers Tk 26 crore in lost output. Raising it costs Tk 5 crore once and cuts the chance to 2%."
+      },
+      {
+       "bn": "সংস্থার সাশ্রয় ৪-এর ৮ শতাংশ, অর্থাৎ বছরে ০.৩২ কোটি টাকা। টাকা উঠতে লাগবে ১৫ বছরের বেশি, তাই সংস্থা রাজি না-ও হতে পারে। কিন্তু সমাজের সাশ্রয় ৩০-এর ৮ শতাংশ, অর্থাৎ বছরে ২.৪ কোটি টাকা। খরচ উঠে আসে ২ বছরের সামান্য বেশি সময়ে। নির্ভরযোগ্যতার মান বেঁধে দিলে, কিংবা কম বিভ্রাটে পুরস্কার দেয় এমন মূল্যহার করলে, দুই হিসাবের ফারাক ঘোচে। সংখ্যাগুলো কাল্পনিক।",
+       "en": "The utility saves 8% of 4, or Tk 0.32 crore a year. It would need more than 15 years to recover its money and may refuse. Society saves 8% of 30, or Tk 2.4 crore a year, and recovers the cost in just over 2 years. A reliability standard, or a tariff that rewards fewer outages, can close the gap between the two views. The numbers are invented."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "পুরো শৃঙ্খলটি আঁকুন। জ্বালানি, কেন্দ্র, লাইন, উপকেন্দ্র ও গ্রাহক, যেকোনো জায়গায় ছেদ পড়তে পারে। সবচেয়ে দুর্বল কড়াটিই ফল ঠিক করে।",
+       "en": "Draw the chain. Fuel, plant, line, substation and customer can each fail, and the weakest link decides the outcome."
+      },
+      {
+       "bn": "আবহাওয়া অফিসের সঙ্গে কাজ করুন। ভালো পূর্বাভাস আর আগে থেকে ঠিক করা মেরামত দল সস্তা, আবার বিভ্রাটের সময়ও কমায় (পৃ. ২২২)।",
+       "en": "Work with the weather office. Better forecasts and planned repair teams are cheap and shorten outages (p. 222)."
+      },
+      {
+       "bn": "স্থান বাছুন ভবিষ্যৎ ভেবে। নতুন কেন্দ্র কোথায় হলো, তা কয়েক দশকের ঝুঁকি ঠিক করে দেয় (পৃ. ২২২)।",
+       "en": "Choose sites with the future in mind. The place of a new plant fixes its risk for decades (p. 222)."
+      },
+      {
+       "bn": "ভালো প্রযুক্তি ধীরে ছড়ালে খুঁজুন কিসের অভাব: ঋণ, খুচরা যন্ত্রাংশ, প্রশিক্ষণ, নাকি আস্থা। এগুলো ছাড়া বিনা মূল্যে দেওয়া যন্ত্রও প্রায়ই পড়ে থাকে।",
+       "en": "When a useful technology spreads slowly, look for the missing piece: credit, spare parts, training or trust. Free equipment without these often ends up unused."
+      },
+      {
+       "bn": "প্রতিটি বিভ্রাটের কারণ, সময় ও ক্ষতিগ্রস্ত গ্রাহকের সংখ্যা লিখে রাখুন। মূল্যহার শুনানিতে ভালো প্রমাণই সবচেয়ে বড় যুক্তি।",
+       "en": "Record every outage with its cause, length and the customers affected. Good evidence is the best argument in a tariff hearing."
+      },
+      {
+       "bn": "গড় নির্ভরযোগ্যতা বাড়াতে খরচের আগে সুরক্ষা দিন তাদের, যারা অপেক্ষা করতে পারে না, যেমন হাসপাতাল ও পানির পাম্প।",
+       "en": "Protect the customers who cannot wait, such as hospitals and water pumps, before spending on average reliability."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "সহনশীলতায় কি টাকা ওঠে? ২০১৯ সালে বিশ্বব্যাংকের একটি প্রতিবেদনের হিসাবে নিম্ন ও মধ্যম আয়ের দেশে সহনশীল অবকাঠামোয় প্রতি ১ ডলার খরচে সুফল ৪ ডলার। এই গড়ের আড়ালে ভালো প্রকল্পের সঙ্গে খারাপ প্রকল্পও আছে।",
+       "en": "Does resilience pay? A World Bank report in 2019 estimated US$4 of benefit for each US$1 spent on more resilient infrastructure in low- and middle-income countries. The average hides poor projects as well as good ones."
+      },
+      {
+       "bn": "শীতাতপনিয়ন্ত্রণ যন্ত্র কি অভিযোজন? এটি মানুষকে বাঁচায়, কিন্তু সর্বোচ্চ চাহিদা বাড়ায়, আর বিদ্যুৎ জীবাশ্ম জ্বালানির হলে নিঃসরণও বাড়ায়।",
+       "en": "Is air conditioning adaptation? It protects people, but adds to peak demand and to emissions if power comes from fossil fuel."
+      },
+      {
+       "bn": "কেন্দ্রীয় সরবরাহ, না স্থানীয়? ছোট ব্যবস্থা দ্রুত সামলে ওঠে, বড় গ্রিড বিস্তৃত এলাকায় ঝুঁকি ভাগ করে।",
+       "en": "Central or local supply? Small systems recover quickly, while large grids share risk over a wide area."
+      }
+     ],
+     "src": {
+      "t": "World Bank (2019) $4.2 trillion can be saved by investing in more resilient infrastructure",
+      "u": "https://www.worldbank.org/en/news/press-release/2019/06/19/42-trillion-can-be-saved-by-investing-in-more-resilient-infrastructure"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শুধু অতীতের রেকর্ড নয়, ভবিষ্যৎ জলবায়ু ধরে নকশামান হালনাগাদ করুন।",
+       "en": "Update design standards with future climate, not past records alone."
+      },
+      {
+       "bn": "বিভ্রাটে গ্রাহকের ক্ষতি মাপুন, নিয়ন্ত্রক সংস্থাকে তা ব্যবহার করতে দিন।",
+       "en": "Measure what outages cost customers, and let regulators use it."
+      },
+      {
+       "bn": "আগে জ্বালানি সাশ্রয় করুন। সর্বোচ্চ চাহিদা কমলে বাকি সব কাজ সস্তা হয়।",
+       "en": "Save energy first; lower peaks make every other step cheaper."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "জাতীয় অভিযোজন পরিকল্পনায় ১১৩টি অগ্রাধিকার কাজ আছে, ২৭ বছরে মোট খরচ প্রায় ২৩০ বিলিয়ন ডলার। সবচেয়ে বড় ভাগ পানি ও শহরের। দুটিই বিদ্যুতের ওপর ভর করে, কারণ বিদ্যুৎ ছাড়া নিষ্কাশন পাম্প ও পানি শোধনাগার থেমে যায়। আমার মন্তব্য, কোন উপকেন্দ্র হাসপাতাল, পাম্প ও আশ্রয়কেন্দ্রে বিদ্যুৎ দেয় তার মানচিত্র করে সেগুলো আগে সুরক্ষিত করা উচিত। এর জন্য নতুন প্রযুক্তির চেয়ে বেশি দরকার বিদ্যুৎ, পানি ও দুর্যোগ সংস্থার মধ্যে তথ্য ভাগাভাগি।",
+       "en": "The national adaptation plan lists 113 priority actions with a total cost of about US$230 billion over 27 years, and the largest shares go to water and cities. Power supply supports both, since drainage pumps and water plants stop without it. My comment is that planners should map which substations serve hospitals, pumps and shelters, and protect those first. That needs data sharing between the power, water and disaster agencies more than new technology."
+      }
+     ],
+     "src": {
+      "t": "Department of Environment, Bangladesh (2023) National Adaptation Plan presentation at COP28",
+      "u": "https://unfccc.int/sites/default/files/resource/Bangladesh_LEG%20side%20event_COP28.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "World Bank (2019) $4.2 trillion can be saved by investing in more resilient infrastructure",
+       "en": "World Bank (2019) $4.2 trillion can be saved by investing in more resilient infrastructure"
+      },
+      {
+       "bn": "Department of Environment, Bangladesh (2023) National Adaptation Plan presentation at COP28",
+       "en": "Department of Environment, Bangladesh (2023) National Adaptation Plan presentation at COP28"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সর্বোচ্চ চাহিদা",
+      "en": "Peak demand"
+     },
+     "meaning": {
+      "bn": "ব্যবস্থাকে সবচেয়ে বেশি যে চাহিদা মেটাতে হয়",
+      "en": "The highest load the system must meet"
+     }
+    },
+    {
+     "term": {
+      "bn": "সহনশীলতা",
+      "en": "Resilience"
+     },
+     "meaning": {
+      "bn": "আঘাতের পরও চালু থাকা বা দ্রুত সামলে ওঠার ক্ষমতা",
+      "en": "The ability to keep working or recover quickly"
+     }
+    },
+    {
+     "term": {
+      "bn": "কারিগরি দক্ষতা",
+      "en": "Technical efficiency"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট উপকরণ থেকে সর্বোচ্চ ফল পাওয়া",
+      "en": "Getting the most output from given inputs"
+     }
+    },
+    {
+     "term": {
+      "bn": "চাহিদা ব্যবস্থাপনা",
+      "en": "Demand management"
+     },
+     "meaning": {
+      "bn": "জ্বালানির ব্যবহার কমানো বা অন্য সময়ে সরানোর ব্যবস্থা",
+      "en": "Steps that shift or reduce energy use"
+     }
+    }
+   ],
+   "related": [
+    "x-energy",
+    "x-climate",
+    "x-industrial",
+    "t-ppf"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 10 (Alberto Ansuategi), pp. 213–227; Chapter 20 (John M. Callaway), pp. 395–416. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "international-adaptation-finance",
+   "type": "topic",
+   "title": {
+    "bn": "অভিযোজনে আন্তর্জাতিক অর্থায়ন",
+    "en": "International finance for adaptation"
+   },
+   "authors": "Jonathan Pickering and Dirk Rübbelke",
+   "bookPages": "56–76",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "এক দেশের অভিযোজনে অন্য দেশ টাকা দেবে কেন? বইটি দুটি আলাদা উত্তর দেয়। একটি সাহায্য: অন্য সহায়তার মতোই ধনী দেশ গরিব দেশের পাশে দাঁড়ায়। অন্যটি প্রতিকার: যারা বেশি ক্ষতি ঘটিয়েছে, ক্ষতিগ্রস্তদের কাছে তাদের দায় আছে (পৃ. ৫৮–৫৯)। প্রথমটিতে টাকা উপহার, দ্বিতীয়টিতে কর্তব্য।",
+       "en": "Why should one country pay for another's adaptation? The book gives two different answers. One is help: rich countries support poor ones, as with other aid. The other is remedy: those who caused more of the harm owe something to those who suffer it (pp. 58–59). The first makes money a gift, the second makes it a duty."
+      },
+      {
+       "bn": "একটি বাস্তব কারণও আছে। বেসরকারি বিনিয়োগকারী টাকা দেন এমন জিনিসে, যাতে আয় হয়, যেমন সৌরবিদ্যুৎকেন্দ্র। গ্রামের আশ্রয়কেন্দ্র থেকে আয় হয় না। তাই সেটি সরকারি টাকার ওপর বেশি নির্ভর করে।",
+       "en": "There is also a practical reason. Private investors pay for things that earn income, such as solar plants. A village shelter earns nothing, so it depends more on public money."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "জলবায়ু সনদ উন্নত দেশগুলোকে সবচেয়ে ঝুঁকিপূর্ণ দেশের অভিযোজন ব্যয়ে সাহায্য করতে বলে (পৃ. ৬১)। টাকা আসে বিশেষ তহবিল, উন্নয়ন ব্যাংক ও সরাসরি সহায়তার মাধ্যমে। কাজে লাগবে কি না, তা ঠিক করে তিনটি প্রশ্ন। টাকাটা নতুন, নাকি পুরোনো সহায়তার নতুন নাম? যাদের প্রয়োজন বেশি তারা পায়, নাকি যারা খরচে দক্ষ তারা? মাঝখানে বাইরের সংস্থা ছাড়া জাতীয় প্রতিষ্ঠান কি সরাসরি টাকা পায় (পৃ. ৬৫–৭০)?",
+       "en": "The climate convention asks developed countries to help the most vulnerable ones with adaptation costs (p. 61). Money moves through special funds, development banks and direct aid. Three questions decide whether it helps. Is it new, or old aid with a new label? Does it go to those most in need or those best able to spend it? Can national bodies receive it directly, without an outside agency in between (pp. 65–70)?"
+      },
+      {
+       "bn": "অভিযোজন বরাবরই ছোট ভাগ পেয়েছে। ২০০৯–১০ সালে এর জন্য ছিল বছরে প্রায় ৪.৪ বিলিয়ন ডলার, প্রশমনের জন্য ৯২.৫ বিলিয়ন (পৃ. ৬২–৬৩)। ২০২৪ সালে COP29 সম্মেলনে দেশগুলো সব ধরনের জলবায়ু অর্থায়নের লক্ষ্য বছরে ১০০ বিলিয়ন থেকে বাড়িয়ে ২০৩৫ সালের মধ্যে ৩০০ বিলিয়ন ডলার করতে রাজি হয়।",
+       "en": "Adaptation has long received the smaller share. In 2009–10 it had about US$4.4 billion a year, against US$92.5 billion for mitigation (pp. 62–63). At COP29 in 2024 countries agreed a goal of US$300 billion a year by 2035 for all climate finance, up from US$100 billion."
+      }
+     ],
+     "src": {
+      "t": "UNFCCC (2024) COP29 agrees to triple finance to developing countries",
+      "u": "https://unfccc.int/news/cop29-un-climate-conference-agrees-to-triple-finance-to-developing-countries-protecting-lives-and"
+     }
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "উপকূলীয় কর্মসূচির জন্য একটি দেশকে ১২০ একক দেওয়ার প্রস্তাব এল: ২০ অনুদান, ১০০ ঋণ। ঋণে সুদ ২ শতাংশ, আসল পুরোটা শোধ ২০ বছর পর। শিরোনামে লেখা ১২০। আসলে এর মূল্য কত?",
+       "en": "A country is offered 120 units for a coastal programme: a grant of 20 and a loan of 100. The loan carries 2% interest and is repaid in full after 20 years. The headline says 120. What is it worth?"
+      },
+      {
+       "bn": "৫ শতাংশ বাট্টার হার ধরুন। ২০ বছর ধরে বছরে ২ সুদের বর্তমান মূল্য ২৪.৯। ২০তম বছরে ১০০ শোধের বর্তমান মূল্য ৩৭.৭। আজকের হিসাবে দেশটি ফেরত দিচ্ছে ৬২.৬, অর্থাৎ ঋণের মধ্যে উপহার আছে ৩৭.৪। অনুদান যোগ করলে প্রকৃত সহায়তা ৫৭.৪, শিরোনামের অর্ধেকেরও কম। ঋণও কাজে লাগতে পারে, কিন্তু আশ্রয়কেন্দ্র থেকে শোধ দেওয়ার মতো আয় আসে না। সংখ্যাগুলো কাল্পনিক।",
+       "en": "Use a 5% discount rate. Interest of 2 a year for 20 years has a present value of 24.9. Repaying 100 in year 20 has a present value of 37.7. The country gives back 62.6 in today's money, so the loan contains a gift of 37.4. Add the grant and the real support is 57.4, less than half of the headline. Loans can still be useful, but a shelter brings in no income to repay them. The numbers are invented."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "তহবিল কী চায়, জেনে নিন। কেউ দেখে স্পষ্ট প্রয়োজন, কেউ দেখে টাকা ভালোভাবে খরচ হবে তার প্রমাণ। একটি তহবিলের শুরুর অভিজ্ঞতায় ঝুঁকির চেয়ে টাকার সদ্ব্যবহারই বেশি গুরুত্ব পেয়েছে বলে মনে হয় (পৃ. ৬৯)।",
+       "en": "Know what the fund wants. Some funds reward clear need, others reward proof that money will be well used. Early experience with one fund suggested that value for money counted for more than vulnerability (p. 69)."
+      },
+      {
+       "bn": "জলবায়ুর সঙ্গে সম্পর্ক সহজ ভাষায় লিখুন: বিপদ কী, ঝুঁকিতে কারা, আর প্রকল্প সেই ঝুঁকি কীভাবে বদলাবে।",
+       "en": "Explain the climate link in simple words: the hazard, the people at risk, and how the project changes that risk."
+      },
+      {
+       "bn": "প্রকল্প নিন জাতীয় অভিযোজন পরিকল্পনা থেকে। এতে অর্থদাতার আস্থা বাড়ে, সিদ্ধান্তও দেশের হাতে থাকে (পৃ. ৬৯)।",
+       "en": "Use the national adaptation plan as the source of projects. It gives funders confidence and keeps choices at home (p. 69)."
+      },
+      {
+       "bn": "ঋণ নেওয়ার আগে লিখুন, বাজেটের কোন খাত থেকে কোন বছরে তা শোধ হবে। তারপর প্রকল্পটি কতটা ক্ষতি ঠেকাবে তার সঙ্গে মেলান।",
+       "en": "Before accepting a loan, list which budget line will repay it and in which years. Compare that with the losses the project will prevent."
+      },
+      {
+       "bn": "ব্যর্থতাসহ ফল প্রকাশ করুন। পরের অনুদান পাওয়ার সবচেয়ে সস্তা উপায় আস্থা।",
+       "en": "Publish results, including failures. Trust is the cheapest way to win the next grant."
+      },
+      {
+       "bn": "লুকানো খরচও ধরুন। প্রতিবেদন, নিরীক্ষা ও বিদেশি পরামর্শকের পেছনে কর্মীদের অনেক সময় যায়। কঠিন শর্তের ছোট অনুদান কখনো কখনো যা আনে, তার চেয়ে বেশি খরচ করায়।",
+       "en": "Count the hidden costs too. Reports, audits and foreign consultants take staff time, and a small grant with heavy rules may cost more than it brings."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "ঘাটতি কত বড়? ইউএনইপির হিসাবে ২০২৩ সালে উন্নয়নশীল দেশে সরকারি অর্থ গেছে ২৬ বিলিয়ন ডলার, আগে ছিল ২৮ বিলিয়ন। তাদের হিসাবে ২০৩৫ সালের প্রয়োজন এর ১২ থেকে ১৪ গুণ।",
+       "en": "How large is the gap? UNEP reported public flows of US$26 billion to developing countries in 2023, down from US$28 billion. By its estimate the need in 2035 is 12 to 14 times larger."
+      },
+      {
+       "bn": "বেসরকারি টাকায় কি তা মিটবে? ইউএনইপি বছরে প্রায় ৫০ বিলিয়ন ডলারের সম্ভাবনা দেখে। কাজের, তবে যথেষ্ট থেকে অনেক দূরে।",
+       "en": "Can private money fill it? UNEP sees a potential of about US$50 billion a year, useful but far from enough."
+      },
+      {
+       "bn": "অভিযোজন কোথায় শেষ, উন্নয়ন কোথায় শুরু? কড়া সীমা টানলে সহায়তার হিসাব স্বচ্ছ থাকে, কিন্তু দুটিই করে এমন ভালো প্রকল্প আটকে যেতে পারে।",
+       "en": "Where does adaptation end and development begin? A strict line keeps aid honest, but may block sensible projects that serve both."
+      }
+     ],
+     "src": {
+      "t": "UNEP (2025) Adaptation Gap Report 2025",
+      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শুধু শিরোনামের অঙ্ক নয়, সহায়তার অনুদান-মূল্যও জানান।",
+       "en": "Report the grant value of support, not only the headline."
+      },
+      {
+       "bn": "সরাসরি তহবিল নিতে ও নিরীক্ষা করতে পারে এমন জাতীয় প্রতিষ্ঠান গড়ুন।",
+       "en": "Build national bodies that can receive and audit funds directly."
+      },
+      {
+       "bn": "প্রকল্প আগেভাগে তৈরি রাখুন। কাগজপত্রের জন্য তহবিল কমই অপেক্ষা করে।",
+       "en": "Prepare projects early; funds rarely wait for paperwork."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সরকারের অভিযোজন পরিকল্পনায় বছরে লাগবে প্রায় ৮.৫ বিলিয়ন ডলার। দেশ নিজের টাকাও খরচ করেছে: জলবায়ু পরিবর্তন ট্রাস্ট ফান্ড ৮৫৬টি প্রকল্পে দিয়েছে ৪৯০ মিলিয়ন ডলার। দর-কষাকষিতে এটি বাংলাদেশের পক্ষে যায়, কারণ এতে শুধু প্রয়োজন নয়, অঙ্গীকারও দেখা যায়। পরিকল্পনায় মোট টাকার মাত্র ৫.১ শতাংশের মতো বেসরকারি উৎস থেকে আসার কথা। আমার মন্তব্য, যে কাজে আয় নেই, যেমন আশ্রয়কেন্দ্র, অনুদান আগে সেখানে যাক। ঋণ থাকুক সেই প্রকল্পের জন্য, যা শোধ দিতে পারে।",
+       "en": "The government's adaptation plan needs about US$8.5 billion a year. It has also spent its own money: the Climate Change Trust Fund has put US$490 million into 856 projects. That record helps Bangladesh in negotiations, because it shows commitment as well as need. The plan expects only about 5.1% of the money to come from private sources. My comment is that grants should go first to work with no income, such as shelters, while loans are kept for projects that can repay."
+      }
+     ],
+     "src": {
+      "t": "Department of Environment, Bangladesh (2023) National Adaptation Plan presentation at COP28",
+      "u": "https://unfccc.int/sites/default/files/resource/Bangladesh_LEG%20side%20event_COP28.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "UNFCCC (2024) COP29 agrees to triple finance to developing countries",
+       "en": "UNFCCC (2024) COP29 agrees to triple finance to developing countries"
+      },
+      {
+       "bn": "UNEP (2025) Adaptation Gap Report 2025",
+       "en": "UNEP (2025) Adaptation Gap Report 2025"
+      },
+      {
+       "bn": "Department of Environment, Bangladesh (2023) National Adaptation Plan presentation at COP28",
+       "en": "Department of Environment, Bangladesh (2023) National Adaptation Plan presentation at COP28"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অতিরিক্ততা",
+      "en": "Additionality"
+     },
+     "meaning": {
+      "bn": "বিদ্যমান সহায়তার ওপরে আসা বাড়তি টাকা",
+      "en": "Money that comes on top of existing aid"
+     }
+    },
+    {
+     "term": {
+      "bn": "অনুদান-অংশ",
+      "en": "Grant element"
+     },
+     "meaning": {
+      "bn": "ঋণের যে অংশ কার্যত উপহার",
+      "en": "The part of a loan that is in effect a gift"
+     }
+    },
+    {
+     "term": {
+      "bn": "সরাসরি প্রবেশাধিকার",
+      "en": "Direct access"
+     },
+     "meaning": {
+      "bn": "মধ্যস্থতাকারী ছাড়া জাতীয় প্রতিষ্ঠানের তহবিল পাওয়া",
+      "en": "Funds received by a national body without a go-between"
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝুঁকিপ্রবণতা",
+      "en": "Vulnerability"
+     },
+     "meaning": {
+      "bn": "সংস্পর্শ ও সংবেদনশীলতা, তা থেকে মানিয়ে নেওয়ার সামর্থ্য বাদ",
+      "en": "Exposure and sensitivity, less the capacity to adapt"
+     }
+    }
+   ],
+   "related": [
+    "x-devfin",
+    "x-climate",
+    "x-intl",
+    "t-debt"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 3 (Jonathan Pickering and Dirk Rübbelke), pp. 56–76. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "development-cities-and-local-government",
+   "type": "topic",
+   "title": {
+    "bn": "উন্নয়ন, শহর ও স্থানীয় সরকার",
+    "en": "Development, cities and local government"
+   },
+   "authors": "Yan Zheng, Jiahua Pan, Rodney Lunduka, Saleemul Huq, Muyeye Chambwera, Mintewab Bezabih, Corinne Baulcomb and Valentine van Gameren",
+   "bookPages": "337–359, 360–379, 380–394",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "প্রবৃদ্ধি জলবায়ুঝুঁকিকে দুই দিকে টানে। আয় বাড়লে ভালো ঘর, ক্লিনিক ও বিমা মেলে। আবার ঝুঁকির জায়গায় মানুষ ও দালানও বাড়ে। গ্রীষ্মমণ্ডলীয় ঘূর্ণিঝড়ের মুখে থাকা মানুষের সংখ্যা ১৯৭০ সালে প্রায় ৭৩ মিলিয়ন থেকে ২০১০ সালে বছরে প্রায় ১২৩ মিলিয়ন হয়েছে। প্রধান কারণ, ঝড়ের পথে এখন বেশি মানুষ থাকে (পৃ. ৩৪৫)।",
+       "en": "Growth changes climate risk in two directions. Higher incomes buy better houses, clinics and insurance. Growth also puts more people and buildings in risky places. The number of people exposed to tropical cyclones rose from about 73 million in 1970 to about 123 million a year in 2010, mainly because more people live in their path (p. 345)."
+      },
+      {
+       "bn": "দরিদ্র ও দ্রুত বর্ধনশীল দেশের বোঝা দ্বিগুণ: মৌলিক সেবার ঘাটতি আর নতুন জলবায়ুঝুঁকি (পৃ. ৩৪১)। তাদের জন্য অভিযোজন আলাদা প্রকল্প নয়। এটি উন্নয়ন করারই ভালো একটি ধরন (পৃ. ৩৪৩–৩৪৪)।",
+       "en": "Poor and fast-growing countries carry a double load: missing basic services and new climate risk (p. 341). For them adaptation is not a separate project. It is a better way to do development (pp. 343–344)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রভাব এক রাস্তা থেকে আরেক রাস্তায় বদলায়, তাই স্থানীয় সরকার গুরুত্বপূর্ণ। সে এলাকা চেনে, মানুষের সঙ্গে সরাসরি কথা বলে, ছোট আকারে পরীক্ষা চালাতে পারে (পৃ. ৩৮১)। তবে তার ক্ষমতা নির্ভর করে আইন, টাকা, লোকবল ও অন্যদের সঙ্গে যোগাযোগের ওপর (পৃ. ৩৮২)। জাতীয় সরকার মান ঠিক করে, তথ্য দেয়, আর একটি শহর যা পারে না তার খরচ জোগায় (পৃ. ৩৮০–৩৮১)।",
+       "en": "Effects differ from street to street, so local government matters. It knows the place, meets people directly and can try things on a small scale (p. 381). But its power depends on law, money, staff and links to others (p. 382). National government sets standards, shares data and pays for what one town cannot (pp. 380–381)."
+      },
+      {
+       "bn": "ভালো স্থানীয় কাজ অনেক সময় শুরু হয় অংশীজনভিত্তিক খরচ-সুফল বিশ্লেষণ দিয়ে। সমস্যা ঠিক করুন, সব গোষ্ঠীর নাম লিখুন, বিকল্প সাজান, দাম আছে ও দাম নেই এমন সব প্রভাব ধরুন, তারপর দেখুন কে দেয়, কে পায় (পৃ. ৩৬৫–৩৬৯)। নকশার সময়ই নিরাপত্তার বাড়তি জায়গা রাখলে খরচ কম, পরে যোগ করলে বেশি (পৃ. ৩৮৫–৩৮৬)। নালা, সবুজ জায়গা ও পানির পুনর্ব্যবহার জলবায়ু সামান্য বদলালেও সুফল দেয় (পৃ. ৩৫২–৩৫৪)।",
+       "en": "Good local work often starts with stakeholder cost-benefit analysis: define the problem, name every group, list options, count priced and unpriced effects, then ask who pays and who gains (pp. 365–369). Safety margins added at the design stage are cheap; added later they are not (pp. 385–386). Drainage, green space and water reuse give benefits even if the climate changes little (pp. 352–354)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি ইউনিয়ন পরিষদ নতুন জলকপাট বানাতে চায়। প্রতিটি অঙ্ক বার্ষিক, লাখ টাকায় এবং কাল্পনিক। কৃষকের লাভ ১২। দিনমজুরের বাড়তি কাজে লাভ ২। মাছ আর অবাধে চলতে পারে না বলে জেলেদের ক্ষতি ৫। পরিষদের খরচ ৬। নিট লাভ ৩, প্রকল্প পাস।",
+       "en": "A union council plans a new sluice gate. Each figure is a yearly value in Tk lakh and is invented. Farmers gain 12. Day labourers gain 2 in extra work. Fishers lose 5, because fish can no longer move freely. The council pays 6. The net gain is 3, so the project passes."
+      },
+      {
+       "bn": "তবু সভায় প্রস্তাবটি আটকে যাবে, কারণ জেলেরা বাধা দেবেন। সারণি একটি সমঝোতার পথ দেখায়। কৃষকেরা জেলেদের তহবিলে ৫ দিলে তাঁদের লাভ থাকে ৭, জেলেদেরও ক্ষতি থাকে না। আরেকটি উপায়, ডিম ছাড়ার সপ্তাহগুলোতে কপাট খোলা রাখা। তাতে জেলেদের ক্ষতি অর্ধেক হলে আর কৃষকের ১ খরচ হলে নিট লাভ বেড়ে হয় ৪.৫। কথা শোনায় শুধু রাজনীতি নয়, প্রকল্পটিও ভালো হলো।",
+       "en": "Yet a meeting would fail, because fishers would block it. The table suggests a deal. If farmers pay 5 into a fund for fishers, farmers still gain 7 and fishers lose nothing. A second idea is to open the gate during the spawning weeks. If that halves the fishers' loss and costs farmers 1, the net gain rises to 4.5. Listening improved the project as well as the politics."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "মানুষ যে সেবা নিয়ে আগে থেকেই অভিযোগ করে, যেমন নালা বা পানি, তা দিয়ে শুরু করুন, তার সঙ্গে জলবায়ু যোগ করুন।",
+       "en": "Begin with one service that people already complain about, such as drainage or water, and add climate to it."
+      },
+      {
+       "bn": "সব দপ্তর মিলে কাজ করুন। সড়ক, স্বাস্থ্য, পানি ও পরিকল্পনা দপ্তর একই বন্যার একেক অংশ দেখে (পৃ. ৩৮৩)।",
+       "en": "Work across departments. Roads, health, water and planning offices see different parts of the same flood (p. 383)."
+      },
+      {
+       "bn": "নির্মাণ, প্রকৃতি ও সামাজিক ব্যবস্থা মিলিয়ে নিন, যাতে শহর একটিমাত্র সুরক্ষার ওপর ভর না করে (পৃ. ৩৮৩)।",
+       "en": "Mix built, natural and social measures, so that the town does not depend on a single defence (p. 383)."
+      },
+      {
+       "bn": "সভা করুন দুটি, একটি বিকল্প বাছার আগে, অন্যটি খরচ জানার পর। নারী, ভাড়াটে ও দিনমজুরেরা প্রকাশ্যে চুপ থাকলে তাঁদের সঙ্গে আলাদা বসুন।",
+       "en": "Hold two meetings, one before options are chosen and one after the costs are known. Meet women, tenants and day labourers separately if they stay silent in public."
+      },
+      {
+       "bn": "অল্প কয়েকটি লক্ষ্য ঠিক করুন, প্রতিবছর যাচাই করুন, আর না মিললে পরিকল্পনা বদলান (পৃ. ৩৮৩)।",
+       "en": "Set a few targets, check them every year and change the plan when they are missed (p. 383)."
+      },
+      {
+       "bn": "কী কথা দেওয়া হয়েছিল, কী হয়েছে আর কত খরচ হয়েছে, তার ছোট একটি তালিকা সবার জন্য টাঙিয়ে রাখুন, যাতে বাসিন্দারা কাজের খোঁজ রাখতে পারেন।",
+       "en": "Keep a short public list of what was promised, what was built and what it cost, so that residents can follow the work."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "আগে প্রবৃদ্ধি, না সুরক্ষা? প্রবৃদ্ধি নিরাপত্তার টাকা জোগায়। কিন্তু নিচু জমিতে তড়িঘড়ি দালান তুললে ক্ষতি থেকে যায় বহুদিন।",
+       "en": "Grow first or protect first? Growth pays for safety, but fast building on low land creates losses that last."
+      },
+      {
+       "bn": "নেতৃত্ব কে দেবে? স্থানীয় নিয়ন্ত্রণ স্থানীয় প্রয়োজনের সঙ্গে মেলে, তবে দুর্বল পরিষদ কয়েকটি প্রভাবশালী পরিবারের দখলে যেতে পারে।",
+       "en": "Who should lead? Local control fits local needs, while weak councils may be captured by a few powerful families."
+      },
+      {
+       "bn": "পরিকল্পনা কি কাজে গড়ায়? আইপিসিসির মতে, নমনীয়, অন্তর্ভুক্তিমূলক ও একাধিক খাত নিয়ে করা পরিকল্পনা অপ-অভিযোজনের বিপদ কমায়।",
+       "en": "Are plans turned into action? The IPCC says planning that is flexible, inclusive and covers several sectors lowers the danger of maladaptation."
+      }
+     ],
+     "src": {
+      "t": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+      "u": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সাধারণ পরিকল্পনা, নির্মাণ অনুমতি ও বাজেটেই জলবায়ু যাচাই রাখুন।",
+       "en": "Put climate checks into ordinary plans, building permits and budgets."
+      },
+      {
+       "bn": "স্থানীয় সরকারকে দায়িত্বের সঙ্গে টাকা ও লোকবলও দিন।",
+       "en": "Give local government tasks together with money and staff."
+      },
+      {
+       "bn": "সিদ্ধান্তের আগেই প্রকাশ করুন, কে পাবে আর কে হারাবে।",
+       "en": "Publish who gains and who loses before a decision is made."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "স্থানীয় সরকার বিভাগের নেতৃত্বে, ইউএনডিপি ও ইউএনসিডিএফের সঙ্গে, লজিক (LoGIC) প্রকল্প এ পদ্ধতি পরীক্ষা করেছে। ইউএনডিপি জানায়, ৭২টি স্থানীয় প্রতিষ্ঠান ৯০৯টি সামাজিক প্রকল্পের জন্য পেয়েছে ৭.৯১ মিলিয়ন ডলার, উপকৃত ৩,০০,০০০ মানুষ। প্রকল্পের পাতায় এখন লেখা, এটি শেষ হয়েছে। আমার মন্তব্য, পরের ধাপ হওয়া উচিত নিয়মিত বাজেট: উন্মুক্ত ঝুঁকিসূচক ধরে ইউনিয়ন পরিষদকে জলবায়ু অনুদান, সঙ্গে খোলা হিসাব। তাহলে প্রকল্প শেষ হলেও ভালো চর্চা থামবে না।",
+       "en": "The LoGIC project, led by the Local Government Division with UNDP and UNCDF, tested this approach. UNDP reports that 72 local bodies received US$7.91 million for 909 community schemes, which helped 300,000 people. The project page now lists it as completed. My comment is that the next step should be ordinary budgets: a climate grant to union councils based on a public vulnerability index, with open accounts, so that good practice does not end when a project does."
+      }
+     ],
+     "src": {
+      "t": "UNDP Bangladesh: Local Government Initiatives on Climate Change (LoGIC)",
+      "u": "https://www.undp.org/bangladesh/projects/local-government-initiatives-climate-change-logic"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers",
+       "en": "IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Summary for Policymakers"
+      },
+      {
+       "bn": "UNDP Bangladesh: Local Government Initiatives on Climate Change (LoGIC)",
+       "en": "UNDP Bangladesh: Local Government Initiatives on Climate Change (LoGIC)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "মূলধারায় আনা",
+      "en": "Mainstreaming"
+     },
+     "meaning": {
+      "bn": "নিত্যদিনের পরিকল্পনায় জলবায়ুকে যুক্ত করা",
+      "en": "Putting climate into everyday planning"
+     }
+    },
+    {
+     "term": {
+      "bn": "বহুস্তর শাসন",
+      "en": "Multi-level governance"
+     },
+     "meaning": {
+      "bn": "জাতীয় ও স্থানীয় প্রতিষ্ঠানের মধ্যে ভাগ করা দায়িত্ব",
+      "en": "Shared duties between national and local bodies"
+     }
+    },
+    {
+     "term": {
+      "bn": "উন্নয়ন ঘাটতি",
+      "en": "Development deficit"
+     },
+     "meaning": {
+      "bn": "পানি, সড়ক, ক্লিনিকের মতো মৌলিক সেবার অভাব",
+      "en": "Missing basic services such as water, roads and clinics"
+     }
+    },
+    {
+     "term": {
+      "bn": "সংস্পর্শ",
+      "en": "Exposure"
+     },
+     "meaning": {
+      "bn": "বিপদের পথে থাকা মানুষ ও সম্পদ",
+      "en": "People and property in the path of a hazard"
+     }
+    }
+   ],
+   "related": [
+    "x-dev",
+    "x-urban",
+    "x-inst",
+    "t-sd"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 17 (Yan Zheng and Jiahua Pan), pp. 337–359; Chapter 18 (Rodney Lunduka, Saleemul Huq, Muyeye Chambwera, Mintewab Bezabih and Corinne Baulcomb), pp. 360–379; Chapter 19 (Valentine van Gameren), pp. 380–394. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  },
+  {
+   "slug": "disaster-risk-and-public-finance",
+   "type": "topic",
+   "title": {
+    "bn": "দুর্যোগঝুঁকি ও সরকারি অর্থব্যবস্থা",
+    "en": "Disaster risk and public finance"
+   },
+   "authors": "Tom Mitchell, Reinhard Mechler and Katie Peters",
+   "bookPages": "417–436",
+   "sections": [
+    {
+     "id": "idea",
+     "h": {
+      "bn": "মূল ধারণা",
+      "en": "The idea"
+     },
+     "p": [
+      {
+       "bn": "দুর্যোগ বাজেটেরও ঘটনা। খরচ যখন বাড়াতেই হবে, ঠিক তখন রাজস্ব কমে। ত্রাণের টাকা জোগাতে মন্ত্রণালয় স্কুল ও সড়কের টাকা সরায়। বইটির যুক্তি, দুর্যোগঝুঁকি শুধু জরুরি সেবার বিষয় নয়, অর্থনৈতিক ও রাজস্ব নীতির কেন্দ্রে থাকা উচিত। ২০১১ সালে বিশ্বে ক্ষতি পৌঁছায় ৩৮০ বিলিয়ন ডলারে। মূল্যস্ফীতি বাদ দিয়ে ২৫ বছরে গড় ক্ষতি বেড়েছে ২০০ শতাংশ, প্রধানত বিপদের মুখে সম্পদ বেড়েছে বলে (পৃ. ৪১৭)।",
+       "en": "A disaster is also a budget event. Revenue falls just when spending must rise. Ministries take money from schools and roads to pay for relief. The book argues that disaster risk belongs at the centre of economic and fiscal policy, not only with emergency services. World losses reached US$380 billion in 2011, and average losses rose by 200% over 25 years after inflation, mostly because more property was in harm's way (p. 417)."
+      },
+      {
+       "bn": "আকারের তুলনায় গরিব অর্থনীতিতে প্রভাব বেশি (পৃ. ৪১৮–৪২১)। জাতীয় আয়ের হিসাবে তা আড়াল হতে পারে, কারণ পুনর্নির্মাণ উৎপাদন হিসেবে ধরা হয়, কিন্তু হারানো ঘরটি ক্ষতি হিসেবে ওঠে না (পৃ. ৪১৯)।",
+       "en": "Poorer economies suffer larger effects compared with their size (pp. 418–421). National accounts may hide this, because rebuilding counts as output while the lost house does not count as a loss (p. 419)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "কাজ শুরু হয় ঝুঁকি নিরূপণ দিয়ে: কোন ঘটনা, কত ঘন ঘন, কত ক্ষতি (পৃ. ৪২৪)। এরপর অর্থ মন্ত্রণালয় সম্ভাব্য ক্ষতির সঙ্গে নিজের জোগাড় করার সামর্থ্য মেলায়। এ দুইয়ের ফারাকই রাজস্ব ব্যবধান (fiscal gap) (পৃ. ৪২৮–৪২৯)। যে ঝুঁকি সস্তায় কমানো যায়, আগে তা কমানো উচিত। বাকিটার টাকা আগে থেকেই ঠিক রাখতে হবে।",
+       "en": "Work starts with risk assessment: which events, how often, how costly (p. 424). The finance ministry then compares likely losses with the money it could raise. The difference is the fiscal gap (pp. 428–429). Risk that can be cut cheaply should be cut first. The rest must be financed in advance."
+      },
+      {
+       "bn": "বিশ্বব্যাংক একে বলে স্তরে স্তরে ভাগ করা (risk layering)। ছোট ও ঘন ঘন ক্ষতির জন্য সংরক্ষিত তহবিল। মাঝারি ক্ষতির জন্য আগাম চুক্তি করা শর্তাধীন ঋণ (contingent loan)। বিরল ও খুব বড় ক্ষতির জন্য বিমা ও দুর্যোগ বন্ড (catastrophe bond)। বিমা ক্ষতিকে সময় ও দেশের মধ্যে ছড়িয়ে দেয়, কিন্তু নিজে থেকে ক্ষয়ক্ষতি কমায় না।",
+       "en": "The World Bank describes this as layering. A reserve fund suits small, frequent losses. A contingent loan, agreed before the event, suits medium ones. Insurance and catastrophe bonds suit rare, very large ones. Insurance spreads a loss over time and across countries, but does not by itself reduce damage."
+      }
+     ],
+     "src": {
+      "t": "World Bank: Disaster risk finance and insurance",
+      "u": "https://www.worldbank.org/ext/en/topic/financial-sector/disaster-risk-finance-and-insurance"
+     }
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "হিসাবসহ উদাহরণ",
+      "en": "Worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি দেশে সরকারি ক্ষতি হয় প্রতি দ্বিতীয় বছরে ১০ একক, ১০ বছরে একবার ৫০, আর ৫০ বছরে একবার ২০০। দেশটি রাখল ১০ এককের তহবিল, ৪০ এককের শর্তাধীন ঋণ, আর সবচেয়ে বড় ঘটনায় ১০০ দেয় এমন বিমা।",
+       "en": "A country expects a public loss of 10 units every second year, 50 once in 10 years and 200 once in 50 years. It sets up a reserve of 10, a contingent loan of 40 and insurance that pays 100 in the largest event."
+      },
+      {
+       "bn": "ছোট ঘটনার খরচ মেটায় তহবিল। মাঝারিটি ঠিক ঠিক মেটায় তহবিল ও ঋণ মিলে। সবচেয়ে বড় ঘটনায় তিনটি মিলে দেয় ১৫০, ফাঁক থাকে ৫০। তা মেটাতে প্রকল্প কাটতে, ধার করতে বা সাহায্য চাইতে হবে। ধরুন, বিমার কিস্তি বছরে ৫। গড়ে ফেরত আসে বছরে মাত্র ২, তাই দ্রুত ও নিশ্চিত টাকার জন্য দেশটি দেয় বছরে ৩। দেরির ক্ষতি এর চেয়ে বেশি হলে তা বুদ্ধিমানের কাজ। তহবিলই প্রায় খালি থাকলে তা অপচয়। সংখ্যাগুলো কাল্পনিক।",
+       "en": "The reserve covers the small event. Reserve and loan cover the medium one exactly. In the largest event all three give 150, leaving a gap of 50 to be met by cutting projects, borrowing or aid. Suppose the premium is 5 a year. The average payout is only 2 a year, so the country pays 3 a year for fast and certain cash. That is sensible if delay costs more, and wasteful if the reserve is often empty. The numbers are invented."
+      }
+     ]
+    },
+    {
+     "id": "practice",
+     "h": {
+      "bn": "কাজে প্রয়োগ",
+      "en": "Putting it to work"
+     },
+     "l": [
+      {
+       "bn": "সব মন্ত্রণালয়ের অতীত দুর্যোগ-ব্যয় যোগ করুন। আসল অঙ্ক প্রায়ই ছড়িয়ে থাকে, আর ধারণার চেয়ে বড় হয়।",
+       "en": "Add up past disaster spending from every ministry. The true total is often scattered and larger than expected."
+      },
+      {
+       "bn": "বিপদ, মানুষ ও সম্পদ দেখায় এমন একটি উন্মুক্ত ঝুঁকি-মানচিত্র গড়ুন এবং হালনাগাদ রাখুন। তাহলে সব স্তরের অর্থনৈতিক সিদ্ধান্ত একই তথ্যের ওপর দাঁড়াবে (পৃ. ৪৩৩)।",
+       "en": "Build a public risk atlas that shows hazards, people and assets, and keep it up to date. Economic decisions at all levels can then use the same facts (p. 433)."
+      },
+      {
+       "bn": "ব্যাংক যেভাবে নিজের হিসাব পরীক্ষা করে, বাজেটও সেভাবে পরীক্ষা করুন। গত শতকের সবচেয়ে ভয়াবহ ঘূর্ণিঝড় এ বছর ফিরে এলে ব্যয়, ঋণ ও প্রবৃদ্ধির কী হবে?",
+       "en": "Test the budget as banks test their books. Ask what would happen to spending, debt and growth if last century's worst cyclone returned this year."
+      },
+      {
+       "bn": "পুনর্নির্মাণ করুন আরও ভালো মানে। পুরোনো নকশা হুবহু রাখা মানে একই ক্ষতি আবার কেনা।",
+       "en": "Rebuild to a better standard. Copying the old design simply buys the same loss again."
+      },
+      {
+       "bn": "জরুরি টাকা ছাড়ের নিয়ম মৌসুম শুরুর আগেই ঠিক করুন, কারণ ঝড়ের পরের তর্কে কয়েক দিন নষ্ট হয়।",
+       "en": "Agree on the rules for releasing emergency money before the season starts, because arguments after a storm cost days."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "প্রধান বিতর্ক",
+      "en": "Main debates"
+     },
+     "l": [
+      {
+       "bn": "প্রতিরোধে টাকা কম কেন? ত্রাণ চোখে পড়ে, ভোট আনে। যে দুর্যোগ ঘটেনি, তা কেউ দেখে না (পৃ. ৪৩২–৪৩৩)।",
+       "en": "Why is prevention underfunded? Relief is seen and wins votes. A disaster that did not happen is invisible (pp. 432–433)."
+      },
+      {
+       "bn": "গরিব দেশের কি বিমা কেনা উচিত? এতে টাকা দ্রুত আসে, কিন্তু কিস্তির টাকা স্কুল ও বাঁধের টাকার সঙ্গে প্রতিযোগিতা করে।",
+       "en": "Should poor countries buy insurance? It brings quick money, but the premium competes with schools and embankments."
+      },
+      {
+       "bn": "বাইরের সাহায্য কি প্রস্তুতি দুর্বল করে? সাহায্য সব সময় এলে নেতারা কম প্রস্তুতি নিতে পারেন। প্রতিরোধকে পুরস্কৃত করে এমন নিয়ম এ বিপদ কমাতে পারে।",
+       "en": "Does outside aid weaken preparation? If help always comes, leaders may prepare less. Rules that reward prevention can reduce this danger."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "বাজেটের কাগজে দুর্যোগঝুঁকিকে রাষ্ট্রের সম্ভাব্য দায় হিসেবে দেখান।",
+       "en": "Show disaster risk in the budget papers as a possible cost to the state."
+      },
+      {
+       "bn": "ঝুঁকির প্রতিটি স্তরের জন্য মানানসই সবচেয়ে সস্তা হাতিয়ার বাছুন।",
+       "en": "Match each layer of risk with the cheapest suitable tool."
+      },
+      {
+       "bn": "ঘটনার আগেই ব্যয়ের নিয়ম লিখে রাখুন, যাতে টাকা মানুষের কাছে দ্রুত পৌঁছায়।",
+       "en": "Write spending rules before the event, so that money reaches people quickly."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ জাতীয় বাজেটের সঙ্গে জলবায়ু বাজেট প্রতিবেদন আগে থেকেই প্রকাশ করে। রাষ্ট্রীয় সংবাদ সংস্থা বাসসের খবর, ২০২৬-২৭ অর্থবছরে জলবায়ু ব্যয়ের ৭৫.২ শতাংশ যাচ্ছে অভিযোজনে, আর অভিযোজন প্রকল্পের প্রায় ৭০ শতাংশের টাকা সরকার নিজেই দিচ্ছে। আমার মন্তব্য, প্রতিবেদনটি আরও এক ধাপ এগোতে পারে। সম্ভাব্য দুর্যোগের ক্ষতি আর প্রতিটি মাত্রার ঘটনার জন্য হাতে থাকা টাকার ছোট একটি সারণি থাকলে ঘূর্ণিঝড়ের মৌসুমের আগেই অর্থ মন্ত্রণালয় বাকি ফাঁকটা দেখতে পেত।",
+       "en": "Bangladesh already publishes a climate budget report with the national budget. According to the state news agency BSS, adaptation takes 75.2% of climate spending in fiscal year 2026-27, and about 70% of adaptation projects are paid for by the government itself. My comment is that the report could go one step further. A short table of possible disaster losses, with the money ready for each size of event, would show the finance ministry its remaining gap before the cyclone season begins."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Sangbad Sangstha (18 June 2026) Adaptation gets 75.2pc of climate spending in FY27 budget",
+      "u": "https://www.bssnews.net/news-flash/397153"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "World Bank: Disaster risk finance and insurance",
+       "en": "World Bank: Disaster risk finance and insurance"
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha (18 June 2026) Adaptation gets 75.2pc of climate spending in FY27 budget",
+       "en": "Bangladesh Sangbad Sangstha (18 June 2026) Adaptation gets 75.2pc of climate spending in FY27 budget"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "রাজস্ব ব্যবধান",
+      "en": "Fiscal gap"
+     },
+     "meaning": {
+      "bn": "রাষ্ট্রকে মেটাতে হবে অথচ টাকা নেই, ক্ষতির সেই অংশ",
+      "en": "Loss the state must meet beyond the money it can raise"
+     }
+    },
+    {
+     "term": {
+      "bn": "শর্তাধীন ঋণ",
+      "en": "Contingent loan"
+     },
+     "meaning": {
+      "bn": "আগে চুক্তি করা ঋণ, দুর্যোগের পরই তোলা যায়",
+      "en": "Credit agreed now and drawn only after a disaster"
+     }
+    },
+    {
+     "term": {
+      "bn": "দুর্যোগ বন্ড",
+      "en": "Catastrophe bond"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট দুর্যোগ ঘটলে যে বন্ডের বিনিয়োগকারী টাকা হারান",
+      "en": "A bond whose investors lose money if a named disaster strikes"
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝুঁকির স্তরবিন্যাস",
+      "en": "Risk layering"
+     },
+     "meaning": {
+      "bn": "ছোট, মাঝারি ও বড় ক্ষতির জন্য আলাদা হাতিয়ার",
+      "en": "Using different tools for small, medium and large losses"
+     }
+    }
+   ],
+   "related": [
+    "x-public",
+    "x-finreg",
+    "t-fis",
+    "t-budcycle"
+   ],
+   "source": "Markandya, Anil, Galarraga, Ibon and Sainz de Murieta, Elisa (eds) (2014) Routledge Handbook of the Economics of Climate Change Adaptation, 1st edition, London and New York: Routledge. Chapter 21 (Tom Mitchell, Reinhard Mechler and Katie Peters), pp. 417–436. This topic page is organised and worded independently, with new examples.",
+   "sourceUrl": "https://www.routledge.com/Routledge-Handbook-of-the-Economics-of-Climate-Change-Adaptation/Markandya-Galarraga-SainzdeMurieta/p/book/9780415633116"
+  }
+ ]
+}
