@@ -108,7 +108,735 @@
    ]
   }
  ],
- "sessions": [],
+ "sessions": [
+  {
+   "h": {
+    "en": "What accounting is, who uses it, and its ground rules",
+    "bn": "হিসাববিজ্ঞান কী, কারা ব্যবহার করে এবং এর মৌলিক নিয়মগুলো"
+   },
+   "from": "Day 1, morning session slides",
+   "p": [
+    {
+     "en": "Accounting is an information system. It identifies the economic events of an organisation, records them, and communicates the result to people who must make decisions. Bookkeeping is only the recording part; accounting also classifies, summarises and explains. In practice it lets an organisation track performance, manage its cash and show that it complies with rules.",
+     "bn": "হিসাববিজ্ঞান (accounting) মূলত একটি তথ্যব্যবস্থা। এটি কোনো প্রতিষ্ঠানের অর্থনৈতিক ঘটনাগুলো শনাক্ত করে, লিপিবদ্ধ করে এবং সিদ্ধান্তগ্রহণকারীদের কাছে ফলাফল পৌঁছে দেয়। বুককিপিং (bookkeeping) কেবল লিপিবদ্ধ করার অংশ; হিসাববিজ্ঞান এর বাইরে শ্রেণিবিন্যাস, সংক্ষিপ্তকরণ ও ব্যাখ্যাও করে। বাস্তবে এর মাধ্যমে প্রতিষ্ঠান তার কার্যফল দেখে, নগদ অর্থ সামলায় এবং নিয়ম মানার প্রমাণ দেয়।"
+    },
+    {
+     "en": "Users fall into two groups. Internal users are managers who plan, budget and control. External users include investors (profitability and growth), creditors (risk before lending), employees (job security) and government (tax and regulation). The course stressed that non-accountants need this literacy for better decisions, for judging performance, for talking with finance teams and for career growth. For Finance Division officers the government is often owner, lender and guarantor of state-owned enterprises (SOEs) and autonomous bodies (ABs) at the same time, so reading their statements is part of the job.",
+     "bn": "ব্যবহারকারীরা দুই ধরনের। অভ্যন্তরীণ ব্যবহারকারী হলেন ব্যবস্থাপকেরা, যাঁরা পরিকল্পনা, বাজেট ও নিয়ন্ত্রণ করেন। বাহ্যিক ব্যবহারকারীদের মধ্যে আছেন বিনিয়োগকারী (মুনাফা ও প্রবৃদ্ধি দেখেন), ঋণদাতা (ঋণ দেওয়ার আগে ঝুঁকি যাচাই করেন), কর্মচারী (চাকরির নিরাপত্তা) এবং সরকার (কর ও নিয়ন্ত্রণ)। কোর্সে জোর দেওয়া হয় যে অ-হিসাববিদদেরও এই জ্ঞান দরকার: ভালো সিদ্ধান্ত, কার্যফল মূল্যায়ন, অর্থ বিভাগের সঙ্গে কার্যকর যোগাযোগ ও পেশাগত উন্নতির জন্য। অর্থ বিভাগের কর্মকর্তাদের ক্ষেত্রে সরকার প্রায়ই একসঙ্গে রাষ্ট্রায়ত্ত প্রতিষ্ঠান (SOE) ও স্বায়ত্তশাসিত সংস্থার (AB) মালিক, ঋণদাতা ও গ্যারান্টর; তাই এদের আর্থিক বিবরণী পড়া কাজেরই অংশ।"
+    },
+    {
+     "en": "Accrual basis records revenue when it is earned and expenses when they are incurred, whatever the timing of cash. Cash basis records a transaction only when cash changes hands. Accrual gives a truer picture of performance for a period, which is why IFRS statements are prepared on that basis. Public-sector reporting has both options: the IPSASB publishes a Cash Basis IPSAS alongside its accrual-based standards.",
+     "bn": "উপার্জনভিত্তিক বা অ্যাক্রুয়াল ভিত্তিতে (accrual basis) আয় অর্জিত হলেই এবং ব্যয় সংঘটিত হলেই হিসাবে ধরা হয়, নগদ লেনদেন যখনই হোক। নগদ ভিত্তিতে (cash basis) কেবল টাকা হাতবদল হলে লেনদেন লেখা হয়। একটি নির্দিষ্ট সময়ের কার্যফলের প্রকৃত চিত্র অ্যাক্রুয়াল ভিত্তিতেই ভালো পাওয়া যায়, তাই IFRS অনুযায়ী বিবরণী এ ভিত্তিতে তৈরি হয়। সরকারি খাতে দুটো পথই আছে: IPSASB অ্যাক্রুয়ালভিত্তিক মানের পাশাপাশি নগদভিত্তিক মান (Cash Basis IPSAS) প্রকাশ করে।"
+    },
+    {
+     "en": "A few principles and assumptions hold the system together. Historical cost records assets at what they cost; fair value reports them at the price that would be received to sell (or paid to settle). The matching principle puts expenses in the same period as the revenue they helped earn. Full disclosure requires all material information, including notes. Conservatism (prudence) means anticipating likely losses but not unrealised gains. The monetary unit assumption records only what can be measured in money; the economic entity assumption keeps the business separate from its owners; going concern assumes the entity will continue for the foreseeable future; and the time-period assumption lets an entity with an indefinite life report in months, quarters and years.",
+     "bn": "কয়েকটি মূলনীতি ও অনুমান পুরো ব্যবস্থাকে ধরে রাখে। ঐতিহাসিক ব্যয় নীতি (historical cost) সম্পদকে তার ক্রয়মূল্যে দেখায়; ন্যায্য মূল্য নীতি (fair value) দেখায় বিক্রি করলে যে দাম পাওয়া যেত (বা দায় মেটাতে যা দিতে হতো)। মিলকরণ নীতি (matching) অনুযায়ী যে আয়ের জন্য খরচ হয়েছে, সেই খরচ একই সময়ে দেখাতে হয়। পূর্ণ প্রকাশ নীতি (full disclosure) টীকাসহ সব গুরুত্বপূর্ণ তথ্য প্রকাশ করতে বলে। রক্ষণশীলতা (conservatism/prudence) মানে সম্ভাব্য ক্ষতি আগেভাগে ধরা, কিন্তু অনর্জিত লাভ না ধরা। মুদ্রা-একক অনুমান (monetary unit) বলে কেবল টাকায় মাপা যায় এমন বিষয়ই লেখা হবে; স্বতন্ত্র সত্তা অনুমান (economic entity) ব্যবসাকে মালিক থেকে আলাদা রাখে; চলমান প্রতিষ্ঠান অনুমান (going concern) ধরে নেয় প্রতিষ্ঠান অদূর ভবিষ্যতে চলবে; আর সময়কাল অনুমান (time period) অনির্দিষ্ট আয়ুর প্রতিষ্ঠানকেও মাস, ত্রৈমাসিক ও বছর ধরে প্রতিবেদন দিতে দেয়।"
+    },
+    {
+     "en": "The session also compared forms of ownership: a sole proprietorship (one owner, personally liable), a partnership (two or more owners, usually unlimited liability, governed by a partnership agreement) and a company (ownership in shares, a separate legal entity with limited liability). Most SOEs that the Finance Division deals with are companies or statutory bodies, so the entity assumption and limited liability matter when the state is asked to step in.",
+     "bn": "সেশনে মালিকানার ধরনও তুলনা করা হয়: একক মালিকানা (এক মালিক, ব্যক্তিগতভাবে দায়ী), অংশীদারি (দুই বা ততোধিক মালিক, সাধারণত অসীম দায়, অংশীদারি চুক্তি দ্বারা পরিচালিত) এবং কোম্পানি (শেয়ারে বিভক্ত মালিকানা, সীমিত দায়সহ পৃথক আইনি সত্তা)। অর্থ বিভাগ যেসব SOE নিয়ে কাজ করে, তার বেশির ভাগই কোম্পানি বা সংবিধিবদ্ধ সংস্থা; তাই রাষ্ট্রকে সহায়তায় এগিয়ে আসতে বলা হলে স্বতন্ত্র সত্তা ও সীমিত দায়ের ধারণা গুরুত্বপূর্ণ হয়ে ওঠে।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Accounting = identify, record, communicate economic events for decisions.",
+     "bn": "হিসাববিজ্ঞান = অর্থনৈতিক ঘটনা শনাক্ত, লিপিবদ্ধ ও সিদ্ধান্তের জন্য জানানো।"
+    },
+    {
+     "en": "Internal users manage; external users invest, lend, work for, tax or regulate the entity.",
+     "bn": "অভ্যন্তরীণ ব্যবহারকারী ব্যবস্থাপনা করেন; বাহ্যিক ব্যবহারকারী বিনিয়োগ, ঋণ, চাকরি, কর বা নিয়ন্ত্রণের সঙ্গে যুক্ত।"
+    },
+    {
+     "en": "Accrual basis: record when earned/incurred; cash basis: record when cash moves.",
+     "bn": "অ্যাক্রুয়াল: অর্জিত/সংঘটিত হলে লেখা; নগদ ভিত্তি: টাকা হাতবদল হলে লেখা।"
+    },
+    {
+     "en": "Measurement: historical cost versus fair value.",
+     "bn": "পরিমাপ: ঐতিহাসিক ব্যয় বনাম ন্যায্য মূল্য।"
+    },
+    {
+     "en": "Principles: matching, full disclosure, conservatism.",
+     "bn": "মূলনীতি: মিলকরণ, পূর্ণ প্রকাশ, রক্ষণশীলতা।"
+    },
+    {
+     "en": "Assumptions: monetary unit, economic entity, going concern, time period.",
+     "bn": "অনুমান: মুদ্রা-একক, স্বতন্ত্র সত্তা, চলমান প্রতিষ্ঠান, সময়কাল।"
+    }
+   ],
+   "src": [
+    {
+     "t": "Conceptual Framework for Financial Reporting (IFRS Foundation)",
+     "u": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/"
+    },
+    {
+     "t": "IPSASB 2024 Handbook of International Public Sector Accounting Pronouncements",
+     "u": "https://www.ipsasb.org/publications/2024-handbook-international-public-sector-accounting-pronouncements"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "The accounting equation, double entry and the accounting cycle",
+    "bn": "হিসাব সমীকরণ, দুতরফা দাখিলা ও হিসাবচক্র"
+   },
+   "from": "Day 1 slides and the post-class evaluation",
+   "p": [
+    {
+     "en": "Everything rests on Assets = Liabilities + Equity. Assets are resources the entity controls that bring future benefits (cash, inventory, equipment). Liabilities are claims of outsiders (payables, loans, salaries owed). Equity is the owners' residual claim, made up of share capital and retained earnings. Equity rises with share issues and revenues and falls with expenses and dividends. Dividends reduce retained earnings but are not an expense. Written out in full, the expanded equation is Assets = Liabilities + Share capital + Retained earnings + Revenues − Expenses − Dividends.",
+     "bn": "সবকিছুর ভিত্তি হলো সম্পদ = দায় + মালিকানা স্বত্ব (Assets = Liabilities + Equity)। সম্পদ হলো প্রতিষ্ঠানের নিয়ন্ত্রণে থাকা এমন সম্পদ যা ভবিষ্যতে সুবিধা দেয় (নগদ, মজুত, যন্ত্রপাতি)। দায় হলো বাইরের পক্ষের দাবি (প্রদেয় হিসাব, ঋণ, বকেয়া বেতন)। মালিকানা স্বত্ব হলো মালিকদের অবশিষ্ট দাবি, যা শেয়ার মূলধন ও সংরক্ষিত আয় (retained earnings) নিয়ে গঠিত। শেয়ার ইস্যু ও আয়ে মালিকানা স্বত্ব বাড়ে, ব্যয় ও লভ্যাংশে কমে। লভ্যাংশ সংরক্ষিত আয় কমায়, কিন্তু এটি ব্যয় নয়। বিস্তৃত রূপে সমীকরণটি দাঁড়ায়: সম্পদ = দায় + শেয়ার মূলধন + সংরক্ষিত আয় + আয় − ব্যয় − লভ্যাংশ।"
+    },
+    {
+     "en": "A transaction is an economic event that changes the financial position, and every transaction has two equal effects, so the equation always balances. Discussing a product design with a customer is not a transaction; buying a computer or paying rent is. In the course's illustrative case of a small app company: shareholders put in €15,000 cash (cash and share capital both rise); the company buys equipment for €7,000 cash (one asset swaps for another); it buys €1,600 of supplies on credit (an asset and a liability both rise); and performing services on account raises receivables and equity together. After ten such transactions both sides of the equation totalled €18,050.",
+     "bn": "লেনদেন (transaction) হলো এমন অর্থনৈতিক ঘটনা যা আর্থিক অবস্থান বদলায়, এবং প্রতিটি লেনদেনের দুটি সমান প্রভাব থাকে, তাই সমীকরণ সবসময় মেলে। গ্রাহকের সঙ্গে পণ্যের নকশা নিয়ে আলোচনা লেনদেন নয়; কম্পিউটার কেনা বা ভাড়া দেওয়া লেনদেন। কোর্সের দৃষ্টান্তমূলক (illustrative) একটি ছোট অ্যাপ কোম্পানির উদাহরণে: শেয়ারহোল্ডাররা €১৫,০০০ নগদ দেন (নগদ ও শেয়ার মূলধন দুটোই বাড়ে); কোম্পানি €৭,০০০ নগদে যন্ত্র কেনে (এক সম্পদ বদলে আরেক সম্পদ); বাকিতে €১,৬০০ সরবরাহ সামগ্রী কেনে (সম্পদ ও দায় দুটোই বাড়ে); আর বাকিতে সেবা দিলে প্রাপ্য হিসাব ও মালিকানা স্বত্ব একসঙ্গে বাড়ে। এমন দশটি লেনদেনের পর সমীকরণের দুই পাশই দাঁড়ায় €১৮,০৫০।"
+    },
+    {
+     "en": "Recording follows a fixed path. Each transaction is first entered in the journal, the book of original entry, in date order; this shows the full effect of the transaction and makes errors easier to find. An entry can be simple (one debit, one credit) or compound: in an illustrative example, a delivery truck costing 420,000 is debited to equipment, with 240,000 credited to cash and 180,000 to accounts payable. Entries are then posted to the ledger accounts, listed in a chart of accounts. To decide debit or credit, ask three questions: what type of account is it, did it increase or decrease and by how much, and how does that translate into debit and credit.",
+     "bn": "লিপিবদ্ধকরণ একটি নির্দিষ্ট ধারায় চলে। প্রতিটি লেনদেন প্রথমে তারিখ অনুযায়ী জাবেদায় (journal), অর্থাৎ প্রাথমিক হিসাবের বইয়ে লেখা হয়; এতে লেনদেনের পূর্ণ প্রভাব দেখা যায় এবং ভুল খোঁজা সহজ হয়। দাখিলা সরল (একটি ডেবিট, একটি ক্রেডিট) বা যৌগিক হতে পারে: দৃষ্টান্তমূলক উদাহরণে ৪২০,০০০ দামের একটি ডেলিভারি ট্রাক যন্ত্রপাতি হিসাবে ডেবিট হয়, আর নগদে ২৪০,০০০ ও প্রদেয় হিসাবে ১৮০,০০০ ক্রেডিট হয়। এরপর দাখিলাগুলো খতিয়ানে (ledger) পোস্ট করা হয়, যার হিসাবগুলো হিসাব-তালিকায় (chart of accounts) সাজানো থাকে। ডেবিট না ক্রেডিট ঠিক করতে তিনটি প্রশ্ন: হিসাবটি কোন ধরনের, এটি বেড়েছে না কমেছে এবং কত, এবং সেটি ডেবিট-ক্রেডিটে কীভাবে দাঁড়ায়।"
+    },
+    {
+     "en": "The accounting cycle closes the loop: analyse transactions, journalise, post to the ledger, prepare a trial balance, make period-end adjustments, prepare the adjusted trial balance, and draw up the financial statements from it. The income statement and retained earnings statement come first, because net income feeds retained earnings, which then appears in the statement of financial position.",
+     "bn": "হিসাবচক্র (accounting cycle) পুরো প্রক্রিয়াটি সম্পূর্ণ করে: লেনদেন বিশ্লেষণ, জাবেদায় লেখা, খতিয়ানে পোস্ট, রেওয়ামিল (trial balance) তৈরি, মেয়াদশেষের সমন্বয়, সমন্বিত রেওয়ামিল তৈরি এবং তা থেকে আর্থিক বিবরণী প্রস্তুত। আয় বিবরণী ও সংরক্ষিত আয় বিবরণী আগে তৈরি হয়, কারণ নিট আয় সংরক্ষিত আয়ে যায় এবং সেটিই পরে আর্থিক অবস্থার বিবরণীতে দেখা যায়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Assets = Liabilities + Equity, always.",
+     "bn": "সম্পদ = দায় + মালিকানা স্বত্ব, সবসময়।"
+    },
+    {
+     "en": "Revenues and share issues raise equity; expenses and dividends lower it.",
+     "bn": "আয় ও শেয়ার ইস্যু মালিকানা স্বত্ব বাড়ায়; ব্যয় ও লভ্যাংশ কমায়।"
+    },
+    {
+     "en": "Dividends are a distribution, not an expense.",
+     "bn": "লভ্যাংশ বণ্টন, ব্যয় নয়।"
+    },
+    {
+     "en": "Paying a payable lowers assets and liabilities equally; equity is untouched.",
+     "bn": "প্রদেয় হিসাব পরিশোধে সম্পদ ও দায় সমান কমে; মালিকানা স্বত্ব অপরিবর্তিত থাকে।"
+    },
+    {
+     "en": "Buying supplies on credit: debit Supplies, credit Accounts Payable.",
+     "bn": "বাকিতে সরবরাহ সামগ্রী কেনা: Supplies ডেবিট, Accounts Payable ক্রেডিট।"
+    },
+    {
+     "en": "Cycle: journal, ledger, trial balance, adjustments, statements.",
+     "bn": "চক্র: জাবেদা, খতিয়ান, রেওয়ামিল, সমন্বয়, বিবরণী।"
+    }
+   ],
+   "src": [
+    {
+     "t": "Conceptual Framework for Financial Reporting (IFRS Foundation)",
+     "u": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "The set of financial statements, their general features and qualitative characteristics",
+    "bn": "আর্থিক বিবরণীর পূর্ণ সেট, সাধারণ বৈশিষ্ট্য ও গুণগত বৈশিষ্ট্য"
+   },
+   "from": "Day 1, afternoon session slides",
+   "p": [
+    {
+     "en": "Financial statements are the main way an entity communicates its financial position and performance; the course called them the language of business. A complete set has five parts: the statement of financial position (balance sheet), the statement of profit or loss and other comprehensive income, the statement of changes in equity, the statement of cash flows, and the notes. They are linked: profit for the period flows into retained earnings in the equity statement, closing equity appears in the balance sheet, and the cash flow statement is built from the balance sheet and the profit or loss statement. Management is responsible for preparing them; auditors give an opinion on whether they are fair.",
+     "bn": "আর্থিক বিবরণী হলো প্রতিষ্ঠানের আর্থিক অবস্থা ও কার্যফল জানানোর প্রধান মাধ্যম; কোর্সে একে ব্যবসার ভাষা বলা হয়েছে। পূর্ণ সেটে পাঁচটি অংশ: আর্থিক অবস্থার বিবরণী (balance sheet), লাভ-ক্ষতি ও অন্যান্য সামগ্রিক আয়ের বিবরণী, মালিকানা স্বত্বের পরিবর্তনের বিবরণী, নগদ প্রবাহ বিবরণী এবং টীকা (notes)। এগুলো পরস্পর যুক্ত: সময়ের মুনাফা মালিকানা স্বত্ব বিবরণীতে সংরক্ষিত আয়ে যায়, সমাপনী মালিকানা স্বত্ব ব্যালান্স শিটে আসে, আর নগদ প্রবাহ বিবরণী তৈরি হয় ব্যালান্স শিট ও লাভ-ক্ষতি বিবরণী থেকে। বিবরণী প্রস্তুতের দায় ব্যবস্থাপনার; নিরীক্ষক (auditor) বিবরণী ন্যায্য কি না সে বিষয়ে মতামত দেন।"
+    },
+    {
+     "en": "IAS 1 set general features that every set must meet: fair presentation and compliance with IFRS; preparation on a going concern basis unless management intends to liquidate; the accrual basis; consistent presentation from period to period; separate presentation of material items while immaterial ones may be aggregated; no offsetting of assets and liabilities unless a standard allows it; and comparative figures for the previous period. IFRS 18, issued in April 2024 and effective for periods beginning on or after 1 January 2027, replaces IAS 1. It carries over many IAS 1 requirements (some move to IAS 8 and IFRS 7) and adds defined subtotals in profit or loss.",
+     "bn": "IAS 1 প্রতিটি সেটের জন্য কিছু সাধারণ বৈশিষ্ট্য নির্ধারণ করেছিল: ন্যায্য উপস্থাপন ও IFRS মেনে চলা; ব্যবস্থাপনা অবসায়নের ইচ্ছা না করলে চলমান প্রতিষ্ঠান ভিত্তিতে প্রস্তুত; অ্যাক্রুয়াল ভিত্তি; এক সময় থেকে আরেক সময়ে উপস্থাপনে ধারাবাহিকতা; গুরুত্বপূর্ণ (material) বিষয় আলাদা দেখানো, অগুরুত্বপূর্ণগুলো একত্র করা যায়; কোনো মান অনুমতি না দিলে সম্পদ ও দায় পরস্পর কাটাকাটি (offsetting) না করা; এবং আগের সময়ের তুলনামূলক অঙ্ক দেওয়া। এপ্রিল ২০২৪-এ প্রকাশিত এবং ১ জানুয়ারি ২০২৭ বা পরে শুরু হওয়া সময়ের জন্য কার্যকর IFRS 18 এখন IAS 1-এর স্থলাভিষিক্ত। এটি IAS 1-এর অনেক বিধান রেখে দিয়েছে (কিছু IAS 8 ও IFRS 7-এ সরানো হয়েছে) এবং লাভ-ক্ষতি বিবরণীতে নির্ধারিত উপমোট (subtotal) যোগ করেছে।"
+    },
+    {
+     "en": "The IFRS Conceptual Framework explains what makes information useful. The two fundamental qualitative characteristics are relevance (information that can change a decision, through predictive or confirmatory value) and faithful representation (complete, neutral and free from error, reflecting economic substance rather than only legal form). Four enhancing characteristics make useful information better: comparability (across periods and entities), verifiability (it can be checked), timeliness (available when needed) and understandability (clear and concise).",
+     "bn": "IFRS ধারণাগত কাঠামো (Conceptual Framework) ব্যাখ্যা করে তথ্য কীসে কাজে লাগে। দুটি মৌলিক গুণগত বৈশিষ্ট্য: প্রাসঙ্গিকতা (relevance), অর্থাৎ পূর্বাভাসমূলক বা নিশ্চিতকরণমূলক মূল্যের মাধ্যমে যে তথ্য সিদ্ধান্ত বদলাতে পারে; এবং বিশ্বস্ত উপস্থাপন (faithful representation), অর্থাৎ সম্পূর্ণ, নিরপেক্ষ ও ভুলমুক্ত, কেবল আইনি রূপ নয় বরং অর্থনৈতিক সারবস্তু তুলে ধরে। চারটি সহায়ক (enhancing) বৈশিষ্ট্য উপযোগী তথ্যকে আরও ভালো করে: তুলনীয়তা (সময় ও প্রতিষ্ঠানভেদে), যাচাইযোগ্যতা, সময়োপযোগিতা ও বোধগম্যতা।"
+    },
+    {
+     "en": "The session closed with what normally appears on the face of the statements. Balance sheet: non-current assets (property, plant and equipment, intangibles such as patents and goodwill, investments, deferred tax assets); current assets (cash and cash equivalents, receivables, inventory, prepayments); non-current liabilities (long-term borrowings, lease obligations, pension liabilities, deferred tax liabilities); current liabilities (payables, short-term borrowings, accrued expenses, current portion of long-term debt); and equity (share capital, retained earnings, reserves such as a revaluation reserve, and non-controlling interest in group accounts). Profit or loss: revenue, other operating and investment income, gains on disposals, cost of sales, selling and distribution, administrative costs, finance costs, depreciation and amortisation, and tax.",
+     "bn": "সেশনের শেষে দেখানো হয় বিবরণীর মূল পাতায় সাধারণত কী থাকে। ব্যালান্স শিট: অচলতি সম্পদ (স্থায়ী সম্পদ বা PPE, পেটেন্ট ও সুনামের মতো অদৃশ্য সম্পদ, বিনিয়োগ, বিলম্বিত কর সম্পদ); চলতি সম্পদ (নগদ ও নগদ সমতুল্য, প্রাপ্য, মজুত, অগ্রিম খরচ); অচলতি দায় (দীর্ঘমেয়াদি ঋণ, লিজ দায়, পেনশন দায়, বিলম্বিত কর দায়); চলতি দায় (প্রদেয়, স্বল্পমেয়াদি ঋণ, বকেয়া খরচ, দীর্ঘমেয়াদি ঋণের চলতি অংশ); এবং মালিকানা স্বত্ব (শেয়ার মূলধন, সংরক্ষিত আয়, পুনর্মূল্যায়ন সঞ্চিতির মতো রিজার্ভ, এবং গ্রুপ হিসাবে সংখ্যালঘু স্বার্থ)। লাভ-ক্ষতি: রাজস্ব, অন্যান্য পরিচালন ও বিনিয়োগ আয়, সম্পদ বিক্রির লাভ, বিক্রীত পণ্যের ব্যয়, বিক্রয় ও বিতরণ, প্রশাসনিক ব্যয়, আর্থিক ব্যয়, অবচয় ও অ্যামর্টাইজেশন এবং কর।"
+    },
+    {
+     "en": "Bangladesh angle: the Financial Reporting Council (FRC), set up under the Financial Reporting Act 2015, adopted IFRS Accounting Standards in November 2020. Companies listed on the Dhaka or Chittagong stock exchanges must use IFRS, and other public interest entities must use IFRS or the IFRS for SMEs Standard. Many SOEs fall within that public interest net.",
+     "bn": "বাংলাদেশ প্রসঙ্গ: আর্থিক প্রতিবেদন আইন ২০১৫-এর অধীনে গঠিত ফাইন্যান্সিয়াল রিপোর্টিং কাউন্সিল (FRC) নভেম্বর ২০২০-এ IFRS হিসাবমান গ্রহণ করেছে। ঢাকা বা চট্টগ্রাম স্টক এক্সচেঞ্জে তালিকাভুক্ত কোম্পানিকে IFRS মানতে হয়, আর অন্যান্য জনস্বার্থ সংস্থাকে (public interest entity) IFRS বা IFRS for SMEs মানতে হয়। অনেক SOE এই জনস্বার্থ সংস্থার আওতায় পড়ে।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Five parts: financial position, profit or loss and OCI, changes in equity, cash flows, notes.",
+     "bn": "পাঁচ অংশ: আর্থিক অবস্থা, লাভ-ক্ষতি ও OCI, মালিকানা স্বত্বের পরিবর্তন, নগদ প্রবাহ, টীকা।"
+    },
+    {
+     "en": "General features: fair presentation, going concern, accrual, consistency, materiality, no offsetting, comparatives.",
+     "bn": "সাধারণ বৈশিষ্ট্য: ন্যায্য উপস্থাপন, চলমান প্রতিষ্ঠান, অ্যাক্রুয়াল, ধারাবাহিকতা, গুরুত্ব, কাটাকাটি নয়, তুলনামূলক অঙ্ক।"
+    },
+    {
+     "en": "IFRS 18 replaces IAS 1 from 1 January 2027.",
+     "bn": "১ জানুয়ারি ২০২৭ থেকে IFRS 18 IAS 1-এর স্থলাভিষিক্ত।"
+    },
+    {
+     "en": "Fundamental qualities: relevance and faithful representation.",
+     "bn": "মৌলিক গুণ: প্রাসঙ্গিকতা ও বিশ্বস্ত উপস্থাপন।"
+    },
+    {
+     "en": "Enhancing qualities: comparability, verifiability, timeliness, understandability.",
+     "bn": "সহায়ক গুণ: তুলনীয়তা, যাচাইযোগ্যতা, সময়োপযোগিতা, বোধগম্যতা।"
+    },
+    {
+     "en": "Management prepares; the auditor gives an opinion.",
+     "bn": "ব্যবস্থাপনা প্রস্তুত করে; নিরীক্ষক মতামত দেন।"
+    },
+    {
+     "en": "In Bangladesh, FRC adopted IFRS in November 2020.",
+     "bn": "বাংলাদেশে FRC নভেম্বর ২০২০-এ IFRS গ্রহণ করে।"
+    }
+   ],
+   "src": [
+    {
+     "t": "IFRS 18 Presentation and Disclosure in Financial Statements (replaces IAS 1)",
+     "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"
+    },
+    {
+     "t": "Conceptual Framework for Financial Reporting (IFRS Foundation)",
+     "u": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/"
+    },
+    {
+     "t": "IFRS Foundation: use of IFRS Standards in Bangladesh (jurisdiction profile)",
+     "u": "https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/bangladesh/"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Reading the statement of financial position, SOE balance-sheet problems and accounting red flags",
+    "bn": "আর্থিক অবস্থার বিবরণী পড়া, SOE-র ব্যালান্স শিটের সমস্যা ও হিসাবের সতর্কসংকেত"
+   },
+   "from": "Day 2, morning session slides",
+   "p": [
+    {
+     "en": "The statement of financial position is a snapshot at one date, so the date matters: cash on 30 June may be very different from cash a day earlier or later. In Bangladesh non-financial companies generally close their year on 30 June and financial companies on 31 December. Annual reports show two years side by side, because one year on its own gives no reference point for change.",
+     "bn": "আর্থিক অবস্থার বিবরণী একটি নির্দিষ্ট তারিখের স্থিরচিত্র, তাই তারিখটি গুরুত্বপূর্ণ: ৩০ জুনের নগদ এক দিন আগে বা পরের নগদ থেকে অনেক আলাদা হতে পারে। বাংলাদেশে অ-আর্থিক কোম্পানি সাধারণত ৩০ জুন এবং আর্থিক কোম্পানি ৩১ ডিসেম্বর বছর শেষ করে। বার্ষিক প্রতিবেদনে দুই বছরের অঙ্ক পাশাপাশি থাকে, কারণ এক বছরের অঙ্কে পরিবর্তন বোঝার কোনো তুলনাবিন্দু থাকে না।"
+    },
+    {
+     "en": "Current assets are cash and items expected to turn into cash within one year or one operating cycle, whichever is longer; current assets minus current liabilities is working capital. Cash equivalents are short-term, highly liquid investments with maturities of three months or less, such as treasury bills and money market funds. Receivables are shown at net realisable value, after an allowance for doubtful accounts that management estimates. Inventories are one type for a retailer but three for a manufacturer (raw materials, work in process, finished goods), and the valuation method has a large effect on results. Non-current assets include property, plant and equipment, investment property held for rent or capital growth (IAS 40), intangible assets that are identifiable, controlled and bring future benefits (IAS 38), investments in associates where the investor has significant influence (usually 20 to 50 percent of shares), goodwill that must be tested for impairment every year, and financial assets.",
+     "bn": "চলতি সম্পদ হলো নগদ এবং এক বছর বা একটি পরিচালন চক্রের (যেটি দীর্ঘ) মধ্যে নগদে রূপ নেবে এমন সম্পদ; চলতি সম্পদ থেকে চলতি দায় বাদ দিলে পাওয়া যায় চলতি মূলধন (working capital)। নগদ সমতুল্য হলো তিন মাস বা কম মেয়াদের অতি তরল বিনিয়োগ, যেমন ট্রেজারি বিল ও মানি মার্কেট ফান্ড। প্রাপ্য হিসাব দেখানো হয় নিট আদায়যোগ্য মূল্যে, অর্থাৎ ব্যবস্থাপনার অনুমিত সন্দেহজনক পাওনার সঞ্চিতি বাদে। খুচরা বিক্রেতার মজুত এক ধরনের, কিন্তু উৎপাদকের তিন ধরনের (কাঁচামাল, প্রক্রিয়াধীন পণ্য, প্রস্তুত পণ্য), আর মূল্যায়ন পদ্ধতি ফলাফলে বড় প্রভাব ফেলে। অচলতি সম্পদের মধ্যে আছে স্থায়ী সম্পদ, ভাড়া বা মূলধনি বৃদ্ধির জন্য রাখা বিনিয়োগ সম্পত্তি (IAS 40), শনাক্তযোগ্য, নিয়ন্ত্রিত ও ভবিষ্যৎ সুবিধাদায়ী অদৃশ্য সম্পদ (IAS 38), যেখানে বিনিয়োগকারীর উল্লেখযোগ্য প্রভাব আছে এমন সহযোগী প্রতিষ্ঠানে বিনিয়োগ (সাধারণত ২০ থেকে ৫০ শতাংশ শেয়ার), প্রতিবছর অবনমন (impairment) পরীক্ষা করতে হয় এমন সুনাম (goodwill) এবং আর্থিক সম্পদ।"
+    },
+    {
+     "en": "Current liabilities are due within a year or an operating cycle: trade payables, short-term debt (including commercial paper), the current portion of long-term debt, accrued liabilities, unearned revenue and taxes. An accrued liability arises when an expense is recognised before it is paid. In an illustrative case, a 100,000 note at 12 percent with interest paid on 31 March and 30 September needs three months of accrued interest (3,000) in a 31 December balance sheet. Deferred tax arises from temporary differences between tax rules and reporting rules, most often depreciation. Non-current liabilities include long-term loans, mortgages, debentures, convertible debt, long-term warranties and lease obligations. Equity is the residual interest: share capital, retained earnings (reinvested profit, not a pile of cash), share premium, other components and non-controlling interest.",
+     "bn": "চলতি দায় এক বছর বা এক পরিচালন চক্রের মধ্যে পরিশোধযোগ্য: ব্যবসায়িক প্রদেয়, স্বল্পমেয়াদি ঋণ (কমার্শিয়াল পেপারসহ), দীর্ঘমেয়াদি ঋণের চলতি অংশ, বকেয়া দায়, অনর্জিত আয় ও কর। কোনো ব্যয় পরিশোধের আগে স্বীকৃত হলে বকেয়া দায় (accrued liability) তৈরি হয়। দৃষ্টান্তমূলক উদাহরণে, ১২ শতাংশ সুদের ১০০,০০০ টাকার একটি নোটের সুদ ৩১ মার্চ ও ৩০ সেপ্টেম্বর পরিশোধ হলে ৩১ ডিসেম্বরের ব্যালান্স শিটে তিন মাসের বকেয়া সুদ (৩,০০০) দেখাতে হয়। কর আইন ও প্রতিবেদন নিয়মের সাময়িক পার্থক্য থেকে বিলম্বিত কর (deferred tax) তৈরি হয়, বেশির ভাগ ক্ষেত্রে অবচয়ের কারণে। অচলতি দায়ের মধ্যে আছে দীর্ঘমেয়াদি ঋণ, বন্ধকি ঋণ, ডিবেঞ্চার, রূপান্তরযোগ্য ঋণ, দীর্ঘমেয়াদি ওয়ারেন্টি ও লিজ দায়। মালিকানা স্বত্ব হলো অবশিষ্ট স্বার্থ: শেয়ার মূলধন, সংরক্ষিত আয় (পুনর্বিনিয়োগকৃত মুনাফা, জমানো নগদ নয়), শেয়ার প্রিমিয়াম, অন্যান্য উপাদান ও সংখ্যালঘু স্বার্থ।"
+    },
+    {
+     "en": "The trainer then listed problems often found in SOE balance sheets: weak asset management (idle plants, outdated machinery, assets not revalued); a heavy debt burden resting on government loans and guarantees; dependence on subsidies that keeps loss-making operations alive and weakens the push for efficiency; large receivables, often from other public bodies, with weak collection; contingent liabilities and guarantees kept off the balance sheet and poorly disclosed; non-commercial decisions and weak governance; late reports, thin notes and non-compliance with IFRS; and a low return on a large asset base.",
+     "bn": "এরপর প্রশিক্ষক SOE-র ব্যালান্স শিটে প্রায়ই দেখা যায় এমন সমস্যার তালিকা দেন: দুর্বল সম্পদ ব্যবস্থাপনা (অলস কারখানা, পুরোনো যন্ত্র, পুনর্মূল্যায়ন না হওয়া সম্পদ); সরকারি ঋণ ও গ্যারান্টিনির্ভর বিপুল ঋণভার; ভর্তুকিনির্ভরতা, যা লোকসানি কার্যক্রম টিকিয়ে রাখে ও দক্ষতার তাগিদ কমায়; প্রায়ই অন্য সরকারি সংস্থার কাছে বড় অঙ্কের পাওনা এবং দুর্বল আদায়; ব্যালান্স শিটের বাইরে থাকা ও অপর্যাপ্তভাবে প্রকাশিত সম্ভাব্য দায় ও গ্যারান্টি; অবাণিজ্যিক সিদ্ধান্ত ও দুর্বল সুশাসন; বিলম্বিত প্রতিবেদন, অপ্রতুল টীকা ও IFRS না মানা; এবং বিশাল সম্পদভিত্তির বিপরীতে কম মুনাফা।"
+    },
+    {
+     "en": "Accounting red flags are warning signs of possible manipulation, fraud or weak control. Statement signs: unexplained jumps or drops in revenue, results that always just beat forecasts, large related-party deals, big off-balance-sheet items and frequent policy changes. Revenue tricks: booking revenue too early, fake or round-trip sales, and channel stuffing. Expense tricks: capitalising normal operating costs, delaying expenses, unexplained write-offs, sudden growth in intangibles or goodwill. Balance sheet and cash signs: build-up of receivables or inventory, frequent restatements, profits rising while operating cash falls, and heavy short-term borrowing. Behaviour and governance signs: resistance to audit questions, pressure to make the numbers, frequent exits of finance heads or auditors, very complex structures, no independent audit committee and dominance by one person or a small group.",
+     "bn": "হিসাবের সতর্কসংকেত (red flags) সম্ভাব্য কারসাজি, জালিয়াতি বা দুর্বল নিয়ন্ত্রণের ইঙ্গিত দেয়। বিবরণীর সংকেত: ব্যাখ্যাহীন আয় বৃদ্ধি বা পতন, সবসময় পূর্বাভাসের ঠিক ওপরে ফল, বড় সম্পর্কিত-পক্ষ লেনদেন, ব্যালান্স শিটের বাইরে বড় বিষয় এবং ঘন ঘন নীতি পরিবর্তন। আয়ের কৌশল: আগেভাগে আয় ধরা, ভুয়া বা চক্রাকার বিক্রি, ডিস্ট্রিবিউটরের ঘাড়ে অতিরিক্ত পণ্য চাপানো (channel stuffing)। ব্যয়ের কৌশল: সাধারণ পরিচালন খরচকে মূলধনি করা, খরচ পিছিয়ে দেওয়া, ব্যাখ্যাহীন অবলোপন, অদৃশ্য সম্পদ বা সুনামের হঠাৎ বৃদ্ধি। ব্যালান্স শিট ও নগদের সংকেত: প্রাপ্য বা মজুতের স্তূপ, ঘন ঘন পুনর্বিবৃতি (restatement), মুনাফা বাড়ছে অথচ পরিচালন নগদ কমছে, এবং স্বল্পমেয়াদি ঋণে অতিনির্ভরতা। আচরণ ও সুশাসনের সংকেত: নিরীক্ষার প্রশ্ন এড়ানো, অঙ্ক মেলানোর চাপ, অর্থ প্রধান বা নিরীক্ষকের ঘন ঘন প্রস্থান, অতিজটিল কাঠামো, স্বাধীন নিরীক্ষা কমিটি না থাকা এবং এক ব্যক্তি বা ছোট গোষ্ঠীর আধিপত্য।"
+    }
+   ],
+   "l": [
+    {
+     "en": "The balance sheet is a one-date snapshot; always read two years together.",
+     "bn": "ব্যালান্স শিট এক তারিখের স্থিরচিত্র; সবসময় দুই বছর একসঙ্গে পড়ুন।"
+    },
+    {
+     "en": "Current = within one year or one operating cycle, whichever is longer.",
+     "bn": "চলতি = এক বছর বা এক পরিচালন চক্র, যেটি দীর্ঘ।"
+    },
+    {
+     "en": "Working capital = current assets − current liabilities.",
+     "bn": "চলতি মূলধন = চলতি সম্পদ − চলতি দায়।"
+    },
+    {
+     "en": "Receivables are shown net of an allowance for doubtful accounts.",
+     "bn": "প্রাপ্য দেখানো হয় সন্দেহজনক পাওনার সঞ্চিতি বাদে।"
+    },
+    {
+     "en": "Retained earnings are reinvested profit, not cash in a vault.",
+     "bn": "সংরক্ষিত আয় পুনর্বিনিয়োগকৃত মুনাফা, জমানো নগদ নয়।"
+    },
+    {
+     "en": "SOE warning signs: idle assets, high debt, subsidy dependence, stuck receivables, hidden guarantees.",
+     "bn": "SOE-র সতর্কসংকেত: অলস সম্পদ, উচ্চ ঋণ, ভর্তুকিনির্ভরতা, আটকে থাকা পাওনা, গোপন গ্যারান্টি।"
+    },
+    {
+     "en": "Profit up but operating cash down is a classic red flag.",
+     "bn": "মুনাফা বাড়ছে অথচ পরিচালন নগদ কমছে, এটি পরিচিত সতর্কসংকেত।"
+    }
+   ],
+   "src": [
+    {
+     "t": "IFRS Foundation: use of IFRS Standards in Bangladesh (jurisdiction profile)",
+     "u": "https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/bangladesh/"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Property, plant and equipment: depreciation, the PPE manual, fixed asset register and leases",
+    "bn": "স্থায়ী সম্পদ (PPE): অবচয়, PPE ম্যানুয়াল, স্থায়ী সম্পদ রেজিস্টার ও লিজ"
+   },
+   "from": "Day 2 slides and the PPE and lease manual presentation",
+   "p": [
+    {
+     "en": "IAS 16 governs property, plant and equipment. Depreciation is the systematic allocation of an asset's depreciable amount (cost less residual value) over its useful life, which is either the period the asset is expected to be available for use or the number of units it is expected to produce. Useful life depends on physical wear and tear, obsolescence and legal limits, and must be reviewed at least at each year end. Depreciation starts when an asset is available for use and continues even when it sits idle or its market value rises. Each significant part is depreciated separately, the method must be applied consistently and may not be switched just to improve profit, and land is not depreciated. After recognition an entity chooses, for each class of asset, the cost model (cost less accumulated depreciation and impairment) or the revaluation model (fair value at revaluation, less later depreciation and impairment).",
+     "bn": "স্থায়ী সম্পদের (property, plant and equipment) হিসাব IAS 16 অনুযায়ী হয়। অবচয় (depreciation) হলো সম্পদের অবচয়যোগ্য অঙ্ক (ব্যয় থেকে অবশিষ্ট মূল্য বাদ) তার উপযোগী আয়ুষ্কালে পদ্ধতিগতভাবে ভাগ করে দেওয়া; উপযোগী আয়ুষ্কাল (useful life) হলো সম্পদটি যত সময় ব্যবহারের জন্য পাওয়া যাবে, বা যত একক উৎপাদন করবে। আয়ুষ্কাল নির্ভর করে শারীরিক ক্ষয়, প্রযুক্তিগত অপ্রচলন ও আইনি সীমার ওপর, এবং অন্তত প্রতিবছর শেষে তা পর্যালোচনা করতে হয়। সম্পদ ব্যবহারযোগ্য হলেই অবচয় শুরু হয় এবং অলস পড়ে থাকলেও বা বাজারমূল্য বাড়লেও চলতে থাকে। প্রতিটি উল্লেখযোগ্য অংশের আলাদা অবচয় হয়, পদ্ধতি ধারাবাহিকভাবে প্রয়োগ করতে হয় এবং কেবল মুনাফা বাড়াতে বদলানো যায় না; জমির অবচয় হয় না। স্বীকৃতির পর প্রতিটি সম্পদশ্রেণির জন্য প্রতিষ্ঠান ব্যয় মডেল (ব্যয় থেকে সঞ্চিত অবচয় ও অবনমন বাদ) অথবা পুনর্মূল্যায়ন মডেল (পুনর্মূল্যায়নের দিনের ন্যায্য মূল্য থেকে পরবর্তী অবচয় ও অবনমন বাদ) বেছে নেয়।"
+    },
+    {
+     "en": "The cost of an asset includes everything directly needed to bring it to working condition: purchase price, delivery, import duties, site preparation, professional fees and testing. General overheads, administration and staff training are not part of cost. Later spending on routine repairs and spare parts is an expense, while extensions, improvements or a reinstallation that improves operation are capitalised; interest incurred while an asset is being built is capitalised until it is ready for use. A revaluation increase goes to a revaluation reserve. An asset is impaired when its carrying amount exceeds its recoverable amount (IAS 36). On disposal, the gain or loss is the proceeds minus net book value (cost less accumulated depreciation). A worked example (illustrative): a copier costs 10,000 taka, has a residual value of 400 and an eight-year life, so straight-line depreciation is (10,000 − 400) ÷ 8 = 1,200 a year, or 600 for a half year.",
+     "bn": "সম্পদের ব্যয়ের মধ্যে থাকে একে কর্মোপযোগী অবস্থায় আনতে সরাসরি যা লাগে: ক্রয়মূল্য, পরিবহন, আমদানি শুল্ক, স্থান প্রস্তুতি, পেশাদার ফি ও পরীক্ষার খরচ। সাধারণ উপরিখরচ, প্রশাসনিক খরচ ও কর্মী প্রশিক্ষণ ব্যয়ের অংশ নয়। পরে নিয়মিত মেরামত ও খুচরা যন্ত্রাংশের খরচ ব্যয় হিসেবে যায়, কিন্তু সম্প্রসারণ, উন্নয়ন বা কার্যকারিতা বাড়ায় এমন পুনঃস্থাপন মূলধনি হয়; নির্মাণকালে সম্পদ ব্যবহারযোগ্য হওয়া পর্যন্ত সুদ মূলধনি করা হয়। পুনর্মূল্যায়নে বৃদ্ধি যায় পুনর্মূল্যায়ন সঞ্চিতিতে। বহনমূল্য (carrying amount) আদায়যোগ্য মূল্যের চেয়ে বেশি হলে সম্পদ অবনমিত (impaired) ধরা হয় (IAS 36)। বিক্রিতে লাভ বা ক্ষতি = বিক্রয়মূল্য − নিট বইমূল্য (ব্যয় থেকে সঞ্চিত অবচয় বাদ)। একটি দৃষ্টান্তমূলক হিসাব: একটি ফটোকপিয়ারের দাম ১০,০০০ টাকা, অবশিষ্ট মূল্য ৪০০, আয়ু আট বছর; সরলরৈখিক অবচয় = (১০,০০০ − ৪০০) ÷ ৮ = বছরে ১,২০০, অর্ধবছরে ৬০০।"
+    },
+    {
+     "en": "The Finance Division has issued a policy and procedures manual on PPE for SOEs and ABs. Its purpose is better monitoring, a common guide for depreciation, support for budgeting and asset replacement, and proper use of resources. It covers scope, 18 asset categories (from land and buildings to vessels, aircraft and intangibles), procurement under the Public Procurement Act and Rules, recording, a capitalisation threshold (for example, items above 5,000 taka with a life over one year are capitalised), construction, borrowing costs, repairs, indicative depreciation rates charged monthly (for example 2 to 5 percent for buildings and 10 percent for plant and machinery), revaluation, impairment, disposal through a fixed asset management committee, tagging and a fixed asset register. A RACI matrix sets who is responsible, accountable, consulted and informed at each step.",
+     "bn": "অর্থ বিভাগ SOE ও AB-র জন্য স্থায়ী সম্পদ বিষয়ে একটি নীতি ও কার্যপদ্ধতি ম্যানুয়াল জারি করেছে। এর উদ্দেশ্য: ভালো তদারকি, অবচয়ের জন্য অভিন্ন নির্দেশিকা, বাজেট ও সম্পদ প্রতিস্থাপনে সহায়তা এবং সম্পদের যথাযথ ব্যবহার। এতে আছে আওতা, ১৮টি সম্পদশ্রেণি (জমি ও ভবন থেকে জাহাজ, বিমান ও অদৃশ্য সম্পদ পর্যন্ত), সরকারি ক্রয় আইন ও বিধিমালা অনুযায়ী ক্রয়, লিপিবদ্ধকরণ, মূলধনিকরণের সীমা (যেমন ৫,০০০ টাকার বেশি ও এক বছরের বেশি আয়ুর সামগ্রী মূলধনি হবে), নির্মাণ, ঋণ ব্যয়, মেরামত, মাসভিত্তিক নির্দেশক অবচয় হার (যেমন ভবনে ২ থেকে ৫ শতাংশ, যন্ত্রপাতিতে ১০ শতাংশ), পুনর্মূল্যায়ন, অবনমন, স্থায়ী সম্পদ ব্যবস্থাপনা কমিটির মাধ্যমে নিষ্পত্তি, ট্যাগিং এবং স্থায়ী সম্পদ রেজিস্টার। একটি RACI ম্যাট্রিক্স প্রতিটি ধাপে কে দায়িত্বপ্রাপ্ত, কে জবাবদিহি করবেন, কার পরামর্শ নিতে হবে ও কাকে জানাতে হবে তা ঠিক করে।"
+    },
+    {
+     "en": "Tagging gives every asset a permanent code built from its group, sub-group, item, month and year of purchase, location, division or department, and a serial number. In the manual's illustrative example a plastic chair bought in October 2020 falls under furniture and fixtures (group 05), chairs (03), plastic chair (08), date 1020, then location, division and serial, giving the tag 050308102001010001. The fixed asset register records for each asset its group, name, specification, maker, ID, location, purchase date, cost, depreciation rate, accumulated depreciation and written-down value. Items such as land, buildings, artwork or sensitive equipment that cannot be tagged are kept in a separate file with enough detail to trace them.",
+     "bn": "ট্যাগিং প্রতিটি সম্পদকে একটি স্থায়ী কোড দেয়, যা গঠিত হয় সম্পদের গ্রুপ, উপগ্রুপ, আইটেম, ক্রয়ের মাস ও বছর, অবস্থান, বিভাগ বা দপ্তর এবং ক্রমিক নম্বর দিয়ে। ম্যানুয়ালের দৃষ্টান্তমূলক উদাহরণে অক্টোবর ২০২০-এ কেনা একটি প্লাস্টিকের চেয়ার আসবাব (গ্রুপ ০৫), চেয়ার (০৩), প্লাস্টিক চেয়ার (০৮), তারিখ ১০২০, তারপর অবস্থান, বিভাগ ও ক্রমিক মিলিয়ে ট্যাগ দাঁড়ায় ০৫০৩০৮১০২০০১০১০০০১। স্থায়ী সম্পদ রেজিস্টারে প্রতিটি সম্পদের গ্রুপ, নাম, বিবরণ, প্রস্তুতকারক, আইডি, অবস্থান, ক্রয়ের তারিখ, ব্যয়, অবচয় হার, সঞ্চিত অবচয় ও লিখিত অবশিষ্ট মূল্য থাকে। জমি, ভবন, শিল্পকর্ম বা সংবেদনশীল যন্ত্রের মতো যেসব সম্পদে ট্যাগ লাগানো যায় না, সেগুলো শনাক্তযোগ্য বিবরণসহ আলাদা নথিতে রাখা হয়।"
+    },
+    {
+     "en": "The lease part follows IFRS 16. A lease is a contract that conveys the right to use an asset for a period in exchange for consideration. A lessee records a right-of-use asset and a lease liability, measured at the present value of lease payments discounted at the rate implicit in the lease or, if that cannot be found, the lessee's incremental borrowing rate. The right-of-use asset is depreciated over the shorter of the lease term and useful life (the full useful life if ownership passes). IFRS 16 lets lessees leave out short-term and low-value leases; the manual turns this into a practical rule, bringing onto the balance sheet leases longer than 12 months above a value threshold (an example of 500,000 taka is given) and expensing the rest as rent. It also covers lease contracts, modifications, leases between SOEs, a leased-asset register and the disclosures required.",
+     "bn": "লিজ অংশটি IFRS 16 অনুসরণ করে। লিজ হলো এমন চুক্তি যা বিনিময়মূল্যের বদলে নির্দিষ্ট সময় একটি সম্পদ ব্যবহারের অধিকার দেয়। লিজগ্রহীতা একটি ব্যবহার-অধিকার সম্পদ (right-of-use asset) ও একটি লিজ দায় লিপিবদ্ধ করে, যার মাপ হয় লিজ পরিশোধের বর্তমান মূল্যে; বাট্টা হার হিসেবে লিজের অন্তর্নিহিত সুদের হার, তা না পাওয়া গেলে লিজগ্রহীতার প্রান্তিক ঋণ হার (incremental borrowing rate) নেওয়া হয়। ব্যবহার-অধিকার সম্পদের অবচয় হয় লিজের মেয়াদ ও আয়ুষ্কালের মধ্যে যেটি কম সেই সময়ে (মালিকানা হস্তান্তর হলে পুরো আয়ুষ্কালে)। IFRS 16 স্বল্পমেয়াদি ও স্বল্পমূল্যের লিজ বাদ রাখার সুযোগ দেয়; ম্যানুয়াল এটিকে একটি ব্যবহারিক নিয়মে রূপ দিয়েছে: ১২ মাসের বেশি এবং নির্দিষ্ট মূল্যসীমার ওপরের লিজ (উদাহরণ হিসেবে ৫০০,০০০ টাকা) ব্যালান্স শিটে আসবে, বাকিগুলো ভাড়া খরচ হিসেবে যাবে। এতে লিজ চুক্তি, চুক্তি সংশোধন, SOE-দের মধ্যে লিজ, লিজকৃত সম্পদ রেজিস্টার ও প্রয়োজনীয় প্রকাশের বিষয়ও আছে।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Depreciable amount = cost − residual value, spread over useful life.",
+     "bn": "অবচয়যোগ্য অঙ্ক = ব্যয় − অবশিষ্ট মূল্য, আয়ুষ্কালে ভাগ করা।"
+    },
+    {
+     "en": "Depreciate from 'available for use', even if idle or rising in value; never land.",
+     "bn": "ব্যবহারযোগ্য হওয়া থেকেই অবচয়, অলস থাকলেও বা দাম বাড়লেও; জমির নয়।"
+    },
+    {
+     "en": "Cost model or revaluation model, chosen by asset class.",
+     "bn": "সম্পদশ্রেণি ধরে ব্যয় মডেল বা পুনর্মূল্যায়ন মডেল।"
+    },
+    {
+     "en": "Repairs are expensed; improvements and construction-period interest are capitalised.",
+     "bn": "মেরামত ব্যয়; উন্নয়ন ও নির্মাণকালীন সুদ মূলধনি।"
+    },
+    {
+     "en": "Gain or loss on disposal = proceeds − net book value.",
+     "bn": "নিষ্পত্তিতে লাভ বা ক্ষতি = বিক্রয়মূল্য − নিট বইমূল্য।"
+    },
+    {
+     "en": "Finance Division PPE manual: categories, thresholds, rates, tagging, register, RACI.",
+     "bn": "অর্থ বিভাগের PPE ম্যানুয়াল: শ্রেণি, সীমা, হার, ট্যাগিং, রেজিস্টার, RACI।"
+    },
+    {
+     "en": "IFRS 16: lessees record a right-of-use asset and a lease liability.",
+     "bn": "IFRS 16: লিজগ্রহীতা ব্যবহার-অধিকার সম্পদ ও লিজ দায় দেখায়।"
+    }
+   ],
+   "src": [
+    {
+     "t": "IAS 16 Property, Plant and Equipment (full text)",
+     "u": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias16.html"
+    },
+    {
+     "t": "IFRS 16 Leases",
+     "u": "https://ifrs.org/issued-standards/list-of-standards/ifrs-16-leases"
+    },
+    {
+     "t": "IPSASB 2024 Handbook of International Public Sector Accounting Pronouncements",
+     "u": "https://www.ipsasb.org/publications/2024-handbook-international-public-sector-accounting-pronouncements"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "The statement of profit or loss: line by line, Bangladesh specifics and IFRS 18",
+    "bn": "লাভ-ক্ষতি বিবরণী: লাইন ধরে ধরে, বাংলাদেশের বিশেষ দিক ও IFRS 18"
+   },
+   "from": "Day 2, afternoon session slides and the ratio-analysis deck",
+   "p": [
+    {
+     "en": "The statement shows performance over a period. Profit or loss is income less expenses, excluding items of other comprehensive income (OCI). Expenses may be analysed by nature (materials, staff, depreciation) or by function (cost of sales, selling, administration); an entity that uses function must also disclose depreciation, amortisation and employee benefits. Items may not be labelled extraordinary. OCI is split into items that may later be reclassified to profit or loss and items that may not.",
+     "bn": "এই বিবরণী একটি সময়ের কার্যফল দেখায়। লাভ বা ক্ষতি হলো আয় থেকে ব্যয় বাদ, অন্যান্য সামগ্রিক আয়ের (OCI) বিষয়গুলো ছাড়া। ব্যয় প্রকৃতি অনুযায়ী (কাঁচামাল, কর্মী, অবচয়) বা কার্য অনুযায়ী (বিক্রীত পণ্যের ব্যয়, বিক্রয়, প্রশাসন) বিশ্লেষণ করা যায়; কার্য অনুযায়ী দেখালে অবচয়, অ্যামর্টাইজেশন ও কর্মী সুবিধার অঙ্ক আলাদা প্রকাশ করতে হয়। কোনো বিষয়কে অসাধারণ (extraordinary) বলে দেখানো যায় না। OCI দুই ভাগে দেখানো হয়: যা পরে লাভ-ক্ষতিতে স্থানান্তরযোগ্য এবং যা নয়।"
+    },
+    {
+     "en": "Reading down the statement: net sales are shown after returns, allowances and VAT, and analysts ask whether growth came from price, volume or both, and whether it is real or only nominal. Cost of goods sold depends on the inventory method (such as FIFO or weighted average). Gross profit and the gross margin (its complement is the cost of goods sold percentage) show how much is left after direct costs. Operating expenses include selling, administration, advertising, repairs, depreciation and impairment; under IFRS an impairment may be reversed, unlike under US GAAP. Operating profit (EBIT) measures the core business before financing and tax. Then come other income and expenses, finance costs, profit before tax, tax, any discontinued operations shown separately, net profit, and earnings per share (basic and, where convertible instruments or options exist, diluted).",
+     "bn": "বিবরণী ওপর থেকে নিচে পড়লে: নিট বিক্রয় দেখানো হয় ফেরত, ছাড় ও ভ্যাট বাদে, আর বিশ্লেষকেরা দেখেন প্রবৃদ্ধি দামে, পরিমাণে না দুটোতেই এসেছে, এবং তা প্রকৃত না কেবল নামমাত্র। বিক্রীত পণ্যের ব্যয় নির্ভর করে মজুত মূল্যায়ন পদ্ধতির ওপর (যেমন FIFO বা গড় ব্যয়)। মোট মুনাফা ও মোট মুনাফার হার (এর পরিপূরক হলো বিক্রীত পণ্যের ব্যয়ের হার) দেখায় সরাসরি খরচের পর কত থাকে। পরিচালন ব্যয়ে আছে বিক্রয়, প্রশাসন, বিজ্ঞাপন, মেরামত, অবচয় ও অবনমন; US GAAP-এর বিপরীতে IFRS-এ অবনমন ফেরানো যায়। পরিচালন মুনাফা (EBIT) অর্থায়ন ও করের আগে মূল ব্যবসার ফল দেখায়। এরপর আসে অন্যান্য আয়-ব্যয়, আর্থিক ব্যয়, করপূর্ব মুনাফা, কর, আলাদাভাবে দেখানো বন্ধ কার্যক্রম, নিট মুনাফা এবং শেয়ারপ্রতি আয় (মৌলিক, আর রূপান্তরযোগ্য উপকরণ বা অপশন থাকলে তরলীকৃত/diluted)।"
+    },
+    {
+     "en": "A Bangladesh-specific line: under section 232 of the Labour Act 2006, a company must allocate 5 percent of net profit to the Workers' Profit Participation Fund, the Welfare Fund and the Bangladesh Workers' Welfare Foundation Fund in the ratio 80:10:10, and pay it within nine months of the year end. It appears in the statement before tax.",
+     "bn": "বাংলাদেশের একটি বিশেষ লাইন: শ্রম আইন ২০০৬-এর ধারা ২৩২ অনুযায়ী কোম্পানিকে নিট মুনাফার ৫ শতাংশ শ্রমিক মুনাফা অংশগ্রহণ তহবিল (WPPF), কল্যাণ তহবিল ও বাংলাদেশ শ্রমিক কল্যাণ ফাউন্ডেশন তহবিলে ৮০:১০:১০ অনুপাতে বরাদ্দ করতে হয় এবং বছর শেষের নয় মাসের মধ্যে পরিশোধ করতে হয়। বিবরণীতে এটি করের আগে দেখানো হয়।"
+    },
+    {
+     "en": "IFRS 18 makes the statement more comparable across companies. It requires two defined subtotals, operating profit and profit before financing and income taxes, and asks companies to disclose management-defined performance measures they use in public. The ratio-analysis deck showed an illustrative IFRS 18 layout: revenue 200, cost of goods sold 100, gross profit 100 (50 percent); selling and administration 40, operating profit 60 (30 percent); share of profit of associates 10 and interest income on cash 10, giving profit before financing and tax of 80; interest on borrowings 30, profit before tax 50, tax 35, profit for the year 15 (7.5 percent margin).",
+     "bn": "IFRS 18 কোম্পানিগুলোর বিবরণী আরও তুলনীয় করে। এতে দুটি নির্ধারিত উপমোট বাধ্যতামূলক: পরিচালন মুনাফা (operating profit) এবং অর্থায়ন ও আয়করের আগে মুনাফা (profit before financing and income taxes); আর ব্যবস্থাপনা প্রকাশ্যে যে নিজস্ব কার্যফল সূচক (management-defined performance measures) ব্যবহার করে তা প্রকাশ করতে হয়। অনুপাত বিশ্লেষণ সেশনে একটি দৃষ্টান্তমূলক IFRS 18 কাঠামো দেখানো হয়: রাজস্ব ২০০, বিক্রীত পণ্যের ব্যয় ১০০, মোট মুনাফা ১০০ (৫০ শতাংশ); বিক্রয় ও প্রশাসন ৪০, পরিচালন মুনাফা ৬০ (৩০ শতাংশ); সহযোগী প্রতিষ্ঠানের মুনাফার অংশ ১০ ও নগদের সুদ আয় ১০ যোগে অর্থায়ন ও করের আগে মুনাফা ৮০; ঋণের সুদ ৩০, করপূর্ব মুনাফা ৫০, কর ৩৫, বছরের মুনাফা ১৫ (মার্জিন ৭.৫ শতাংশ)।"
+    },
+    {
+     "en": "The course also separated realised from unrealised earnings and cash from non-cash items. In the illustrative company used for the analysis exercise, revenue grew by about half but rising costs and finance charges left a very thin net profit, and an unrealised loss on shares recorded in OCI turned that small profit into a total comprehensive loss. The lesson: read below the net profit line, and check how much of profit is backed by cash.",
+     "bn": "কোর্সে অর্জিত (realised) ও অনর্জিত (unrealised) আয় এবং নগদ ও অনগদ বিষয় আলাদা করে দেখানো হয়। বিশ্লেষণ অনুশীলনে ব্যবহৃত দৃষ্টান্তমূলক কোম্পানিতে রাজস্ব প্রায় অর্ধেক বাড়লেও বাড়তি খরচ ও আর্থিক ব্যয়ে নিট মুনাফা খুব পাতলা হয়ে যায়, আর OCI-তে শেয়ারের অনর্জিত ক্ষতি সেই সামান্য মুনাফাকে মোট সামগ্রিক ক্ষতিতে পরিণত করে। শিক্ষা: নিট মুনাফার লাইনের নিচেও পড়ুন, এবং মুনাফার কতটা নগদে সমর্থিত তা দেখুন।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Profit or loss = income − expenses, excluding OCI.",
+     "bn": "লাভ-ক্ষতি = আয় − ব্যয়, OCI বাদে।"
+    },
+    {
+     "en": "Expenses by nature or by function; no 'extraordinary items'.",
+     "bn": "ব্যয় প্রকৃতি বা কার্য অনুযায়ী; 'অসাধারণ বিষয়' নেই।"
+    },
+    {
+     "en": "Gross margin + cost of goods sold percentage = 100 percent.",
+     "bn": "মোট মুনাফার হার + বিক্রীত পণ্যের ব্যয়ের হার = ১০০ শতাংশ।"
+    },
+    {
+     "en": "Operating profit (EBIT) isolates the core business.",
+     "bn": "পরিচালন মুনাফা (EBIT) মূল ব্যবসার ফল আলাদা করে দেখায়।"
+    },
+    {
+     "en": "WPPF: 5 percent of net profit, split 80:10:10 (Labour Act 2006, s.232).",
+     "bn": "WPPF: নিট মুনাফার ৫ শতাংশ, ৮০:১০:১০ ভাগে (শ্রম আইন ২০০৬, ধারা ২৩২)।"
+    },
+    {
+     "en": "IFRS 18 adds operating profit and profit before financing and income taxes.",
+     "bn": "IFRS 18 যোগ করেছে পরিচালন মুনাফা এবং অর্থায়ন ও আয়করের আগে মুনাফা।"
+    },
+    {
+     "en": "Look below net profit: OCI can turn a profit into a loss.",
+     "bn": "নিট মুনাফার নিচেও দেখুন: OCI মুনাফাকে ক্ষতিতে পরিণত করতে পারে।"
+    }
+   ],
+   "src": [
+    {
+     "t": "IFRS 18 Presentation and Disclosure in Financial Statements (replaces IAS 1)",
+     "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "The statement of cash flows: where cash comes from and where it goes",
+    "bn": "নগদ প্রবাহ বিবরণী: নগদ কোথা থেকে আসে, কোথায় যায়"
+   },
+   "from": "Day 2 slides, the ratio-analysis deck and the Day 3/5 SOE slides",
+   "p": [
+    {
+     "en": "A company can be profitable and still fail to pay dividends, service debt or survive; the course cited W. T. Grant and Lehman Brothers. Lehman reported profits for 2007 while its operating cash flow was about −45.6 billion dollars, covered mainly by about 48.6 billion of financing, and it collapsed in September 2008. Profit is an accrual measure built on many judgements; operating cash flow is harder to dress up, which is why the cash flow statement was called a truth teller. Lenders, suppliers selling on credit and investors who rely on dividends all care most about cash.",
+     "bn": "একটি কোম্পানি মুনাফা করেও লভ্যাংশ দিতে, ঋণ শোধ করতে বা টিকে থাকতে ব্যর্থ হতে পারে; কোর্সে W. T. Grant ও Lehman Brothers-এর উদাহরণ দেওয়া হয়। Lehman ২০০৭ সালে মুনাফা দেখালেও তার পরিচালন নগদ প্রবাহ ছিল প্রায় −৪৫.৬ বিলিয়ন ডলার, যা মূলত প্রায় ৪৮.৬ বিলিয়ন ডলার অর্থায়ন দিয়ে ঢাকা হয়েছিল, আর সেপ্টেম্বর ২০০৮-এ প্রতিষ্ঠানটি ধসে পড়ে। মুনাফা অনেক বিচার-বিবেচনানির্ভর অ্যাক্রুয়াল পরিমাপ; পরিচালন নগদ প্রবাহ সাজিয়ে দেখানো কঠিন, তাই নগদ প্রবাহ বিবরণীকে 'সত্যবাদী' বলা হয়। ঋণদাতা, বাকিতে বিক্রি করা সরবরাহকারী এবং লভ্যাংশনির্ভর বিনিয়োগকারী সবাই সবচেয়ে বেশি দেখেন নগদ।"
+    },
+    {
+     "en": "Cash means cash on hand and demand deposits; cash equivalents are short-term, highly liquid investments readily convertible to known amounts with insignificant risk of change in value (for example treasury bills). The statement is the balance sheet in motion: it lists the change in every balance sheet account except cash and sorts each into operating activities (linked mostly to profit and to current assets and liabilities), investing activities (buying and selling long-term assets and investments, lending) or financing activities (borrowing and repaying principal, issuing shares, paying dividends and lease principal). The three totals together explain the change in cash. Under the indirect method, operating cash starts from net income, adds back non-cash charges such as depreciation, and adjusts for changes in working capital. Paying a dividend is a financing outflow; merely declaring it does not touch cash.",
+     "bn": "নগদ মানে হাতে থাকা নগদ ও চাহিবামাত্র আমানত; নগদ সমতুল্য হলো স্বল্পমেয়াদি, অতি তরল বিনিয়োগ যা জানা অঙ্কে সহজে নগদে রূপান্তরযোগ্য এবং মূল্য পরিবর্তনের ঝুঁকি নগণ্য (যেমন ট্রেজারি বিল)। এই বিবরণী আসলে চলমান ব্যালান্স শিট: নগদ ছাড়া ব্যালান্স শিটের প্রতিটি হিসাবের পরিবর্তন তালিকাভুক্ত করে এবং তিন ভাগে সাজায়: পরিচালন কার্যক্রম (মূলত মুনাফা এবং চলতি সম্পদ ও দায়ের সঙ্গে যুক্ত), বিনিয়োগ কার্যক্রম (দীর্ঘমেয়াদি সম্পদ ও বিনিয়োগ কেনাবেচা, ঋণ দেওয়া) এবং অর্থায়ন কার্যক্রম (ঋণ নেওয়া ও আসল পরিশোধ, শেয়ার ইস্যু, লভ্যাংশ ও লিজের আসল পরিশোধ)। তিনটির যোগফল নগদের পরিবর্তন ব্যাখ্যা করে। পরোক্ষ পদ্ধতিতে (indirect method) পরিচালন নগদ শুরু হয় নিট আয় থেকে, তারপর অবচয়ের মতো অনগদ খরচ যোগ ও চলতি মূলধনের পরিবর্তন সমন্বয় করা হয়। লভ্যাংশ পরিশোধ অর্থায়ন খাতের বহির্গমন; কেবল ঘোষণায় নগদে কোনো প্রভাব পড়ে না।"
+    },
+    {
+     "en": "Patterns tell a story. A start-up typically shows negative operating and investing cash and positive financing; a mature company shows positive operating cash; a distressed company shows negative operating cash, often with positive investing cash from selling assets. The desirable picture is operating cash that is positive, at least equal to net income, rising over time and enough to fund investment. A positive net income with negative operating cash is a warning that earnings may be inflated. Recording operating spending as capital investment flatters both profit and operating cash: in the course example, 100 million of operating cost capitalised over ten years overstates net income by 90 million and operating cash by the full 100 million. WorldCom did this with about 3.9 billion dollars of line costs.",
+     "bn": "ধরনগুলো একটি গল্প বলে। নতুন কোম্পানিতে সাধারণত পরিচালন ও বিনিয়োগ নগদ ঋণাত্মক, অর্থায়ন ধনাত্মক; প্রতিষ্ঠিত কোম্পানিতে পরিচালন নগদ ধনাত্মক; সংকটে থাকা কোম্পানিতে পরিচালন নগদ ঋণাত্মক, প্রায়ই সম্পদ বিক্রির ফলে বিনিয়োগ নগদ ধনাত্মক। কাম্য চিত্র হলো পরিচালন নগদ ধনাত্মক, অন্তত নিট আয়ের সমান, সময়ের সঙ্গে বাড়ছে এবং বিনিয়োগের অর্থ জোগাতে যথেষ্ট। নিট আয় ধনাত্মক অথচ পরিচালন নগদ ঋণাত্মক হলে মুনাফা ফোলানো হয়ে থাকতে পারে। পরিচালন ব্যয়কে মূলধনি বিনিয়োগ দেখালে মুনাফা ও পরিচালন নগদ দুটোই ভালো দেখায়: কোর্সের উদাহরণে ১০০ মিলিয়ন পরিচালন ব্যয় দশ বছরে মূলধনি করলে নিট আয় ৯০ মিলিয়ন এবং পরিচালন নগদ পুরো ১০০ মিলিয়ন বেশি দেখায়। WorldCom প্রায় ৩.৯ বিলিয়ন ডলারের লাইন খরচ এভাবে দেখিয়েছিল।"
+    },
+    {
+     "en": "SOE cash flow statements often share the same faults. Items are misclassified: a government loan shown under investing instead of financing, finance charges under investing instead of operating, lease payments not split between principal (financing) and interest. Non-cash items are wrongly included, such as depreciation transfers, revaluation surpluses, reserves, provisions for gratuity and leave, or prior-year restatements. Real cash items are left out, and interest and tax paid are not disclosed when the indirect method is used. A simple test from the course: investing flows relate to long-term assets, financing flows to long-term liabilities and equity, and operating flows to the income statement and to current assets and liabilities.",
+     "bn": "SOE-র নগদ প্রবাহ বিবরণীতে প্রায়ই একই ধরনের ভুল থাকে। শ্রেণিবিন্যাসে ভুল: সরকারি ঋণ অর্থায়নের বদলে বিনিয়োগে, আর্থিক চার্জ পরিচালনের বদলে বিনিয়োগে, লিজ পরিশোধ আসল (অর্থায়ন) ও সুদে ভাগ না করা। অনগদ বিষয় ভুলভাবে ঢোকানো: অবচয় স্থানান্তর, পুনর্মূল্যায়ন উদ্বৃত্ত, রিজার্ভ, গ্র্যাচুইটি ও ছুটির সঞ্চিতি বা আগের বছরের পুনর্বিবৃতি। প্রকৃত নগদ লেনদেন বাদ পড়ে, আর পরোক্ষ পদ্ধতিতে পরিশোধিত সুদ ও কর প্রকাশ করা হয় না। কোর্সের একটি সহজ পরীক্ষা: বিনিয়োগ প্রবাহ দীর্ঘমেয়াদি সম্পদের সঙ্গে, অর্থায়ন প্রবাহ দীর্ঘমেয়াদি দায় ও মালিকানা স্বত্বের সঙ্গে, আর পরিচালন প্রবাহ আয় বিবরণী এবং চলতি সম্পদ ও দায়ের সঙ্গে সম্পর্কিত।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Profit is not cash; profitable firms can still go bankrupt.",
+     "bn": "মুনাফা মানেই নগদ নয়; লাভজনক প্রতিষ্ঠানও দেউলিয়া হতে পারে।"
+    },
+    {
+     "en": "Three activities: operating, investing, financing; together they explain the change in cash.",
+     "bn": "তিন কার্যক্রম: পরিচালন, বিনিয়োগ, অর্থায়ন; একসঙ্গে নগদের পরিবর্তন ব্যাখ্যা করে।"
+    },
+    {
+     "en": "Indirect method: net income + non-cash charges ± working capital changes.",
+     "bn": "পরোক্ষ পদ্ধতি: নিট আয় + অনগদ খরচ ± চলতি মূলধনের পরিবর্তন।"
+    },
+    {
+     "en": "Healthy sign: operating cash positive and at least equal to net income.",
+     "bn": "সুস্থতার লক্ষণ: পরিচালন নগদ ধনাত্মক এবং অন্তত নিট আয়ের সমান।"
+    },
+    {
+     "en": "Capitalising operating costs inflates both profit and operating cash.",
+     "bn": "পরিচালন ব্যয় মূলধনি করলে মুনাফা ও পরিচালন নগদ দুটোই ফুলে ওঠে।"
+    },
+    {
+     "en": "Common SOE errors: misclassification, non-cash items included, interest and tax paid omitted.",
+     "bn": "SOE-র সাধারণ ভুল: ভুল শ্রেণিবিন্যাস, অনগদ বিষয় অন্তর্ভুক্তি, পরিশোধিত সুদ ও কর বাদ।"
+    }
+   ],
+   "src": [
+    {
+     "t": "IAS 7 Statement of Cash Flows",
+     "u": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Ratio analysis and risk grading of SOEs and autonomous bodies",
+    "bn": "অনুপাত বিশ্লেষণ এবং SOE ও স্বায়ত্তশাসিত সংস্থার ঝুঁকি মূল্যায়ন"
+   },
+   "from": "Day 3 ratio-analysis session, the ratio slides used on Day 5, the analysis workbook and the group-work brief",
+   "p": [
+    {
+     "en": "Ratio analysis relates two or more figures from the balance sheet, income statement and cash flow statement so that complex data becomes a few comparable numbers. It is used for trend analysis over time, benchmarking against peers, decisions by managers, investors and lenders, and as an early warning system. Ratios fall into profitability (earning capacity), liquidity (ability to meet short-term obligations), solvency or leverage (ability to survive and repay long-term debt) and efficiency (how well assets are used).",
+     "bn": "অনুপাত বিশ্লেষণ (ratio analysis) ব্যালান্স শিট, আয় বিবরণী ও নগদ প্রবাহ বিবরণীর দুই বা ততোধিক অঙ্কের সম্পর্ক দেখায়, যাতে জটিল তথ্য কয়েকটি তুলনীয় সংখ্যায় নেমে আসে। এটি সময়ের সঙ্গে প্রবণতা দেখা, সমগোত্রীয়দের সঙ্গে তুলনা, ব্যবস্থাপক, বিনিয়োগকারী ও ঋণদাতার সিদ্ধান্ত এবং আগাম সতর্কব্যবস্থা হিসেবে কাজে লাগে। অনুপাত চার ধরনের: মুনাফাযোগ্যতা (আয় করার সামর্থ্য), তারল্য (স্বল্পমেয়াদি দায় মেটানোর সামর্থ্য), সচ্ছলতা বা লিভারেজ (টিকে থাকা ও দীর্ঘমেয়াদি ঋণ শোধের সামর্থ্য) এবং দক্ষতা (সম্পদ কতটা ভালোভাবে ব্যবহৃত)।"
+    },
+    {
+     "en": "Liquidity: the current ratio (current assets ÷ current liabilities, rule of thumb about 2, though a very high ratio may mean idle assets); the quick ratio (current assets less inventory ÷ current liabilities, rule of thumb about 1; a stable current ratio with a falling quick ratio points to inventory build-up); and creditor days (trade payables × 365 ÷ cost of goods sold), where long periods suggest arrears. Receivable turnover can be turned into a collection period: a turnover of 10.2 times means about 36 days, which should not greatly exceed the credit terms. Profitability: net margin, gross margin, return on equity, return on assets and the cost recovery ratio, which for SOEs is total revenue excluding government grants ÷ (cost of goods sold + other operating costs); below 1 means the entity cannot cover its operating costs without outside support. Solvency: debt to assets (about 0.5 or less), debt to equity (about 1 or less), debt to EBITDA (roughly the years needed to repay at current cash generation), cash debt coverage (operating cash ÷ total liabilities; 25 percent implies about four years), non-current debt to assets and times interest earned.",
+     "bn": "তারল্য: চলতি অনুপাত (চলতি সম্পদ ÷ চলতি দায়, সাধারণ মানদণ্ড প্রায় ২, যদিও খুব বেশি হলে সম্পদ অলস পড়ে থাকার ইঙ্গিত); দ্রুত অনুপাত বা কুইক রেশিও (মজুত বাদে চলতি সম্পদ ÷ চলতি দায়, মানদণ্ড প্রায় ১; চলতি অনুপাত স্থির অথচ কুইক রেশিও কমছে মানে মজুত জমছে); এবং পাওনাদার দিবস (ব্যবসায়িক প্রদেয় × ৩৬৫ ÷ বিক্রীত পণ্যের ব্যয়), দীর্ঘ হলে বকেয়া জমার ইঙ্গিত। প্রাপ্য আবর্তনকে আদায়কাল হিসেবেও দেখা যায়: ১০.২ বার আবর্তন মানে প্রায় ৩৬ দিন, যা ঋণের শর্তের চেয়ে খুব বেশি হওয়া উচিত নয়। মুনাফাযোগ্যতা: নিট মার্জিন, মোট মার্জিন, মালিকানা স্বত্বের ওপর আয় (ROE), সম্পদের ওপর আয় (ROA) এবং ব্যয় পুনরুদ্ধার অনুপাত (cost recovery ratio), যা SOE-র ক্ষেত্রে সরকারি অনুদান বাদে মোট রাজস্ব ÷ (বিক্রীত পণ্যের ব্যয় + অন্যান্য পরিচালন ব্যয়); ১-এর নিচে মানে বাইরের সহায়তা ছাড়া প্রতিষ্ঠানটি পরিচালন ব্যয় মেটাতে পারে না। সচ্ছলতা: ঋণ-সম্পদ অনুপাত (প্রায় ০.৫ বা কম), ঋণ-মালিকানা অনুপাত (প্রায় ১ বা কম), ঋণ-EBITDA (বর্তমান নগদ সৃষ্টিতে ঋণ শোধে মোটামুটি কত বছর লাগবে), নগদ ঋণ আচ্ছাদন (পরিচালন নগদ ÷ মোট দায়; ২৫ শতাংশ মানে প্রায় চার বছর), অচলতি ঋণ-সম্পদ অনুপাত এবং সুদ আচ্ছাদন (times interest earned)।"
+    },
+    {
+     "en": "EBITDA (earnings before interest, tax, depreciation and amortisation) serves as a proxy for operating cash. It can be built from net income by adding back interest, tax, depreciation and amortisation, or from operating profit by adding back depreciation and amortisation. The course noted that an EBITDA margin of roughly 15 to 25 percent is usually seen as good, though this varies widely by industry.",
+     "bn": "EBITDA (সুদ, কর, অবচয় ও অ্যামর্টাইজেশনের আগে আয়) পরিচালন নগদের একটি প্রতিনিধি সূচক। নিট আয়ের সঙ্গে সুদ, কর, অবচয় ও অ্যামর্টাইজেশন যোগ করে, অথবা পরিচালন মুনাফার সঙ্গে অবচয় ও অ্যামর্টাইজেশন যোগ করে এটি পাওয়া যায়। কোর্সে বলা হয়, সাধারণত ১৫ থেকে ২৫ শতাংশ EBITDA মার্জিন ভালো ধরা হয়, যদিও খাতভেদে এটি অনেক বদলায়।"
+    },
+    {
+     "en": "The course then presented a risk grid used to grade SOEs and ABs. Eight ratios (cost recovery, return on equity, return on assets, current ratio, creditor days, debt to assets, debt to equity and debt to EBITDA) are each placed in one of five bands from very low to very high risk. For example, a current ratio of 2 or more is very low risk and below 1 very high; creditor days below 30 very low and 120 or more very high; debt to EBITDA below 1.5 very low and 5 or more, or a negative EBITDA, very high; cost recovery of 1.5 or more very low and below 0.75 very high. Each band carries a score from 1 to 5, and the average score gives the overall grade: 1.49 or less very low, 1.50 to 2.49 low, 2.5 to 3.49 moderate, 3.5 to 4.49 high, 4.5 and above very high.",
+     "bn": "এরপর কোর্সে SOE ও AB-র ঝুঁকি মূল্যায়নের একটি ছক দেখানো হয়। আটটি অনুপাত (ব্যয় পুনরুদ্ধার, ROE, ROA, চলতি অনুপাত, পাওনাদার দিবস, ঋণ-সম্পদ, ঋণ-মালিকানা ও ঋণ-EBITDA) প্রতিটিকে অতি নিম্ন থেকে অতি উচ্চ ঝুঁকি পর্যন্ত পাঁচটি স্তরের একটিতে রাখা হয়। যেমন চলতি অনুপাত ২ বা বেশি হলে অতি নিম্ন ঝুঁকি, ১-এর নিচে অতি উচ্চ; পাওনাদার দিবস ৩০-এর নিচে অতি নিম্ন, ১২০ বা বেশি অতি উচ্চ; ঋণ-EBITDA ১.৫-এর নিচে অতি নিম্ন, ৫ বা বেশি অথবা EBITDA ঋণাত্মক হলে অতি উচ্চ; ব্যয় পুনরুদ্ধার ১.৫ বা বেশি অতি নিম্ন, ০.৭৫-এর নিচে অতি উচ্চ। প্রতিটি স্তরের স্কোর ১ থেকে ৫, আর গড় স্কোর থেকে সামগ্রিক মান নির্ধারিত হয়: ১.৪৯ বা কম অতি নিম্ন, ১.৫০ থেকে ২.৪৯ নিম্ন, ২.৫ থেকে ৩.৪৯ মাঝারি, ৩.৫ থেকে ৪.৪৯ উচ্চ, ৪.৫ ও বেশি অতি উচ্চ।"
+    },
+    {
+     "en": "Ratios need context. Compare with industry benchmarks, but remember that SOEs carry public mandates private firms do not; look at several years, not one; and add qualitative judgement on mission, governance, regulation and management. On the last day participants worked in teams on the published audited statements of a public body (the Bangladesh Economic Zones Authority or the power development board) and answered two questions: if the body needs funds, should it be debt, grant, equity or subsidy, and why; and if it seeks a sovereign guarantee for a foreign loan, which strengths and weaknesses must be checked first. An illustrative company workbook showed how the pieces combine: a thin and falling net margin, heavy short-term borrowing, receivable days near 97 against payable days near 16, and interest cover sliding towards 1.2 together signal weak credit control and a growing debt burden.",
+     "bn": "অনুপাতের প্রেক্ষাপট দরকার। খাতের মানদণ্ডের সঙ্গে তুলনা করুন, তবে মনে রাখুন SOE-র এমন সরকারি দায়িত্ব থাকে যা বেসরকারি প্রতিষ্ঠানের নেই; এক বছর নয়, কয়েক বছরের প্রবণতা দেখুন; এবং লক্ষ্য, সুশাসন, নিয়ন্ত্রণ ও ব্যবস্থাপনা নিয়ে গুণগত বিচার যোগ করুন। শেষ দিনে অংশগ্রহণকারীরা দলে ভাগ হয়ে একটি সরকারি সংস্থার প্রকাশিত নিরীক্ষিত বিবরণী (বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ বা বিদ্যুৎ উন্নয়ন বোর্ড) বিশ্লেষণ করে দুটি প্রশ্নের উত্তর দেন: সংস্থার অর্থ লাগলে ঋণ, অনুদান, মালিকানা মূলধন না ভর্তুকি, কোনটি এবং কেন; আর বিদেশি ঋণের জন্য সার্বভৌম গ্যারান্টি চাইলে আগে কোন শক্তি ও দুর্বলতা যাচাই করতে হবে। একটি দৃষ্টান্তমূলক কোম্পানির ওয়ার্কবুক দেখায় কীভাবে সব মিলিয়ে চিত্র দাঁড়ায়: পাতলা ও কমতে থাকা নিট মার্জিন, স্বল্পমেয়াদি ঋণের বোঝা, প্রায় ৯৭ দিনের প্রাপ্য আদায়কালের বিপরীতে প্রায় ১৬ দিনের প্রদেয়কাল, এবং ১.২-এর দিকে নামতে থাকা সুদ আচ্ছাদন একসঙ্গে দুর্বল ঋণ নিয়ন্ত্রণ ও ক্রমবর্ধমান ঋণভারের ইঙ্গিত দেয়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Four families: profitability, liquidity, solvency, efficiency.",
+     "bn": "চার পরিবার: মুনাফাযোগ্যতা, তারল্য, সচ্ছলতা, দক্ষতা।"
+    },
+    {
+     "en": "Rules of thumb: current ratio about 2, quick ratio about 1, debt to assets 0.5 or less, debt to equity 1 or less.",
+     "bn": "সাধারণ মানদণ্ড: চলতি অনুপাত প্রায় ২, কুইক প্রায় ১, ঋণ-সম্পদ ০.৫ বা কম, ঋণ-মালিকানা ১ বা কম।"
+    },
+    {
+     "en": "Cost recovery below 1 means the entity needs outside support to cover operating costs.",
+     "bn": "ব্যয় পুনরুদ্ধার ১-এর নিচে মানে পরিচালন ব্যয় মেটাতে বাইরের সহায়তা লাগে।"
+    },
+    {
+     "en": "Debt to EBITDA ≈ years to repay all debt at current cash generation.",
+     "bn": "ঋণ-EBITDA ≈ বর্তমান নগদ সৃষ্টিতে সব ঋণ শোধের বছর।"
+    },
+    {
+     "en": "Risk grid: eight ratios, five bands, scores 1 to 5, averaged to an overall grade.",
+     "bn": "ঝুঁকি ছক: আট অনুপাত, পাঁচ স্তর, স্কোর ১ থেকে ৫, গড়ে সামগ্রিক মান।"
+    },
+    {
+     "en": "Always read trends, peers and the public mandate alongside the numbers.",
+     "bn": "সংখ্যার পাশাপাশি প্রবণতা, সমগোত্রীয় তুলনা ও সরকারি দায়িত্ব দেখুন।"
+    }
+   ],
+   "src": [
+    {
+     "t": "OECD Guidelines on Corporate Governance of State-Owned Enterprises 2024",
+     "u": "https://www.oecd.org/en/publications/oecd-guidelines-on-corporate-governance-of-state-owned-enterprises-2024_18a24f43-en.html"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Contingent liabilities, sovereign guarantees and government grants (IAS 37 and IAS 20)",
+    "bn": "সম্ভাব্য দায়, সার্বভৌম গ্যারান্টি ও সরকারি অনুদান (IAS 37 ও IAS 20)"
+   },
+   "from": "Day 3 and Day 5 SOE finance slides (Finance Division resource persons)",
+   "p": [
+    {
+     "en": "A contingent liability is a possible obligation that becomes real only if an uncertain future event happens, such as losing a lawsuit or a guarantee being called. Under IAS 37 a provision is recognised only when there is a present obligation from a past event, an outflow is probable and the amount can be estimated reliably. Otherwise nothing is recorded, but the contingency is disclosed in the notes unless the chance of an outflow is remote. In the course's illustrative case, if lawyers judge a 500,000 loss on a lawsuit probable, the entity debits a loss and credits a provision; if the loss is only possible, it discloses the case in the notes; if remote, it usually does nothing.",
+     "bn": "সম্ভাব্য দায় (contingent liability) এমন একটি সম্ভাব্য দায় যা কেবল একটি অনিশ্চিত ভবিষ্যৎ ঘটনা ঘটলেই বাস্তব হয়, যেমন মামলায় হেরে যাওয়া বা গ্যারান্টি দাবি হওয়া। IAS 37 অনুযায়ী সঞ্চিতি (provision) স্বীকৃত হয় কেবল তখনই, যখন অতীত ঘটনা থেকে বর্তমান দায় আছে, অর্থ বহির্গমন সম্ভাব্য (probable) এবং অঙ্কটি নির্ভরযোগ্যভাবে অনুমান করা যায়। নইলে কিছু লিপিবদ্ধ হয় না, তবে বহির্গমনের সম্ভাবনা ক্ষীণ (remote) না হলে টীকায় প্রকাশ করতে হয়। কোর্সের দৃষ্টান্তমূলক উদাহরণে আইনজীবীরা মামলায় ৫০০,০০০ ক্ষতিকে সম্ভাব্য বললে প্রতিষ্ঠান ক্ষতি ডেবিট ও সঞ্চিতি ক্রেডিট করে; ক্ষতি কেবল সম্ভবপর (possible) হলে টীকায় প্রকাশ করে; ক্ষীণ হলে সাধারণত কিছুই করে না।"
+    },
+    {
+     "en": "For government the risk picture is wider. Obligations can be direct (owed in any case, such as sovereign debt, salaries and pensions) or contingent (owed only if something happens), and explicit (set by law or contract, such as state guarantees, insurance schemes and PPP guarantees) or implicit (a moral expectation, such as bailing out a failing bank, an SOE's unguaranteed debt or disaster relief). Implicit contingent liabilities have generally proved the most costly. In Bangladesh the main sources named were sovereign guarantees, PPP commitments (viability gap funding, minimum revenue and availability payment guarantees), power purchase agreements with independent power producers, SOE liabilities (subsidies, equity injections, unpaid on-lent loans), lawsuits, bank bailouts linked to non-performing loans, and natural disasters and climate change. The legal base cited was the Public Money and Budget Management Act 2009, which has a section on guarantees, and the Finance Division's Sovereign Guarantee Guideline 2014. Mitigation tools listed were continuous monitoring, coordination, a strong legal framework, a risk fund, hedging, an authentic database, regular risk assessment and proper disclosure.",
+     "bn": "সরকারের ক্ষেত্রে ঝুঁকির চিত্র আরও বিস্তৃত। দায় হতে পারে প্রত্যক্ষ (যেকোনো অবস্থায় দিতে হয়, যেমন সার্বভৌম ঋণ, বেতন ও পেনশন) বা সম্ভাব্য (কিছু ঘটলে তবেই), এবং সুস্পষ্ট (আইন বা চুক্তিতে নির্ধারিত, যেমন রাষ্ট্রীয় গ্যারান্টি, বিমা স্কিম ও PPP গ্যারান্টি) বা অন্তর্নিহিত (নৈতিক প্রত্যাশা, যেমন দুর্বল ব্যাংক উদ্ধার, SOE-র গ্যারান্টিবিহীন ঋণ বা দুর্যোগ ত্রাণ)। অভিজ্ঞতায় অন্তর্নিহিত সম্ভাব্য দায়ই সাধারণত সবচেয়ে ব্যয়বহুল হয়েছে। বাংলাদেশে প্রধান উৎস হিসেবে বলা হয়: সার্বভৌম গ্যারান্টি, PPP প্রতিশ্রুতি (ভায়াবিলিটি গ্যাপ ফান্ডিং, ন্যূনতম রাজস্ব ও প্রাপ্যতা পরিশোধ গ্যারান্টি), স্বাধীন বিদ্যুৎ উৎপাদকের সঙ্গে বিদ্যুৎ ক্রয় চুক্তি, SOE-র দায় (ভর্তুকি, মূলধন জোগান, অপরিশোধিত পুনঃঋণ), মামলা, খেলাপি ঋণজনিত ব্যাংক উদ্ধার এবং প্রাকৃতিক দুর্যোগ ও জলবায়ু পরিবর্তন। আইনি ভিত্তি হিসেবে উল্লেখ করা হয় সরকারি অর্থ ও বাজেট ব্যবস্থাপনা আইন ২০০৯ (এতে গ্যারান্টি বিষয়ে একটি ধারা আছে) এবং অর্থ বিভাগের সার্বভৌম গ্যারান্টি নির্দেশিকা ২০১৪। ঝুঁকি কমানোর উপায়: নিরবচ্ছিন্ন তদারকি, সমন্বয়, শক্ত আইনি কাঠামো, ঝুঁকি তহবিল, হেজিং, নির্ভরযোগ্য ডেটাবেস, নিয়মিত ঝুঁকি মূল্যায়ন এবং যথাযথ প্রকাশ।"
+    },
+    {
+     "en": "A sovereign guarantee shifts an SOE's credit risk to the state. In the course's illustration, a state utility needs to borrow 500 million dollars abroad for a power plant but its own credit is weak, so the government promises to repay if the utility defaults. For the government this is a contingent liability: if the plant runs well and the loan is repaid, the guarantee expires at no cost; if the utility defaults, the lender calls the guarantee and the debt plus interest becomes a direct government liability. Guarantees improve access to credit and lower borrowing costs, but they need feasibility and risk assessment, transparent disclosure and regular monitoring. When judging an SOE's financial health, the course stressed its reliance on subsidies, the cost of quasi-fiscal activities (selling below cost for social reasons), repeated equity injections, the dividends and taxes it actually pays to government, cost recovery, governance (for example against the OECD SOE guidelines) and the economic and regulatory setting.",
+     "bn": "সার্বভৌম গ্যারান্টি (sovereign guarantee) SOE-র ঋণঝুঁকি রাষ্ট্রের ঘাড়ে সরিয়ে দেয়। কোর্সের দৃষ্টান্তে একটি রাষ্ট্রীয় ইউটিলিটির বিদ্যুৎকেন্দ্রের জন্য বিদেশ থেকে ৫০০ মিলিয়ন ডলার ঋণ দরকার, কিন্তু তার নিজের ঋণমান দুর্বল; তাই সরকার প্রতিশ্রুতি দেয় যে খেলাপি হলে সরকার শোধ করবে। সরকারের কাছে এটি সম্ভাব্য দায়: বিদ্যুৎকেন্দ্র ভালো চললে ও ঋণ শোধ হলে গ্যারান্টি বিনা খরচে শেষ হয়; খেলাপি হলে ঋণদাতা গ্যারান্টি দাবি করে এবং সুদসহ ঋণ সরকারের প্রত্যক্ষ দায়ে পরিণত হয়। গ্যারান্টি ঋণপ্রাপ্তি সহজ করে ও ঋণের খরচ কমায়, কিন্তু এর জন্য সম্ভাব্যতা ও ঝুঁকি যাচাই, স্বচ্ছ প্রকাশ ও নিয়মিত তদারকি দরকার। SOE-র আর্থিক স্বাস্থ্য বিচারে কোর্সে জোর দেওয়া হয়: ভর্তুকিনির্ভরতা, আধা-রাজস্ব কার্যক্রমের (সামাজিক কারণে খরচের কমে বিক্রি) ব্যয়, বারবার মূলধন জোগান, সরকারকে প্রকৃতপক্ষে দেওয়া লভ্যাংশ ও কর, ব্যয় পুনরুদ্ধার, সুশাসন (যেমন OECD-র SOE নির্দেশিকার আলোকে) এবং অর্থনৈতিক ও নিয়ন্ত্রক পরিবেশ।"
+    },
+    {
+     "en": "Government grants are transfers of resources in return for meeting conditions about the entity's operations (IAS 20). Assistance that cannot reasonably be valued, free technical advice, guarantees and normal trading with government are excluded. Grants are recognised only when there is reasonable assurance that the conditions will be met and the grant will be received. Grants may relate to assets, to income, or be non-monetary (such as land, recorded at fair value). For asset grants IAS 20 allows two presentations. Illustrative case: a utility receives a 500 million taka grant towards equipment costing 2,000 million with a ten-year life. Under the deduction approach the asset is carried at 1,500 million and depreciated at 150 million a year. Under the deferred income approach the asset stays at 2,000 million (depreciation 200 million a year) and 50 million of grant income is released each year. The net charge, 150 million, is the same. A one-year operating grant of 100 million is released as the costs are incurred (about 8.33 million a month), and a land grant tied to building a terminal is released over the life of the building. A grant that becomes repayable is treated as a change in accounting estimate.",
+     "bn": "সরকারি অনুদান (government grant) হলো প্রতিষ্ঠানের কার্যক্রম-সম্পর্কিত শর্ত পূরণের বিনিময়ে সম্পদ হস্তান্তর (IAS 20)। যুক্তিসংগতভাবে মূল্য নির্ধারণ করা যায় না এমন সহায়তা, বিনামূল্যে কারিগরি পরামর্শ, গ্যারান্টি এবং সরকারের সঙ্গে স্বাভাবিক ব্যবসায়িক লেনদেন এর বাইরে। শর্ত পূরণ হবে এবং অনুদান পাওয়া যাবে, এ বিষয়ে যুক্তিসংগত নিশ্চয়তা থাকলেই কেবল অনুদান স্বীকৃত হয়। অনুদান সম্পদ-সম্পর্কিত, আয়-সম্পর্কিত বা অ-আর্থিক (যেমন জমি, ন্যায্য মূল্যে লিপিবদ্ধ) হতে পারে। সম্পদ-সম্পর্কিত অনুদানের জন্য IAS 20 দুটি উপস্থাপন অনুমোদন করে। দৃষ্টান্তমূলক উদাহরণ: একটি ইউটিলিটি দশ বছর আয়ুর ২,০০০ মিলিয়ন টাকার যন্ত্রের জন্য ৫০০ মিলিয়ন টাকা অনুদান পায়। ব্যয় থেকে বাদ দেওয়ার পদ্ধতিতে (deduction approach) সম্পদ দেখানো হয় ১,৫০০ মিলিয়নে, বার্ষিক অবচয় ১৫০ মিলিয়ন। বিলম্বিত আয় পদ্ধতিতে (deferred income approach) সম্পদ থাকে ২,০০০ মিলিয়নে (বার্ষিক অবচয় ২০০ মিলিয়ন) এবং প্রতিবছর ৫০ মিলিয়ন অনুদান আয় স্বীকৃত হয়। নিট খরচ দুই ক্ষেত্রেই ১৫০ মিলিয়ন। এক বছরের ১০০ মিলিয়নের পরিচালন অনুদান খরচ হওয়ার সঙ্গে সঙ্গে স্বীকৃত হয় (মাসে প্রায় ৮.৩৩ মিলিয়ন), আর টার্মিনাল নির্মাণের শর্তে পাওয়া জমির অনুদান ভবনের আয়ুষ্কালে স্বীকৃত হয়। অনুদান ফেরতযোগ্য হলে তা হিসাব প্রাক্কলনের পরিবর্তন হিসেবে গণ্য হয়।"
+    },
+    {
+     "en": "Grants also shape SOE dividends. Treating a capital grant as income inflates profit and can make a loss-making SOE look profitable, which distorts margins, leverage and asset turnover. Grants held as capital reserves are generally not distributable. SOEs face a dual mission: the state as owner may want dividends as non-tax revenue while also loading the SOE with grant-funded social tasks, so dividend policy must balance payouts against reinvestment, debt service and legal limits. Clear disclosure of grants, their accounting policy and any unmet conditions is essential.",
+     "bn": "অনুদান SOE-র লভ্যাংশ নীতিকেও প্রভাবিত করে। মূলধনি অনুদানকে আয় দেখালে মুনাফা ফুলে ওঠে এবং লোকসানি SOE-কেও লাভজনক মনে হতে পারে, যা মার্জিন, লিভারেজ ও সম্পদ আবর্তনের হিসাব বিকৃত করে। মূলধনি সঞ্চিতি হিসেবে রাখা অনুদান সাধারণত বণ্টনযোগ্য নয়। SOE-র দ্বৈত লক্ষ্য থাকে: মালিক হিসেবে রাষ্ট্র অ-কর রাজস্ব হিসেবে লভ্যাংশ চাইতে পারে, আবার অনুদাননির্ভর সামাজিক দায়িত্বও চাপিয়ে দেয়; তাই লভ্যাংশ নীতিতে বণ্টন, পুনর্বিনিয়োগ, ঋণ পরিশোধ ও আইনি সীমার মধ্যে ভারসাম্য রাখতে হয়। অনুদান, তার হিসাবনীতি ও অপূর্ণ শর্তের স্পষ্ট প্রকাশ অপরিহার্য।"
+    }
+   ],
+   "l": [
+    {
+     "en": "IAS 37: provide if probable and estimable; disclose if possible; ignore if remote.",
+     "bn": "IAS 37: সম্ভাব্য ও অনুমানযোগ্য হলে সঞ্চিতি; সম্ভবপর হলে প্রকাশ; ক্ষীণ হলে কিছু নয়।"
+    },
+    {
+     "en": "Fiscal risk matrix: direct or contingent, explicit or implicit.",
+     "bn": "রাজস্ব ঝুঁকি ছক: প্রত্যক্ষ বা সম্ভাব্য, সুস্পষ্ট বা অন্তর্নিহিত।"
+    },
+    {
+     "en": "Implicit contingent liabilities have usually cost governments the most.",
+     "bn": "অন্তর্নিহিত সম্ভাব্য দায় সাধারণত সরকারের জন্য সবচেয়ে ব্যয়বহুল।"
+    },
+    {
+     "en": "A called guarantee turns a contingent liability into direct government debt.",
+     "bn": "গ্যারান্টি দাবি হলে সম্ভাব্য দায় সরকারের প্রত্যক্ষ ঋণে পরিণত হয়।"
+    },
+    {
+     "en": "Legal base: PMBM Act 2009 and the Sovereign Guarantee Guideline 2014.",
+     "bn": "আইনি ভিত্তি: সরকারি অর্থ ও বাজেট ব্যবস্থাপনা আইন ২০০৯ এবং সার্বভৌম গ্যারান্টি নির্দেশিকা ২০১৪।"
+    },
+    {
+     "en": "IAS 20: recognise grants only with reasonable assurance; deduction or deferred income approach.",
+     "bn": "IAS 20: যুক্তিসংগত নিশ্চয়তা থাকলেই অনুদান স্বীকৃতি; বাদ দেওয়া বা বিলম্বিত আয় পদ্ধতি।"
+    },
+    {
+     "en": "Misclassifying capital grants as income makes weak SOEs look profitable.",
+     "bn": "মূলধনি অনুদানকে আয় দেখালে দুর্বল SOE-কেও লাভজনক দেখায়।"
+    }
+   ],
+   "src": [
+    {
+     "t": "IAS 37 Provisions, Contingent Liabilities and Contingent Assets (full text)",
+     "u": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias37.html"
+    },
+    {
+     "t": "IAS 20 Accounting for Government Grants and Disclosure of Government Assistance (full text)",
+     "u": "https://ifrs.org/content/dam/ifrs/publications/html-standards/english/2023/issued/ias20.html"
+    },
+    {
+     "t": "Public Money and Budget Management Act, 2009 (Bangla text, Laws of Bangladesh)",
+     "u": "https://bdlaws.minlaw.gov.bd/act-1021.html"
+    },
+    {
+     "t": "OECD Guidelines on Corporate Governance of State-Owned Enterprises 2024",
+     "u": "https://www.oecd.org/en/publications/oecd-guidelines-on-corporate-governance-of-state-owned-enterprises-2024_18a24f43-en.html"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Financing choices, shareholders' funds, dividends and the board-meeting checklist",
+    "bn": "অর্থায়নের বিকল্প, শেয়ারহোল্ডার তহবিল, লভ্যাংশ ও বোর্ড সভার চেকলিস্ট"
+   },
+   "from": "Day 3 and Day 5 SOE finance slides",
+   "p": [
+    {
+     "en": "Debt financing means borrowing with a binding duty to repay principal and interest: bank loans, bonds, loans from multilateral development banks, bilateral loans and supplier credit. Equity financing means raising capital by issuing ownership, which for SOEs mostly means government capital contributions (for expansion, recapitalisation or working capital), plus retained earnings, public listing or strategic investors and joint ventures. The course compared them: debt carries fixed obligations and higher financial risk for the SOE and, if guaranteed, a contingent liability for government; equity has no mandatory payment, gives the owner control, but exposes the state to direct loss if the SOE fails.",
+     "bn": "ঋণ অর্থায়ন (debt financing) মানে আসল ও সুদ শোধের বাধ্যতামূলক দায়সহ ধার নেওয়া: ব্যাংক ঋণ, বন্ড, বহুপাক্ষিক উন্নয়ন ব্যাংকের ঋণ, দ্বিপাক্ষিক ঋণ ও সরবরাহকারীর ঋণ। মালিকানা মূলধন অর্থায়ন (equity financing) মানে মালিকানা দিয়ে মূলধন সংগ্রহ, যা SOE-র ক্ষেত্রে মূলত সরকারের মূলধন জোগান (সম্প্রসারণ, পুনঃমূলধনীকরণ বা চলতি মূলধনের জন্য), এর সঙ্গে সংরক্ষিত আয়, শেয়ারবাজারে তালিকাভুক্তি বা কৌশলগত বিনিয়োগকারী ও যৌথ উদ্যোগ। কোর্সে তুলনা করা হয়: ঋণে নির্দিষ্ট দায় ও SOE-র জন্য বেশি আর্থিক ঝুঁকি, আর গ্যারান্টি থাকলে সরকারের সম্ভাব্য দায়; মালিকানা মূলধনে বাধ্যতামূলক পরিশোধ নেই, মালিকের নিয়ন্ত্রণ থাকে, কিন্তু SOE ব্যর্থ হলে রাষ্ট্রের সরাসরি ক্ষতি।"
+    },
+    {
+     "en": "Hybrid financing blends the two. Convertible bonds or debentures can be turned into shares at a set ratio after a set period; preference shares pay dividends ahead of ordinary shares and rank first in liquidation, usually without votes; warrants give the right, not the duty, to buy shares at a set price. Hybrids can diversify funding, optimise the capital structure and ease cash-flow timing, but they are complex, can be opaque, are exposed to governance weaknesses and political interference, can distort markets and demand oversight capacity that governments may lack.",
+     "bn": "হাইব্রিড অর্থায়ন দুটোর মিশ্রণ। রূপান্তরযোগ্য বন্ড বা ডিবেঞ্চার নির্দিষ্ট সময় পর নির্দিষ্ট অনুপাতে শেয়ারে বদলানো যায়; অগ্রাধিকার শেয়ার (preference shares) সাধারণ শেয়ারের আগে লভ্যাংশ পায় এবং অবসায়নে আগে দাবি রাখে, তবে সাধারণত ভোটাধিকার থাকে না; ওয়ারেন্ট নির্দিষ্ট দামে শেয়ার কেনার অধিকার দেয়, বাধ্যবাধকতা নয়। হাইব্রিড অর্থায়নের উৎস বৈচিত্র্যময় করতে, মূলধন কাঠামো উন্নত করতে ও নগদ প্রবাহের সময় মেলাতে পারে, কিন্তু এগুলো জটিল, অস্বচ্ছ হতে পারে, সুশাসনের দুর্বলতা ও রাজনৈতিক হস্তক্ষেপের ঝুঁকিতে থাকে, বাজার বিকৃত করতে পারে এবং এমন তদারকি সক্ষমতা চায় যা সরকারের নাও থাকতে পারে।"
+    },
+    {
+     "en": "Shareholders' funds are the owners' residual interest: share capital (ordinary and preference, plus share premium), revenue reserves built from operating profits (retained earnings, general reserve), which are generally distributable, and capital reserves from capital gains (asset revaluation, profit on selling fixed assets, share premium), which generally are not. Reserve capital is different: uncalled share capital that can be called only on winding up, a safety net for creditors. A stock (bonus) dividend moves an amount from retained earnings into share capital and share premium without any cash leaving, so total equity and each holder's percentage stay the same. Small stock dividends (below about 20 to 25 percent of shares) are valued at market value, large ones at par.",
+     "bn": "শেয়ারহোল্ডার তহবিল (shareholders' funds) মালিকদের অবশিষ্ট স্বার্থ: শেয়ার মূলধন (সাধারণ ও অগ্রাধিকার, সঙ্গে শেয়ার প্রিমিয়াম), পরিচালন মুনাফা থেকে গড়া রাজস্ব সঞ্চিতি (সংরক্ষিত আয়, সাধারণ সঞ্চিতি), যা সাধারণত বণ্টনযোগ্য, এবং মূলধনি লাভ থেকে গড়া মূলধনি সঞ্চিতি (সম্পদ পুনর্মূল্যায়ন, স্থায়ী সম্পদ বিক্রির লাভ, শেয়ার প্রিমিয়াম), যা সাধারণত বণ্টনযোগ্য নয়। সংরক্ষিত মূলধন (reserve capital) আলাদা জিনিস: অতলবকৃত শেয়ার মূলধন, যা কেবল অবসায়নের সময় তলব করা যায় এবং পাওনাদারদের নিরাপত্তা দেয়। স্টক বা বোনাস লভ্যাংশে কোনো নগদ বের না হয়ে সংরক্ষিত আয় থেকে একটি অঙ্ক শেয়ার মূলধন ও প্রিমিয়ামে যায়, তাই মোট মালিকানা স্বত্ব ও প্রত্যেকের শতাংশ মালিকানা অপরিবর্তিত থাকে। ছোট স্টক লভ্যাংশ (প্রায় ২০ থেকে ২৫ শতাংশের কম) বাজারমূল্যে, বড়টি অভিহিত মূল্যে (par) মাপা হয়।"
+    },
+    {
+     "en": "A company with no profit this year may still declare a dividend, but only out of free reserves (accumulated realised profits not yet used), never out of capital or revaluation reserves or share premium. It must check the Companies Act 1994 and Bangladesh Securities and Exchange Commission rules, respect conditions such as limits on the rate and amount drawn from reserves, set off past losses and unprovided depreciation first, confirm it actually has the cash, and have the board recommend and the shareholders approve it, with minutes showing that distributable reserves were assessed. Unlawful dividends can make directors personally liable, and the source of the dividend must be disclosed. For SOE dividend policy the course listed profitability and cash flow, capital spending needs, debt repayment, government objectives, legal limits and the owner's expectations.",
+     "bn": "চলতি বছরে মুনাফা না থাকলেও কোম্পানি লভ্যাংশ ঘোষণা করতে পারে, তবে কেবল মুক্ত সঞ্চিতি (free reserves), অর্থাৎ আগের অব্যবহৃত অর্জিত মুনাফা থেকে; কখনো মূলধন, পুনর্মূল্যায়ন সঞ্চিতি বা শেয়ার প্রিমিয়াম থেকে নয়। এজন্য কোম্পানি আইন ১৯৯৪ ও বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশনের বিধান দেখতে হয়, সঞ্চিতি থেকে নেওয়া হার ও অঙ্কের সীমার মতো শর্ত মানতে হয়, আগের লোকসান ও অপ্রদত্ত অবচয় আগে সমন্বয় করতে হয়, সত্যিই নগদ আছে কি না নিশ্চিত হতে হয়, এবং পর্ষদের সুপারিশ ও শেয়ারহোল্ডারদের অনুমোদন লাগে, কার্যবিবরণীতে বণ্টনযোগ্য সঞ্চিতি যাচাইয়ের উল্লেখসহ। বেআইনি লভ্যাংশে পরিচালকেরা ব্যক্তিগতভাবে দায়ী হতে পারেন, আর লভ্যাংশের উৎস প্রকাশ করতে হয়। SOE-র লভ্যাংশ নীতিতে কোর্সে বিবেচ্য বিষয় হিসেবে বলা হয়: মুনাফা ও নগদ প্রবাহ, মূলধনি ব্যয়ের প্রয়োজন, ঋণ পরিশোধ, সরকারের লক্ষ্য, আইনি সীমা ও মালিকের প্রত্যাশা।"
+    },
+    {
+     "en": "The board-meeting checklist turns all this into practice. Before the meeting, read the income statement, balance sheet, cash flow and equity statements against the prior period, budget and forecast, together with management's discussion and analysis, variance reports, KPIs, aged receivables and payables, capital spending and debt schedules, and last meeting's action points; prepare written questions on revenue drivers, cost control, margins, liquidity, leverage, cash generation, assumptions and risks. During the meeting, listen, take notes, ask for explanations, challenge assumptions respectfully, watch for red flags and confirm who does what by when. Afterwards, follow up on open questions and actions. For SOEs also look at the public mandate, related-party dealings with government and other SOEs, off-balance-sheet items, contingent liabilities, subsidies and the risk management framework. A simple risk score is likelihood × impact: for example a 5 percent annual chance of a 10 million loss gives a risk value of 500,000.",
+     "bn": "বোর্ড সভার চেকলিস্ট এসব জ্ঞানকে কাজে রূপ দেয়। সভার আগে আয় বিবরণী, ব্যালান্স শিট, নগদ প্রবাহ ও মালিকানা স্বত্ব বিবরণী আগের সময়, বাজেট ও পূর্বাভাসের সঙ্গে মিলিয়ে পড়ুন; সঙ্গে ব্যবস্থাপনার আলোচনা ও বিশ্লেষণ (MD&A), পার্থক্য প্রতিবেদন, KPI, মেয়াদভিত্তিক প্রাপ্য ও প্রদেয়, মূলধনি ব্যয় ও ঋণের তালিকা এবং আগের সভার করণীয়। আয়ের চালক, খরচ নিয়ন্ত্রণ, মার্জিন, তারল্য, লিভারেজ, নগদ সৃষ্টি, অনুমান ও ঝুঁকি নিয়ে লিখিত প্রশ্ন তৈরি রাখুন। সভায় মনোযোগ দিয়ে শুনুন, নোট নিন, ব্যাখ্যা চান, শ্রদ্ধার সঙ্গে অনুমানকে প্রশ্ন করুন, সতর্কসংকেত খেয়াল করুন এবং কে কবে কী করবেন তা নিশ্চিত করুন। পরে অমীমাংসিত প্রশ্ন ও করণীয়র অনুসরণ করুন। SOE-র ক্ষেত্রে বাড়তি দেখুন সরকারি দায়িত্ব, সরকার ও অন্য SOE-র সঙ্গে সম্পর্কিত-পক্ষ লেনদেন, ব্যালান্স শিটের বাইরের বিষয়, সম্ভাব্য দায়, ভর্তুকি ও ঝুঁকি ব্যবস্থাপনা কাঠামো। একটি সহজ ঝুঁকি স্কোর হলো সম্ভাবনা × প্রভাব: যেমন বছরে ৫ শতাংশ সম্ভাবনায় ১০ মিলিয়নের ক্ষতি হলে ঝুঁকিমূল্য ৫০০,০০০।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Debt: binding repayment, higher SOE risk, contingent liability if guaranteed.",
+     "bn": "ঋণ: বাধ্যতামূলক পরিশোধ, SOE-র বেশি ঝুঁকি, গ্যারান্টি থাকলে সম্ভাব্য দায়।"
+    },
+    {
+     "en": "Equity: no mandatory payment, but direct loss to the state if the SOE fails.",
+     "bn": "মালিকানা মূলধন: বাধ্যতামূলক পরিশোধ নেই, তবে SOE ব্যর্থ হলে রাষ্ট্রের সরাসরি ক্ষতি।"
+    },
+    {
+     "en": "Hybrids: convertibles, preference shares, warrants.",
+     "bn": "হাইব্রিড: রূপান্তরযোগ্য উপকরণ, অগ্রাধিকার শেয়ার, ওয়ারেন্ট।"
+    },
+    {
+     "en": "Revenue reserves are generally distributable; capital reserves generally are not.",
+     "bn": "রাজস্ব সঞ্চিতি সাধারণত বণ্টনযোগ্য; মূলধনি সঞ্চিতি সাধারণত নয়।"
+    },
+    {
+     "en": "A stock dividend reshuffles equity; total equity does not change.",
+     "bn": "স্টক লভ্যাংশ মালিকানা স্বত্বের ভেতরে পুনর্বিন্যাস; মোট অঙ্ক বদলায় না।"
+    },
+    {
+     "en": "No current profit? Dividend only from free reserves, within the law, and only with cash.",
+     "bn": "চলতি মুনাফা নেই? লভ্যাংশ কেবল মুক্ত সঞ্চিতি থেকে, আইনের মধ্যে এবং নগদ থাকলে।"
+    },
+    {
+     "en": "Board checklist: prepare, probe, record actions, follow up.",
+     "bn": "বোর্ড চেকলিস্ট: প্রস্তুতি, অনুসন্ধানী প্রশ্ন, করণীয় লিপিবদ্ধ, অনুসরণ।"
+    }
+   ],
+   "src": [
+    {
+     "t": "OECD Guidelines on Corporate Governance of State-Owned Enterprises 2024",
+     "u": "https://www.oecd.org/en/publications/oecd-guidelines-on-corporate-governance-of-state-owned-enterprises-2024_18a24f43-en.html"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Audit reports and audit opinions: what they mean and how to read them",
+    "bn": "নিরীক্ষা প্রতিবেদন ও নিরীক্ষা মতামত: অর্থ ও পড়ার কৌশল"
+   },
+   "from": "Day 4 slides on audit fundamentals (resource person from industry)",
+   "p": [
+    {
+     "en": "An assurance engagement raises users' confidence in information prepared by someone else. An audit of financial statements gives reasonable assurance, a high but not absolute level (\"in our opinion the statements give a true and fair view\"), while a review gives limited assurance (\"nothing has come to our attention\"). ISA 200 sets the overall objective: to obtain reasonable assurance that the statements as a whole are free from material misstatement, whether from fraud or error. An audit can never be absolute, because it relies on samples, judgement, estimates, timing and information from the client; the gap between this and what users expect is the expectation gap. The opinion rests on sufficient (enough) and appropriate (relevant and reliable) evidence, gathered through tests of controls and substantive procedures. 'True' means factual; 'fair' means unbiased and compliant with the rules.",
+     "bn": "নিশ্চয়তা কার্য (assurance engagement) অন্য কারও তৈরি তথ্যের ওপর ব্যবহারকারীদের আস্থা বাড়ায়। আর্থিক বিবরণীর নিরীক্ষা যুক্তিসংগত নিশ্চয়তা (reasonable assurance) দেয়, যা উচ্চ কিন্তু পরম নয় ('আমাদের মতে বিবরণী সত্য ও ন্যায্য চিত্র দেয়'); আর পর্যালোচনা (review) দেয় সীমিত নিশ্চয়তা ('আমাদের নজরে এমন কিছু আসেনি')। ISA 200 সামগ্রিক লক্ষ্য ঠিক করে: জালিয়াতি বা ভুল যেকারণেই হোক, বিবরণী সামগ্রিকভাবে গুরুত্বপূর্ণ ভুলমুক্ত কি না সে বিষয়ে যুক্তিসংগত নিশ্চয়তা অর্জন। নিরীক্ষা কখনো পরম হতে পারে না, কারণ এটি নমুনা, বিচার-বিবেচনা, প্রাক্কলন, সময় ও প্রতিষ্ঠানের দেওয়া তথ্যের ওপর নির্ভর করে; এর সঙ্গে ব্যবহারকারীর প্রত্যাশার ফারাককে বলে প্রত্যাশার ব্যবধান (expectation gap)। মতামতের ভিত্তি হলো পর্যাপ্ত (পরিমাণে) ও উপযুক্ত (প্রাসঙ্গিক ও নির্ভরযোগ্য) প্রমাণ, যা সংগ্রহ হয় নিয়ন্ত্রণ পরীক্ষা ও মৌলিক পরীক্ষার (substantive procedures) মাধ্যমে। 'সত্য' মানে তথ্যনির্ভর, 'ন্যায্য' মানে পক্ষপাতহীন ও নিয়মসম্মত।"
+    },
+    {
+     "en": "Materiality is the size or nature of a misstatement that could reasonably change users' decisions. Firms use their own benchmarks; one simple set shown was about 5 percent of profit before tax, 0.5 to 1 percent of revenue or gross profit, 1 to 2 percent of total assets, or 2 to 5 percent of net assets. Some matters are material by nature whatever the amount, such as non-compliance or transactions with directors. Pervasiveness asks whether effects spread beyond specific items, form a substantial part of the statements, or are fundamental to understanding them. Audit risk, the risk of giving the wrong opinion, combines the risk of material misstatement (inherent risk and control risk) with detection risk.",
+     "bn": "গুরুত্ব বা বস্তুনিষ্ঠতা (materiality) হলো ভুলের এমন আকার বা প্রকৃতি যা ব্যবহারকারীর সিদ্ধান্ত যুক্তিসংগতভাবে বদলে দিতে পারে। প্রতিষ্ঠানভেদে মানদণ্ড ভিন্ন; দেখানো একটি সহজ সেট হলো করপূর্ব মুনাফার প্রায় ৫ শতাংশ, রাজস্ব বা মোট মুনাফার ০.৫ থেকে ১ শতাংশ, মোট সম্পদের ১ থেকে ২ শতাংশ বা নিট সম্পদের ২ থেকে ৫ শতাংশ। কিছু বিষয় অঙ্ক যা-ই হোক প্রকৃতিগতভাবে গুরুত্বপূর্ণ, যেমন আইন অমান্য বা পরিচালকদের সঙ্গে লেনদেন। ব্যাপকতা (pervasiveness) দেখে প্রভাবটি নির্দিষ্ট হিসাবের বাইরে ছড়িয়েছে কি না, বিবরণীর বড় অংশ জুড়ে আছে কি না, বা বোঝার জন্য মৌলিক কি না। নিরীক্ষা ঝুঁকি (audit risk), অর্থাৎ ভুল মতামত দেওয়ার ঝুঁকি, গঠিত হয় গুরুত্বপূর্ণ ভুলের ঝুঁকি (অন্তর্নিহিত ও নিয়ন্ত্রণ ঝুঁকি) এবং শনাক্তকরণ ঝুঁকি মিলে।"
+    },
+    {
+     "en": "Opinions come in two families. An unmodified (clean) opinion says the statements are fairly presented; it may carry an Emphasis of Matter paragraph (ISA 706) that draws attention to something already disclosed, such as a fire at a plant or recurring losses, without changing the opinion. A modified opinion (ISA 705) depends on two questions: is the problem a misstatement or an inability to get enough evidence, and is it material only or also pervasive? Misstatement that is material but not pervasive gives a qualified ('except for') opinion; material and pervasive gives an adverse opinion (the statements are not fair). A scope limitation that is material but not pervasive gives a qualified opinion; material and pervasive gives a disclaimer (no opinion at all). On going concern: if a material uncertainty is adequately disclosed, the opinion stays unmodified but the matter is highlighted; if it is not adequately disclosed, the opinion is qualified or adverse; if the going concern basis is clearly inappropriate but still used, the opinion is adverse.",
+     "bn": "মতামত দুই পরিবারের। অসংশোধিত (unmodified বা clean) মতামত বলে বিবরণী ন্যায্যভাবে উপস্থাপিত; এতে একটি গুরুত্ব আরোপ অনুচ্ছেদ (Emphasis of Matter, ISA 706) থাকতে পারে, যা মতামত না বদলে আগে থেকেই প্রকাশিত কোনো বিষয়ে, যেমন কারখানায় অগ্নিকাণ্ড বা ধারাবাহিক লোকসান, দৃষ্টি আকর্ষণ করে। সংশোধিত মতামত (modified, ISA 705) দুটি প্রশ্নের ওপর নির্ভর করে: সমস্যাটি ভুল উপস্থাপন, নাকি যথেষ্ট প্রমাণ না পাওয়া; এবং এটি কেবল গুরুত্বপূর্ণ, নাকি ব্যাপকও? ভুল উপস্থাপন গুরুত্বপূর্ণ কিন্তু ব্যাপক নয়: শর্তসাপেক্ষ ('except for') মতামত; গুরুত্বপূর্ণ ও ব্যাপক: বিরূপ (adverse) মতামত, অর্থাৎ বিবরণী ন্যায্য নয়। পরিসরের সীমাবদ্ধতা গুরুত্বপূর্ণ কিন্তু ব্যাপক নয়: শর্তসাপেক্ষ মতামত; গুরুত্বপূর্ণ ও ব্যাপক: মতামত প্রদানে অস্বীকৃতি (disclaimer)। চলমান প্রতিষ্ঠান প্রশ্নে: গুরুত্বপূর্ণ অনিশ্চয়তা যথাযথভাবে প্রকাশিত হলে মতামত অসংশোধিত থাকে, তবে বিষয়টি আলাদা করে তুলে ধরা হয়; যথাযথ প্রকাশ না থাকলে শর্তসাপেক্ষ বা বিরূপ; আর চলমান প্রতিষ্ঠান ভিত্তি স্পষ্টতই অনুপযুক্ত হওয়া সত্ত্বেও ব্যবহার করলে বিরূপ মতামত।"
+    },
+    {
+     "en": "A standard report under ISA 700 has a fixed order: title and addressee; the opinion (whose statements, which period, which statements); the basis for opinion (ISAs followed, independence, sufficiency of evidence); going concern where relevant (ISA 570); any Emphasis of Matter; key audit matters for listed entities (ISA 701); any Other Matter; other information in the annual report (ISA 720); responsibilities of management and those charged with governance (preparing the statements, internal control, assessing going concern); the auditor's responsibilities (reasonable assurance, professional judgement and scepticism); reports on other legal requirements (in Bangladesh, the Companies Act 1994 and the Securities and Exchange Rules 2020); the engagement partner's name for listed entities; and the auditor's signature, address and date. The IAASB's redesigned auditor's report, introduced from 2015, added key audit matters and more on going concern to make audits more transparent.",
+     "bn": "ISA 700 অনুযায়ী একটি মানসম্মত প্রতিবেদনের নির্দিষ্ট ক্রম: শিরোনাম ও প্রাপক; মতামত (কার বিবরণী, কোন সময়, কোন কোন বিবরণী); মতামতের ভিত্তি (অনুসৃত ISA, স্বাধীনতা, প্রমাণের পর্যাপ্ততা); প্রযোজ্য হলে চলমান প্রতিষ্ঠান (ISA 570); কোনো গুরুত্ব আরোপ অনুচ্ছেদ; তালিকাভুক্ত প্রতিষ্ঠানের জন্য মূল নিরীক্ষা বিষয় (key audit matters, ISA 701); কোনো অন্যান্য বিষয় (Other Matter); বার্ষিক প্রতিবেদনের অন্যান্য তথ্য (ISA 720); ব্যবস্থাপনা ও সুশাসনের দায়িত্বপ্রাপ্তদের দায় (বিবরণী প্রস্তুত, অভ্যন্তরীণ নিয়ন্ত্রণ, চলমানতার মূল্যায়ন); নিরীক্ষকের দায় (যুক্তিসংগত নিশ্চয়তা, পেশাগত বিচার ও সংশয়বাদ); অন্যান্য আইনি প্রতিবেদন (বাংলাদেশে কোম্পানি আইন ১৯৯৪ ও সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বিধিমালা ২০২০); তালিকাভুক্ত প্রতিষ্ঠানের জন্য এনগেজমেন্ট পার্টনারের নাম; এবং নিরীক্ষকের স্বাক্ষর, ঠিকানা ও তারিখ। ২০১৫ সাল থেকে চালু IAASB-এর নতুন নকশার নিরীক্ষা প্রতিবেদনে মূল নিরীক্ষা বিষয় ও চলমানতা নিয়ে বাড়তি তথ্য যোগ করে নিরীক্ষাকে আরও স্বচ্ছ করা হয়েছে।"
+    },
+    {
+     "en": "Governance completes the picture. The audit committee, a board sub-committee of at least three members, oversees financial reporting and accounting policies, reviews the MD&A and interim statements, hires and evaluates the external auditor, supervises internal audit and reviews related-party statements and the auditor's management letter. Internal audit reviews controls, risks, the economy, efficiency and effectiveness of operations, compliance and the safeguarding of assets, and runs special investigations. When reading an annual report, the course suggested checking capital versus revenue spending, the split of long- and short-term items, investments in quoted and unquoted shares, new expansion, dependence on a few customers or suppliers, licences, litigation and non-compliance, operating cash flow, working capital, the adequacy of provisions and contingencies, capacity to repay loans, long-pending advances and deposits, the quality of receivables and the risk register.",
+     "bn": "সুশাসন চিত্রটি সম্পূর্ণ করে। নিরীক্ষা কমিটি, অন্তত তিন সদস্যের পর্ষদ উপকমিটি, আর্থিক প্রতিবেদন ও হিসাবনীতি তদারকি করে, MD&A ও অন্তর্বর্তী বিবরণী পর্যালোচনা করে, বহিঃনিরীক্ষক নিয়োগ ও মূল্যায়ন করে, অভ্যন্তরীণ নিরীক্ষা তত্ত্বাবধান করে এবং সম্পর্কিত-পক্ষ লেনদেনের বিবরণ ও নিরীক্ষকের ব্যবস্থাপনা পত্র পর্যালোচনা করে। অভ্যন্তরীণ নিরীক্ষা নিয়ন্ত্রণ, ঝুঁকি, কার্যক্রমের মিতব্যয়িতা, দক্ষতা ও কার্যকারিতা, আইন মানা ও সম্পদের সুরক্ষা পর্যালোচনা করে এবং বিশেষ তদন্ত চালায়। বার্ষিক প্রতিবেদন পড়ার সময় কোর্সে যা দেখতে বলা হয়: মূলধনি বনাম রাজস্ব ব্যয়, দীর্ঘ ও স্বল্পমেয়াদি বিষয়ের বিভাজন, তালিকাভুক্ত ও অতালিকাভুক্ত শেয়ারে বিনিয়োগ, নতুন সম্প্রসারণ, অল্প কয়েকজন গ্রাহক বা সরবরাহকারীর ওপর নির্ভরতা, লাইসেন্স, মামলা ও আইন অমান্য, পরিচালন নগদ প্রবাহ, চলতি মূলধন, সঞ্চিতি ও সম্ভাব্য দায়ের পর্যাপ্ততা, ঋণ শোধের সামর্থ্য, দীর্ঘদিনের অগ্রিম ও জামানত, প্রাপ্যের মান এবং ঝুঁকি রেজিস্টার।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Audit = reasonable (high, not absolute) assurance; review = limited assurance.",
+     "bn": "নিরীক্ষা = যুক্তিসংগত (উচ্চ, পরম নয়) নিশ্চয়তা; পর্যালোচনা = সীমিত নিশ্চয়তা।"
+    },
+    {
+     "en": "Evidence must be sufficient (quantity) and appropriate (quality).",
+     "bn": "প্রমাণ হতে হবে পর্যাপ্ত (পরিমাণ) ও উপযুক্ত (মান)।"
+    },
+    {
+     "en": "Material, not pervasive → qualified; material and pervasive → adverse or disclaimer.",
+     "bn": "গুরুত্বপূর্ণ, ব্যাপক নয় → শর্তসাপেক্ষ; গুরুত্বপূর্ণ ও ব্যাপক → বিরূপ বা অস্বীকৃতি।"
+    },
+    {
+     "en": "Misstatement leads to adverse; lack of evidence leads to disclaimer.",
+     "bn": "ভুল উপস্থাপন থেকে বিরূপ; প্রমাণের অভাব থেকে অস্বীকৃতি।"
+    },
+    {
+     "en": "Emphasis of Matter highlights a disclosed issue without modifying the opinion.",
+     "bn": "গুরুত্ব আরোপ অনুচ্ছেদ মতামত না বদলে প্রকাশিত বিষয় তুলে ধরে।"
+    },
+    {
+     "en": "Audit risk = risk of material misstatement (inherent, control) + detection risk.",
+     "bn": "নিরীক্ষা ঝুঁকি = গুরুত্বপূর্ণ ভুলের ঝুঁকি (অন্তর্নিহিত, নিয়ন্ত্রণ) + শনাক্তকরণ ঝুঁকি।"
+    },
+    {
+     "en": "Boards should read qualifications and emphasis paragraphs closely and follow them up.",
+     "bn": "পর্ষদের উচিত শর্ত ও গুরুত্ব আরোপ অনুচ্ছেদ মনোযোগ দিয়ে পড়া এবং অনুসরণ করা।"
+    }
+   ],
+   "src": [
+    {
+     "t": "ISA 200 Overall Objectives of the Independent Auditor (IAASB Handbook)",
+     "u": "https://www.ifac.org/system/files/publications/files/A008%202013%20IAASB%20Handbook%20ISA%20200.pdf"
+    },
+    {
+     "t": "IAASB: The New Auditor's Report (fact sheet on ISA 700, 701, 705, 706, 570, 720)",
+     "u": "https://www.ifac.org/system/files/uploads/IAASB/Auditor-Reporting-Fact-Sheet.pdf"
+    }
+   ]
+  }
+ ],
  "terms": [
   {
    "term": {
@@ -159,6 +887,86 @@
     "bn": "চলতি সম্পদ বিয়োগ চলতি দায়; স্বল্পমেয়াদি তারল্যের দ্রুত পরীক্ষা।",
     "en": "Current assets minus current liabilities; a quick check on short-term liquidity."
    }
+  },
+  {
+   "term": {
+    "en": "Depreciable amount",
+    "bn": "অবচয়যোগ্য অঙ্ক (depreciable amount)"
+   },
+   "meaning": {
+    "en": "Cost of an asset (or a substituted amount) less its residual value, spread over its useful life.",
+    "bn": "সম্পদের ব্যয় (বা বিকল্প অঙ্ক) থেকে অবশিষ্ট মূল্য বাদ, যা আয়ুষ্কালে ভাগ হয়।"
+   }
+  },
+  {
+   "term": {
+    "en": "Right-of-use asset",
+    "bn": "ব্যবহার-অধিকার সম্পদ (right-of-use asset)"
+   },
+   "meaning": {
+    "en": "A lessee's right to use a leased asset for the lease term, recorded with a matching lease liability under IFRS 16.",
+    "bn": "লিজের মেয়াদে লিজকৃত সম্পদ ব্যবহারের অধিকার, যা IFRS 16 অনুযায়ী সমপরিমাণ লিজ দায়সহ লিপিবদ্ধ হয়।"
+   }
+  },
+  {
+   "term": {
+    "en": "Cost recovery ratio",
+    "bn": "ব্যয় পুনরুদ্ধার অনুপাত (cost recovery ratio)"
+   },
+   "meaning": {
+    "en": "Revenue excluding government grants divided by cost of goods sold plus other operating costs; below 1 means operations need outside support.",
+    "bn": "সরকারি অনুদান বাদে রাজস্ব ÷ (বিক্রীত পণ্যের ব্যয় + অন্যান্য পরিচালন ব্যয়); ১-এর নিচে মানে কার্যক্রম বাইরের সহায়তানির্ভর।"
+   }
+  },
+  {
+   "term": {
+    "en": "EBITDA",
+    "bn": "EBITDA"
+   },
+   "meaning": {
+    "en": "Earnings before interest, tax, depreciation and amortisation; a rough proxy for operating cash.",
+    "bn": "সুদ, কর, অবচয় ও অ্যামর্টাইজেশনের আগে আয়; পরিচালন নগদের মোটামুটি প্রতিনিধি সূচক।"
+   }
+  },
+  {
+   "term": {
+    "en": "Contingent liability",
+    "bn": "সম্ভাব্য দায় (contingent liability)"
+   },
+   "meaning": {
+    "en": "A possible obligation that depends on an uncertain future event, or a present obligation that fails the recognition tests; disclosed unless remote.",
+    "bn": "অনিশ্চিত ভবিষ্যৎ ঘটনার ওপর নির্ভরশীল সম্ভাব্য দায়, বা স্বীকৃতির শর্ত পূরণ করে না এমন বর্তমান দায়; ক্ষীণ না হলে প্রকাশ করতে হয়।"
+   }
+  },
+  {
+   "term": {
+    "en": "Deferred income approach (grants)",
+    "bn": "বিলম্বিত আয় পদ্ধতি (deferred income approach)"
+   },
+   "meaning": {
+    "en": "Recording an asset grant as deferred income and releasing it to profit or loss over the asset's useful life.",
+    "bn": "সম্পদ-সম্পর্কিত অনুদানকে বিলম্বিত আয় হিসেবে রেখে সম্পদের আয়ুষ্কালে লাভ-ক্ষতিতে স্থানান্তর।"
+   }
+  },
+  {
+   "term": {
+    "en": "Emphasis of Matter",
+    "bn": "গুরুত্ব আরোপ অনুচ্ছেদ (Emphasis of Matter)"
+   },
+   "meaning": {
+    "en": "A paragraph in an unmodified audit report that draws attention to a matter already disclosed, without changing the opinion.",
+    "bn": "অসংশোধিত নিরীক্ষা প্রতিবেদনের একটি অনুচ্ছেদ, যা মতামত না বদলে আগে প্রকাশিত কোনো বিষয়ে দৃষ্টি আকর্ষণ করে।"
+   }
+  },
+  {
+   "term": {
+    "en": "Pervasive",
+    "bn": "ব্যাপক (pervasive)"
+   },
+   "meaning": {
+    "en": "Effects that spread beyond specific items, form a substantial part of the statements, or are fundamental to understanding them; decides between qualified and adverse or disclaimer.",
+    "bn": "যে প্রভাব নির্দিষ্ট বিষয়ের বাইরে ছড়ায়, বিবরণীর বড় অংশ জুড়ে থাকে বা বোঝার জন্য মৌলিক; এটিই শর্তসাপেক্ষ বনাম বিরূপ বা অস্বীকৃতি নির্ধারণ করে।"
+   }
   }
  ],
  "check": [
@@ -190,6 +998,66 @@
    "a": {
     "bn": "যে অর্থ পাওনা হয়েছে কিন্তু এখনো পরিশোধ হয়নি, যেমন বকেয়া ও পেনশন দায়, এবং সরকারের মালিকানাধীন সম্পদের মূল্য।",
     "en": "Amounts owed but not yet paid, such as arrears and pension promises, and the value of assets the government owns."
+   }
+  },
+  {
+   "q": {
+    "en": "A company has assets of 3,500 and equity of 2,000. What are its liabilities?",
+    "bn": "একটি কোম্পানির সম্পদ ৩,৫০০ এবং মালিকানা স্বত্ব ২,০০০। দায় কত?"
+   },
+   "a": {
+    "en": "1,500. Liabilities = Assets − Equity.",
+    "bn": "১,৫০০। দায় = সম্পদ − মালিকানা স্বত্ব।"
+   }
+  },
+  {
+   "q": {
+    "en": "During a year a company's assets fell by 50,000 and its liabilities fell by 90,000. What happened to equity?",
+    "bn": "এক বছরে একটি কোম্পানির সম্পদ ৫০,০০০ এবং দায় ৯০,০০০ কমেছে। মালিকানা স্বত্বের কী হলো?"
+   },
+   "a": {
+    "en": "It rose by 40,000: −50,000 = −90,000 + change in equity.",
+    "bn": "৪০,০০০ বেড়েছে: −৫০,০০০ = −৯০,০০০ + মালিকানা স্বত্বের পরিবর্তন।"
+   }
+  },
+  {
+   "q": {
+    "en": "On the last day of the year a company buys a 900 machine on credit. Which statements are affected?",
+    "bn": "বছরের শেষ দিনে একটি কোম্পানি বাকিতে ৯০০ টাকার একটি যন্ত্র কিনল। কোন কোন বিবরণী প্রভাবিত হবে?"
+   },
+   "a": {
+    "en": "Only the statement of financial position: assets and liabilities both rise by 900. There is no income, expense or retained earnings effect.",
+    "bn": "কেবল আর্থিক অবস্থার বিবরণী: সম্পদ ও দায় দুটোই ৯০০ বাড়ে। আয়, ব্যয় বা সংরক্ষিত আয়ে কোনো প্রভাব নেই।"
+   }
+  },
+  {
+   "q": {
+    "en": "A company reports rising net profit but negative operating cash flow for several years. What should you suspect and check?",
+    "bn": "একটি কোম্পানি কয়েক বছর ধরে বাড়তি নিট মুনাফা দেখাচ্ছে, কিন্তু পরিচালন নগদ প্রবাহ ঋণাত্মক। কী সন্দেহ করবেন ও কী যাচাই করবেন?"
+   },
+   "a": {
+    "en": "Earnings quality may be poor or profit inflated. Check receivable and inventory build-up, aggressive revenue recognition, operating costs capitalised as assets, and whether borrowing is funding day-to-day operations.",
+    "bn": "মুনাফার মান দুর্বল বা মুনাফা ফোলানো হতে পারে। প্রাপ্য ও মজুতের স্তূপ, আগ্রাসী আয় স্বীকৃতি, পরিচালন ব্যয় সম্পদ হিসেবে মূলধনি করা হয়েছে কি না, এবং দৈনন্দিন কার্যক্রম ঋণে চলছে কি না দেখুন।"
+   }
+  },
+  {
+   "q": {
+    "en": "An SOE receives a 500 million grant for equipment costing 2,000 million with a ten-year life. What is the yearly net charge to profit under each IAS 20 approach?",
+    "bn": "একটি SOE দশ বছর আয়ুর ২,০০০ মিলিয়ন টাকার যন্ত্রের জন্য ৫০০ মিলিয়ন অনুদান পেল। IAS 20-এর প্রতিটি পদ্ধতিতে লাভ-ক্ষতিতে বার্ষিক নিট খরচ কত?"
+   },
+   "a": {
+    "en": "150 million under both. Deduction approach: depreciation on 1,500 million = 150. Deferred income approach: depreciation 200 less grant income 50 = 150.",
+    "bn": "দুই পদ্ধতিতেই ১৫০ মিলিয়ন। বাদ দেওয়ার পদ্ধতি: ১,৫০০ মিলিয়নের ওপর অবচয় = ১৫০। বিলম্বিত আয় পদ্ধতি: অবচয় ২০০ থেকে অনুদান আয় ৫০ বাদ = ১৫০।"
+   }
+  },
+  {
+   "q": {
+    "en": "The auditor could not obtain evidence for a balance that is material but not pervasive. Which opinion results, and what if it were pervasive?",
+    "bn": "নিরীক্ষক একটি গুরুত্বপূর্ণ কিন্তু ব্যাপক নয় এমন হিসাবের প্রমাণ পাননি। কোন মতামত হবে, আর ব্যাপক হলে কী হতো?"
+   },
+   "a": {
+    "en": "A qualified ('except for') opinion. If the scope limitation were both material and pervasive, the auditor would issue a disclaimer of opinion.",
+    "bn": "শর্তসাপেক্ষ ('except for') মতামত। পরিসরের সীমাবদ্ধতা গুরুত্বপূর্ণ ও ব্যাপক দুটোই হলে নিরীক্ষক মতামত প্রদানে অস্বীকৃতি (disclaimer) দিতেন।"
    }
   }
  ],
@@ -248,6 +1116,126 @@
    "d": {
     "en": "The international standard for classifying and recording government revenue, spending, assets and debt.",
     "bn": "সরকারি রাজস্ব, ব্যয়, সম্পদ ও ঋণ শ্রেণিবিন্যাস ও লিপিবদ্ধ করার আন্তর্জাতিক মানদণ্ড।"
+   }
+  },
+  {
+   "t": "Conceptual Framework for Financial Reporting",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2018,
+   "u": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/",
+   "d": {
+    "en": "The base concepts: users, qualitative characteristics, elements of financial statements.",
+    "bn": "মূল ধারণা: ব্যবহারকারী, গুণগত বৈশিষ্ট্য ও আর্থিক বিবরণীর উপাদান।"
+   }
+  },
+  {
+   "t": "IAS 7 Statement of Cash Flows",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2026,
+   "u": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/",
+   "d": {
+    "en": "How to classify and report operating, investing and financing cash flows.",
+    "bn": "পরিচালন, বিনিয়োগ ও অর্থায়ন নগদ প্রবাহের শ্রেণিবিন্যাস ও প্রতিবেদন।"
+   }
+  },
+  {
+   "t": "IAS 16 Property, Plant and Equipment",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2026,
+   "u": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias16.html",
+   "d": {
+    "en": "Recognition, cost, depreciation, cost and revaluation models, disclosures.",
+    "bn": "স্বীকৃতি, ব্যয়, অবচয়, ব্যয় ও পুনর্মূল্যায়ন মডেল এবং প্রকাশ।"
+   }
+  },
+  {
+   "t": "IFRS 16 Leases",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2026,
+   "u": "https://ifrs.org/issued-standards/list-of-standards/ifrs-16-leases",
+   "d": {
+    "en": "Lessee accounting with right-of-use assets and lease liabilities.",
+    "bn": "ব্যবহার-অধিকার সম্পদ ও লিজ দায়সহ লিজগ্রহীতার হিসাব।"
+   }
+  },
+  {
+   "t": "IAS 20 Accounting for Government Grants and Disclosure of Government Assistance",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2023,
+   "u": "https://ifrs.org/content/dam/ifrs/publications/html-standards/english/2023/issued/ias20.html",
+   "d": {
+    "en": "When to recognise grants and how to present asset and income grants.",
+    "bn": "অনুদান কখন স্বীকৃত হবে এবং সম্পদ ও আয় অনুদান কীভাবে দেখাতে হবে।"
+   }
+  },
+  {
+   "t": "IAS 37 Provisions, Contingent Liabilities and Contingent Assets",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2026,
+   "u": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias37.html",
+   "d": {
+    "en": "When to provide for an obligation and when only to disclose it.",
+    "bn": "কখন দায়ের জন্য সঞ্চিতি রাখতে হবে আর কখন কেবল প্রকাশ করতে হবে।"
+   }
+  },
+  {
+   "t": "ISA 200 Overall Objectives of the Independent Auditor and the Conduct of an Audit",
+   "pub": "IAASB / IFAC",
+   "year": 2013,
+   "u": "https://www.ifac.org/system/files/publications/files/A008%202013%20IAASB%20Handbook%20ISA%20200.pdf",
+   "d": {
+    "en": "Reasonable assurance, audit risk and the auditor's overall objective.",
+    "bn": "যুক্তিসংগত নিশ্চয়তা, নিরীক্ষা ঝুঁকি ও নিরীক্ষকের সামগ্রিক লক্ষ্য।"
+   }
+  },
+  {
+   "t": "The New Auditor's Report: Greater Transparency into the Financial Statement Audit",
+   "pub": "IAASB / IFAC",
+   "year": 2015,
+   "u": "https://www.ifac.org/system/files/uploads/IAASB/Auditor-Reporting-Fact-Sheet.pdf",
+   "d": {
+    "en": "Short guide to ISA 700, 701, 705, 706, 570 and 720 reporting changes.",
+    "bn": "ISA 700, ISA 701, ISA 705, ISA 706, ISA 570 ও ISA 720-এর প্রতিবেদন পরিবর্তনের সংক্ষিপ্ত নির্দেশিকা।"
+   }
+  },
+  {
+   "t": "2024 Handbook of International Public Sector Accounting Pronouncements",
+   "pub": "IPSASB / IFAC",
+   "year": 2024,
+   "u": "https://www.ipsasb.org/publications/2024-handbook-international-public-sector-accounting-pronouncements",
+   "d": {
+    "en": "Public-sector standards, including the Cash Basis IPSAS and IPSAS 45 on property, plant and equipment.",
+    "bn": "সরকারি খাতের হিসাবমান, নগদভিত্তিক IPSAS এবং স্থায়ী সম্পদ বিষয়ে IPSAS 45 সহ।"
+   }
+  },
+  {
+   "t": "OECD Guidelines on Corporate Governance of State-Owned Enterprises",
+   "pub": "OECD",
+   "year": 2024,
+   "u": "https://www.oecd.org/en/publications/oecd-guidelines-on-corporate-governance-of-state-owned-enterprises-2024_18a24f43-en.html",
+   "d": {
+    "en": "International benchmark for how the state should own and oversee SOEs.",
+    "bn": "রাষ্ট্র কীভাবে SOE-র মালিকানা ও তদারকি করবে তার আন্তর্জাতিক মানদণ্ড।"
+   }
+  },
+  {
+   "t": "Use of IFRS Standards by jurisdiction: Bangladesh",
+   "pub": "IFRS Foundation",
+   "year": 2026,
+   "u": "https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/bangladesh/",
+   "d": {
+    "en": "Who must apply IFRS in Bangladesh and the FRC's role.",
+    "bn": "বাংলাদেশে কারা IFRS মানবে এবং FRC-র ভূমিকা।"
+   }
+  },
+  {
+   "t": "Public Money and Budget Management Act, 2009 (Bangla)",
+   "pub": "Legislative and Parliamentary Affairs Division, Government of Bangladesh",
+   "year": 2009,
+   "u": "https://bdlaws.minlaw.gov.bd/act-1021.html",
+   "d": {
+    "en": "Legal base for public money management, including a section on guarantees.",
+    "bn": "সরকারি অর্থ ব্যবস্থাপনার আইনি ভিত্তি, গ্যারান্টি বিষয়ক ধারাসহ।"
    }
   }
  ]
