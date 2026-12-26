@@ -100,7 +100,846 @@
    ]
   }
  ],
- "sessions": [],
+ "sessions": [
+  {
+   "h": {
+    "en": "Why fiscal frameworks matter",
+    "bn": "রাজস্ব কাঠামো (fiscal framework) কেন গুরুত্বপূর্ণ"
+   },
+   "from": "Day 1 slides, L-1",
+   "p": [
+    {
+     "en": "The course opens with the three jobs of fiscal policy: keeping the economy stable, helping it grow, and reducing inequality. Governments do this through spending and taxes, and they always have to balance support for the economy today against keeping public finances sustainable tomorrow. Large global shocks have shown how much households and firms depend on fiscal support, while public debt has climbed since the global financial crisis and average growth has slowed. That combination calls for caution.",
+     "bn": "কোর্সের শুরু রাজস্ব নীতির (fiscal policy) তিনটি মূল কাজ দিয়ে: অর্থনীতিকে স্থিতিশীল রাখা, প্রবৃদ্ধিতে সহায়তা করা এবং বৈষম্য কমানো। সরকার এ কাজ করে ব্যয় ও কর দিয়ে, আর সবসময় আজকের অর্থনীতিকে সহায়তা দেওয়া এবং ভবিষ্যতে সরকারি অর্থব্যবস্থা টেকসই রাখার মধ্যে ভারসাম্য খুঁজতে হয়। বড় বৈশ্বিক অভিঘাতে দেখা গেছে, পরিবার ও প্রতিষ্ঠান রাজস্ব সহায়তার ওপর কতটা নির্ভর করে; অন্যদিকে বৈশ্বিক আর্থিক সংকটের পর সরকারি ঋণ বেড়েছে আর গড় প্রবৃদ্ধি কমেছে। এই দুইয়ের মিলনে সতর্ক থাকা জরুরি।"
+    },
+    {
+     "en": "The global picture shown in the slides is strained: growth has held up, but fiscal positions have not improved. Rising interest payments are the defining force, and they are expected to eat up much of the improvement in primary balances (the balance before interest). Compared with a decade ago, the fiscal landscape is structurally weaker, with higher financing costs. Energy price booms and conflict add further pressure: in past booms, deficits of energy importers tended to worsen while those of exporters improved.",
+     "bn": "স্লাইডে দেখানো বৈশ্বিক চিত্র চাপের মধ্যে: প্রবৃদ্ধি টিকে আছে, কিন্তু রাজস্ব অবস্থার উন্নতি হয়নি। সুদ পরিশোধের ক্রমবর্ধমান ব্যয় এখন প্রধান চালিকাশক্তি, আর তা প্রাথমিক ভারসাম্যের (primary balance, অর্থাৎ সুদ বাদে ভারসাম্য) প্রত্যাশিত উন্নতির বড় অংশ খেয়ে ফেলবে বলে ধারণা। এক দশক আগের তুলনায় রাজস্ব পরিস্থিতি কাঠামোগতভাবে দুর্বল, অর্থায়নের ব্যয়ও বেশি। জ্বালানির দাম বাড়া ও সংঘাত বাড়তি চাপ তৈরি করে: অতীতের জ্বালানি-মূল্য উল্লম্ফনে আমদানিকারক দেশের ঘাটতি সাধারণত বেড়েছে আর রপ্তানিকারকের কমেছে।"
+    },
+    {
+     "en": "A fiscal framework is the set of regulations and procedures that shape how fiscal policy is planned, approved, carried out, reported, monitored and assessed. The course focuses on three pillars: fiscal rules (numerical limits on budget aggregates), fiscal councils (independent watchdogs), and medium-term fiscal frameworks or MTFFs (which link annual budgets, rules and multi-year projections). A good framework aims for sustainability, stabilisation when appropriate, and (for rules) simplicity, plus resilience, ease of monitoring, operational guidance and enforcement.",
+     "bn": "রাজস্ব কাঠামো হলো এমন কিছু বিধি ও প্রক্রিয়া, যা ঠিক করে রাজস্ব নীতি কীভাবে পরিকল্পিত, অনুমোদিত, বাস্তবায়িত, জনসমক্ষে প্রকাশিত, তদারকি ও মূল্যায়ন করা হবে। কোর্সটি তিনটি স্তম্ভে জোর দেয়: রাজস্ব বিধি (fiscal rules, বাজেটের বড় সমষ্টির ওপর সংখ্যাগত সীমা), রাজস্ব পরিষদ (fiscal council, স্বাধীন পর্যবেক্ষক) এবং মধ্যমেয়াদি রাজস্ব কাঠামো (MTFF, যা বার্ষিক বাজেট, বিধি ও বহুবর্ষী প্রক্ষেপণকে যুক্ত করে)। ভালো কাঠামোর লক্ষ্য টেকসইতা, প্রয়োজনে অর্থনীতি স্থিতিশীল করা এবং (বিধির ক্ষেত্রে) সরলতা; সঙ্গে দৃঢ়তা, সহজ তদারকি, কার্যকর দিকনির্দেশনা ও প্রয়োগযোগ্যতা।"
+    },
+    {
+     "en": "Why does this matter in practice? IMF work in the October 2021 Fiscal Monitor found that private forecasts of the budget balance sit closer to official projections in countries with debt or deficit rules, with a fiscal council, or where an independent body monitors the rules. When private forecasters are more pessimistic than the government, sovereign yields, credit default swap spreads and credit ratings tend to worsen. Credibility therefore has a direct price: the cost of borrowing. Credibility is built through realistic and independently reviewed forecasts, comprehensive medium-term budgets that leave no hidden deficits, strong financial control and tax administration, and transparent reporting of projections and deviations.",
+     "bn": "বাস্তবে এর গুরুত্ব কী? IMF-এর অক্টোবর ২০২১ ফিসক্যাল মনিটরের বিশ্লেষণে দেখা গেছে, যেসব দেশে ঋণ বা ঘাটতি বিধি আছে, রাজস্ব পরিষদ আছে, কিংবা কোনো স্বাধীন সংস্থা বিধি তদারকি করে, সেখানে বাজেট ভারসাম্য নিয়ে বেসরকারি পূর্বাভাস সরকারি প্রক্ষেপণের কাছাকাছি থাকে। বেসরকারি পূর্বাভাস সরকারের চেয়ে বেশি হতাশাব্যঞ্জক হলে সার্বভৌম বন্ডের সুদহার, CDS স্প্রেড ও ক্রেডিট রেটিং খারাপ হতে থাকে। অর্থাৎ বিশ্বাসযোগ্যতার সরাসরি দাম আছে: ঋণের খরচ। বিশ্বাসযোগ্যতা গড়ে ওঠে বাস্তবসম্মত ও স্বাধীনভাবে যাচাইকৃত পূর্বাভাস, লুকানো ঘাটতিহীন পূর্ণাঙ্গ মধ্যমেয়াদি বাজেট, শক্ত আর্থিক নিয়ন্ত্রণ ও কর প্রশাসন এবং প্রক্ষেপণ ও তা থেকে বিচ্যুতির স্বচ্ছ প্রতিবেদনের মাধ্যমে।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Fiscal policy serves stability, growth and equity, and must balance short-term support with long-term sustainability.",
+     "bn": "রাজস্ব নীতি স্থিতিশীলতা, প্রবৃদ্ধি ও সমতার জন্য কাজ করে; স্বল্পমেয়াদি সহায়তা ও দীর্ঘমেয়াদি টেকসইতার মধ্যে ভারসাম্য রাখতে হয়।"
+    },
+    {
+     "en": "Higher interest costs are now the main drag on public finances worldwide.",
+     "bn": "বিশ্বজুড়ে সরকারি অর্থব্যবস্থায় এখন প্রধান চাপ বাড়তি সুদ ব্যয়।"
+    },
+    {
+     "en": "The three pillars studied: fiscal rules, fiscal councils and MTFFs.",
+     "bn": "কোর্সের তিন স্তম্ভ: রাজস্ব বিধি, রাজস্ব পরিষদ ও MTFF।"
+    },
+    {
+     "en": "Desirable features: sustainability, stabilisation, simplicity, resilience, ease of monitoring, operational guidance, enforcement.",
+     "bn": "কাঙ্ক্ষিত বৈশিষ্ট্য: টেকসইতা, স্থিতিশীলকরণ, সরলতা, দৃঢ়তা, সহজ তদারকি, কার্যকর দিকনির্দেশনা ও প্রয়োগযোগ্যতা।"
+    },
+    {
+     "en": "Strong frameworks narrow the gap between official and private forecasts, which lowers borrowing costs.",
+     "bn": "শক্ত কাঠামো সরকারি ও বেসরকারি পূর্বাভাসের ব্যবধান কমায়, ফলে ঋণের খরচ কমে।"
+    }
+   ],
+   "src": [
+    {
+     "t": "IMF Fiscal Monitor, October 2021, Chapter 2: Strengthening the Credibility of Public Finances",
+     "u": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2021/october/english/ch2.pdf"
+    },
+    {
+     "t": "IMF Fiscal Monitor, April 2026, Chapter 1: Fiscal Policy under Pressure: High Debt, Rising Risks",
+     "u": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/ch1.pdf"
+    },
+    {
+     "t": "Upgrading Fiscal Frameworks in Asia-Pacific (IMF Departmental Paper 2024/008)",
+     "u": "https://www.imf.org/en/Publications/Departmental-Papers-Policy-Papers/Issues/2024/09/13/Upgrading-Fiscal-Frameworks-in-Asia-Pacific-552523"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Introduction to fiscal rules: definition, types and evidence",
+    "bn": "রাজস্ব বিধির পরিচিতি: সংজ্ঞা, ধরন ও প্রমাণ"
+   },
+   "from": "Day 1 slides, L-2",
+   "p": [
+    {
+     "en": "A fiscal rule is a long-lasting constraint on fiscal policy set as a simple numerical limit on a broad budget aggregate such as the balance, spending, revenue or debt (the classic definition by Kopits and Symansky, 1998). The rule names the indicator it applies to, sets a target that holds for a long period, and is simple enough to put into practice, explain to the public and monitor. Rules are guardrails: they trade the commitment not to overspend against the flexibility to respond to shocks. Their main aim is fiscal sustainability; a secondary aim is countercyclical policy, by building buffers in good times.",
+     "bn": "রাজস্ব বিধি (fiscal rule) হলো রাজস্ব নীতির ওপর দীর্ঘস্থায়ী একটি বাধা, যা বাজেটের বড় কোনো সমষ্টির (ভারসাম্য, ব্যয়, রাজস্ব বা ঋণ) ওপর সরল সংখ্যাগত সীমা হিসেবে নির্ধারিত হয় (Kopits ও Symansky, ১৯৯৮-এর ধ্রুপদী সংজ্ঞা)। বিধিতে কোন সূচকে প্রযোজ্য তা বলা থাকে, দীর্ঘ সময়ের জন্য একটি লক্ষ্যমাত্রা ঠিক করা থাকে, আর তা এতটাই সরল যে সহজে প্রয়োগ, জনসমক্ষে ব্যাখ্যা ও তদারকি করা যায়। বিধি এক ধরনের রেলিং: অতিরিক্ত ব্যয় না করার অঙ্গীকার আর অভিঘাতে সাড়া দেওয়ার নমনীয়তার মধ্যে আপস। প্রধান লক্ষ্য রাজস্ব টেকসইতা; দ্বিতীয় লক্ষ্য সুসময়ে মজুত (buffer) গড়ে প্রতিচক্রীয় (countercyclical) নীতি চালানো।"
+    },
+    {
+     "en": "There are four common types. Budget balance rules cap the overall, primary, or structural (cyclically adjusted) balance, usually as a share of GDP. Debt rules set an explicit anchor or ceiling for public debt. Expenditure rules limit total, primary or current spending, often as a growth rate or share of GDP. Revenue rules set floors or ceilings on revenue, either to push collection up or to stop the tax burden growing too large. Adoption has risen steadily since 1990, and by end-2024 countries had on average 2.8 rules each, more in advanced economies because many EU members have national rules on top of EU rules. More rules can make the framework complex and compliance harder to track.",
+     "bn": "সাধারণত চার ধরনের বিধি দেখা যায়। বাজেট ভারসাম্য বিধি (budget balance rule) সামগ্রিক, প্রাথমিক বা কাঠামোগত (চক্র-সমন্বিত) ভারসাম্যের সীমা দেয়, সাধারণত জিডিপির শতাংশে। ঋণ বিধি (debt rule) সরকারি ঋণের স্পষ্ট নোঙর বা ঊর্ধ্বসীমা দেয়। ব্যয় বিধি (expenditure rule) মোট, প্রাথমিক বা চলতি ব্যয় সীমিত করে, প্রায়ই প্রবৃদ্ধির হার বা জিডিপির অংশ হিসেবে। রাজস্ব বিধি (revenue rule) রাজস্বের নিম্ন বা ঊর্ধ্বসীমা দেয়, আদায় বাড়াতে অথবা করের বোঝা অতিরিক্ত হওয়া ঠেকাতে। ১৯৯০ থেকে বিধি গ্রহণ ক্রমাগত বেড়েছে; ২০২৪ সাল শেষে দেশপ্রতি গড়ে ২.৮টি বিধি ছিল, উন্নত দেশে বেশি, কারণ অনেক ইইউ সদস্যের ইইউ বিধির পাশাপাশি নিজস্ব বিধি আছে। বিধি বেশি হলে কাঠামো জটিল হয় এবং অনুসরণ যাচাই কঠিন হয়।"
+    },
+    {
+     "en": "Does the evidence support rules? Research reviewed in the session finds that rules can instil budget discipline, signal commitment, lower sovereign spreads and focus political debate and reform. Evidence on stabilisation is more mixed: rules have failed when politicians spent windfalls in booms, or when tight limits in downturns squeezed public investment; but in the EU, and where rules include well-designed flexibility, they have reduced procyclicality. Newer IMF work links stronger rules and councils with more pro-restraint fiscal discourse and smaller deficit and debt surprises. Over time, more rules have been written into law, escape clauses have spread fast, correction mechanisms are used more but still not widely, oversight by fiscal councils is still limited, and links to MTFFs are growing.",
+     "bn": "প্রমাণ কি বিধির পক্ষে? সেশনে আলোচিত গবেষণা বলছে, বিধি বাজেট শৃঙ্খলা আনতে, অঙ্গীকারের সংকেত দিতে, সার্বভৌম স্প্রেড কমাতে এবং রাজনৈতিক বিতর্ক ও সংস্কারকে কেন্দ্রীভূত করতে পারে। স্থিতিশীলকরণে প্রমাণ মিশ্র: সুসময়ে বাড়তি আয় খরচ করে ফেলা হলে, কিংবা মন্দায় কঠোর সীমা সরকারি বিনিয়োগ সংকুচিত করলে বিধি ব্যর্থ হয়েছে; তবে ইইউ-তে এবং যেখানে বিধিতে সুপরিকল্পিত নমনীয়তা আছে, সেখানে প্রোসাইক্লিক্যাল আচরণ কমেছে। IMF-এর সাম্প্রতিক কাজ শক্তিশালী বিধি ও পরিষদকে সংযমমুখী রাজস্ব আলোচনা এবং ঘাটতি ও ঋণের ছোট আকস্মিক বিচ্যুতির সঙ্গে যুক্ত করে। সময়ের সঙ্গে বেশি বিধি আইনে লেখা হয়েছে, এস্কেপ ক্লজ দ্রুত ছড়িয়েছে, সংশোধন ব্যবস্থার (correction mechanism) ব্যবহার বাড়লেও এখনও সীমিত, রাজস্ব পরিষদের তদারকি এখনও কম, আর MTFF-এর সঙ্গে সংযোগ বাড়ছে।"
+    },
+    {
+     "en": "Two special settings get attention. Supranational rules (EU, ECCU, WAEMU) have to handle very different fiscal positions among members, and work better with a central fiscal capacity that can provide common goods and absorb shocks. Subnational rules (examples given: Brazil, India, China) raise questions of intergovernmental relations, how far regions can absorb shocks, spillovers and moral hazard. The main data tool is the IMF Fiscal Rules Dataset, which covers 123 economies from 1985 to 2024 and records coverage, legal basis, enforcement, supporting institutions, escape clauses, correction mechanisms and excluded budget items.",
+     "bn": "দুটি বিশেষ ক্ষেত্রেও নজর দেওয়া হয়। অতিজাতীয় বিধিকে (supranational rules: ইইউ, ECCU, WAEMU) সদস্যদের ভিন্ন ভিন্ন রাজস্ব অবস্থা সামলাতে হয়, এবং অভিন্ন জনসেবা দেওয়া ও অভিঘাত শোষণে সক্ষম একটি কেন্দ্রীয় রাজস্ব সক্ষমতা থাকলে তা ভালো কাজ করে। উপজাতীয় বিধি (subnational rules; উদাহরণ: ব্রাজিল, ভারত, চীন) আন্তঃসরকার সম্পর্ক, অঞ্চলের অভিঘাত সামলানোর ক্ষমতা, প্রভাব ছড়িয়ে পড়া (spillover) ও নৈতিক ঝুঁকির (moral hazard) প্রশ্ন তোলে। মূল তথ্য-উপকরণ IMF Fiscal Rules Dataset, যা ১৯৮৫ থেকে ২০২৪ পর্যন্ত ১২৩টি অর্থনীতি জুড়ে বিধির আওতা, আইনি ভিত্তি, প্রয়োগ, সহায়ক প্রতিষ্ঠান, এস্কেপ ক্লজ, সংশোধন ব্যবস্থা ও বাদ দেওয়া বাজেট-খাতের তথ্য রাখে।"
+    }
+   ],
+   "l": [
+    {
+     "en": "A fiscal rule = a lasting, simple numerical limit on a broad budget aggregate.",
+     "bn": "রাজস্ব বিধি = বাজেটের বড় সমষ্টির ওপর দীর্ঘস্থায়ী, সরল সংখ্যাগত সীমা।"
+    },
+    {
+     "en": "Four types: budget balance, debt, expenditure and revenue rules.",
+     "bn": "চার ধরন: বাজেট ভারসাম্য, ঋণ, ব্যয় ও রাজস্ব বিধি।"
+    },
+    {
+     "en": "Primary goal is sustainability; secondary goal is building buffers for countercyclical policy.",
+     "bn": "প্রধান লক্ষ্য টেকসইতা; দ্বিতীয় লক্ষ্য প্রতিচক্রীয় নীতির জন্য মজুত গড়া।"
+    },
+    {
+     "en": "Average of 2.8 rules per country at end-2024; too many rules add complexity.",
+     "bn": "২০২৪ শেষে দেশপ্রতি গড়ে ২.৮টি বিধি; অতিরিক্ত বিধি জটিলতা বাড়ায়।"
+    },
+    {
+     "en": "Evidence: rules help discipline and spreads; their effect on countercyclicality depends on flexible design.",
+     "bn": "প্রমাণ: বিধি শৃঙ্খলা ও স্প্রেডে সহায়ক; প্রতিচক্রীয়তায় প্রভাব নির্ভর করে নমনীয় নকশার ওপর।"
+    },
+    {
+     "en": "The IMF Fiscal Rules Dataset covers 123 economies, 1985-2024.",
+     "bn": "IMF Fiscal Rules Dataset ১৯৮৫-২০২৪ সময়ে ১২৩টি অর্থনীতি জুড়ে।"
+    }
+   ],
+   "src": [
+    {
+     "t": "The Return to Fiscal Rules (IMF Staff Discussion Note 2022/002)",
+     "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2022/10/11/The-Return-to-Fiscal-Rules-523709"
+    },
+    {
+     "t": "Fiscal Rules and Fiscal Councils: Recent Trends and Revisions since the Pandemic (IMF Working Paper 2025/198)",
+     "u": "https://www.imf.org/en/Publications/WP/Issues/2025/10/03/Fiscal-Rules-and-Fiscal-Councils-Recent-Trends-and-Revisions-since-the-Pandemic-570622"
+    },
+    {
+     "t": "Second-Generation Fiscal Rules: Balancing Simplicity, Flexibility, and Enforceability (IMF SDN 2018/004)",
+     "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2018/04/12/Second-Generation-Fiscal-Rules-Balancing-Simplicity-Flexibility-and-Enforceability-45131"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Country experience: compliance and revisions since the pandemic",
+    "bn": "দেশভিত্তিক অভিজ্ঞতা: মহামারির পর বিধি মানা ও সংশোধন"
+   },
+   "from": "Day 1 slides, L-3, and group exercise",
+   "p": [
+    {
+     "en": "Compliance with rule limits has been mixed and uneven across regions. Deviations from deficit and debt limits peaked during COVID-19, when many countries activated escape clauses, suspended rules or changed targets. Between 2020 and 2024, more than two-thirds of countries with rules made at least one change. The slides group the responses into five approaches: keep the rules (or adopt new ones) to signal discipline (Dominican Republic, Chile, WAEMU); exclude some items or entities to stay compliant (Costa Rica, Poland); relax limits or extend the time to reach the anchor (ECCU, Honduras); recalibrate the anchor and set a multi-year path (Ecuador, EU); or move away from medium-term numerical limits (India).",
+     "bn": "বিধির সীমা মানার চিত্র মিশ্র এবং অঞ্চলভেদে অসম। কোভিড-১৯-এর সময় ঘাটতি ও ঋণ সীমা থেকে বিচ্যুতি সর্বোচ্চে ওঠে, যখন অনেক দেশ এস্কেপ ক্লজ চালু করে, বিধি স্থগিত রাখে বা লক্ষ্যমাত্রা বদলায়। ২০২০ থেকে ২০২৪ সালের মধ্যে বিধিধারী দেশের দুই-তৃতীয়াংশের বেশি অন্তত একটি পরিবর্তন এনেছে। স্লাইডে প্রতিক্রিয়াগুলো পাঁচ ভাগে সাজানো: শৃঙ্খলার সংকেত দিতে বিধি বহাল রাখা বা নতুন বিধি নেওয়া (ডোমিনিকান রিপাবলিক, চিলি, WAEMU); বিধি মানতে কিছু খাত বা প্রতিষ্ঠান বাদ দেওয়া (কোস্টারিকা, পোল্যান্ড); সীমা শিথিল করা বা নোঙরে পৌঁছানোর সময় বাড়ানো (ECCU, হন্ডুরাস); নোঙর পুনর্নির্ধারণ করে বহুবর্ষী পথ ঠিক করা (ইকুয়েডর, ইইউ); অথবা মধ্যমেয়াদি সংখ্যাগত সীমায় জোর কমানো (ভারত)।"
+    },
+    {
+     "en": "Supranational rules changed too. The EU used its escape clause in 2020-23 for the pandemic and the war in Ukraine, then reformed its framework in 2024: each country now follows its own multi-year net expenditure path over a four- or seven-year adjustment period, based on a common debt sustainability analysis with adverse scenarios and safeguards for debt sustainability and deficit resilience, alongside the excessive deficit procedure. The ECCU pushed the date for reaching its 60 percent of GDP debt limit back by five years to 2035; WAEMU's rules have been suspended since April 2020.",
+     "bn": "অতিজাতীয় বিধিও বদলেছে। মহামারি ও ইউক্রেন যুদ্ধের কারণে ইইউ ২০২০-২৩ সালে এস্কেপ ক্লজ ব্যবহার করে, তারপর ২০২৪ সালে কাঠামো সংস্কার করে: এখন প্রতিটি দেশ চার বা সাত বছরের সমন্বয়কালে নিজস্ব বহুবর্ষী নিট ব্যয়ের পথ অনুসরণ করে, যা অভিন্ন ঋণ টেকসইতা বিশ্লেষণ (DSA), প্রতিকূল দৃশ্যকল্প এবং ঋণ টেকসইতা ও ঘাটতি সহনশীলতার সুরক্ষাকবচের ওপর ভিত্তি করে; পাশাপাশি অতিরিক্ত ঘাটতি প্রক্রিয়া (excessive deficit procedure) থাকে। ECCU জিডিপির ৬০ শতাংশ ঋণসীমায় পৌঁছানোর সময় পাঁচ বছর পিছিয়ে ২০৩৫ করেছে; WAEMU-র বিধি এপ্রিল ২০২০ থেকে স্থগিত।"
+    },
+    {
+     "en": "Asia-Pacific gets a closer look. During 2020-22 the median deficit deviation in the region reached 7 percent of GDP; some countries stayed under their debt ceiling (Cambodia, Indonesia, Solomon Islands, Vietnam) while others raised it (Malaysia, Papua New Guinea, Thailand). Examples of rules: Indonesia and Malaysia use a 3 percent of GDP deficit ceiling and 60 percent debt ceiling (Malaysia adds a 3 percent development spending floor and a 25 percent cap on guarantees); Singapore balances the budget over the government's term and caps use of expected long-term investment returns at 50 percent; Vietnam sets separate deficit ceilings for central and local government plus a revenue floor. Pacific islands face extra hurdles: weak budget capacity, narrow economies, volatile grants, natural disasters and demographic pressures.",
+     "bn": "এশিয়া-প্যাসিফিক অঞ্চল আলাদা করে দেখা হয়। ২০২০-২২ সালে অঞ্চলে ঘাটতি বিচ্যুতির মধ্যমা জিডিপির ৭ শতাংশে পৌঁছায়; কিছু দেশ ঋণসীমার নিচে থাকে (কম্বোডিয়া, ইন্দোনেশিয়া, সলোমন দ্বীপপুঞ্জ, ভিয়েতনাম), আবার কেউ সীমা বাড়ায় (মালয়েশিয়া, পাপুয়া নিউগিনি, থাইল্যান্ড)। বিধির উদাহরণ: ইন্দোনেশিয়া ও মালয়েশিয়া জিডিপির ৩ শতাংশ ঘাটতিসীমা ও ৬০ শতাংশ ঋণসীমা ব্যবহার করে (মালয়েশিয়ার আরও আছে ৩ শতাংশ উন্নয়ন ব্যয়ের নিম্নসীমা ও গ্যারান্টির ২৫ শতাংশ ঊর্ধ্বসীমা); সিঙ্গাপুর সরকারের মেয়াদজুড়ে বাজেট ভারসাম্য রাখে এবং প্রত্যাশিত দীর্ঘমেয়াদি বিনিয়োগ আয়ের সর্বোচ্চ ৫০ শতাংশ ব্যয় করতে পারে; ভিয়েতনাম কেন্দ্রীয় ও স্থানীয় সরকারের জন্য আলাদা ঘাটতিসীমা ও রাজস্বের নিম্নসীমা রাখে। প্যাসিফিক দ্বীপদেশগুলোর বাড়তি বাধা: দুর্বল বাজেট সক্ষমতা, সংকীর্ণ অর্থনীতি, অস্থির অনুদান, প্রাকৃতিক দুর্যোগ ও জনমিতিক চাপ।"
+    },
+    {
+     "en": "Group exercise: in groups of five, participants downloaded the IMF Fiscal Rules Dataset and its technical manual, picked an Asia-Pacific country outside their own nationalities, and gave a five-minute assessment the next morning. The guiding questions: how strong is the rule on enforcement, flexibility, legal basis, monitoring and simplicity; has it been changed recently and how; and how well has the country complied?",
+     "bn": "দলগত অনুশীলন: পাঁচজনের দলে অংশগ্রহণকারীরা IMF Fiscal Rules Dataset ও এর টেকনিক্যাল ম্যানুয়াল নামিয়ে নিজেদের দেশের বাইরের একটি এশিয়া-প্যাসিফিক দেশ বেছে নেন এবং পরদিন সকালে পাঁচ মিনিটের মূল্যায়ন উপস্থাপন করেন। মূল প্রশ্ন: প্রয়োগ, নমনীয়তা, আইনি ভিত্তি, তদারকি ও সরলতার দিক থেকে বিধিটি কতটা শক্ত; সম্প্রতি এটি বদলেছে কি না, কীভাবে; আর দেশটি কতটা মেনে চলেছে?"
+    }
+   ],
+   "l": [
+    {
+     "en": "Deviations from limits peaked in COVID-19; escape clauses and suspensions were widely used.",
+     "bn": "কোভিড-১৯-এ সীমা থেকে বিচ্যুতি সর্বোচ্চ ছিল; এস্কেপ ক্লজ ও স্থগিতাদেশ ব্যাপকভাবে ব্যবহৃত হয়।"
+    },
+    {
+     "en": "More than two-thirds of rule-using countries changed their framework in 2020-24.",
+     "bn": "২০২০-২৪ সালে বিধিধারী দেশের দুই-তৃতীয়াংশের বেশি কাঠামো বদলেছে।"
+    },
+    {
+     "en": "Five response styles: maintain, exclude items, relax, recalibrate, or de-emphasise limits.",
+     "bn": "পাঁচ ধরনের প্রতিক্রিয়া: বহাল রাখা, খাত বাদ দেওয়া, শিথিল করা, পুনর্নির্ধারণ, বা সীমায় জোর কমানো।"
+    },
+    {
+     "en": "The 2024 EU reform uses country-specific multi-year expenditure paths with safeguards.",
+     "bn": "২০২৪-এর ইইউ সংস্কারে সুরক্ষাকবচসহ দেশভিত্তিক বহুবর্ষী ব্যয়পথ ব্যবহৃত হয়।"
+    },
+    {
+     "en": "In Asia-Pacific, a 3% deficit / 60% debt pair is common, with local twists.",
+     "bn": "এশিয়া-প্যাসিফিকে ৩% ঘাটতি / ৬০% ঋণের জোড়া সাধারণ, সঙ্গে স্থানীয় বৈচিত্র্য।"
+    }
+   ],
+   "src": [
+    {
+     "t": "Fiscal Rules and Fiscal Councils: Recent Trends and Revisions since the Pandemic (IMF WP 2025/198)",
+     "u": "https://www.imf.org/en/Publications/WP/Issues/2025/10/03/Fiscal-Rules-and-Fiscal-Councils-Recent-Trends-and-Revisions-since-the-Pandemic-570622"
+    },
+    {
+     "t": "Upgrading Fiscal Frameworks in Asia-Pacific (IMF Departmental Paper 2024/008)",
+     "u": "https://www.imf.org/en/Publications/Departmental-Papers-Policy-Papers/Issues/2024/09/13/Upgrading-Fiscal-Frameworks-in-Asia-Pacific-552523"
+    },
+    {
+     "t": "Fiscal Rules, Escape Clauses, and Large Shocks (IMF Special Series on COVID-19, 2020)",
+     "u": "https://imf.org/~/media/Files/Publications/covid19-special-notes/enspecial-series-on-covid19fiscal-rules-escape-clauses-and-large-shocks.ashx?la=en"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Designing effective rules: coverage, escape clauses and correction mechanisms",
+    "bn": "কার্যকর বিধির নকশা: আওতা, এস্কেপ ক্লজ ও সংশোধন ব্যবস্থা"
+   },
+   "from": "Day 2 slides, L-4; IMF note on escape clauses",
+   "p": [
+    {
+     "en": "The IMF's design principles call for a risk-based approach with simple, enforceable rules and flexibility through an escape clause. The ideal set-up pairs a medium-term fiscal anchor (for example a debt-to-GDP ratio) with one or more operational rules on annual aggregates (a ceiling on the balance or on total spending), calibrated so that following the operational rule delivers the anchor, and backed by a credible medium-term fiscal plan. Coverage should be broad: general government rather than only central government, so the rule matches what drives debt, and without carving out items such as investment (\"golden rules\").",
+     "bn": "IMF-এর নকশা-নীতি বলে: ঝুঁকিভিত্তিক পদ্ধতি, সরল ও প্রয়োগযোগ্য বিধি, আর এস্কেপ ক্লজের মাধ্যমে নমনীয়তা। আদর্শ কাঠামোয় একটি মধ্যমেয়াদি রাজস্ব নোঙর (fiscal anchor, যেমন ঋণ-জিডিপি অনুপাত) থাকে, সঙ্গে বার্ষিক সমষ্টির ওপর এক বা একাধিক পরিচালন বিধি (operational rule, যেমন ভারসাম্য বা মোট ব্যয়ের ঊর্ধ্বসীমা); পরিচালন বিধি এমনভাবে নির্ধারিত হয় যাতে তা মানলে নোঙরে পৌঁছানো যায়, আর পেছনে থাকে বিশ্বাসযোগ্য মধ্যমেয়াদি রাজস্ব পরিকল্পনা। আওতা হওয়া উচিত বিস্তৃত: শুধু কেন্দ্রীয় সরকার নয়, সাধারণ সরকার (general government), যাতে বিধি ঋণের প্রকৃত উৎসের সঙ্গে মেলে; আর বিনিয়োগের মতো খাত বাদ দেওয়া (\"গোল্ডেন রুল\") এড়ানো উচিত।"
+    },
+    {
+     "en": "Escape clauses let a government suspend a rule temporarily in exceptional times without destroying its credibility. A good clause specifies: a narrow, clearly defined set of triggers outside the government's control (natural disasters, national emergencies, severe recessions, wars), ideally with a measurable threshold; who can activate it (finance minister or cabinet, parliament, an independent fiscal institution, or a supranational body); how long it can last; and how and when the government must return to the rule, including publishing a plan. Examples from the slides: Colombia (up to three years, decided by its fiscal policy council), Germany (one year, parliamentary supermajority), Panama (natural disaster, emergency or growth below 2 percent, up to three years). The IMF COVID-19 note adds that deviations should be tied to the crisis response, approved by parliament, checked by an independent body, and communicated clearly.",
+     "bn": "এস্কেপ ক্লজ (escape clause) ব্যতিক্রমী সময়ে বিধির বিশ্বাসযোগ্যতা নষ্ট না করে সাময়িকভাবে তা স্থগিত রাখার সুযোগ দেয়। ভালো ক্লজে উল্লেখ থাকে: সরকারের নিয়ন্ত্রণের বাইরে থাকা সংকীর্ণ ও স্পষ্ট কিছু ট্রিগার (প্রাকৃতিক দুর্যোগ, জাতীয় জরুরি অবস্থা, তীব্র মন্দা, যুদ্ধ), সম্ভব হলে পরিমাপযোগ্য সীমাসহ; কে চালু করতে পারবে (অর্থমন্ত্রী বা মন্ত্রিসভা, সংসদ, স্বাধীন রাজস্ব প্রতিষ্ঠান বা অতিজাতীয় সংস্থা); কতদিন চলবে; এবং কীভাবে ও কবে বিধিতে ফিরতে হবে, পরিকল্পনা প্রকাশসহ। স্লাইডের উদাহরণ: কলম্বিয়া (সর্বোচ্চ তিন বছর, রাজস্ব নীতি পরিষদের সিদ্ধান্তে), জার্মানি (এক বছর, সংসদের বিশেষ সংখ্যাগরিষ্ঠতায়), পানামা (দুর্যোগ, জরুরি অবস্থা বা ২ শতাংশের নিচে প্রবৃদ্ধি; সর্বোচ্চ তিন বছর)। IMF-এর কোভিড-১৯ নোট যোগ করে: বিচ্যুতি সংকট মোকাবিলার সঙ্গে সম্পর্কিত হতে হবে, সংসদের অনুমোদন লাগবে, স্বাধীন সংস্থা যাচাই করবে এবং স্পষ্টভাবে জানাতে হবে।"
+    },
+    {
+     "en": "Correction mechanisms set out what the government must do when a rule is breached. Most countries use ex-post triggers (an actual deviation); a small but growing number use ex-ante or pre-emptive triggers, such as Spain's trigger when debt reaches 95 percent of its ceiling, or Brazil's ex-ante mechanism. Most simply require a return to the rule, but some (Germany, Switzerland, Costa Rica, Jamaica and others) require cumulative deviations to be offset. IMF research using a synthetic control method for six countries that adopted robust correction mechanisms (Armenia, Costa Rica, Cyprus, Czech Republic, Poland, Slovak Republic) found sovereign spreads fell by about 10 percent (around 30 basis points) after six months and over 25 percent (around 75 basis points) after a year, because such mechanisms anchor expectations about future balances.",
+     "bn": "সংশোধন ব্যবস্থা (correction mechanism) ঠিক করে, বিধি ভঙ্গ হলে সরকারকে কী করতে হবে। বেশির ভাগ দেশ ঘটনা-পরবর্তী (ex-post) ট্রিগার ব্যবহার করে, অর্থাৎ প্রকৃত বিচ্যুতি ঘটলে; অল্প কিন্তু বাড়তে থাকা সংখ্যক দেশ আগাম (ex-ante) ট্রিগার রাখে, যেমন ঋণ ঊর্ধ্বসীমার ৯৫ শতাংশে পৌঁছালে স্পেনের ট্রিগার, কিংবা ব্রাজিলের আগাম ব্যবস্থা। বেশির ভাগই শুধু বিধিতে ফেরার শর্ত দেয়, তবে কিছু দেশ (জার্মানি, সুইজারল্যান্ড, কোস্টারিকা, জ্যামাইকা প্রভৃতি) পুঞ্জীভূত বিচ্যুতিও পূরণ করতে বলে। শক্ত সংশোধন ব্যবস্থা নেওয়া ছয়টি দেশ (আর্মেনিয়া, কোস্টারিকা, সাইপ্রাস, চেক প্রজাতন্ত্র, পোল্যান্ড, স্লোভাক প্রজাতন্ত্র) নিয়ে সিনথেটিক কন্ট্রোল পদ্ধতির IMF গবেষণায় দেখা গেছে, ছয় মাসে সার্বভৌম স্প্রেড প্রায় ১০ শতাংশ (প্রায় ৩০ বেসিস পয়েন্ট) এবং এক বছরে ২৫ শতাংশের বেশি (প্রায় ৭৫ বেসিস পয়েন্ট) কমেছে, কারণ এমন ব্যবস্থা ভবিষ্যৎ ভারসাম্য নিয়ে প্রত্যাশা স্থির রাখে।"
+    },
+    {
+     "en": "To track whether design is improving, the IMF compiles a Fiscal Rule Strength Index from four criteria: legal basis, monitoring, enforcement and correction, and flexibility and resilience to shocks. The index has risen since 1990, with higher scores in advanced economies, though countries differ widely. Countries with stronger budget balance rules tend to show smaller deviations from their deficit limits; the link is statistically significant for advanced economies but not for emerging and developing economies.",
+     "bn": "নকশার উন্নতি হচ্ছে কি না তা মাপতে IMF চারটি মানদণ্ডে একটি Fiscal Rule Strength Index তৈরি করে: আইনি ভিত্তি, তদারকি, প্রয়োগ ও সংশোধন, এবং অভিঘাতের বিপরীতে নমনীয়তা ও সহনশীলতা। ১৯৯০ থেকে সূচকটি বেড়েছে, উন্নত দেশে স্কোর বেশি, যদিও দেশভেদে ব্যবধান অনেক। যেসব দেশের বাজেট ভারসাম্য বিধি শক্তিশালী, তাদের ঘাটতিসীমা থেকে বিচ্যুতি সাধারণত কম; সম্পর্কটি উন্নত দেশে পরিসংখ্যানগতভাবে তাৎপর্যপূর্ণ, তবে উদীয়মান ও উন্নয়নশীল দেশে নয়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Ideal design: a medium-term anchor plus an operational rule calibrated to it.",
+     "bn": "আদর্শ নকশা: একটি মধ্যমেয়াদি নোঙর, আর তার সঙ্গে সামঞ্জস্য রেখে নির্ধারিত পরিচালন বিধি।"
+    },
+    {
+     "en": "Cover general government and avoid exclusions such as golden rules.",
+     "bn": "সাধারণ সরকারকে আওতায় আনুন; গোল্ডেন রুলের মতো বাদ দেওয়া এড়ান।"
+    },
+    {
+     "en": "A good escape clause names triggers, the authority, the duration and the path back.",
+     "bn": "ভালো এস্কেপ ক্লজে ট্রিগার, কর্তৃপক্ষ, মেয়াদ ও ফেরার পথ উল্লেখ থাকে।"
+    },
+    {
+     "en": "Correction mechanisms can be ex-post or ex-ante, and may require offsetting cumulative deviations.",
+     "bn": "সংশোধন ব্যবস্থা ex-post বা ex-ante হতে পারে; পুঞ্জীভূত বিচ্যুতি পূরণের শর্তও থাকতে পারে।"
+    },
+    {
+     "en": "Robust correction mechanisms were followed by lower sovereign spreads (about 75 bp after one year).",
+     "bn": "শক্ত সংশোধন ব্যবস্থার পর সার্বভৌম স্প্রেড কমেছে (এক বছরে প্রায় ৭৫ বেসিস পয়েন্ট)।"
+    },
+    {
+     "en": "The Fiscal Rule Strength Index scores legal basis, monitoring, enforcement and flexibility.",
+     "bn": "Fiscal Rule Strength Index আইনি ভিত্তি, তদারকি, প্রয়োগ ও নমনীয়তার স্কোর দেয়।"
+    }
+   ],
+   "src": [
+    {
+     "t": "How to Select Fiscal Rules: A Primer (IMF How-To Note, 2018)",
+     "u": "https://www.imf.org/en/publications/fiscal-affairs-department-how-to-notes/issues/2018/03/15/how-to-select-fiscal-rules-a-primer-45552"
+    },
+    {
+     "t": "Fiscal Rules, Escape Clauses, and Large Shocks (IMF, 2020)",
+     "u": "https://imf.org/~/media/Files/Publications/covid19-special-notes/enspecial-series-on-covid19fiscal-rules-escape-clauses-and-large-shocks.ashx?la=en"
+    },
+    {
+     "t": "Fiscal Rules, Robust Correction Mechanisms, and Sovereign Spreads (IMF WP 2025/195)",
+     "u": "https://www.imf.org/en/publications/wp/issues/2025/09/26/fiscal-rules-robust-correction-mechanisms-and-sovereign-spreads-570557"
+    },
+    {
+     "t": "Second-Generation Fiscal Rules (IMF SDN 2018/004)",
+     "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2018/04/12/Second-Generation-Fiscal-Rules-Balancing-Simplicity-Flexibility-and-Enforceability-45131"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Choosing the fiscal anchor and the operational rules",
+    "bn": "রাজস্ব নোঙর ও পরিচালন বিধি বাছাই"
+   },
+   "from": "Day 2 slides, L-4; How to Select Fiscal Rules",
+   "p": [
+    {
+     "en": "A fiscal anchor should be observable, easy to communicate and tied to debt sustainability risk. There is no one-size-fits-all: it must fit the country's circumstances and institutional capacity, and the operational rules must be set consistently with it. The debt-to-GDP ratio is the most common anchor (used by 102 countries in the IMF dataset): it is easy to explain and directly linked to debt risk, but the maximum sustainable level is hard to pin down and it is less practical at very high debt. Net financial assets suit resource-rich countries (example: Azerbaijan). A budget balance over the medium term is under direct government control and practical for high-debt countries, but it is only linked to debt risk if it is calibrated with a debt sustainability analysis.",
+     "bn": "রাজস্ব নোঙর হওয়া উচিত পর্যবেক্ষণযোগ্য, সহজে বোঝানো যায় এমন এবং ঋণ টেকসইতার ঝুঁকির সঙ্গে যুক্ত। সবার জন্য এক মাপ নেই: দেশের পরিস্থিতি ও প্রাতিষ্ঠানিক সক্ষমতার সঙ্গে মিলতে হবে, আর পরিচালন বিধিগুলোকে এর সঙ্গে সামঞ্জস্যপূর্ণ হতে হবে। সবচেয়ে প্রচলিত নোঙর ঋণ-জিডিপি অনুপাত (IMF ডেটাসেটে ১০২টি দেশ ব্যবহার করে): ব্যাখ্যা সহজ এবং ঋণঝুঁকির সঙ্গে সরাসরি যুক্ত, তবে সর্বোচ্চ টেকসই মাত্রা নির্ণয় কঠিন এবং খুব উচ্চ ঋণে কম কার্যকর। সম্পদসমৃদ্ধ দেশের জন্য নিট আর্থিক সম্পদ (net financial assets) উপযোগী (উদাহরণ: আজারবাইজান)। মধ্যমেয়াদি বাজেট ভারসাম্য সরকারের সরাসরি নিয়ন্ত্রণে এবং উচ্চ ঋণের দেশে কার্যকর, তবে DSA দিয়ে নির্ধারণ না করলে ঋণঝুঁকির সঙ্গে এর সংযোগ থাকে না।"
+    },
+    {
+     "en": "Other candidates have bigger drawbacks. Sovereign spreads are market-based and reflect expected policy and risk, but many countries lack liquid bond markets and spreads swing widely. Interest expense (debt servicing capacity) is simple and can suit low-income countries, but it lags behind risk. More complex fiscal standards bring in long-term sustainability but are hard to communicate and sensitive to assumptions. The slides' checklist marks spreads and fiscal standards as \"not generally recommended\", and notes that weaker anchors need to be backed by a strong MTFF with multi-year expenditure ceilings.",
+     "bn": "অন্য বিকল্পগুলোর দুর্বলতা বেশি। সার্বভৌম স্প্রেড বাজারভিত্তিক এবং প্রত্যাশিত নীতি ও ঝুঁকি প্রতিফলিত করে, কিন্তু অনেক দেশে তরল বন্ড বাজার নেই, আর স্প্রেড অনেক ওঠানামা করে। সুদ ব্যয় (ঋণ পরিশোধ সক্ষমতা) সরল এবং নিম্ন আয়ের দেশে কাজে আসতে পারে, তবে এটি ঝুঁকির পেছনে চলে (lagging)। জটিল ফিসক্যাল স্ট্যান্ডার্ড দীর্ঘমেয়াদি টেকসইতা বিবেচনা করে, কিন্তু বোঝানো কঠিন এবং অনুমানের ওপর সংবেদনশীল। স্লাইডের চেকলিস্টে স্প্রেড ও ফিসক্যাল স্ট্যান্ডার্ডকে \"সাধারণত সুপারিশকৃত নয়\" বলা হয়েছে, আর দুর্বল নোঙরের পেছনে বহুবর্ষী ব্যয়সীমাসহ শক্ত MTFF থাকা দরকার।"
+    },
+    {
+     "en": "Operational rules each have pros and cons. An expenditure rule gives clear guidance, is less procyclical and easy to monitor, but is not directly tied to debt, can distort spending composition when exclusions are allowed, and can weaken the push to raise revenue. A nominal budget balance rule is simple and directly linked to debt, but can force cuts in recessions and let windfalls be spent in booms; it also tends to fall on capital spending, which is politically easier to cut. A structural balance rule corrects for the cycle and one-offs, so it stabilises better, but it relies on unobservable estimates of the output gap that are often revised; in the EU, real-time output gaps were underestimated, overstating structural balances by about 0.5 percent of potential output on average.",
+     "bn": "প্রতিটি পরিচালন বিধির সুবিধা-অসুবিধা আছে। ব্যয় বিধি স্পষ্ট দিকনির্দেশনা দেয়, কম প্রোসাইক্লিক্যাল এবং সহজে তদারকি করা যায়; তবে ঋণের সঙ্গে সরাসরি যুক্ত নয়, ছাড় থাকলে ব্যয়ের গঠন বিকৃত করতে পারে এবং রাজস্ব বাড়ানোর তাগিদ কমাতে পারে। নামিক বাজেট ভারসাম্য বিধি সরল এবং ঋণের সঙ্গে সরাসরি যুক্ত, কিন্তু মন্দায় ব্যয় কমাতে বাধ্য করতে পারে আর সুসময়ে বাড়তি আয় খরচের সুযোগ দেয়; এর চাপ প্রায়ই মূলধনী ব্যয়ে পড়ে, যা রাজনৈতিকভাবে কাটা সহজ। কাঠামোগত ভারসাম্য বিধি (structural balance rule) চক্র ও এককালীন ব্যবস্থার প্রভাব বাদ দেয়, তাই স্থিতিশীলকরণে ভালো, কিন্তু অপর্যবেক্ষণযোগ্য আউটপুট গ্যাপ অনুমানের ওপর নির্ভর করে, যা প্রায়ই সংশোধিত হয়; ইইউ-তে তাৎক্ষণিক আউটপুট গ্যাপ কম ধরা হয়েছিল, ফলে কাঠামোগত ভারসাম্য গড়ে সম্ভাব্য উৎপাদনের প্রায় ০.৫ শতাংশ বেশি দেখানো হয়েছিল।"
+    },
+    {
+     "en": "The How to Select Fiscal Rules note offers a three-step method: first find rules that minimise trade-offs (the EU, for example, moved from a nominal to a cyclically adjusted balance rule and later added an expenditure benchmark); then weigh country preferences (a high-debt country might favour sustainability, a country with weak financial management might favour operational guidance); and finally consider combining rules, while avoiding an over-determined system, overlapping targets on the same aggregate, and a set too complex to explain. Debt rules should serve as anchors, not as operational rules.",
+     "bn": "How to Select Fiscal Rules নোট তিন ধাপের পদ্ধতি দেয়: প্রথমে এমন বিধি খোঁজা যা আপসের প্রয়োজন কমায় (যেমন ইইউ নামিক থেকে চক্র-সমন্বিত ভারসাম্য বিধিতে যায়, পরে ব্যয়ের মানদণ্ড যোগ করে); তারপর দেশের অগ্রাধিকার বিবেচনা (উচ্চ ঋণের দেশ টেকসইতায়, দুর্বল আর্থিক ব্যবস্থাপনার দেশ কার্যকর দিকনির্দেশনায় জোর দিতে পারে); শেষে একাধিক বিধি একসঙ্গে বিবেচনা, তবে অতিনির্ধারিত (over-determined) ব্যবস্থা, একই সমষ্টির ওপর পরস্পরবিরোধী লক্ষ্য এবং ব্যাখ্যার অযোগ্য জটিলতা এড়িয়ে। ঋণ বিধি নোঙর হিসেবে কাজ করবে, পরিচালন বিধি হিসেবে নয়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Debt-to-GDP is the most widely applicable anchor; net financial assets suit resource-rich countries.",
+     "bn": "ঋণ-জিডিপি সবচেয়ে বহুল প্রযোজ্য নোঙর; সম্পদসমৃদ্ধ দেশে নিট আর্থিক সম্পদ উপযোগী।"
+    },
+    {
+     "en": "Spreads and complex fiscal standards are generally not recommended as anchors.",
+     "bn": "স্প্রেড ও জটিল ফিসক্যাল স্ট্যান্ডার্ড সাধারণত নোঙর হিসেবে সুপারিশকৃত নয়।"
+    },
+    {
+     "en": "Expenditure rules: clear and less procyclical, but not directly tied to debt.",
+     "bn": "ব্যয় বিধি: স্পষ্ট ও কম প্রোসাইক্লিক্যাল, তবে ঋণের সঙ্গে সরাসরি যুক্ত নয়।"
+    },
+    {
+     "en": "Nominal balance rules: simple and debt-linked, but can be procyclical.",
+     "bn": "নামিক ভারসাম্য বিধি: সরল ও ঋণ-সংযুক্ত, তবে প্রোসাইক্লিক্যাল হতে পারে।"
+    },
+    {
+     "en": "Structural balance rules stabilise better but depend on revised output-gap estimates.",
+     "bn": "কাঠামোগত ভারসাম্য বিধি ভালো স্থিতিশীল করে, তবে সংশোধনযোগ্য আউটপুট গ্যাপ অনুমানের ওপর নির্ভরশীল।"
+    },
+    {
+     "en": "Combine few rules; avoid overlap and over-determination.",
+     "bn": "অল্প বিধি একসঙ্গে রাখুন; পারস্পরিক অধিক্রমণ ও অতিনির্ধারণ এড়ান।"
+    }
+   ],
+   "src": [
+    {
+     "t": "How to Select Fiscal Rules: A Primer (IMF How-To Note, 2018)",
+     "u": "https://www.imf.org/en/publications/fiscal-affairs-department-how-to-notes/issues/2018/03/15/how-to-select-fiscal-rules-a-primer-45552"
+    },
+    {
+     "t": "Fiscal Guardrails against High Debt and Looming Spending Pressures (IMF SDN 2025/004)",
+     "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2025/09/22/Fiscal-Guardrails-against-High-Debt-and-Looming-Spending-Pressures-569841"
+    },
+    {
+     "t": "The Return to Fiscal Rules (IMF SDN 2022/002)",
+     "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2022/10/11/The-Return-to-Fiscal-Rules-523709"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Calibrating rules: debt limits, debt-carrying capacity and debt-at-risk",
+    "bn": "বিধি নির্ধারণ (calibration): ঋণসীমা, ঋণ বহন সক্ষমতা ও ঝুঁকিতে থাকা ঋণ"
+   },
+   "from": "Day 2 slides, L-5; How to Calibrate Fiscal Rules",
+   "p": [
+    {
+     "en": "Calibration means choosing the numbers. The IMF uses a risk-based approach: set the debt anchor well below the level at which debt becomes dangerous, so that there is a safety buffer against shocks to growth, inflation, commodity revenue and the realisation of contingent liabilities; then set operational limits that keep debt at or below the anchor with high probability over the medium term. Calibration should be comprehensive (all rules consistent with each other), sequenced (debt anchor first, then the cyclically adjusted deficit ceiling, then the nominal deficit ceiling, then any expenditure ceiling), prudent (allowing for fiscal risks), and updated regularly but not too often.",
+     "bn": "Calibration মানে সংখ্যাগুলো বাছাই করা। IMF ঝুঁকিভিত্তিক পদ্ধতি ব্যবহার করে: ঋণ যে মাত্রায় বিপজ্জনক হয়ে ওঠে, তার যথেষ্ট নিচে ঋণ-নোঙর রাখা, যাতে প্রবৃদ্ধি, মূল্যস্ফীতি, পণ্য-রাজস্বের অভিঘাত এবং সম্ভাব্য দায় (contingent liabilities) বাস্তবায়নের বিপরীতে নিরাপত্তা-মজুত থাকে; তারপর এমন পরিচালন সীমা ঠিক করা, যাতে মধ্যমেয়াদে উচ্চ সম্ভাবনায় ঋণ নোঙরে বা তার নিচে থাকে। নির্ধারণ হতে হবে পূর্ণাঙ্গ (সব বিধি পরস্পর সামঞ্জস্যপূর্ণ), ধারাবাহিক (প্রথমে ঋণ-নোঙর, তারপর চক্র-সমন্বিত ঘাটতিসীমা, তারপর নামিক ঘাটতিসীমা, তারপর ব্যয়সীমা), সতর্ক (রাজস্ব ঝুঁকি বিবেচনায়) এবং নিয়মিত হালনাগাদ, তবে খুব ঘন ঘন নয়।"
+    },
+    {
+     "en": "Where does the danger line (the debt limit) come from? Options include looking at past episodes of debt distress, using IMF debt sustainability benchmarks for each country group, using evidence on when high debt slows growth, or estimating it from models. One model-based approach finds the maximum fiscal deficit a country can sustain for a long time. Another, the P-theory work by Cao and co-authors (2025), gives two tractable formulas for maximum sustainable debt, driven by tax capacity, tax distortion and government spending, the risk-free rate, growth, the probability of debt surges, hedging costs, the cost of default and the convenience yield. Its toolkit shows debt capacity varies a lot across countries and over time, and is sensitive to the global risk-free rate and spending.",
+     "bn": "বিপদসীমা (ঋণসীমা) কোথা থেকে আসে? বিকল্প হলো: অতীতের ঋণসংকটের ঘটনা পর্যালোচনা, প্রতিটি দেশগোষ্ঠীর জন্য IMF-এর ঋণ টেকসইতার মানদণ্ড ব্যবহার, উচ্চ ঋণ কখন প্রবৃদ্ধি ধীর করে সে প্রমাণ ব্যবহার, অথবা মডেল দিয়ে অনুমান। একটি মডেলভিত্তিক পদ্ধতি দেখে, কোনো দেশ দীর্ঘ সময় ধরে সর্বোচ্চ কত ঘাটতি টানতে পারে। আরেকটি, Cao ও সহলেখকদের (২০২৫) P-theory কাজ, সর্বোচ্চ টেকসই ঋণের দুটি সহজ সূত্র দেয়, যা কর সক্ষমতা, করের বিকৃতি, সরকারি ব্যয়, ঝুঁকিমুক্ত সুদহার, প্রবৃদ্ধি, ঋণ হঠাৎ বাড়ার সম্ভাবনা, হেজিং ব্যয়, খেলাপির ব্যয় ও convenience yield-এর ওপর নির্ভর করে। এর টুলকিট দেখায়, ঋণ বহন সক্ষমতা দেশভেদে ও সময়ভেদে অনেক আলাদা এবং বৈশ্বিক ঝুঁকিমুক্ত সুদহার ও ব্যয়ের ওপর সংবেদনশীল।"
+    },
+    {
+     "en": "Uncertainty matters as much as the central forecast. Debt projections have an optimism bias: across 1990-2021, debt three years ahead turned out about 6 percentage points of GDP higher than projected. The Debt-at-Risk framework (Furceri and co-authors, 2025) uses panel quantile regressions to estimate the whole distribution of future debt one to five years ahead, conditional on economic, financial and political variables, so policymakers can see a severe but plausible outcome, compare risks across countries and over time, and use it as an early warning tool. Adverse financial and political conditions widen the upper tail. The April 2026 Fiscal Monitor puts global debt-at-risk for 2028 at about 117 percent of GDP, nearly 20 points above the baseline projection.",
+     "bn": "কেন্দ্রীয় পূর্বাভাসের মতোই অনিশ্চয়তাও গুরুত্বপূর্ণ। ঋণ প্রক্ষেপণে আশাবাদী পক্ষপাত থাকে: ১৯৯০-২০২১ সময়ে তিন বছর পরের ঋণ প্রক্ষেপণের চেয়ে গড়ে জিডিপির প্রায় ৬ শতাংশ-পয়েন্ট বেশি হয়েছে। Debt-at-Risk কাঠামো (Furceri ও সহলেখক, ২০২৫) প্যানেল কোয়ান্টাইল রিগ্রেশন দিয়ে অর্থনৈতিক, আর্থিক ও রাজনৈতিক চলকের ভিত্তিতে এক থেকে পাঁচ বছর পরের ঋণের পুরো বণ্টন অনুমান করে, ফলে নীতিনির্ধারকেরা গুরুতর কিন্তু সম্ভাব্য পরিণতি দেখতে, দেশ ও সময়ভেদে ঝুঁকি তুলনা করতে এবং আগাম সতর্কসংকেত হিসেবে ব্যবহার করতে পারেন। প্রতিকূল আর্থিক ও রাজনৈতিক অবস্থা বণ্টনের ওপরের প্রান্ত প্রশস্ত করে। এপ্রিল ২০২৬ ফিসক্যাল মনিটর অনুযায়ী ২০২৮ সালের বৈশ্বিক debt-at-risk জিডিপির প্রায় ১১৭ শতাংশ, যা মূল প্রক্ষেপণের চেয়ে প্রায় ২০ পয়েন্ট বেশি।"
+    },
+    {
+     "en": "From the anchor, the operational rule is backed out. The cyclically adjusted deficit ceiling is the constant deficit that brings debt to the target, using current debt, the balance, and long-run interest and growth rates (the interest-growth differential, r minus g, is key). The nominal ceiling then adds a safety margin so it is not breached in a normal downturn: overall deficit ceiling = cyclically adjusted deficit ceiling minus (budget semi-elasticity x the largest expected negative output gap). The EU example: 3 percent = 0.5 percent - 0.5 x (-5 percent). Rules can also be compared quantitatively through counterfactual simulations of the past, forward-looking scenarios, or stochastic simulations with shocks drawn from a VAR.",
+     "bn": "নোঙর থেকে পরিচালন বিধি বের করা হয়। চক্র-সমন্বিত ঘাটতিসীমা হলো সেই স্থির ঘাটতি, যা বর্তমান ঋণ, ভারসাম্য এবং দীর্ঘমেয়াদি সুদ ও প্রবৃদ্ধির হার ব্যবহার করে ঋণকে লক্ষ্যে নিয়ে যায় (সুদ-প্রবৃদ্ধি ব্যবধান, r বিয়োগ g, মূল বিষয়)। এরপর নামিক সীমায় নিরাপত্তা-মার্জিন যোগ হয়, যাতে স্বাভাবিক মন্দায় তা ভঙ্গ না হয়: সামগ্রিক ঘাটতিসীমা = চক্র-সমন্বিত ঘাটতিসীমা বিয়োগ (বাজেটের semi-elasticity × প্রত্যাশিত সর্বোচ্চ ঋণাত্মক আউটপুট গ্যাপ)। ইইউ উদাহরণ: ৩ শতাংশ = ০.৫ শতাংশ − ০.৫ × (−৫ শতাংশ)। বিধিগুলো সংখ্যাগতভাবেও তুলনা করা যায়: অতীতের কাল্পনিক (counterfactual) সিমুলেশন, সামনের দৃশ্যকল্প বিশ্লেষণ, অথবা VAR থেকে নেওয়া অভিঘাতসহ স্টোকাস্টিক সিমুলেশনের মাধ্যমে।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Set the debt anchor below the debt limit, leaving a safety buffer.",
+     "bn": "ঋণসীমার নিচে ঋণ-নোঙর রাখুন, নিরাপত্তা-মজুত রেখে।"
+    },
+    {
+     "en": "Sequence: debt anchor, then cyclically adjusted deficit, nominal deficit, expenditure ceiling.",
+     "bn": "ক্রম: ঋণ-নোঙর, তারপর চক্র-সমন্বিত ঘাটতি, নামিক ঘাটতি, ব্যয়সীমা।"
+    },
+    {
+     "en": "Debt limits can come from distress history, DSA benchmarks or models such as P-theory.",
+     "bn": "ঋণসীমা আসতে পারে সংকটের ইতিহাস, DSA মানদণ্ড বা P-theory-এর মতো মডেল থেকে।"
+    },
+    {
+     "en": "Debt projections are optimistic: about 6 pp of GDP too low three years out.",
+     "bn": "ঋণ প্রক্ষেপণ আশাবাদী: তিন বছর পরে প্রায় ৬ শতাংশ-পয়েন্ট কম ধরা হয়।"
+    },
+    {
+     "en": "Debt-at-Risk measures the upper tail of future debt; global 2028 DaR is about 117% of GDP.",
+     "bn": "Debt-at-Risk ভবিষ্যৎ ঋণের ঊর্ধ্বপ্রান্ত মাপে; ২০২৮-এর বৈশ্বিক DaR জিডিপির প্রায় ১১৭%।"
+    },
+    {
+     "en": "Nominal deficit ceiling = structural ceiling minus a cyclical safety margin.",
+     "bn": "নামিক ঘাটতিসীমা = কাঠামোগত সীমা বিয়োগ চক্রজনিত নিরাপত্তা-মার্জিন।"
+    }
+   ],
+   "src": [
+    {
+     "t": "How to Calibrate Fiscal Rules: A Primer (IMF How-To Note, 2018)",
+     "u": "https://www.imf.org/en/publications/fiscal-affairs-department-how-to-notes/issues/2018/03/15/how-to-calibrate-fiscal-rules-a-primer-45551"
+    },
+    {
+     "t": "Maximum Sustainable Debt Across Countries: An Assessment Using P-Theory (IMF WP 2025/223)",
+     "u": "https://www.imf.org/en/publications/wp/issues/2025/10/31/maximum-sustainable-debt-across-countries-an-assessment-using-p-theory-571478"
+    },
+    {
+     "t": "Debt-at-Risk (IMF WP 2025/086)",
+     "u": "https://www.imf.org/en/publications/wp/issues/2025/05/05/debt-at-risk-566595"
+    },
+    {
+     "t": "IMF Fiscal Monitor, April 2026, Chapter 1",
+     "u": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/ch1.pdf"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Workshop: calibrating a debt anchor and a deficit rule",
+    "bn": "কর্মশালা: ঋণ-নোঙর ও ঘাটতি বিধি নির্ধারণ"
+   },
+   "from": "Workshops W-1 to W-3 (calibration templates and manual)",
+   "p": [
+    {
+     "en": "Three workshop sessions put calibration into practice using IMF tools: an Excel template that feeds an EViews program for the debt anchor, and an Excel template for the deficit rule. Step one calibrated a debt anchor for an emerging market under \"Method 1\", used when the debt limit is already known. The program estimates the joint distribution of past shocks to growth, interest rates, the exchange rate and the primary balance, simulates many debt paths (1,000 or more is recommended) over a six-year horizon, and finds the starting debt level from which debt stays below the limit except in a chosen share of cases (5 to 15 percent is recommended). Results are shown as fan charts, one starting from the anchor and one from today's actual debt.",
+     "bn": "তিনটি কর্মশালায় IMF-এর উপকরণ দিয়ে calibration হাতে-কলমে করা হয়: ঋণ-নোঙরের জন্য একটি Excel টেমপ্লেট, যা EViews প্রোগ্রামে তথ্য দেয়, আর ঘাটতি বিধির জন্য একটি Excel টেমপ্লেট। প্রথম ধাপে \"Method 1\" দিয়ে একটি উদীয়মান অর্থনীতির ঋণ-নোঙর নির্ধারণ করা হয়, যা ঋণসীমা আগে জানা থাকলে ব্যবহৃত হয়। প্রোগ্রামটি প্রবৃদ্ধি, সুদহার, বিনিময়হার ও প্রাথমিক ভারসাম্যের অতীত অভিঘাতের যৌথ বণ্টন অনুমান করে, ছয় বছরের দিগন্তে অনেকগুলো ঋণপথ সিমুলেট করে (১,০০০ বা তার বেশি সুপারিশকৃত), এবং এমন প্রারম্ভিক ঋণমাত্রা খোঁজে যেখান থেকে নির্বাচিত সামান্য অংশ ছাড়া (৫ থেকে ১৫ শতাংশ সুপারিশকৃত) ঋণ সীমার নিচে থাকে। ফলাফল ফ্যান চার্টে দেখানো হয়: একটি নোঙর থেকে শুরু, আরেকটি আজকের প্রকৃত ঋণ থেকে।"
+    },
+    {
+     "en": "Participants compared anchors under different probabilities of breaching the limit and different numbers of simulations, and under three ways of modelling the primary balance: an estimated fiscal reaction function based on past behaviour (for emerging markets, a cross-country estimate from 25 economies); an ad-hoc path such as WEO projections; or a normative reaction function that is recalibrated so debt converges to a chosen long-run target. The manual also explains options such as a fat-tailed Student-t distribution for tail risk, adding an estimate of contingent liabilities, and handling foreign-currency and concessional debt.",
+     "bn": "অংশগ্রহণকারীরা সীমা ভঙ্গের ভিন্ন সম্ভাবনা ও ভিন্ন সংখ্যক সিমুলেশনে নোঙর তুলনা করেন, এবং প্রাথমিক ভারসাম্য মডেল করার তিনটি উপায়ে: অতীত আচরণভিত্তিক অনুমিত fiscal reaction function (উদীয়মান অর্থনীতির জন্য ২৫টি দেশের আন্তঃদেশীয় অনুমান); WEO প্রক্ষেপণের মতো নির্দিষ্ট পথ; অথবা এমনভাবে পুনর্নির্ধারিত নির্দেশমূলক (normative) reaction function, যাতে ঋণ বাছাই করা দীর্ঘমেয়াদি লক্ষ্যে মিলে যায়। ম্যানুয়ালে আরও বিকল্প আছে, যেমন প্রান্তিক ঝুঁকির জন্য মোটা-লেজ Student-t বণ্টন, সম্ভাব্য দায়ের অনুমান যোগ করা, এবং বৈদেশিক মুদ্রা ও রেয়াতি ঋণ বিবেচনা।"
+    },
+    {
+     "en": "Step two turned the anchor into a budget balance rule using four approaches. Illustrative example from the template (current debt 70 percent of GDP, target 60 percent, long-run nominal interest rate 3 percent, nominal growth 5 percent, current overall balance -5 percent): (1) converging only in the long term allows a constant overall deficit of about 2.9 percent, but debt falls only to about 65 percent after 15 years; (2) reaching 60 percent within 15 years needs a constant deficit of about 2.4 percent; (3) doing so after a five-year phase-in ends with a deficit of about 2.1 percent; (4) building room for ageing costs that start later (0.2 percent of GDP more each year) requires starting at about 1.5 percent. The lesson: faster convergence and future spending pressures both call for tighter limits now.",
+     "bn": "দ্বিতীয় ধাপে চারটি পদ্ধতিতে নোঙরকে বাজেট ভারসাম্য বিধিতে রূপান্তর করা হয়। টেমপ্লেটের দৃষ্টান্তমূলক উদাহরণ (বর্তমান ঋণ জিডিপির ৭০ শতাংশ, লক্ষ্য ৬০ শতাংশ, দীর্ঘমেয়াদি নামিক সুদহার ৩ শতাংশ, নামিক প্রবৃদ্ধি ৫ শতাংশ, বর্তমান সামগ্রিক ভারসাম্য −৫ শতাংশ): (১) শুধু দীর্ঘমেয়াদে মিলনের লক্ষ্যে প্রায় ২.৯ শতাংশ স্থির ঘাটতি চলে, কিন্তু ১৫ বছরে ঋণ কমে মাত্র প্রায় ৬৫ শতাংশে; (২) ১৫ বছরে ৬০ শতাংশে পৌঁছাতে প্রায় ২.৪ শতাংশ স্থির ঘাটতি লাগে; (৩) পাঁচ বছরের ক্রমান্বয় সমন্বয়ের পর একই লক্ষ্যে ঘাটতি দাঁড়ায় প্রায় ২.১ শতাংশে; (৪) পরে শুরু হওয়া বার্ধক্যজনিত ব্যয়ের (প্রতি বছর জিডিপির ০.২ শতাংশ বেশি) জায়গা রাখতে শুরুতেই প্রায় ১.৫ শতাংশে নামতে হয়। শিক্ষা: দ্রুত মিলন ও ভবিষ্যৎ ব্যয়চাপ উভয়ই আজ কঠোর সীমা দাবি করে।"
+    },
+    {
+     "en": "Why does a constant deficit stabilise debt? With nominal growth g, debt stays constant when the overall deficit equals d x g/(1+g); at 60 percent debt and 5 percent growth that is about 2.86 percent of GDP, which is why approach 1 lands near 2.9 percent. Participants who finished early could repeat the anchor exercise for an advanced economy (quarterly data) or a low-income country, where concessional debt and terms-of-trade shocks matter more.",
+     "bn": "স্থির ঘাটতি কেন ঋণ স্থিতিশীল করে? নামিক প্রবৃদ্ধি g হলে, সামগ্রিক ঘাটতি d × g/(১+g)-এর সমান হলে ঋণ অনুপাত স্থির থাকে; ৬০ শতাংশ ঋণ ও ৫ শতাংশ প্রবৃদ্ধিতে তা জিডিপির প্রায় ২.৮৬ শতাংশ, তাই প্রথম পদ্ধতির ফল প্রায় ২.৯ শতাংশ। যাঁরা আগে শেষ করেন, তাঁরা উন্নত অর্থনীতির (ত্রৈমাসিক তথ্য) বা নিম্ন আয়ের দেশের জন্য নোঙর অনুশীলনটি আবার করতে পারেন, যেখানে রেয়াতি ঋণ ও বাণিজ্য-শর্তের অভিঘাত বেশি গুরুত্বপূর্ণ।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Method 1 finds the debt anchor by stochastic simulation when the debt limit is known.",
+     "bn": "ঋণসীমা জানা থাকলে Method 1 স্টোকাস্টিক সিমুলেশনে ঋণ-নোঙর খোঁজে।"
+    },
+    {
+     "en": "Choose a breach probability (5-15% recommended) and at least 1,000 simulations.",
+     "bn": "সীমা ভঙ্গের সম্ভাবনা (৫-১৫% সুপারিশকৃত) ও অন্তত ১,০০০ সিমুলেশন বেছে নিন।"
+    },
+    {
+     "en": "Three primary-balance options: estimated reaction function, ad-hoc path, normative reaction function.",
+     "bn": "প্রাথমিক ভারসাম্যের তিন বিকল্প: অনুমিত reaction function, নির্দিষ্ট পথ, নির্দেশমূলক reaction function।"
+    },
+    {
+     "en": "Four deficit-rule approaches: long-run, by a date, after a transition, with a buffer for ageing.",
+     "bn": "ঘাটতি বিধির চার পদ্ধতি: দীর্ঘমেয়াদি, নির্দিষ্ট তারিখে, ক্রমান্বয় সমন্বয়ের পর, বার্ধক্যের মজুতসহ।"
+    },
+    {
+     "en": "Illustrative: 70% to 60% debt in 15 years needs about a 2.4% of GDP deficit ceiling.",
+     "bn": "দৃষ্টান্ত: ১৫ বছরে ৭০% থেকে ৬০% ঋণে নামতে প্রায় ২.৪% ঘাটতিসীমা লাগে।"
+    }
+   ],
+   "src": [
+    {
+     "t": "How to Calibrate Fiscal Rules: A Primer (IMF How-To Note, 2018)",
+     "u": "https://www.imf.org/en/publications/fiscal-affairs-department-how-to-notes/issues/2018/03/15/how-to-calibrate-fiscal-rules-a-primer-45551"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Fiscal rules in resource-rich countries",
+    "bn": "সম্পদসমৃদ্ধ দেশে রাজস্ব বিধি"
+   },
+   "from": "Day 3 slides, L-6",
+   "p": [
+    {
+     "en": "Resource-rich countries need special care because commodity revenue behaves differently from ordinary tax revenue. Price shocks are larger and more persistent than normal business-cycle shocks, commodity revenue is often a large share of the budget, and non-renewable resources run out (and some, like oil and gas, may become obsolete). That raises questions of intergenerational fairness. Large resource rents can also hurt growth through Dutch disease and worsen governance problems.",
+     "bn": "সম্পদসমৃদ্ধ দেশে বিশেষ সতর্কতা লাগে, কারণ পণ্যজাত (commodity) রাজস্ব সাধারণ কর রাজস্বের মতো আচরণ করে না। দামের অভিঘাত সাধারণ ব্যবসাচক্রের অভিঘাতের চেয়ে বড় ও দীর্ঘস্থায়ী, বাজেটে এর অংশ প্রায়ই বিশাল, আর অনবায়নযোগ্য সম্পদ ফুরিয়ে যায় (তেল-গ্যাসের মতো কিছু সম্পদ অপ্রাসঙ্গিকও হয়ে যেতে পারে)। এতে প্রজন্মান্তর ন্যায্যতার প্রশ্ন ওঠে। বড় সম্পদ-রেন্ট ডাচ ডিজিজের (Dutch disease) মাধ্যমে প্রবৃদ্ধির ক্ষতি করতে এবং সুশাসনের সমস্যা বাড়াতে পারে।"
+    },
+    {
+     "en": "Rules there pursue four aims: stabilising the economy and reducing procyclicality, insuring against large and persistent shocks, ensuring sustainability and fairness between generations, and limiting Dutch disease by managing how windfalls enter the budget. A practical point is that financial assets and debt are not the same: assets earn different returns and differ in liquidity, so only liquid assets that can be used to finance the budget when needed count as a real buffer. Spare borrowing room is another kind of buffer.",
+     "bn": "সেখানে বিধির চার লক্ষ্য: অর্থনীতি স্থিতিশীল করা ও প্রোসাইক্লিক্যাল আচরণ কমানো, বড় ও দীর্ঘস্থায়ী অভিঘাতের বিপরীতে বিমা, টেকসইতা ও প্রজন্মান্তর ন্যায্যতা নিশ্চিত করা, এবং বাড়তি আয় কীভাবে বাজেটে আসবে তা নিয়ন্ত্রণ করে ডাচ ডিজিজ সীমিত রাখা। একটি ব্যবহারিক বিষয়: আর্থিক সম্পদ আর ঋণ এক নয়; সম্পদের আয় ও তারল্য ভিন্ন, তাই প্রয়োজনে বাজেট অর্থায়নে ব্যবহারযোগ্য তরল সম্পদই প্রকৃত মজুত। অব্যবহৃত ঋণগ্রহণ-সক্ষমতাও আরেক ধরনের মজুত।"
+    },
+    {
+     "en": "One traditional approach is the fiscal sustainability framework: the anchor is stable net wealth (financial assets minus debt, plus the discounted value of resources still in the ground), and the operational rule is a target for the non-resource primary balance as a share of non-resource GDP, set at the level that would keep net wealth at today's level. Its weak points are long-term price assumptions and the risk when net financial assets are low. Newer IMF work (Eyraud, Gbohoui and Medas, 2023) instead focuses on building buffers as insurance: an anchor set as a floor on net financial assets expressed as a share of annual commodity revenue, or a debt ceiling relative to non-resource GDP, or both. In an illustrative calibration, the size of the required buffer rises with the degree of protection chosen (75, 90 or 95 percent of shocks) for a country with oil revenue around 30 percent of GDP.",
+     "bn": "একটি প্রচলিত পদ্ধতি হলো fiscal sustainability framework: নোঙর হলো নিট সম্পদ স্থির রাখা (আর্থিক সম্পদ বিয়োগ ঋণ, সঙ্গে মাটির নিচে থাকা সম্পদের বর্তমান মূল্য), আর পরিচালন বিধি হলো অসম্পদ-জিডিপির অংশ হিসেবে অসম্পদ প্রাথমিক ভারসাম্যের (non-resource primary balance) একটি লক্ষ্য, যা বজায় রাখলে নিট সম্পদ আজকের মাত্রায় থাকে। দুর্বলতা হলো দীর্ঘমেয়াদি দামের অনুমান এবং নিট আর্থিক সম্পদ কম থাকলে ঝুঁকি। IMF-এর সাম্প্রতিক কাজ (Eyraud, Gbohoui ও Medas, ২০২৩) বরং বিমা হিসেবে মজুত গড়ায় জোর দেয়: বার্ষিক পণ্য-রাজস্বের অংশ হিসেবে নিট আর্থিক সম্পদের নিম্নসীমা, অথবা অসম্পদ-জিডিপির তুলনায় ঋণের ঊর্ধ্বসীমা, অথবা দুটিই। দৃষ্টান্তমূলক হিসাবে, জিডিপির প্রায় ৩০ শতাংশ তেল-রাজস্বের দেশে প্রয়োজনীয় মজুতের আকার বাছাই করা সুরক্ষার মাত্রার (৭৫, ৯০ বা ৯৫ শতাংশ অভিঘাত) সঙ্গে বাড়ে।"
+    },
+    {
+     "en": "The session also showed an integrated asset-liability approach from an IMF technical assistance report on Chile, which asks how big fiscal buffers should be and what form they should take (liquid assets in a stabilisation fund versus lower debt) to cover tail risks such as copper price falls and earthquakes. Illustrative scenarios show that drawing down a stabilisation fund when a shock hits can allow a larger deficit without breaching the debt limit. The balance to strike is between saving in liquid form and paying down debt within one overall strategy.",
+     "bn": "সেশনে চিলির ওপর IMF-এর একটি কারিগরি সহায়তা প্রতিবেদন থেকে সমন্বিত সম্পদ-দায় (asset-liability) পদ্ধতিও দেখানো হয়, যেখানে প্রশ্ন: তামার দামপতন ও ভূমিকম্পের মতো চরম ঝুঁকি সামলাতে রাজস্ব মজুত কত বড় এবং কোন রূপে (স্থিতিশীলকরণ তহবিলে তরল সম্পদ, নাকি কম ঋণ) হওয়া উচিত। দৃষ্টান্তমূলক দৃশ্যকল্পে দেখা যায়, অভিঘাতের সময় স্থিতিশীলকরণ তহবিল থেকে অর্থ তুললে ঋণসীমা ভঙ্গ না করেও বড় ঘাটতি নেওয়া যায়। এক সামগ্রিক কৌশলের মধ্যে তরল সঞ্চয় ও ঋণ পরিশোধের ভারসাম্য খুঁজতে হয়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Commodity shocks are larger and more persistent than ordinary cycles.",
+     "bn": "পণ্যজাত অভিঘাত সাধারণ চক্রের চেয়ে বড় ও দীর্ঘস্থায়ী।"
+    },
+    {
+     "en": "Aims: stabilisation, insurance, intergenerational equity, limiting Dutch disease.",
+     "bn": "লক্ষ্য: স্থিতিশীলকরণ, বিমা, প্রজন্মান্তর ন্যায্যতা, ডাচ ডিজিজ সীমিত রাখা।"
+    },
+    {
+     "en": "Only liquid, budget-usable assets are true buffers.",
+     "bn": "কেবল তরল, বাজেটে ব্যবহারযোগ্য সম্পদই প্রকৃত মজুত।"
+    },
+    {
+     "en": "Traditional operational rule: the non-resource primary balance.",
+     "bn": "প্রচলিত পরিচালন বিধি: অসম্পদ প্রাথমিক ভারসাম্য।"
+    },
+    {
+     "en": "Newer anchor options: a net financial assets floor, a debt ceiling, or a dual anchor.",
+     "bn": "নতুন নোঙর-বিকল্প: নিট আর্থিক সম্পদের নিম্নসীমা, ঋণের ঊর্ধ্বসীমা, বা দ্বৈত নোঙর।"
+    }
+   ],
+   "src": [
+    {
+     "t": "A New Fiscal Framework for Resource-Rich Countries (IMF WP 2023/230)",
+     "u": "https://www.imf.org/en/publications/wp/issues/2023/11/03/a-new-fiscal-framework-for-resource-rich-countries-541132"
+    },
+    {
+     "t": "How to Design a Fiscal Strategy in a Resource-Rich Country (IMF How-To Note 2021/001)",
+     "u": "https://www.imf.org/en/publications/fiscal-affairs-department-how-to-notes/issues/2021/03/09/how-to-design-a-fiscal-strategy-in-a-resource-rich-country-50069"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Fiscal rules in disaster-prone countries",
+    "bn": "দুর্যোগপ্রবণ দেশে রাজস্ব বিধি"
+   },
+   "from": "Day 3 slides, L-6",
+   "p": [
+    {
+     "en": "Natural disasters hit public finances twice: directly, through the cost of damage and reconstruction (higher spending), and indirectly, through lost economic activity (lower revenue). IMF work by Akanbi, Gbohoui and Lam (2023) brings this risk into the rule calibration toolkit by modelling growth shocks with an asymmetric distribution that has a thick left tail, and by allowing for mitigation mechanisms such as disaster funds. The approach was piloted in the ECCU, the Bahamas, Grenada and Fiji.",
+     "bn": "প্রাকৃতিক দুর্যোগ সরকারি অর্থব্যবস্থায় দুইভাবে আঘাত করে: সরাসরি, ক্ষয়ক্ষতি ও পুনর্গঠনের ব্যয়ে (বাড়তি ব্যয়); আর পরোক্ষে, অর্থনৈতিক কর্মকাণ্ড কমে যাওয়ায় (কম রাজস্ব)। Akanbi, Gbohoui ও Lam-এর (২০২৩) IMF কাজ এই ঝুঁকিকে বিধি নির্ধারণের টুলকিটে যুক্ত করে: প্রবৃদ্ধির অভিঘাতকে বাম দিকে মোটা লেজওয়ালা (thick left tail) অসম বণ্টন দিয়ে মডেল করে, এবং দুর্যোগ তহবিলের মতো প্রশমন ব্যবস্থা বিবেচনায় নেয়। পদ্ধতিটি ECCU, বাহামা, গ্রেনাডা ও ফিজিতে পরীক্ষামূলকভাবে প্রয়োগ হয়েছে।"
+    },
+    {
+     "en": "Illustrative result from the paper: with a debt limit of 60 percent of GDP and a 10 percent tolerance for breaching it over eight years, ordinary macro shocks alone imply a prudent debt anchor of about 42.9 percent of GDP. Adding a 10 percent yearly chance of a disaster that cuts growth by 5 points lowers the anchor to about 32.4 percent. More frequent or more severe disasters push the anchor down; greater risk tolerance by policymakers pushes it up. Insurance and other mitigating resources (disaster funds, regional insurance, special IMF and World Bank financing) let a country carry a higher anchor.",
+     "bn": "গবেষণাপত্রের দৃষ্টান্তমূলক ফল: জিডিপির ৬০ শতাংশ ঋণসীমা এবং আট বছরে তা ভঙ্গের ১০ শতাংশ সহনশীলতা ধরলে, শুধু সাধারণ সামষ্টিক অভিঘাতে সতর্ক ঋণ-নোঙর হয় জিডিপির প্রায় ৪২.৯ শতাংশ। প্রতি বছর ১০ শতাংশ সম্ভাবনায় এমন দুর্যোগ যোগ করলে, যা প্রবৃদ্ধি ৫ পয়েন্ট কমায়, নোঙর নেমে আসে প্রায় ৩২.৪ শতাংশে। দুর্যোগ বেশি ঘন ঘন বা বেশি তীব্র হলে নোঙর নামে; নীতিনির্ধারকের ঝুঁকি-সহনশীলতা বেশি হলে নোঙর ওঠে। বিমা ও অন্যান্য প্রশমন সম্পদ (দুর্যোগ তহবিল, আঞ্চলিক বিমা, IMF ও বিশ্বব্যাংকের বিশেষ অর্থায়ন) থাকলে দেশ উঁচু নোঙর রাখতে পারে।"
+    },
+    {
+     "en": "The same logic applies to setting operational targets. In the paper's hypothetical small open economy (debt 80 percent of GDP, a prudent anchor of 50 percent, current deficit 5 percent), the deficit path depends on whether debt converges in the long run or by a fixed date, and on how much outside support is available; with grants of 2 percent of GDP in the first year and another 1 percent from a climate fund, the required adjustment is gentler. For a country like Bangladesh, which faces cyclones and floods, the message is that disaster risk is a reason for a lower debt anchor or for pre-arranged financing, not for leaving the rule out.",
+     "bn": "পরিচালন লক্ষ্য নির্ধারণেও একই যুক্তি খাটে। গবেষণাপত্রের কাল্পনিক ছোট উন্মুক্ত অর্থনীতিতে (ঋণ জিডিপির ৮০ শতাংশ, সতর্ক নোঙর ৫০ শতাংশ, বর্তমান ঘাটতি ৫ শতাংশ) ঘাটতির পথ নির্ভর করে ঋণ দীর্ঘমেয়াদে নাকি নির্দিষ্ট তারিখে লক্ষ্যে পৌঁছাবে তার ওপর, এবং বাইরের সহায়তা কতটা পাওয়া যায় তার ওপর; প্রথম বছরে জিডিপির ২ শতাংশ অনুদান ও জলবায়ু তহবিল থেকে আরও ১ শতাংশ পেলে প্রয়োজনীয় সমন্বয় নরম হয়। ঘূর্ণিঝড় ও বন্যার মুখোমুখি বাংলাদেশের মতো দেশের জন্য বার্তা হলো: দুর্যোগঝুঁকি মানে নিচু ঋণ-নোঙর বা আগাম অর্থায়নের ব্যবস্থা, বিধি বাদ দেওয়া নয়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Disasters raise spending and cut revenue at the same time.",
+     "bn": "দুর্যোগ একই সঙ্গে ব্যয় বাড়ায় ও রাজস্ব কমায়।"
+    },
+    {
+     "en": "Model growth shocks with a thick left tail, not a symmetric distribution.",
+     "bn": "প্রবৃদ্ধির অভিঘাত প্রতিসম নয়, বাম দিকে মোটা লেজের বণ্টনে মডেল করুন।"
+    },
+    {
+     "en": "Illustrative: disaster risk lowers a prudent anchor from about 42.9% to 32.4% of GDP.",
+     "bn": "দৃষ্টান্ত: দুর্যোগঝুঁকি সতর্ক নোঙরকে প্রায় ৪২.৯% থেকে ৩২.৪%-এ নামায়।"
+    },
+    {
+     "en": "More frequent or severe disasters mean a lower anchor; insurance allows a higher one.",
+     "bn": "ঘন ঘন বা তীব্র দুর্যোগ মানে নিচু নোঙর; বিমা থাকলে উঁচু নোঙর সম্ভব।"
+    }
+   ],
+   "src": [
+    {
+     "t": "Calibrating Fiscal Rules: A Consideration of Natural Disaster Risks (IMF Technical Notes and Manuals 2023/02)",
+     "u": "https://www.imf.org/en/Publications/TNM/Issues/2023/07/31/Calibrating-Fiscal-Rules-A-Consideration-of-Natural-Disaster-Risks-531636"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Should rules bend for green spending, investment and other pressures?",
+    "bn": "সবুজ ব্যয়, বিনিয়োগ ও অন্যান্য চাপের জন্য কি বিধি শিথিল করা উচিত?"
+   },
+   "from": "Day 3 slides, L-7",
+   "p": [
+    {
+     "en": "Proposals for \"green fiscal rules\" would exclude green public spending from deficit limits, much like the old golden rules that exclude investment. The aim is to raise climate spending and protect it during fiscal adjustment. IMF work by Caselli, Lagerborg and Medas (2024) argues against this. Defining \"green\" is hard (mitigation or adaptation? capital only, or also subsidies and interest?), exemptions add complexity and invite \"greenwashing\" and creative accounting, they ignore cheaper tools like carbon pricing and regulation, and they can skew budgets away from other priorities.",
+     "bn": "\"সবুজ রাজস্ব বিধি\"র (green fiscal rules) প্রস্তাবে সবুজ সরকারি ব্যয়কে ঘাটতিসীমার বাইরে রাখা হয়, অনেকটা বিনিয়োগ বাদ দেওয়া পুরোনো গোল্ডেন রুলের মতো। লক্ষ্য জলবায়ু ব্যয় বাড়ানো এবং রাজস্ব সমন্বয়ের সময় তা রক্ষা করা। Caselli, Lagerborg ও Medas-এর (২০২৪) IMF কাজ এর বিপক্ষে যুক্তি দেয়। \"সবুজ\" সংজ্ঞায়িত করা কঠিন (প্রশমন না অভিযোজন? শুধু মূলধনী, নাকি ভর্তুকি ও সুদও?), ছাড় জটিলতা বাড়ায় এবং \"গ্রিনওয়াশিং\" ও সৃজনশীল হিসাবরক্ষণকে উসকে দেয়, কার্বন মূল্য নির্ধারণ ও নিয়ন্ত্রণের মতো সস্তা উপকরণ উপেক্ষা করে, আর বাজেটকে অন্যান্য অগ্রাধিকার থেকে সরিয়ে নিতে পারে।"
+    },
+    {
+     "en": "Simulations for a typical emerging market (debt limit of 70-95 percent of GDP with a safety buffer of about 20 points, and mitigation spending of 2 percent of GDP a year to reach net zero) show that a green rule either lets debt become unsustainable or forces very large surpluses elsewhere in the budget. The recommended alternative is a green MTFF: build climate effects into macro projections, the policy mix, debt sustainability analysis and the rules themselves, supported by green public financial management practices.",
+     "bn": "একটি সাধারণ উদীয়মান অর্থনীতির সিমুলেশনে (জিডিপির ৭০-৯৫ শতাংশ ঋণসীমা, প্রায় ২০ পয়েন্টের নিরাপত্তা-মজুত, আর নেট জিরোতে পৌঁছাতে বছরে জিডিপির ২ শতাংশ প্রশমন ব্যয়) দেখা যায়, সবুজ বিধি হয় ঋণকে অটেকসই করে, নয়তো বাজেটের অন্যত্র বিশাল উদ্বৃত্ত দাবি করে। সুপারিশকৃত বিকল্প হলো সবুজ MTFF: জলবায়ুর প্রভাব সামষ্টিক প্রক্ষেপণ, নীতি-মিশ্রণ, ঋণ টেকসইতা বিশ্লেষণ এবং বিধিতেই অন্তর্ভুক্ত করা, সঙ্গে সবুজ সরকারি আর্থিক ব্যবস্থাপনা (green PFM)।"
+    },
+    {
+     "en": "What about public investment more broadly? Model simulations (Lam, Nguyen and Sher, forthcoming, summarised in the 2025 Fiscal Guardrails note) add 1 percent of GDP of debt-financed investment for ten years by easing deficit or spending limits. For a low-debt country (60 percent of GDP), this brings lasting output gains with manageable debt. For high-debt countries (110 or 140 percent), interest rates rise, the output effect weakens and debt follows an unsustainable path; there, more investment must be paid for by raising taxes, reprioritising spending or spending more efficiently. Alternatives include easing temporarily and tightening later, or excluding investment while tightening other spending at once; both carry risks.",
+     "bn": "বৃহত্তর অর্থে সরকারি বিনিয়োগের কী হবে? মডেল সিমুলেশনে (Lam, Nguyen ও Sher, প্রকাশিতব্য; ২০২৫-এর Fiscal Guardrails নোটে সংক্ষেপিত) ঘাটতি বা ব্যয়সীমা শিথিল করে দশ বছর ধরে জিডিপির ১ শতাংশ ঋণনির্ভর বাড়তি বিনিয়োগ ধরা হয়। কম ঋণের দেশে (জিডিপির ৬০ শতাংশ) এতে টেকসই উৎপাদন-লাভ আসে, ঋণও সামলানো যায়। উচ্চ ঋণের দেশে (১১০ বা ১৪০ শতাংশ) সুদহার বাড়ে, উৎপাদনে প্রভাব দুর্বল হয় এবং ঋণ অটেকসই পথে যায়; সেখানে বাড়তি বিনিয়োগের অর্থ আসতে হবে কর বাড়ানো, ব্যয়ের অগ্রাধিকার পুনর্বিন্যাস বা দক্ষ ব্যয়ের মাধ্যমে। বিকল্প হলো সাময়িক শিথিল করে পরে কঠোর করা, অথবা বিনিয়োগ বাদ দিয়ে একই সঙ্গে অন্য ব্যয় কঠোর করা; দুটিতেই ঝুঁকি আছে।"
+    },
+    {
+     "en": "The same reasoning applies to pensions, health care and defence. Non-investment spending does not raise productive capacity, so its multiplier is lower and debt rises more for the same amount; defence mixes current and capital items and is hard to separate. The bottom line: deal with structural spending pressures through a comprehensive long-term fiscal strategy, rather than overloading rules with many objectives.",
+     "bn": "পেনশন, স্বাস্থ্যসেবা ও প্রতিরক্ষার ক্ষেত্রেও একই যুক্তি। বিনিয়োগ-বহির্ভূত ব্যয় উৎপাদন-সক্ষমতা বাড়ায় না, তাই এর গুণক (multiplier) কম এবং একই অঙ্কে ঋণ বেশি বাড়ে; প্রতিরক্ষায় চলতি ও মূলধনী খাত মিশে থাকে, আলাদা করা কঠিন। মূল কথা: কাঠামোগত ব্যয়চাপ সামলাতে হবে পূর্ণাঙ্গ দীর্ঘমেয়াদি রাজস্ব কৌশল দিয়ে, বিধির ওপর অনেক লক্ষ্য চাপিয়ে নয়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Excluding green spending from rules is not advised: it risks unsustainable debt.",
+     "bn": "বিধি থেকে সবুজ ব্যয় বাদ দেওয়া সুপারিশকৃত নয়: অটেকসই ঋণের ঝুঁকি।"
+    },
+    {
+     "en": "A green MTFF integrates climate into projections, policy mix, DSA and rules.",
+     "bn": "সবুজ MTFF জলবায়ুকে প্রক্ষেপণ, নীতি-মিশ্রণ, DSA ও বিধিতে যুক্ত করে।"
+    },
+    {
+     "en": "Low-debt countries can ease rules for investment; high-debt countries cannot.",
+     "bn": "কম ঋণের দেশ বিনিয়োগের জন্য বিধি শিথিল করতে পারে; উচ্চ ঋণের দেশ পারে না।"
+    },
+    {
+     "en": "High-debt countries must fund new priorities through taxes, reprioritisation or efficiency.",
+     "bn": "উচ্চ ঋণের দেশকে নতুন অগ্রাধিকারের অর্থ জোগাতে হবে কর, পুনর্বিন্যাস বা দক্ষতার মাধ্যমে।"
+    },
+    {
+     "en": "Pensions, health and defence call for a long-term strategy, not more exemptions.",
+     "bn": "পেনশন, স্বাস্থ্য ও প্রতিরক্ষার জন্য দরকার দীর্ঘমেয়াদি কৌশল, বাড়তি ছাড় নয়।"
+    }
+   ],
+   "src": [
+    {
+     "t": "Green Fiscal Rules? Challenges and Policy Alternatives (IMF WP 2024/125)",
+     "u": "https://www.imf.org/en/Publications/WP/Issues/2024/06/21/Green-Fiscal-Rules-Challenges-and-Policy-Alternatives-550880"
+    },
+    {
+     "t": "Fiscal Guardrails against High Debt and Looming Spending Pressures (IMF SDN 2025/004)",
+     "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2025/09/22/Fiscal-Guardrails-against-High-Debt-and-Looming-Spending-Pressures-569841"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Supportive institutions: medium-term fiscal frameworks and independent oversight",
+    "bn": "সহায়ক প্রতিষ্ঠান: মধ্যমেয়াদি রাজস্ব কাঠামো ও স্বাধীন তদারকি"
+   },
+   "from": "Day 3 slides, L-8; How to Develop and Implement an MTFF",
+   "p": [
+    {
+     "en": "Good design is not enough; rules often fail in implementation. Common problems are systematically optimistic macro forecasts, weak medium-term frameworks, poor budget control, rules that cover a different part of government than the budget, limited capacity in finance ministries and no independent oversight. The fixes are institutional: link the MTFF tightly to annual budgets, improve transparency, forecast realistically, control the budget, build an expenditure baseline, manage fiscal risks, and add independent oversight.",
+     "bn": "ভালো নকশাই যথেষ্ট নয়; বাস্তবায়নে প্রায়ই বিধি ব্যর্থ হয়। সাধারণ সমস্যা: নিয়মিতভাবে আশাবাদী সামষ্টিক পূর্বাভাস, দুর্বল মধ্যমেয়াদি কাঠামো, দুর্বল বাজেট নিয়ন্ত্রণ, বিধি ও বাজেটের আওতায় অমিল, অর্থ মন্ত্রণালয়ে সীমিত সক্ষমতা এবং স্বাধীন তদারকির অভাব। সমাধান প্রাতিষ্ঠানিক: MTFF-কে বার্ষিক বাজেটের সঙ্গে দৃঢ়ভাবে যুক্ত করা, স্বচ্ছতা বাড়ানো, বাস্তবসম্মত পূর্বাভাস, বাজেট নিয়ন্ত্রণ, ব্যয়ের ভিত্তিরেখা (baseline) তৈরি, রাজস্ব ঝুঁকি ব্যবস্থাপনা এবং স্বাধীন তদারকি যুক্ত করা।"
+    },
+    {
+     "en": "An MTFF is a set of arrangements for prioritising, presenting, reporting and managing revenue, spending, the balance and debt, usually over three to five years. Its main parts are realistic, consistent medium-term macro and fiscal projections with disclosed assumptions and a no-policy-change baseline; a fiscal strategy that states the government's targets and explains how they meet any fiscal rule; and an assessment of fiscal risks. Its key output is a top-down ceiling on total spending that guides the annual budget, so it must be prepared and published before budget preparation begins. Design choices include coverage (central government, general government or the wider non-financial public sector), horizon, frequency of revision, fixed or rolling frames, and binding or indicative ceilings in nominal or real terms. MTFFs began in Australia in the 1980s; by 2024 about 80 countries had one, but only some publish it ahead of the budget.",
+     "bn": "MTFF হলো তিন থেকে পাঁচ বছরের জন্য রাজস্ব, ব্যয়, ভারসাম্য ও ঋণকে অগ্রাধিকার দেওয়া, উপস্থাপন, প্রতিবেদন ও ব্যবস্থাপনার একগুচ্ছ ব্যবস্থা। মূল অংশ: প্রকাশিত অনুমানসহ বাস্তবসম্মত ও সামঞ্জস্যপূর্ণ মধ্যমেয়াদি সামষ্টিক ও রাজস্ব প্রক্ষেপণ এবং নীতি-অপরিবর্তিত ভিত্তিরেখা; সরকারের লক্ষ্য উল্লেখ করে কীভাবে তা রাজস্ব বিধি মানবে তা ব্যাখ্যাকারী রাজস্ব কৌশল; এবং রাজস্ব ঝুঁকির মূল্যায়ন। এর প্রধান ফল হলো মোট ব্যয়ের ওপর ওপর-থেকে-নিচে (top-down) একটি ঊর্ধ্বসীমা, যা বার্ষিক বাজেটকে পথ দেখায়; তাই বাজেট প্রস্তুতির আগেই এটি তৈরি ও প্রকাশ করতে হয়। নকশার বিকল্প: আওতা (কেন্দ্রীয় সরকার, সাধারণ সরকার বা বৃহত্তর অ-আর্থিক সরকারি খাত), সময়দিগন্ত, হালনাগাদের হার, স্থির না চলমান (rolling) কাঠামো, এবং নামিক বা প্রকৃত মানে বাধ্যতামূলক বা নির্দেশক সীমা। MTFF-এর শুরু ১৯৮০-র দশকে অস্ট্রেলিয়ায়; ২০২৪ সালে প্রায় ৮০টি দেশে MTFF ছিল, তবে সবাই বাজেটের আগে প্রকাশ করে না।"
+    },
+    {
+     "en": "Regional examples: Thailand's 2018 Fiscal Responsibility Act set up a Fiscal Policy Committee chaired by the Prime Minister to prepare a rolling MTFF and set fiscal rules, with a published fiscal risk statement. Cambodia's finance ministry has built forecasting capacity with IMF support and is developing an MTFF document with a fiscal strategy, an anchor and a narrative on risks, though it does not yet commit to compliance reports. The IMF note distils ten lessons, including political commitment at the highest level, a sequenced approach, a legal basis, forecasting capacity and good data, a firm link to the annual budget, a communication strategy, and monitoring and reporting. Independent oversight can take several forms: parliamentary budget offices (Canada, Italy, United States), audit offices (France, Finland) or independent councils (Belgium, Chile).",
+     "bn": "আঞ্চলিক উদাহরণ: থাইল্যান্ডের ২০১৮ সালের Fiscal Responsibility Act প্রধানমন্ত্রীর সভাপতিত্বে একটি Fiscal Policy Committee গঠন করেছে, যা চলমান MTFF প্রস্তুত ও রাজস্ব বিধি নির্ধারণ করে, এবং একটি রাজস্ব ঝুঁকি বিবৃতি প্রকাশিত হয়। কম্বোডিয়ার অর্থ মন্ত্রণালয় IMF সহায়তায় পূর্বাভাস সক্ষমতা গড়েছে এবং রাজস্ব কৌশল, নোঙর ও ঝুঁকির বর্ণনাসহ একটি MTFF দলিল তৈরি করছে, যদিও বিধি মানার প্রতিবেদন প্রকাশের অঙ্গীকার এখনও নেই। IMF নোট দশটি শিক্ষা দেয়, যার মধ্যে আছে সর্বোচ্চ পর্যায়ের রাজনৈতিক অঙ্গীকার, ধাপে ধাপে অগ্রসর হওয়া, আইনি ভিত্তি, পূর্বাভাস সক্ষমতা ও ভালো তথ্য, বার্ষিক বাজেটের সঙ্গে দৃঢ় সংযোগ, যোগাযোগ কৌশল, এবং তদারকি ও প্রতিবেদন। স্বাধীন তদারকি নানা রূপে হতে পারে: সংসদীয় বাজেট অফিস (কানাডা, ইতালি, যুক্তরাষ্ট্র), নিরীক্ষা অফিস (ফ্রান্স, ফিনল্যান্ড) বা স্বাধীন পরিষদ (বেলজিয়াম, চিলি)।"
+    },
+    {
+     "en": "Bangladesh angle (from public sources): the Finance Division publishes a Medium-Term Macroeconomic Policy Statement (MTMPS) with the budget, as required by the Public Money and Budget Management Act 2009. The MTMPS for 2023-24 to 2025-26, for example, aimed for a budget deficit of around 5 percent of GDP over the medium term and public debt below 45 percent of GDP, without calling these a formal fiscal rule. An IMF technical assistance scoping mission to the Finance Division (January-February 2023) described the 5 percent deficit ceiling as an informal rule, and noted that the MTMPS lacked detailed macro assumptions and did not quantify uncertainty or fiscal risks. Comparing the MTMPS with the MTFF components above is a useful self-study exercise.",
+     "bn": "বাংলাদেশ প্রসঙ্গ (প্রকাশ্য সূত্র থেকে): অর্থ বিভাগ বাজেটের সঙ্গে মধ্যমেয়াদি সামষ্টিক অর্থনৈতিক নীতি-বিবৃতি (MTMPS) প্রকাশ করে, যা সরকারি অর্থ ও বাজেট ব্যবস্থাপনা আইন, ২০০৯ অনুযায়ী বাধ্যতামূলক। উদাহরণ হিসেবে, ২০২৩-২৪ থেকে ২০২৫-২৬ সালের MTMPS মধ্যমেয়াদে বাজেট ঘাটতি জিডিপির প্রায় ৫ শতাংশে এবং সরকারি ঋণ জিডিপির ৪৫ শতাংশের নিচে রাখার লক্ষ্য দিয়েছিল, যদিও এগুলোকে আনুষ্ঠানিক রাজস্ব বিধি বলা হয়নি। অর্থ বিভাগে IMF-এর একটি কারিগরি সহায়তা স্কোপিং মিশন (জানুয়ারি-ফেব্রুয়ারি ২০২৩) ৫ শতাংশ ঘাটতিসীমাকে একটি অনানুষ্ঠানিক বিধি হিসেবে বর্ণনা করে, এবং উল্লেখ করে যে MTMPS-এ বিস্তারিত সামষ্টিক অনুমান নেই এবং অনিশ্চয়তা বা রাজস্ব ঝুঁকি পরিমাপ করা হয়নি। ওপরের MTFF উপাদানগুলোর সঙ্গে MTMPS মিলিয়ে দেখা একটি কার্যকর স্ব-অধ্যয়ন।"
+    }
+   ],
+   "l": [
+    {
+     "en": "Rules fail without strong institutions: realistic forecasts, budget control, risk management, oversight.",
+     "bn": "শক্ত প্রতিষ্ঠান ছাড়া বিধি ব্যর্থ হয়: বাস্তবসম্মত পূর্বাভাস, বাজেট নিয়ন্ত্রণ, ঝুঁকি ব্যবস্থাপনা, তদারকি।"
+    },
+    {
+     "en": "MTFF = projections + fiscal strategy + fiscal risk assessment + a top-down spending ceiling.",
+     "bn": "MTFF = প্রক্ষেপণ + রাজস্ব কৌশল + রাজস্ব ঝুঁকি মূল্যায়ন + ওপর-থেকে-নিচে ব্যয়সীমা।"
+    },
+    {
+     "en": "Publish the MTFF before budget preparation so it can set the ceilings.",
+     "bn": "সীমা নির্ধারণের জন্য বাজেট প্রস্তুতির আগেই MTFF প্রকাশ করুন।"
+    },
+    {
+     "en": "About 80 countries had MTFFs in 2024, but fewer publish them ahead of the budget.",
+     "bn": "২০২৪ সালে প্রায় ৮০টি দেশে MTFF ছিল, তবে কমসংখ্যক দেশ বাজেটের আগে প্রকাশ করে।"
+    },
+    {
+     "en": "Oversight can sit in a parliamentary budget office, an audit office or an independent council.",
+     "bn": "তদারকি থাকতে পারে সংসদীয় বাজেট অফিস, নিরীক্ষা অফিস বা স্বাধীন পরিষদে।"
+    },
+    {
+     "en": "Bangladesh's MTMPS plays the MTFF role; its informal ~5% deficit ceiling is not a legal rule.",
+     "bn": "বাংলাদেশে MTMPS MTFF-এর ভূমিকা পালন করে; এর ~৫% ঘাটতিসীমা অনানুষ্ঠানিক, আইনি বিধি নয়।"
+    }
+   ],
+   "src": [
+    {
+     "t": "How to Develop and Implement a Medium-Term Fiscal Framework (IMF How to Note 2024/005)",
+     "u": "https://www.imf.org/en/publications/imf-how-to-notes/issues/2024/09/27/how-to-develop-and-implement-a-medium-term-fiscal-framework-555581"
+    },
+    {
+     "t": "Bangladesh: Ministry of Finance Macroeconomic Framework Technical Assistance, Scoping Mission Report (IMF)",
+     "u": "https://www.imf.org/-/media/files/publications/tar/2024/english/tarea2024047.pdf"
+    },
+    {
+     "t": "Medium Term Macroeconomic Policy Statement 2023-24 to 2025-26 (Finance Division, Bangladesh)",
+     "u": "https://mof.portal.gov.bd/sites/default/files/files/mof.portal.gov.bd/page/c8f50e8b_1e35_4697_81ba_29ed66b1b2d1/MTMPS%202023-24%20English.pdf"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Introduction to fiscal councils",
+    "bn": "রাজস্ব পরিষদের (fiscal council) পরিচিতি"
+   },
+   "from": "Day 4 slides, L-9; The Functions and Impact of Fiscal Councils",
+   "p": [
+    {
+     "en": "A fiscal council is a permanent, publicly funded body set up by law or executive decree with a clear mandate. It works independently of party politics and has the technical skills to assess the government's fiscal plans, budget and results against the government's own stated objectives, and it reports publicly, clearly and on time. Unlike an independent central bank, it does not set any policy instrument: it works by influence and persuasion, raising the reputational and electoral cost of unwise policies and broken promises.",
+     "bn": "রাজস্ব পরিষদ হলো আইন বা নির্বাহী আদেশে স্পষ্ট ম্যান্ডেটসহ প্রতিষ্ঠিত একটি স্থায়ী, সরকারি অর্থে পরিচালিত সংস্থা। এটি দলীয় রাজনীতি থেকে স্বাধীনভাবে কাজ করে, সরকারের ঘোষিত লক্ষ্যের ভিত্তিতে সরকারের রাজস্ব পরিকল্পনা, বাজেট ও ফলাফল মূল্যায়নের কারিগরি দক্ষতা রাখে, এবং প্রকাশ্যে, স্পষ্টভাবে ও সময়মতো প্রতিবেদন দেয়। স্বাধীন কেন্দ্রীয় ব্যাংকের মতো এটি কোনো নীতি-উপকরণ নির্ধারণ করে না: এটি প্রভাব ও যুক্তি দিয়ে কাজ করে, অবিবেচক নীতি ও ভাঙা প্রতিশ্রুতির সুনাম ও নির্বাচনী মূল্য বাড়িয়ে।"
+    },
+    {
+     "en": "Why are they needed? Governments tend towards higher deficits and debt, partly because election politics shapes forecasts and budget execution; IMF analysis in the April 2024 Fiscal Monitor shows fiscal policy is looser and slippages larger in election years. Councils produce less biased forecasts, reduce the information gap between government and public, improve compliance with rules, and can improve fiscal performance even where there are no rules. Yet of 122 countries with fiscal rules, only 54 have councils. Possible reasons: governments prefer discretion, credible independent forecasts can make politicians' jobs harder, and fiscal policy has many goals that governments do not want to hand to experts.",
+     "bn": "কেন প্রয়োজন? সরকারের মধ্যে বেশি ঘাটতি ও ঋণের প্রবণতা থাকে, আংশিকভাবে কারণ নির্বাচনী রাজনীতি পূর্বাভাস ও বাজেট বাস্তবায়নকে প্রভাবিত করে; এপ্রিল ২০২৪ ফিসক্যাল মনিটরের IMF বিশ্লেষণে দেখা যায়, নির্বাচনের বছরে রাজস্ব নীতি শিথিল হয় এবং বিচ্যুতি বড় হয়। পরিষদ কম পক্ষপাতদুষ্ট পূর্বাভাস দেয়, সরকার ও জনগণের তথ্য-ব্যবধান কমায়, বিধি মানার হার বাড়ায়, এবং বিধি না থাকলেও রাজস্ব ফলাফল ভালো করতে পারে। তবু রাজস্ব বিধিধারী ১২২টি দেশের মধ্যে মাত্র ৫৪টিতে পরিষদ আছে। সম্ভাব্য কারণ: সরকার বিবেচনাধীন স্বাধীনতা পছন্দ করে, বিশ্বাসযোগ্য স্বাধীন পূর্বাভাস রাজনীতিকদের কাজ কঠিন করে, আর রাজস্ব নীতির অনেক লক্ষ্য সরকার বিশেষজ্ঞদের হাতে ছাড়তে চায় না।"
+    },
+    {
+     "en": "Councils have spread rapidly since 1990 across income groups and regions, especially in Europe. They come in three institutional forms: stand-alone bodies, often created under a fiscal responsibility law (Finland, Ireland, Portugal, Spain, Sweden and others); bodies attached to parliament or the executive (attached to the legislature: Australia, Canada, Italy, Kenya, South Africa, United States; attached to the executive: United Kingdom, Belgium, Japan, Netherlands, Colombia); and bodies attached to another independent institution such as the audit office (France, Lithuania). Their mandates vary but commonly include assessing macro-fiscal forecasts, evaluating debt sustainability and fiscal risks, monitoring rules, costing government measures, producing independent forecasts and evaluating tax and spending proposals.",
+     "bn": "১৯৯০ থেকে আয়-গোষ্ঠী ও অঞ্চল নির্বিশেষে, বিশেষ করে ইউরোপে, পরিষদ দ্রুত ছড়িয়েছে। প্রাতিষ্ঠানিকভাবে তিন ধরনের: স্বতন্ত্র সংস্থা, প্রায়ই রাজস্ব দায়িত্ব আইনের আওতায় সৃষ্ট (ফিনল্যান্ড, আয়ারল্যান্ড, পর্তুগাল, স্পেন, সুইডেন প্রভৃতি); সংসদ বা নির্বাহী বিভাগের সঙ্গে যুক্ত সংস্থা (আইনসভার সঙ্গে: অস্ট্রেলিয়া, কানাডা, ইতালি, কেনিয়া, দক্ষিণ আফ্রিকা, যুক্তরাষ্ট্র; নির্বাহী বিভাগের সঙ্গে: যুক্তরাজ্য, বেলজিয়াম, জাপান, নেদারল্যান্ডস, কলম্বিয়া); এবং নিরীক্ষা অফিসের মতো অন্য স্বাধীন প্রতিষ্ঠানের সঙ্গে যুক্ত সংস্থা (ফ্রান্স, লিথুয়ানিয়া)। ম্যান্ডেট ভিন্ন হলেও সাধারণত থাকে: সামষ্টিক-রাজস্ব পূর্বাভাস মূল্যায়ন, ঋণ টেকসইতা ও রাজস্ব ঝুঁকি বিশ্লেষণ, বিধি তদারকি, সরকারি পদক্ষেপের ব্যয় নিরূপণ (costing), স্বাধীন পূর্বাভাস তৈরি এবং কর ও ব্যয় প্রস্তাব মূল্যায়ন।"
+    },
+    {
+     "en": "The IMF measures council strength with an index built on three dimensions: tasks and instruments; independence and accountability; and communication and influence, benchmarked against IMF (2013) and OECD (2014) good practice. Council strength is positively correlated with rule strength (a statistically significant coefficient of 0.55, stronger in emerging and developing economies), suggesting the two reinforce each other. The IMF Fiscal Council Dataset covers more than 50 councils across general information, remit, tasks, independence and accountability, resources, communications and their role in the pandemic. The 2013 IMF policy paper concluded that well-designed councils promote discipline when they have strict operational independence, provide or assess forecasts, have a strong public presence and an explicit role in monitoring rules.",
+     "bn": "IMF তিনটি মাত্রায় পরিষদের শক্তি মাপার একটি সূচক তৈরি করে: কাজ ও উপকরণ; স্বাধীনতা ও জবাবদিহি; এবং যোগাযোগ ও প্রভাব, যা IMF (২০১৩) ও OECD (২০১৪)-এর উত্তম চর্চার সঙ্গে তুলনা করা হয়। পরিষদের শক্তি বিধির শক্তির সঙ্গে ধনাত্মকভাবে সম্পর্কিত (পরিসংখ্যানগতভাবে তাৎপর্যপূর্ণ সহগ ০.৫৫, উদীয়মান ও উন্নয়নশীল দেশে আরও জোরালো), অর্থাৎ দুটি পরস্পরকে শক্তিশালী করে। IMF Fiscal Council Dataset ৫০টির বেশি পরিষদের সাধারণ তথ্য, পরিধি, কাজ, স্বাধীনতা ও জবাবদিহি, সম্পদ, যোগাযোগ এবং মহামারিতে ভূমিকা নথিভুক্ত করে। ২০১৩ সালের IMF নীতিপত্রের উপসংহার: সুপরিকল্পিত পরিষদ শৃঙ্খলা বাড়ায় যখন তার কঠোর কার্যগত স্বাধীনতা থাকে, সে পূর্বাভাস দেয় বা মূল্যায়ন করে, জনপরিসরে জোরালো উপস্থিতি থাকে এবং বিধি তদারকিতে স্পষ্ট ভূমিকা থাকে।"
+    }
+   ],
+   "l": [
+    {
+     "en": "A fiscal council is permanent, legally based, non-partisan, technical and public-facing.",
+     "bn": "রাজস্ব পরিষদ স্থায়ী, আইনভিত্তিক, নির্দলীয়, কারিগরি এবং জনমুখী।"
+    },
+    {
+     "en": "It influences policy by persuasion; it does not set any policy instrument.",
+     "bn": "এটি যুক্তি দিয়ে প্রভাব ফেলে; কোনো নীতি-উপকরণ নির্ধারণ করে না।"
+    },
+    {
+     "en": "Fiscal policy tends to loosen in election years; councils counter this bias.",
+     "bn": "নির্বাচনের বছরে রাজস্ব নীতি শিথিল হওয়ার প্রবণতা থাকে; পরিষদ এই পক্ষপাত ঠেকায়।"
+    },
+    {
+     "en": "Only 54 of 122 countries with rules have a council.",
+     "bn": "বিধিধারী ১২২টি দেশের মধ্যে মাত্র ৫৪টিতে পরিষদ আছে।"
+    },
+    {
+     "en": "Three models: stand-alone, attached to parliament or executive, attached to an audit office.",
+     "bn": "তিন মডেল: স্বতন্ত্র, সংসদ বা নির্বাহী বিভাগের সঙ্গে যুক্ত, নিরীক্ষা অফিসের সঙ্গে যুক্ত।"
+    },
+    {
+     "en": "Strong councils and strong rules go together (correlation 0.55).",
+     "bn": "শক্তিশালী পরিষদ ও শক্তিশালী বিধি একসঙ্গে চলে (সহসম্পর্ক ০.৫৫)।"
+    }
+   ],
+   "src": [
+    {
+     "t": "The Functions and Impact of Fiscal Councils (IMF Policy Paper, July 2013)",
+     "u": "https://www.imf.org/en/Publications/Policy-Papers/Issues/2016/12/31/The-Functions-and-Impact-of-Fiscal-Councils-PP4791"
+    },
+    {
+     "t": "Fiscal Rules and Fiscal Councils: Recent Trends and Revisions since the Pandemic (IMF WP 2025/198)",
+     "u": "https://www.imf.org/en/Publications/WP/Issues/2025/10/03/Fiscal-Rules-and-Fiscal-Councils-Recent-Trends-and-Revisions-since-the-Pandemic-570622"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Country experiences with fiscal councils",
+    "bn": "রাজস্ব পরিষদ নিয়ে দেশভিত্তিক অভিজ্ঞতা"
+   },
+   "from": "Day 4 slides, L-10",
+   "p": [
+    {
+     "en": "The session studied three long-standing successes and two newer \"emerging stars\". The Netherlands' Bureau for Economic Policy Analysis (CPB), operating since 1945, is the oldest. It sits inside a ministry but is fully independent in the content and methods of its work. Its forecasts are binding for the budget, and it also does long-term sustainability analysis and costs policy measures. Since 1986, at the parties' own request, it costs every party's election manifesto before elections and then assesses the deals negotiated to form a coalition.",
+     "bn": "সেশনে তিনটি দীর্ঘস্থায়ী সফল উদাহরণ এবং দুটি নতুন \"উদীয়মান তারকা\" নিয়ে আলোচনা হয়। নেদারল্যান্ডসের Bureau for Economic Policy Analysis (CPB), ১৯৪৫ থেকে চালু, সবচেয়ে পুরোনো। এটি একটি মন্ত্রণালয়ের অধীনে থাকলেও কাজের বিষয়বস্তু ও পদ্ধতিতে সম্পূর্ণ স্বাধীন। এর পূর্বাভাস বাজেটের জন্য বাধ্যতামূলক, আর এটি দীর্ঘমেয়াদি টেকসইতা বিশ্লেষণ ও নীতির ব্যয় নিরূপণও করে। ১৯৮৬ থেকে, দলগুলোর নিজেদের অনুরোধে, নির্বাচনের আগে প্রতিটি দলের ইশতেহারের ব্যয় নিরূপণ করে এবং পরে জোট গঠনের সমঝোতাগুলো মূল্যায়ন করে।"
+    },
+    {
+     "en": "The US Congressional Budget Office (CBO) was created in 1974 to strengthen Congress against executive dominance. It prepares and assesses economic and fiscal forecasts, analyses long-term sustainability and produces cost estimates for bills; its baseline assumes current law continues, and it makes no policy recommendations (the slides show its estimates for a 2025 budget bill as an example). The UK's Office for Budget Responsibility (OBR), set up in 2010, has its independence in law and in a memorandum of understanding with other bodies. It produces the official economic and fiscal forecasts, judges performance against the fiscal targets, analyses sustainability and fiscal risks, and scrutinises tax and welfare costings, with a strong publication and media presence around each budget.",
+     "bn": "মার্কিন Congressional Budget Office (CBO) ১৯৭৪ সালে নির্বাহী বিভাগের আধিপত্যের বিপরীতে কংগ্রেসকে শক্তিশালী করতে গঠিত হয়। এটি অর্থনৈতিক ও রাজস্ব পূর্বাভাস তৈরি ও মূল্যায়ন করে, দীর্ঘমেয়াদি টেকসইতা বিশ্লেষণ করে এবং বিলের ব্যয় অনুমান দেয়; এর ভিত্তিরেখা ধরে নেয় বর্তমান আইন বহাল থাকবে, আর এটি কোনো নীতি-সুপারিশ করে না (স্লাইডে ২০২৫ সালের একটি বাজেট বিলের ওপর এর অনুমান উদাহরণ হিসেবে দেখানো হয়)। যুক্তরাজ্যের Office for Budget Responsibility (OBR), ২০১০ সালে প্রতিষ্ঠিত, আইন এবং অন্যান্য সংস্থার সঙ্গে সমঝোতা স্মারকের (MOU) মাধ্যমে স্বাধীন। এটি সরকারি অর্থনৈতিক ও রাজস্ব পূর্বাভাস দেয়, রাজস্ব লক্ষ্যের বিপরীতে কার্যফল মূল্যায়ন করে, টেকসইতা ও রাজস্ব ঝুঁকি বিশ্লেষণ করে এবং কর ও কল্যাণ ব্যয়-নিরূপণ যাচাই করে; প্রতিটি বাজেটকে ঘিরে এর প্রকাশনা ও গণমাধ্যম উপস্থিতি জোরালো।"
+    },
+    {
+     "en": "Chile's Autonomous Fiscal Council (CFA), established in 2019 to replace an earlier advisory council, evaluates fiscal adjustments, takes part in setting the reference copper price and potential GDP, improves structural balance methods, monitors the rules and can propose corrective measures, assesses sustainability, and reports to parliament's finance committees. Spain's Independent Authority for Fiscal Responsibility (AIReF), created in 2013 and operational since 2014, is a legally autonomous authority covering all levels of government. It endorses the government's macro forecasts, monitors the budget cycle, debt and compliance with national and EU rules (including Spain's medium-term fiscal-structural plan), runs spending reviews, and uses a \"comply or explain\" principle: public administrations must follow its recommendations or explain publicly why not.",
+     "bn": "চিলির Autonomous Fiscal Council (CFA), ২০১৯ সালে আগের একটি উপদেষ্টা পরিষদের স্থলে প্রতিষ্ঠিত, রাজস্ব সমন্বয় মূল্যায়ন করে, তামার রেফারেন্স মূল্য ও সম্ভাব্য জিডিপি নির্ধারণে অংশ নেয়, কাঠামোগত ভারসাম্য পদ্ধতি উন্নত করে, বিধি তদারকি করে ও সংশোধনমূলক পদক্ষেপ প্রস্তাব করতে পারে, টেকসইতা মূল্যায়ন করে এবং সংসদের অর্থ কমিটিতে প্রতিবেদন দেয়। স্পেনের Independent Authority for Fiscal Responsibility (AIReF), ২০১৩ সালে সৃষ্ট ও ২০১৪ থেকে কার্যকর, সরকারের সব স্তরজুড়ে কাজ করা একটি আইনত স্বায়ত্তশাসিত কর্তৃপক্ষ। এটি সরকারের সামষ্টিক পূর্বাভাস অনুমোদন (endorse) করে, বাজেট চক্র, ঋণ ও জাতীয় এবং ইইউ বিধি মানা (স্পেনের মধ্যমেয়াদি রাজস্ব-কাঠামোগত পরিকল্পনাসহ) তদারকি করে, ব্যয় পর্যালোচনা চালায়, এবং \"মানো অথবা ব্যাখ্যা দাও\" (comply or explain) নীতি প্রয়োগ করে: সরকারি প্রশাসনকে তার সুপারিশ মানতে হয়, নয়তো প্রকাশ্যে কারণ জানাতে হয়।"
+    }
+   ],
+   "l": [
+    {
+     "en": "CPB (Netherlands, 1945): binding forecasts and costing of election manifestos.",
+     "bn": "CPB (নেদারল্যান্ডস, ১৯৪৫): বাধ্যতামূলক পূর্বাভাস ও নির্বাচনী ইশতেহারের ব্যয় নিরূপণ।"
+    },
+    {
+     "en": "CBO (US, 1974): serves Congress, cost estimates, current-law baseline, no recommendations.",
+     "bn": "CBO (যুক্তরাষ্ট্র, ১৯৭৪): কংগ্রেসের সেবা, ব্যয় অনুমান, বর্তমান-আইন ভিত্তিরেখা, কোনো সুপারিশ নয়।"
+    },
+    {
+     "en": "OBR (UK, 2010): official forecasts, judges performance against targets, strong communication.",
+     "bn": "OBR (যুক্তরাজ্য, ২০১০): সরকারি পূর্বাভাস, লক্ষ্যের বিপরীতে মূল্যায়ন, জোরালো যোগাযোগ।"
+    },
+    {
+     "en": "CFA (Chile, 2019): monitors the structural balance rule and copper and potential GDP inputs.",
+     "bn": "CFA (চিলি, ২০১৯): কাঠামোগত ভারসাম্য বিধি এবং তামা ও সম্ভাব্য জিডিপির উপাত্ত তদারকি করে।"
+    },
+    {
+     "en": "AIReF (Spain, 2014): endorses forecasts, covers all government levels, comply-or-explain.",
+     "bn": "AIReF (স্পেন, ২০১৪): পূর্বাভাস অনুমোদন, সব সরকারি স্তর, comply-or-explain নীতি।"
+    }
+   ],
+   "src": [
+    {
+     "t": "Fiscal Rules and Fiscal Councils: Recent Trends and Revisions since the Pandemic (IMF WP 2025/198)",
+     "u": "https://www.imf.org/en/Publications/WP/Issues/2025/10/03/Fiscal-Rules-and-Fiscal-Councils-Recent-Trends-and-Revisions-since-the-Pandemic-570622"
+    },
+    {
+     "t": "The Functions and Impact of Fiscal Councils (IMF Policy Paper, 2013)",
+     "u": "https://www.imf.org/en/Publications/Policy-Papers/Issues/2016/12/31/The-Functions-and-Impact-of-Fiscal-Councils-PP4791"
+    }
+   ]
+  },
+  {
+   "h": {
+    "en": "Workshop: design principles of fiscal councils (OECD principles)",
+    "bn": "কর্মশালা: রাজস্ব পরিষদের নকশা-নীতি (OECD নীতিমালা)"
+   },
+   "from": "Workshops W-4 and W-5; OECD Recommendation (2014)",
+   "p": [
+    {
+     "en": "The OECD's 2014 Recommendation sets out 22 principles for independent fiscal institutions (IFIs) under nine headings: local ownership; independence and non-partisanship; mandate; resources; relationship with the legislature; access to information; transparency; communications; and external evaluation. They aim to protect the core values of IFIs, namely independence, non-partisanship, transparency and accountability, while ensuring technically excellent work that stands up to public scrutiny. The workshop simplified them into four priorities.",
+     "bn": "OECD-এর ২০১৪ সালের Recommendation স্বাধীন রাজস্ব প্রতিষ্ঠানের (IFI) জন্য নয়টি শিরোনামে ২২টি নীতি দেয়: স্থানীয় মালিকানা; স্বাধীনতা ও নির্দলীয়তা; ম্যান্ডেট; সম্পদ; আইনসভার সঙ্গে সম্পর্ক; তথ্যে প্রবেশাধিকার; স্বচ্ছতা; যোগাযোগ; এবং বাহ্যিক মূল্যায়ন। লক্ষ্য IFI-এর মূল মূল্যবোধ (স্বাধীনতা, নির্দলীয়তা, স্বচ্ছতা ও জবাবদিহি) রক্ষা করা এবং জনসমালোচনায় টিকে থাকার মতো উচ্চমানের কারিগরি কাজ নিশ্চিত করা। কর্মশালায় এগুলোকে চারটি অগ্রাধিকারে সরল করা হয়।"
+    },
+    {
+     "en": "First, a clear mandate defined in higher-level law; how broad it should be depends on how transparent and accountable the government already is. Possible tasks range from forecasts and compliance checks to costing reforms, risk and long-term sustainability analysis, normative assessments and costing election platforms. Second, timely access to all relevant data and methods at no cost, guaranteed in law and if needed in an MOU; a practical test is whether the council could replicate the finance ministry's forecasts. Third, independence and capacity that fit the mandate: management, legal, financial and operational independence, merit-based hiring and firing decided by the council, enough budget, and freedom from political interference. Fourth, accountability, transparency and communication: answering to parliament and the public through hearings, external reviews (the UK OBR has one every five years), a pre-set release calendar and timely publication.",
+     "bn": "প্রথমত, উচ্চতর আইনে সংজ্ঞায়িত স্পষ্ট ম্যান্ডেট; এর ব্যাপ্তি কত হবে তা নির্ভর করে সরকার আগে থেকেই কতটা স্বচ্ছ ও জবাবদিহিমূলক তার ওপর। সম্ভাব্য কাজের পরিসর পূর্বাভাস ও বিধি-অনুসরণ যাচাই থেকে শুরু করে সংস্কারের ব্যয় নিরূপণ, ঝুঁকি ও দীর্ঘমেয়াদি টেকসইতা বিশ্লেষণ, নির্দেশমূলক মূল্যায়ন এবং নির্বাচনী প্ল্যাটফর্মের ব্যয় নিরূপণ পর্যন্ত। দ্বিতীয়ত, সব প্রাসঙ্গিক তথ্য ও পদ্ধতিতে বিনা খরচে সময়মতো প্রবেশাধিকার, আইনে এবং প্রয়োজনে MOU-তে নিশ্চিত; ব্যবহারিক পরীক্ষা হলো, পরিষদ কি অর্থ মন্ত্রণালয়ের পূর্বাভাস পুনরুৎপাদন করতে পারে? তৃতীয়ত, ম্যান্ডেটের উপযোগী স্বাধীনতা ও সক্ষমতা: ব্যবস্থাপনা, আইনি, আর্থিক ও কার্যগত স্বাধীনতা; পরিষদের নিজস্ব সিদ্ধান্তে মেধাভিত্তিক নিয়োগ ও অব্যাহতি; পর্যাপ্ত বাজেট; এবং রাজনৈতিক হস্তক্ষেপমুক্তি। চতুর্থত, জবাবদিহি, স্বচ্ছতা ও যোগাযোগ: শুনানি, বাহ্যিক পর্যালোচনা (যুক্তরাজ্যের OBR-এ প্রতি পাঁচ বছরে একবার), পূর্বনির্ধারিত প্রকাশ-পঞ্জিকা ও সময়মতো প্রকাশনার মাধ্যমে সংসদ ও জনগণের কাছে দায়বদ্ধ থাকা।"
+    },
+    {
+     "en": "In the group exercise, participants chose a country with a council, judged it against the four priorities, and discussed whether their own countries should set one up. One group's illustrative assessment of Mexico's Centre for Public Finance Studies (CEFP), a parliamentary budget office inside the Chamber of Deputies, found the mandate largely met (functions defined in the 2006 budget and fiscal responsibility law), but information access, independence and accountability only partly met: it has no financial autonomy within the Chamber, it may analyse but not give opinions, and publishing its research needs prior approval. The group's conclusion was that the binding constraint was institutional design, not technical capacity.",
+     "bn": "দলগত অনুশীলনে অংশগ্রহণকারীরা পরিষদ আছে এমন একটি দেশ বেছে নিয়ে চার অগ্রাধিকারের আলোকে মূল্যায়ন করেন এবং নিজেদের দেশে পরিষদ গঠন করা উচিত কি না আলোচনা করেন। একটি দলের দৃষ্টান্তমূলক মূল্যায়ন ছিল মেক্সিকোর Centre for Public Finance Studies (CEFP) নিয়ে, যা চেম্বার অব ডেপুটিজের ভেতরে একটি সংসদীয় বাজেট অফিস: ম্যান্ডেট অনেকাংশে পূরণ হয়েছে (২০০৬ সালের বাজেট ও রাজস্ব দায়িত্ব আইনে কাজ সংজ্ঞায়িত), কিন্তু তথ্যপ্রাপ্তি, স্বাধীনতা ও জবাবদিহি আংশিক: চেম্বারের ভেতরে এর আর্থিক স্বায়ত্তশাসন নেই, এটি বিশ্লেষণ করতে পারে কিন্তু মতামত দিতে পারে না, আর গবেষণা প্রকাশে আগাম অনুমোদন লাগে। দলের উপসংহার: মূল বাধা প্রাতিষ্ঠানিক নকশা, কারিগরি সক্ষমতা নয়।"
+    },
+    {
+     "en": "For countries without a council, the workshop asked: does another body fill the role, can the finance ministry improve forecasting without one, and should IFI principles be applied to the ministry itself? A sequenced path came up as a realistic option for capacity-constrained countries: first adopt IFI-type practices inside the ministry (publish forecast assumptions and methods, set a release calendar, publish annual forecast-error reviews, invite peer review), then create a small statutory council with an initial focus on assessing forecasts and reporting on rule compliance. The closing question, \"watchdogs or lapdogs?\", is a reminder that a council's value lies in staying independent of the political control it is meant to check.",
+     "bn": "যেসব দেশে পরিষদ নেই, তাদের জন্য কর্মশালার প্রশ্ন: অন্য কোনো সংস্থা কি এই ভূমিকা পালন করে, পরিষদ ছাড়াই কি অর্থ মন্ত্রণালয় পূর্বাভাস উন্নত করতে পারে, এবং IFI নীতি কি মন্ত্রণালয়ের ক্ষেত্রেই প্রয়োগ করা উচিত? সক্ষমতা-সীমিত দেশের জন্য বাস্তবসম্মত বিকল্প হিসেবে ধাপে ধাপে অগ্রসর হওয়ার পথ আলোচিত হয়: প্রথমে মন্ত্রণালয়ের ভেতরে IFI-ধাঁচের চর্চা (পূর্বাভাসের অনুমান ও পদ্ধতি প্রকাশ, প্রকাশ-পঞ্জিকা নির্ধারণ, বার্ষিক পূর্বাভাস-ত্রুটি পর্যালোচনা প্রকাশ, সহকর্মী পর্যালোচনা আমন্ত্রণ), তারপর পূর্বাভাস মূল্যায়ন ও বিধি-অনুসরণ প্রতিবেদনকে প্রাথমিক কাজ ধরে ছোট একটি সংবিধিবদ্ধ পরিষদ গঠন। সমাপনী প্রশ্ন \"পাহারাদার না পোষা?\" (watchdogs or lapdogs) মনে করিয়ে দেয়, পরিষদের মূল্য নির্ভর করে যে রাজনৈতিক নিয়ন্ত্রণ যাচাই করার কথা, তা থেকে স্বাধীন থাকার ওপর।"
+    }
+   ],
+   "l": [
+    {
+     "en": "OECD (2014): 22 principles under nine headings for IFIs.",
+     "bn": "OECD (২০১৪): IFI-এর জন্য নয় শিরোনামে ২২টি নীতি।"
+    },
+    {
+     "en": "Four priorities: clear mandate, timely information, independence and capacity, accountability and communication.",
+     "bn": "চার অগ্রাধিকার: স্পষ্ট ম্যান্ডেট, সময়মতো তথ্য, স্বাধীনতা ও সক্ষমতা, জবাবদিহি ও যোগাযোগ।"
+    },
+    {
+     "en": "Test of information access: can the council replicate the ministry's forecasts?",
+     "bn": "তথ্যপ্রাপ্তির পরীক্ষা: পরিষদ কি মন্ত্রণালয়ের পূর্বাভাস পুনরুৎপাদন করতে পারে?"
+    },
+    {
+     "en": "Four types of independence: management, legal, financial, operational.",
+     "bn": "চার ধরনের স্বাধীনতা: ব্যবস্থাপনা, আইনি, আর্থিক, কার্যগত।"
+    },
+    {
+     "en": "Where capacity is thin, start with IFI-type practices inside the finance ministry.",
+     "bn": "সক্ষমতা কম হলে অর্থ মন্ত্রণালয়ের ভেতরে IFI-ধাঁচের চর্চা দিয়ে শুরু করুন।"
+    }
+   ],
+   "src": [
+    {
+     "t": "OECD Recommendation of the Council on Principles for Independent Fiscal Institutions (February 2014)",
+     "u": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/parliamentary-budget/OECD-Recommendation-on-Principles-for-Independent-Fiscal-Institutions.pdf"
+    },
+    {
+     "t": "The Functions and Impact of Fiscal Councils (IMF Policy Paper, 2013)",
+     "u": "https://www.imf.org/en/Publications/Policy-Papers/Issues/2016/12/31/The-Functions-and-Impact-of-Fiscal-Councils-PP4791"
+    }
+   ]
+  }
+ ],
  "terms": [
   {
    "term": {
@@ -151,6 +990,86 @@
     "bn": "একটি স্বাধীন সরকারি প্রতিষ্ঠান, যা রাজস্ব পরিকল্পনা, পূর্বাভাস ও নিয়ম পরিপালন মূল্যায়ন করে।",
     "en": "An independent public body that assesses fiscal plans, forecasts and compliance with rules."
    }
+  },
+  {
+   "term": {
+    "en": "Fiscal anchor",
+    "bn": "রাজস্ব নোঙর (fiscal anchor)"
+   },
+   "meaning": {
+    "en": "A medium-term target, usually a debt-to-GDP ratio, tied to debt sustainability that guides all other fiscal targets.",
+    "bn": "ঋণ টেকসইতার সঙ্গে যুক্ত একটি মধ্যমেয়াদি লক্ষ্য, সাধারণত ঋণ-জিডিপি অনুপাত, যা অন্য সব রাজস্ব লক্ষ্যকে পথ দেখায়।"
+   }
+  },
+  {
+   "term": {
+    "en": "Operational rule",
+    "bn": "পরিচালন বিধি (operational rule)"
+   },
+   "meaning": {
+    "en": "An annual limit under the government's direct control, such as a deficit or spending ceiling, calibrated to deliver the anchor.",
+    "bn": "সরকারের সরাসরি নিয়ন্ত্রণাধীন বার্ষিক সীমা, যেমন ঘাটতি বা ব্যয়ের ঊর্ধ্বসীমা, যা নোঙরে পৌঁছানোর মতো করে নির্ধারিত।"
+   }
+  },
+  {
+   "term": {
+    "en": "Correction mechanism",
+    "bn": "সংশোধন ব্যবস্থা (correction mechanism)"
+   },
+   "meaning": {
+    "en": "Pre-set actions the government must take when a rule is breached (ex-post) or about to be breached (ex-ante).",
+    "bn": "বিধি ভঙ্গ হলে (ex-post) বা ভঙ্গের উপক্রম হলে (ex-ante) সরকারকে যে পূর্বনির্ধারিত পদক্ষেপ নিতে হয়।"
+   }
+  },
+  {
+   "term": {
+    "en": "Structural balance",
+    "bn": "কাঠামোগত ভারসাম্য (structural balance)"
+   },
+   "meaning": {
+    "en": "The fiscal balance corrected for the business cycle and one-off measures, measured relative to potential output.",
+    "bn": "ব্যবসাচক্র ও এককালীন ব্যবস্থার প্রভাব বাদ দিয়ে সম্ভাব্য উৎপাদনের তুলনায় পরিমাপিত রাজস্ব ভারসাম্য।"
+   }
+  },
+  {
+   "term": {
+    "en": "Debt-at-Risk",
+    "bn": "ঝুঁকিতে থাকা ঋণ (Debt-at-Risk)"
+   },
+   "meaning": {
+    "en": "A high percentile (such as the 95th) of the forecast distribution of future debt, showing a severe but plausible outcome.",
+    "bn": "ভবিষ্যৎ ঋণের পূর্বাভাস-বণ্টনের উঁচু শতাংশমান (যেমন ৯৫তম), যা গুরুতর কিন্তু সম্ভাব্য পরিণতি দেখায়।"
+   }
+  },
+  {
+   "term": {
+    "en": "Medium-term fiscal framework (MTFF)",
+    "bn": "মধ্যমেয়াদি রাজস্ব কাঠামো (MTFF)"
+   },
+   "meaning": {
+    "en": "Arrangements over three to five years combining projections, a fiscal strategy, a risk assessment and a top-down spending ceiling for the budget.",
+    "bn": "তিন থেকে পাঁচ বছরের ব্যবস্থা, যাতে প্রক্ষেপণ, রাজস্ব কৌশল, ঝুঁকি মূল্যায়ন এবং বাজেটের জন্য ওপর-থেকে-নিচে ব্যয়সীমা থাকে।"
+   }
+  },
+  {
+   "term": {
+    "en": "Independent fiscal institution (IFI)",
+    "bn": "স্বাধীন রাজস্ব প্রতিষ্ঠান (IFI)"
+   },
+   "meaning": {
+    "en": "A publicly funded, non-partisan watchdog (fiscal council) that assesses fiscal plans and forecasts and reports publicly.",
+    "bn": "সরকারি অর্থে পরিচালিত নির্দলীয় পর্যবেক্ষক (রাজস্ব পরিষদ), যা রাজস্ব পরিকল্পনা ও পূর্বাভাস মূল্যায়ন করে প্রকাশ্যে প্রতিবেদন দেয়।"
+   }
+  },
+  {
+   "term": {
+    "en": "Non-resource primary balance",
+    "bn": "অসম্পদ প্রাথমিক ভারসাম্য (non-resource primary balance)"
+   },
+   "meaning": {
+    "en": "The primary balance excluding resource revenue, often used as the operational target in resource-rich countries.",
+    "bn": "সম্পদ-রাজস্ব বাদ দিয়ে প্রাথমিক ভারসাম্য, যা সম্পদসমৃদ্ধ দেশে প্রায়ই পরিচালন লক্ষ্য হিসেবে ব্যবহৃত হয়।"
+   }
   }
  ],
  "check": [
@@ -182,6 +1101,66 @@
    "a": {
     "bn": "স্পষ্ট শর্ত, সময়সীমা এবং নিয়মে ফেরার নির্ধারিত পথ, যা আদর্শভাবে একটি স্বাধীন প্রতিষ্ঠান যাচাই করে।",
     "en": "Clear triggers, a time limit and a set path back to the rule, ideally checked by an independent body."
+   }
+  },
+  {
+   "q": {
+    "en": "Why is a debt rule usually used as an anchor rather than as an operational rule?",
+    "bn": "ঋণ বিধি সাধারণত পরিচালন বিধি নয়, নোঙর হিসেবে কেন ব্যবহৃত হয়?"
+   },
+   "a": {
+    "en": "Debt links directly to sustainability but is not fully under the government's control in a given year, so it gives little annual guidance; a deficit or spending rule calibrated to the debt anchor does that job.",
+    "bn": "ঋণ সরাসরি টেকসইতার সঙ্গে যুক্ত, কিন্তু কোনো এক বছরে তা পুরোপুরি সরকারের নিয়ন্ত্রণে থাকে না, তাই বার্ষিক দিকনির্দেশনা কম দেয়; ঋণ-নোঙরের সঙ্গে সামঞ্জস্য রেখে নির্ধারিত ঘাটতি বা ব্যয় বিধি সেই কাজ করে।"
+   }
+  },
+  {
+   "q": {
+    "en": "Name four elements of a well-designed escape clause.",
+    "bn": "সুপরিকল্পিত এস্কেপ ক্লজের চারটি উপাদান বলুন।"
+   },
+   "a": {
+    "en": "Clearly defined triggers outside government control; the authority that can activate it; a limited duration; and a procedure and plan for returning to the rule (plus monitoring and communication).",
+    "bn": "সরকারের নিয়ন্ত্রণের বাইরের স্পষ্ট ট্রিগার; কে চালু করতে পারবে; সীমিত মেয়াদ; এবং বিধিতে ফেরার প্রক্রিয়া ও পরিকল্পনা (সঙ্গে তদারকি ও যোগাযোগ)।"
+   }
+  },
+  {
+   "q": {
+    "en": "With debt at 60% of GDP and nominal growth of 5%, roughly what constant overall deficit keeps the debt ratio stable?",
+    "bn": "ঋণ জিডিপির ৬০% এবং নামিক প্রবৃদ্ধি ৫% হলে, মোটামুটি কত স্থির সামগ্রিক ঘাটতিতে ঋণ অনুপাত স্থির থাকে?"
+   },
+   "a": {
+    "en": "About 0.60 x 0.05/1.05, or roughly 2.9% of GDP.",
+    "bn": "প্রায় ০.৬০ × ০.০৫/১.০৫, অর্থাৎ জিডিপির প্রায় ২.৯%।"
+   }
+  },
+  {
+   "q": {
+    "en": "How does natural disaster risk change the calibrated debt anchor, and what can offset this?",
+    "bn": "প্রাকৃতিক দুর্যোগঝুঁকি নির্ধারিত ঋণ-নোঙরকে কীভাবে বদলায়, আর কী তা পুষিয়ে দিতে পারে?"
+   },
+   "a": {
+    "en": "It lowers the prudent anchor (more frequent or severe disasters lower it further); disaster funds, insurance and pre-arranged external financing allow a higher anchor.",
+    "bn": "এটি সতর্ক নোঙর নামায় (ঘন ঘন বা তীব্র দুর্যোগ আরও নামায়); দুর্যোগ তহবিল, বিমা ও আগাম বাহ্যিক অর্থায়ন উঁচু নোঙর রাখার সুযোগ দেয়।"
+   }
+  },
+  {
+   "q": {
+    "en": "Why does the IMF advise against excluding green spending from fiscal rules?",
+    "bn": "রাজস্ব বিধি থেকে সবুজ ব্যয় বাদ দেওয়ার বিরুদ্ধে IMF কেন পরামর্শ দেয়?"
+   },
+   "a": {
+    "en": "It can make debt unsustainable or force very large non-green surpluses, invites greenwashing and complexity, and ignores tools like carbon pricing; a green MTFF is preferred.",
+    "bn": "এতে ঋণ অটেকসই হতে পারে বা অন্য খাতে বিশাল উদ্বৃত্ত লাগতে পারে, গ্রিনওয়াশিং ও জটিলতা বাড়ে, আর কার্বন মূল্য নির্ধারণের মতো উপকরণ উপেক্ষিত হয়; তাই সবুজ MTFF শ্রেয়।"
+   }
+  },
+  {
+   "q": {
+    "en": "What are the four simplified OECD priorities for a fiscal council?",
+    "bn": "রাজস্ব পরিষদের জন্য OECD-এর সরলীকৃত চার অগ্রাধিকার কী?"
+   },
+   "a": {
+    "en": "A clear mandate; timely access to information; independence and capacity that fit the mandate; and accountability, transparency and communication.",
+    "bn": "স্পষ্ট ম্যান্ডেট; সময়মতো তথ্যে প্রবেশাধিকার; ম্যান্ডেটের উপযোগী স্বাধীনতা ও সক্ষমতা; এবং জবাবদিহি, স্বচ্ছতা ও যোগাযোগ।"
    }
   }
  ],
@@ -232,6 +1211,186 @@
    "d": {
     "en": "Why and how to restore fiscal rules after the pandemic, within a risk-based medium-term framework.",
     "bn": "ঝুঁকিভিত্তিক মধ্যমেয়াদি কাঠামোর মধ্যে মহামারির পরে রাজস্ব নিয়ম কেন ও কীভাবে ফিরিয়ে আনা যায়।"
+   }
+  },
+  {
+   "t": "How to Select Fiscal Rules: A Primer",
+   "pub": "IMF Fiscal Affairs Department (How-To Note)",
+   "year": 2018,
+   "u": "https://www.imf.org/en/publications/fiscal-affairs-department-how-to-notes/issues/2018/03/15/how-to-select-fiscal-rules-a-primer-45552",
+   "d": {
+    "en": "Companion to the calibration note: criteria and pros and cons for choosing rules.",
+    "bn": "Calibration নোটের সহযোগী: বিধি বাছাইয়ের মানদণ্ড এবং সুবিধা-অসুবিধা।"
+   }
+  },
+  {
+   "t": "Second-Generation Fiscal Rules: Balancing Simplicity, Flexibility, and Enforceability",
+   "pub": "IMF (Staff Discussion Note 2018/004)",
+   "year": 2018,
+   "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2018/04/12/Second-Generation-Fiscal-Rules-Balancing-Simplicity-Flexibility-and-Enforceability-45131",
+   "d": {
+    "en": "The case for an anchor-plus-operational-rule design with flexibility.",
+    "bn": "নমনীয়তাসহ নোঙর ও পরিচালন বিধির নকশার যুক্তি।"
+   }
+  },
+  {
+   "t": "Fiscal Rules and Fiscal Councils: Recent Trends and Revisions since the Pandemic",
+   "pub": "IMF (Working Paper 2025/198)",
+   "year": 2025,
+   "u": "https://www.imf.org/en/Publications/WP/Issues/2025/10/03/Fiscal-Rules-and-Fiscal-Councils-Recent-Trends-and-Revisions-since-the-Pandemic-570622",
+   "d": {
+    "en": "Main source for the course's data on rules, revisions, strength indices and councils.",
+    "bn": "বিধি, সংশোধন, শক্তি-সূচক ও পরিষদ নিয়ে কোর্সের তথ্যের মূল উৎস।"
+   }
+  },
+  {
+   "t": "Fiscal Guardrails against High Debt and Looming Spending Pressures",
+   "pub": "IMF (Staff Discussion Note 2025/004)",
+   "year": 2025,
+   "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2025/09/22/Fiscal-Guardrails-against-High-Debt-and-Looming-Spending-Pressures-569841",
+   "d": {
+    "en": "How rules should handle investment and other spending pressures at high debt.",
+    "bn": "উচ্চ ঋণে বিনিয়োগ ও অন্যান্য ব্যয়চাপ বিধি কীভাবে সামলাবে।"
+   }
+  },
+  {
+   "t": "Fiscal Rules, Escape Clauses, and Large Shocks",
+   "pub": "IMF (Special Series on COVID-19)",
+   "year": 2020,
+   "u": "https://imf.org/~/media/Files/Publications/covid19-special-notes/enspecial-series-on-covid19fiscal-rules-escape-clauses-and-large-shocks.ashx?la=en",
+   "d": {
+    "en": "Short guide to designing, activating and exiting escape clauses.",
+    "bn": "এস্কেপ ক্লজের নকশা, সক্রিয়করণ ও প্রস্থান নিয়ে সংক্ষিপ্ত নির্দেশিকা।"
+   }
+  },
+  {
+   "t": "Fiscal Rules, Robust Correction Mechanisms, and Sovereign Spreads",
+   "pub": "IMF (Working Paper 2025/195)",
+   "year": 2025,
+   "u": "https://www.imf.org/en/publications/wp/issues/2025/09/26/fiscal-rules-robust-correction-mechanisms-and-sovereign-spreads-570557",
+   "d": {
+    "en": "Evidence that pre-specified correction mechanisms lower borrowing spreads.",
+    "bn": "পূর্বনির্ধারিত সংশোধন ব্যবস্থা যে ঋণের স্প্রেড কমায়, তার প্রমাণ।"
+   }
+  },
+  {
+   "t": "Maximum Sustainable Debt Across Countries: An Assessment Using P-Theory",
+   "pub": "IMF (Working Paper 2025/223)",
+   "year": 2025,
+   "u": "https://www.imf.org/en/publications/wp/issues/2025/10/31/maximum-sustainable-debt-across-countries-an-assessment-using-p-theory-571478",
+   "d": {
+    "en": "Formulas and a toolkit for a country's debt-carrying capacity.",
+    "bn": "দেশের ঋণ বহন সক্ষমতা নির্ণয়ের সূত্র ও টুলকিট।"
+   }
+  },
+  {
+   "t": "Debt-at-Risk",
+   "pub": "IMF (Working Paper 2025/086)",
+   "year": 2025,
+   "u": "https://www.imf.org/en/publications/wp/issues/2025/05/05/debt-at-risk-566595",
+   "d": {
+    "en": "Quantile-regression method for the full risk distribution of future debt.",
+    "bn": "ভবিষ্যৎ ঋণের পূর্ণ ঝুঁকি-বণ্টন নির্ণয়ের কোয়ান্টাইল রিগ্রেশন পদ্ধতি।"
+   }
+  },
+  {
+   "t": "Calibrating Fiscal Rules: A Consideration of Natural Disaster Risks",
+   "pub": "IMF (Technical Notes and Manuals 2023/02)",
+   "year": 2023,
+   "u": "https://www.imf.org/en/Publications/TNM/Issues/2023/07/31/Calibrating-Fiscal-Rules-A-Consideration-of-Natural-Disaster-Risks-531636",
+   "d": {
+    "en": "Adds disaster risk to debt-anchor and deficit-path calibration.",
+    "bn": "ঋণ-নোঙর ও ঘাটতি-পথ নির্ধারণে দুর্যোগঝুঁকি যুক্ত করে।"
+   }
+  },
+  {
+   "t": "A New Fiscal Framework for Resource-Rich Countries",
+   "pub": "IMF (Working Paper 2023/230)",
+   "year": 2023,
+   "u": "https://www.imf.org/en/publications/wp/issues/2023/11/03/a-new-fiscal-framework-for-resource-rich-countries-541132",
+   "d": {
+    "en": "Buffer-based anchors (net financial assets floor, debt ceiling) for commodity exporters.",
+    "bn": "পণ্য রপ্তানিকারকের জন্য মজুতভিত্তিক নোঙর (নিট আর্থিক সম্পদের নিম্নসীমা, ঋণের ঊর্ধ্বসীমা)।"
+   }
+  },
+  {
+   "t": "How to Design a Fiscal Strategy in a Resource-Rich Country",
+   "pub": "IMF (How-To Note 2021/001)",
+   "year": 2021,
+   "u": "https://www.imf.org/en/publications/fiscal-affairs-department-how-to-notes/issues/2021/03/09/how-to-design-a-fiscal-strategy-in-a-resource-rich-country-50069",
+   "d": {
+    "en": "Practical guide to fiscal strategy and rules where resource revenue dominates.",
+    "bn": "সম্পদ-রাজস্বনির্ভর দেশে রাজস্ব কৌশল ও বিধির ব্যবহারিক নির্দেশিকা।"
+   }
+  },
+  {
+   "t": "Green Fiscal Rules? Challenges and Policy Alternatives",
+   "pub": "IMF (Working Paper 2024/125)",
+   "year": 2024,
+   "u": "https://www.imf.org/en/Publications/WP/Issues/2024/06/21/Green-Fiscal-Rules-Challenges-and-Policy-Alternatives-550880",
+   "d": {
+    "en": "Why exempting green spending is risky, and the green MTFF alternative.",
+    "bn": "সবুজ ব্যয়ে ছাড় কেন ঝুঁকিপূর্ণ, আর বিকল্প হিসেবে সবুজ MTFF।"
+   }
+  },
+  {
+   "t": "How to Develop and Implement a Medium-Term Fiscal Framework",
+   "pub": "IMF (How to Note 2024/005)",
+   "year": 2024,
+   "u": "https://www.imf.org/en/publications/imf-how-to-notes/issues/2024/09/27/how-to-develop-and-implement-a-medium-term-fiscal-framework-555581",
+   "d": {
+    "en": "Components, design choices, country cases and ten lessons for MTFFs.",
+    "bn": "MTFF-এর উপাদান, নকশার বিকল্প, দেশভিত্তিক উদাহরণ ও দশটি শিক্ষা।"
+   }
+  },
+  {
+   "t": "The Functions and Impact of Fiscal Councils",
+   "pub": "IMF (Policy Paper)",
+   "year": 2013,
+   "u": "https://www.imf.org/en/Publications/Policy-Papers/Issues/2016/12/31/The-Functions-and-Impact-of-Fiscal-Councils-PP4791",
+   "d": {
+    "en": "Rationale, models and evidence on what makes fiscal councils effective.",
+    "bn": "রাজস্ব পরিষদ কীসে কার্যকর হয়, তার যুক্তি, মডেল ও প্রমাণ।"
+   }
+  },
+  {
+   "t": "Recommendation of the Council on Principles for Independent Fiscal Institutions",
+   "pub": "OECD",
+   "year": 2014,
+   "u": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/parliamentary-budget/OECD-Recommendation-on-Principles-for-Independent-Fiscal-Institutions.pdf",
+   "d": {
+    "en": "The 22 OECD principles used in the fiscal council workshop.",
+    "bn": "রাজস্ব পরিষদ কর্মশালায় ব্যবহৃত OECD-এর ২২টি নীতি।"
+   }
+  },
+  {
+   "t": "Upgrading Fiscal Frameworks in Asia-Pacific",
+   "pub": "IMF (Departmental Paper 2024/008)",
+   "year": 2024,
+   "u": "https://www.imf.org/en/Publications/Departmental-Papers-Policy-Papers/Issues/2024/09/13/Upgrading-Fiscal-Frameworks-in-Asia-Pacific-552523",
+   "d": {
+    "en": "Regional review of rules, compliance and MTFFs in Asia-Pacific.",
+    "bn": "এশিয়া-প্যাসিফিকে বিধি, অনুসরণ ও MTFF-এর আঞ্চলিক পর্যালোচনা।"
+   }
+  },
+  {
+   "t": "Fiscal Monitor, October 2021, Chapter 2: Strengthening the Credibility of Public Finances",
+   "pub": "IMF",
+   "year": 2021,
+   "u": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2021/october/english/ch2.pdf",
+   "d": {
+    "en": "Evidence that strong frameworks raise credibility and lower borrowing costs.",
+    "bn": "শক্ত কাঠামো যে বিশ্বাসযোগ্যতা বাড়ায় ও ঋণের খরচ কমায়, তার প্রমাণ।"
+   }
+  },
+  {
+   "t": "Fiscal Monitor, April 2026, Chapter 1: Fiscal Policy under Pressure: High Debt, Rising Risks",
+   "pub": "IMF",
+   "year": 2026,
+   "u": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/ch1.pdf",
+   "d": {
+    "en": "Latest global fiscal outlook, including global debt-at-risk estimates.",
+    "bn": "সর্বশেষ বৈশ্বিক রাজস্ব পরিস্থিতি, বৈশ্বিক debt-at-risk অনুমানসহ।"
    }
   }
  ]
