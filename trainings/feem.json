@@ -1,0 +1,204 @@
+{
+ "slug": "feem",
+ "name": {
+  "bn": "এফইইএম (FEEM)",
+  "en": "FEEM"
+ },
+ "full": {
+  "bn": "রাজস্ব অর্থনীতি ও অর্থনৈতিক ব্যবস্থাপনা",
+  "en": "Fiscal Economics and Economic Management"
+ },
+ "field": {
+  "bn": "সরকারি অর্থব্যবস্থা",
+  "en": "Public finance"
+ },
+ "source": {
+  "bn": "ইনস্টিটিউট অব পাবলিক ফাইন্যান্স (আইপিএফ), ৩৪তম কোর্স · ২০২৫",
+  "en": "Institute of Public Finance (IPF), 34th course · 2025"
+ },
+ "disclaimer": {
+  "bn": "হাবের নিজস্ব ভাষায় লেখা স্বতন্ত্র অধ্যয়ন নোট। এটি কোর্সের দাপ্তরিক উপকরণ নয়।",
+  "en": "Independent study notes written in the hub's own words. Not official course material."
+ },
+ "overview": [
+  {
+   "bn": "এফইইএম হলো সরকারি কর্মকর্তাদের জন্য ইনস্টিটিউট অব পাবলিক ফাইন্যান্সের রাজস্ব অর্থনীতি ও অর্থনৈতিক ব্যবস্থাপনা বিষয়ক কোর্স। এটি সামষ্টিক অর্থনীতিকে অর্থ বিভাগের কাজের সঙ্গে যুক্ত করে: রাজস্ব, বাজেট, ঋণ, সরকারি আর্থিক ব্যবস্থাপনা এবং সরকারি অর্থ লিপিবদ্ধ করার ব্যবস্থা।",
+   "en": "FEEM is the Institute of Public Finance's course on fiscal economics and economic management for government officers. It links macroeconomics to the work of the Finance Division: revenue, the budget, debt, public financial management and the systems that record public money."
+  },
+  {
+   "bn": "বাজেট ও হিসাব শ্রেণিবিন্যাস ব্যবস্থা (BACS) এবং iBAS++ আলাদা প্রশিক্ষণ হিসেবে নয়, এফইইএম-এর অংশ হিসেবে এখানে রাখা হয়েছে।",
+   "en": "Budget and accounting classification (BACS) and iBAS++ are covered here as part of FEEM, not as a separate training."
+  }
+ ],
+ "who": {
+  "bn": "এফইইএম কোর্সে অংশ নেওয়া অর্থ বিভাগ ও অন্যান্য দপ্তরের কর্মকর্তা, কিংবা একই ভিত্তি গড়তে আগ্রহী যে কেউ।",
+  "en": "Finance Division and other officers taking FEEM, or anyone who wants the same grounding."
+ },
+ "path": "paths-p0",
+ "covers": [
+  {
+   "h": {
+    "bn": "সামষ্টিক অর্থনীতির ভিত্তি",
+    "en": "Macroeconomic foundations"
+   },
+   "l": [
+    {
+     "bn": "জাতীয় আয় হিসাব, মূল্যস্ফীতি ও ব্যবসা চক্র",
+     "en": "National accounts, inflation and the business cycle"
+    },
+    {
+     "bn": "রাজস্ব ও মুদ্রানীতি এবং এদের পারস্পরিক প্রভাব",
+     "en": "Fiscal and monetary policy and how they interact"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "রাজস্ব ও বাজেট",
+    "en": "Revenue and the budget"
+   },
+   "l": [
+    {
+     "bn": "কর নীতি ও রাজস্ব আহরণ",
+     "en": "Tax policy and revenue mobilisation"
+    },
+    {
+     "bn": "বাজেট চক্র, এমটিবিএফ ও এমটিএমপিএস",
+     "en": "The budget cycle, MTBF and MTMPS"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "ঋণ ও রাজস্ব ঝুঁকি",
+    "en": "Debt and fiscal risk"
+   },
+   "l": [
+    {
+     "bn": "রাজস্ব নিয়ম ও ঋণ টেকসইতা",
+     "en": "Fiscal rules and debt sustainability"
+    },
+    {
+     "bn": "ঋণ ব্যবস্থাপনা ও রাষ্ট্রায়ত্ত প্রতিষ্ঠানের ঝুঁকি",
+     "en": "Debt management and SOE risks"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "সরকারি আর্থিক ব্যবস্থাপনা ব্যবস্থা",
+    "en": "Public financial management systems"
+   },
+   "l": [
+    {
+     "bn": "BACS: বাজেট ও হিসাব কীভাবে কোড করা হয়",
+     "en": "BACS: how budget and accounts are coded"
+    },
+    {
+     "bn": "iBAS++: বাজেট প্রণয়ন, অর্থছাড় ও পরিশোধ",
+     "en": "iBAS++: budget preparation, release and payment"
+    },
+    {
+     "bn": "ট্রেজারি সিঙ্গল অ্যাকাউন্ট, হিসাবরক্ষণ ও নিরীক্ষা",
+     "en": "Treasury Single Account, accounting and audit"
+    }
+   ]
+  }
+ ],
+ "sessions": [],
+ "terms": [
+  {
+   "term": {
+    "bn": "বাজেট ও হিসাব শ্রেণিবিন্যাস ব্যবস্থা (BACS)",
+    "en": "Budget and Accounting Classification System (BACS)"
+   },
+   "meaning": {
+    "bn": "বাজেট ও হিসাবের জন্য বাংলাদেশের অভিন্ন কোড-কাঠামো, যাতে প্রতিটি লেনদেন কে ব্যয় করছে, কী খাতে এবং কোন উদ্দেশ্যে, তা দেখা যায়।",
+    "en": "Bangladesh's common set of codes for budget and accounts, so each transaction shows who spends it, on what and for which purpose."
+   }
+  },
+  {
+   "term": {
+    "bn": "iBAS++",
+    "en": "iBAS++"
+   },
+   "meaning": {
+    "bn": "বাজেট প্রণয়ন, অর্থছাড়, পরিশোধ ও হিসাব সংরক্ষণের জন্য সরকারের সমন্বিত ব্যবস্থা।",
+    "en": "The government's integrated system for preparing the budget, releasing funds, making payments and keeping accounts."
+   }
+  },
+  {
+   "term": {
+    "bn": "প্রাথমিক ভারসাম্য",
+    "en": "Primary balance"
+   },
+   "meaning": {
+    "bn": "সুদ পরিশোধ ছাড়া মোট ব্যয়কে রাজস্ব থেকে বিয়োগ করলে যা থাকে।",
+    "en": "Revenue minus all spending except interest payments."
+   }
+  },
+  {
+   "term": {
+    "bn": "মধ্যমেয়াদি বাজেট কাঠামো (এমটিবিএফ)",
+    "en": "Medium-Term Budget Framework (MTBF)"
+   },
+   "meaning": {
+    "bn": "ব্যয়ের ঊর্ধ্বসীমাকে নীতি-অগ্রাধিকারের সঙ্গে যুক্ত করে তিন বছরের বাজেট পরিকল্পনা।",
+    "en": "A three-year budget plan that links spending ceilings to policy priorities."
+   }
+  },
+  {
+   "term": {
+    "bn": "ট্রেজারি সিঙ্গল অ্যাকাউন্ট (টিএসএ)",
+    "en": "Treasury Single Account (TSA)"
+   },
+   "meaning": {
+    "bn": "একটি সরকারি হিসাব, বা পরস্পর-যুক্ত কয়েকটি হিসাব, যার মাধ্যমে সব প্রাপ্তি ও পরিশোধ সম্পন্ন হয়।",
+    "en": "One government account, or a linked set, through which all receipts and payments flow."
+   }
+  }
+ ],
+ "check": [
+  {
+   "q": {
+    "bn": "iBAS++-এ প্রতিটি পরিশোধে BACS কোড থাকে কেন?",
+    "en": "Why does every payment in iBAS++ carry a BACS code?"
+   },
+   "a": {
+    "bn": "যাতে ব্যয় অনুমোদিত বাজেটের সঙ্গে মিলিয়ে দেখা যায় এবং উপাত্ত নতুন করে সাজানো ছাড়াই মন্ত্রণালয়, অর্থনৈতিক খাত ও উদ্দেশ্য অনুযায়ী প্রতিবেদন করা যায়।",
+    "en": "So spending can be checked against the approved budget and reported by ministry, economic item and purpose without re-sorting the data."
+   }
+  },
+  {
+   "q": {
+    "bn": "ঋণ জিডিপির ৪০% এবং সুদহার নামিক প্রবৃদ্ধির সমান। কোন প্রাথমিক ভারসাম্যে ঋণ-অনুপাত স্থির থাকবে?",
+    "en": "Debt is 40% of GDP and the interest rate equals nominal growth. What primary balance keeps the debt ratio steady?"
+   },
+   "a": {
+    "bn": "শূন্য প্রাথমিক ভারসাম্যে। তখন যেকোনো প্রাথমিক ঘাটতি অনুপাত বাড়াবে।",
+    "en": "A primary balance of zero. Any primary deficit then raises the ratio."
+   }
+  },
+  {
+   "q": {
+    "bn": "বার্ষিক বাজেটে মধ্যমেয়াদি বাজেট কাঠামো কী যোগ করে?",
+    "en": "What does a medium-term budget framework add to an annual budget?"
+   },
+   "a": {
+    "bn": "আজকের সিদ্ধান্তের পরবর্তী দুই বছরের ব্যয় দেখায় এবং নতুন ব্যয় নির্ধারিত ঊর্ধ্বসীমার মধ্যে রাখে।",
+    "en": "It shows the cost of today's decisions over the next two years and keeps new spending within agreed ceilings."
+   }
+  }
+ ],
+ "related": [
+  "t-budcycle",
+  "t-mtbf",
+  "t-revpolicy",
+  "t-frules",
+  "t-debt",
+  "t-debtmgt",
+  "t-pfm",
+  "t-soe"
+ ],
+ "file": "trainings/feem.json"
+}

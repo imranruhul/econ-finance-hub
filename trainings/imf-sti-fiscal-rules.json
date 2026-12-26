@@ -1,0 +1,196 @@
+{
+ "slug": "imf-sti-fiscal-rules",
+ "name": {
+  "bn": "আইএমএফ এসটিআই: রাজস্ব নিয়ম ও কাঠামো",
+  "en": "IMF STI Fiscal Rules & Frameworks"
+ },
+ "field": {
+  "bn": "রাজস্ব নীতি",
+  "en": "Fiscal policy"
+ },
+ "source": {
+  "bn": "আইএমএফ–সিঙ্গাপুর রিজিওনাল ট্রেনিং ইনস্টিটিউট (এসটিআই) · ২০২৬",
+  "en": "IMF–Singapore Regional Training Institute (STI) · 2026"
+ },
+ "disclaimer": {
+  "bn": "হাবের নিজস্ব ভাষায় লেখা স্বতন্ত্র অধ্যয়ন নোট। এটি কোর্সের দাপ্তরিক উপকরণ নয়।",
+  "en": "Independent study notes written in the hub's own words. Not official course material."
+ },
+ "overview": [
+  {
+   "bn": "সংখ্যাভিত্তিক রাজস্ব নিয়মের মাধ্যমে সরকার কীভাবে নিজেকে সীমার মধ্যে রাখে এবং এই নিয়মগুলো মধ্যমেয়াদি রাজস্ব কাঠামোর ভেতরে কীভাবে কাজ করে, আইএমএফের এই কোর্সে তা দেখা হয়। নিয়মের প্রধান ধরন, ঋণ নোঙর নির্ধারণ এবং নিয়মকে বিশ্বাসযোগ্য করার উপাদান, অর্থাৎ নমনীয়তা, সংশোধন ও স্বাধীন তদারকি, এর আলোচ্য।",
+   "en": "This IMF course looks at how governments limit themselves with numerical fiscal rules, and how those rules sit inside a medium-term fiscal framework. It covers the main types of rule, how to set a debt anchor, and what makes rules credible: flexibility, correction and independent oversight."
+  }
+ ],
+ "who": {
+  "bn": "যাঁরা রাজস্ব লক্ষ্যমাত্রা, এমটিএমপিএস বা ঋণ কৌশল প্রণয়ন করেন।",
+  "en": "Officers who draft fiscal targets, the MTMPS or the debt strategy."
+ },
+ "covers": [
+  {
+   "h": {
+    "bn": "রাজস্ব নিয়ম কেন",
+    "en": "Why fiscal rules"
+   },
+   "l": [
+    {
+     "bn": "ঘাটতি প্রবণতা ও সময়গত অসংগতি",
+     "en": "Deficit bias and time inconsistency"
+    },
+    {
+     "bn": "নিয়ম বনাম বিবেচনাভিত্তিক নীতি",
+     "en": "Rules versus discretion"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "নিয়মের ধরন",
+    "en": "Types of rule"
+   },
+   "l": [
+    {
+     "bn": "ঋণ নিয়ম",
+     "en": "Debt rules"
+    },
+    {
+     "bn": "বাজেট ভারসাম্য নিয়ম",
+     "en": "Budget balance rules"
+    },
+    {
+     "bn": "ব্যয় নিয়ম",
+     "en": "Expenditure rules"
+    },
+    {
+     "bn": "রাজস্ব আয় নিয়ম",
+     "en": "Revenue rules"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "নিয়মের নকশা",
+    "en": "Designing a rule"
+   },
+   "l": [
+    {
+     "bn": "ঋণ নোঙর নির্ধারণ",
+     "en": "Setting a debt anchor"
+    },
+    {
+     "bn": "ব্যতিক্রম ধারা ও সংশোধন ব্যবস্থা",
+     "en": "Escape clauses and correction mechanisms"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "কাঠামো ও তদারকি",
+    "en": "Frameworks and oversight"
+   },
+   "l": [
+    {
+     "bn": "মধ্যমেয়াদি রাজস্ব কাঠামো",
+     "en": "Medium-term fiscal frameworks"
+    },
+    {
+     "bn": "রাজস্ব পরিষদ ও স্বচ্ছতা",
+     "en": "Fiscal councils and transparency"
+    }
+   ]
+  }
+ ],
+ "sessions": [],
+ "terms": [
+  {
+   "term": {
+    "bn": "রাজস্ব নিয়ম",
+    "en": "Fiscal rule"
+   },
+   "meaning": {
+    "bn": "বাজেটের কোনো সামগ্রিক সূচক, যেমন ঋণ, ঘাটতি বা ব্যয়ের ওপর দীর্ঘস্থায়ী সংখ্যাভিত্তিক সীমা।",
+    "en": "A lasting numerical limit on a budget aggregate, such as debt, the deficit or spending."
+   }
+  },
+  {
+   "term": {
+    "bn": "ঋণ নোঙর",
+    "en": "Debt anchor"
+   },
+   "meaning": {
+    "bn": "মধ্যমেয়াদি ঋণ-জিডিপি অনুপাতের একটি মাত্রা, যা বার্ষিক পরিচালনগত নিয়মগুলোকে দিকনির্দেশ দেয়।",
+    "en": "A medium-term debt-to-GDP level that guides the yearly operational rules."
+   }
+  },
+  {
+   "term": {
+    "bn": "ব্যতিক্রম ধারা",
+    "en": "Escape clause"
+   },
+   "meaning": {
+    "bn": "আগে থেকে নির্ধারিত পরিস্থিতি, যেমন গভীর মন্দা বা দুর্যোগ, যখন সাময়িকভাবে নিয়ম স্থগিত রাখা যায়।",
+    "en": "A pre-defined condition, such as a deep recession or a disaster, under which a rule can be suspended for a time."
+   }
+  },
+  {
+   "term": {
+    "bn": "ব্যয় নিয়ম",
+    "en": "Expenditure rule"
+   },
+   "meaning": {
+    "bn": "ব্যয়ের মাত্রা বা প্রবৃদ্ধির ওপর সীমা। এটি সহজে তদারক করা যায় এবং মন্দায় রাজস্ব কমলেও ব্যয় কাটছাঁটে বাধ্য করে না।",
+    "en": "A limit on the level or growth of spending. It is easy to monitor and does not force cuts when revenue falls in a downturn."
+   }
+  },
+  {
+   "term": {
+    "bn": "রাজস্ব পরিষদ",
+    "en": "Fiscal council"
+   },
+   "meaning": {
+    "bn": "একটি স্বাধীন সরকারি প্রতিষ্ঠান, যা রাজস্ব পরিকল্পনা, পূর্বাভাস ও নিয়ম পরিপালন মূল্যায়ন করে।",
+    "en": "An independent public body that assesses fiscal plans, forecasts and compliance with rules."
+   }
+  }
+ ],
+ "check": [
+  {
+   "q": {
+    "bn": "অনেক দেশ ঋণ নোঙরের সঙ্গে ব্যয় নিয়ম জুড়ে দেয় কেন?",
+    "en": "Why do many countries pair a debt anchor with an expenditure rule?"
+   },
+   "a": {
+    "bn": "ঋণ নোঙর দীর্ঘমেয়াদি লক্ষ্য ঠিক করে, কিন্তু ঋণ ধীরে বদলায় এবং বছর বছর একে নিয়ন্ত্রণ করা কঠিন। ব্যয় নিয়ম এমন একটি বার্ষিক লক্ষ্য দেয়, যা সরকার সরাসরি নিয়ন্ত্রণ করে।",
+    "en": "The debt anchor sets the long-run goal, but debt moves slowly and is hard to steer year to year. An expenditure rule gives an annual target the government directly controls."
+   }
+  },
+  {
+   "q": {
+    "bn": "মন্দার সময় মোট ঘাটতি নিয়মের ঝুঁকি কী?",
+    "en": "What is the risk of a headline deficit rule in a recession?"
+   },
+   "a": {
+    "bn": "রাজস্ব কমে যায়, ফলে লক্ষ্য পূরণ করতে অর্থনীতি দুর্বল থাকার সময়েই ব্যয় কমাতে বা কর বাড়াতে হয়।",
+    "en": "Revenue falls, so meeting the target forces spending cuts or tax rises just when the economy is weak."
+   }
+  },
+  {
+   "q": {
+    "bn": "ব্যতিক্রম ধারাকে বিশ্বাসযোগ্য করে কী?",
+    "en": "What makes an escape clause credible?"
+   },
+   "a": {
+    "bn": "স্পষ্ট শর্ত, সময়সীমা এবং নিয়মে ফেরার নির্ধারিত পথ, যা আদর্শভাবে একটি স্বাধীন প্রতিষ্ঠান যাচাই করে।",
+    "en": "Clear triggers, a time limit and a set path back to the rule, ideally checked by an independent body."
+   }
+  }
+ ],
+ "related": [
+  "t-frules",
+  "t-debt",
+  "t-mtbf",
+  "t-fis",
+  "t-debtmgt"
+ ],
+ "file": "trainings/imf-sti-fiscal-rules.json"
+}
