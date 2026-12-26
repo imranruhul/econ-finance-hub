@@ -18,6 +18,101 @@
    "licence": "CC BY-NC 4.0",
    "file": "books/the-london-consensus.json",
    "pages": 18
+  },
+  {
+   "slug": "spatial-econometrics",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "স্থানিক অর্থমিতি: ক্রস-সেকশন উপাত্ত থেকে স্থানিক প্যানেল",
+    "en": "Spatial Econometrics: From Cross-Sectional Data to Spatial Panels"
+   },
+   "authors": "J. Paul Elhorst",
+   "year": 2014,
+   "publisher": "Springer, Heidelberg",
+   "field": {
+    "bn": "অর্থমিতি",
+    "en": "Econometrics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/spatial-econometrics.json",
+   "pages": 8
+  },
+  {
+   "slug": "behavioural-economics-bleichrodt",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "আচরণগত অর্থনীতি: উচ্চতর অর্থনৈতিক নীতি ও তত্ত্ব",
+    "en": "Behavioural Economics: Advanced Economic Policy and Theory"
+   },
+   "authors": "Han Bleichrodt",
+   "year": 2025,
+   "publisher": "Palgrave Macmillan, Cham",
+   "field": {
+    "bn": "আচরণগত অর্থনীতি",
+    "en": "Behavioural economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/behavioural-economics-bleichrodt.json",
+   "pages": 9
+  },
+  {
+   "slug": "climate-adaptation-handbook",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "জলবায়ু পরিবর্তনে অভিযোজনের অর্থনীতি: রাউটলেজ হ্যান্ডবুক",
+    "en": "Routledge Handbook of the Economics of Climate Change Adaptation"
+   },
+   "authors": "Anil Markandya, Ibon Galarraga and Elisa Sainz de Murieta (eds)",
+   "year": 2014,
+   "publisher": "Routledge, London and New York",
+   "field": {
+    "bn": "পরিবেশ অর্থনীতি",
+    "en": "Environmental economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/climate-adaptation-handbook.json",
+   "pages": 13
+  },
+  {
+   "slug": "welfare-economics-and-social-choice-theory",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "কল্যাণ অর্থনীতি ও সামাজিক পছন্দ তত্ত্ব",
+    "en": "Welfare Economics and Social Choice Theory"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "year": 2006,
+   "publisher": "Springer, New York",
+   "field": {
+    "bn": "কল্যাণ অর্থনীতি",
+    "en": "Welfare economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/welfare-economics-and-social-choice-theory.json",
+   "pages": 12
+  },
+  {
+   "slug": "macroeconomics-in-emerging-markets",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "উদীয়মান বাজারের সামষ্টিক অর্থনীতি",
+    "en": "Macroeconomics in Emerging Markets"
+   },
+   "authors": "Peter J. Montiel",
+   "year": 2011,
+   "publisher": "Cambridge University Press",
+   "field": {
+    "bn": "সামষ্টিক অর্থনীতি",
+    "en": "Macroeconomics"
+   },
+   "licence": null,
+   "file": "books/macroeconomics-in-emerging-markets.json",
+   "pages": 12
   }
  ]
 }
