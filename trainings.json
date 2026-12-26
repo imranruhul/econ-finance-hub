@@ -1,22 +1,6 @@
 {
  "trainings": [
   {
-   "slug": "accounting-basics",
-   "name": {
-    "bn": "হিসাববিজ্ঞানের মৌলিক ধারণা ও আর্থিক বিবরণী",
-    "en": "Accounting Basics & Financial Statements"
-   },
-   "field": {
-    "bn": "হিসাববিজ্ঞান",
-    "en": "Accounting"
-   },
-   "source": {
-    "bn": "অর্থ বিভাগ, বাংলাদেশ সরকার · ২০২৫",
-    "en": "Finance Division, Government of Bangladesh · 2025"
-   },
-   "file": "trainings/accounting-basics.json"
-  },
-  {
    "slug": "feem",
    "name": {
     "bn": "এফইইএম (FEEM)",
@@ -34,7 +18,24 @@
    "full": {
     "bn": "রাজস্ব অর্থনীতি ও অর্থনৈতিক ব্যবস্থাপনা",
     "en": "Fiscal Economics and Economic Management"
-   }
+   },
+   "featured": true
+  },
+  {
+   "slug": "accounting-basics",
+   "name": {
+    "bn": "হিসাববিজ্ঞানের মৌলিক ধারণা ও আর্থিক বিবরণী",
+    "en": "Accounting Basics & Financial Statements"
+   },
+   "field": {
+    "bn": "হিসাববিজ্ঞান",
+    "en": "Accounting"
+   },
+   "source": {
+    "bn": "অর্থ বিভাগ, বাংলাদেশ সরকার · ২০২৫",
+    "en": "Finance Division, Government of Bangladesh · 2025"
+   },
+   "file": "trainings/accounting-basics.json"
   },
   {
    "slug": "imf-sti-fiscal-rules",
