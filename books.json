@@ -189,6 +189,25 @@
    "licence": "All rights reserved",
    "file": "books/handbook-of-the-history-of-economic-thought.json",
    "pages": 15
+  },
+  {
+   "slug": "power-and-progress",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "ক্ষমতা ও প্রগতি: প্রযুক্তি ও সমৃদ্ধি নিয়ে আমাদের হাজার বছরের লড়াই",
+    "en": "Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "year": 2023,
+   "publisher": "PublicAffairs, New York",
+   "field": {
+    "bn": "প্রযুক্তি ও অর্থনৈতিক ইতিহাস",
+    "en": "Technology and economic history"
+   },
+   "licence": "All rights reserved",
+   "file": "books/power-and-progress.json",
+   "pages": 12
   }
  ]
 }

@@ -1,0 +1,2647 @@
+{
+ "slug": "power-and-progress",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "ক্ষমতা ও প্রগতি: প্রযুক্তি ও সমৃদ্ধি নিয়ে আমাদের হাজার বছরের লড়াই",
+  "en": "Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity"
+ },
+ "authors": "Daron Acemoglu and Simon Johnson",
+ "year": 2023,
+ "edition": "1st edition",
+ "publisher": "PublicAffairs, New York",
+ "isbn": "978-1-5417-0253-0",
+ "doi": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "হাজার বছরের ইতিহাস নিয়ে বইটির প্রশ্ন সরল: প্রযুক্তি এগোলে লাভ কার? ড্যারন আসেমোগলু ও সাইমন জনসনের উত্তর, সবার জন্য অগ্রগতি কখনো আপনা-আপনি আসেনি। কল, সুতা কাটার যন্ত্র, কম্পিউটার, সবই উৎপাদন বাড়িয়েছে। কিন্তু সাধারণ কর্মীর লাভ হয়েছে তখনই, যখন যন্ত্র তাঁকে নতুন কাজ দিয়েছে এবং ভাগ দাবি করার ক্ষমতা তাঁর ছিল।",
+   "en": "This book asks a simple question about a thousand years of history: when technology improves, who gains? Daron Acemoglu and Simon Johnson answer that shared progress has never been automatic. Mills, spinning machines and computers all raised output, yet ordinary workers gained only when machines gave them new tasks and when they had the power to claim a share."
+  },
+  {
+   "bn": "বইটিতে একটি প্রস্তাবনা ও ১১টি অধ্যায়; যাত্রা মধ্যযুগের খামার থেকে কৃত্রিম বুদ্ধিমত্তা পর্যন্ত। এই নোটে সেগুলো একই ক্রমে ১২টি বিষয়ে সাজানো, সঙ্গে নতুন উদাহরণ ও বাংলাদেশের সূত্র। এখানে আছে মূল যুক্তি, প্রমাণ ও তার বিপরীতে আপত্তি।",
+   "en": "The book has a prologue and 11 chapters, running from medieval farms to artificial intelligence. These notes arrange them into 12 topics, in the same order, with new examples and sources from Bangladesh. They explain the argument, the evidence and the objections to it."
+  },
+  {
+   "bn": "প্রতিটি পাতায় আরও আছে মূল পরিভাষা, নীতিগত শিক্ষা ও বাংলাদেশ নিয়ে আলাদা মন্তব্য। উদ্দেশ্য হলো, নতুন যন্ত্র কেনার পরে নয়, আগেই পাঠক যেন তার বিচার করতে পারেন। বড় বড় প্রতিশ্রুতির আড়ালে কার লাভ, কার ক্ষতি, তা চিনতে এটি কাজে লাগবে।",
+   "en": "Each page also lists key terms, policy lessons and a separate comment on Bangladesh. The aim is to help readers judge a new machine before it is bought, not after, and to see who gains and who loses behind large promises."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "শ্রম, শিল্প, প্রযুক্তি বা পরিকল্পনা নিয়ে কাজ করা সরকারি কর্মকর্তা, অর্থনীতি ও ইতিহাসের শিক্ষার্থী, প্রশিক্ষক, এবং কৃত্রিম বুদ্ধিমত্তা চাকরির কী করবে তা ভাবেন এমন সাধারণ পাঠক। বইটিতে গণিত নেই, অর্থনীতির আগের পাঠও লাগে না।",
+  "en": "Government officers who work on labour, industry, technology or planning, students of economics and history, trainers, and general readers who wonder what artificial intelligence will do to jobs. The book uses no mathematics, and no earlier study of economics is needed."
+ },
+ "summary": [
+  {
+   "bn": "বইটির আক্রমণ একটি স্বস্তিদায়ক বিশ্বাসের ওপর। অনেক নেতা বলেন, নতুন প্রযুক্তি শেষ পর্যন্ত সবাইকে ওপরে তোলে। লেখকেরা এর নাম দেন উৎপাদনশীলতার জোয়ার (productivity bandwagon) এবং দেখান তা ব্যর্থ হতে পারে (অধ্যায় ১)। উৎপাদন বাড়লে মজুরি বাড়ে কেবল তখনই, যখন প্রতিষ্ঠান আরও কর্মী চায় এবং কর্মী ভাগ নিয়ে দর-কষাকষি করতে পারেন।",
+   "en": "The book attacks a comfortable belief. Many leaders say that new technology always lifts everyone in the end. The authors call this the productivity bandwagon and show that it can fail (Chapter 1). Higher output raises wages only if firms want more workers and if workers can bargain for a share."
+  },
+  {
+   "bn": "প্রযুক্তির দিক বাছেন কে? যাঁর দূরদৃষ্টি জেতে। সুয়েজ ও পানামা খালের গল্প দেখায়, আত্মবিশ্বাসী এক দূরদৃষ্টি একবার সফল হয়ে পরে নিজের মালিককেই অন্ধ করতে পারে (অধ্যায় ২)। আধুনিক সমাজে এমন দূরদৃষ্টি ছড়ায় প্ররোচনায়, আর প্ররোচনা নির্ভর করে আলোচ্যসূচি কে ঠিক করেন তার ওপর (অধ্যায় ৩)।",
+   "en": "Who chooses the direction of technology? Those whose vision wins. The story of the Suez and Panama canals shows how a confident vision can succeed once and then blind its owner (Chapter 2). In modern societies such visions spread through persuasion, and persuasion depends on who may set the agenda (Chapter 3)."
+  },
+  {
+   "bn": "প্রমাণ জোগায় ইতিহাস। মধ্যযুগে কৃষির উন্নতি হয়েছিল, কিন্তু উদ্বৃত্ত নিয়েছে জমিদার ও গির্জা (অধ্যায় ৪)। ব্রিটেন আগে শিল্পায়িত হয়, কারণ সাধারণ ঘরের মানুষ ওপরে উঠতে পারতেন; তবে তাঁরা শ্রমিকের সঙ্গে লাভ ভাগ করেননি (অধ্যায় ৫)। কয়েক দশক মজুরি থমকে থাকে। রেলপথ নতুন কাজ আনার এবং সংস্কারক ও শ্রমিক সংগঠন নতুন নিয়ম আদায়ের পরই তা উৎপাদনশীলতার সঙ্গে চলতে শুরু করে (অধ্যায় ৬)।",
+   "en": "History supplies the evidence. Medieval farming improved, but lords and the church took the surplus (Chapter 4). Britain industrialised first because people of modest birth could rise, yet they did not share their gains with workers (Chapter 5). Wages stagnated for decades. They began to follow productivity only after railways created new work and reformers and unions won new rules (Chapter 6)."
+  },
+  {
+   "bn": "সবচেয়ে ভালো সময় ছিল বিশ শতকের মাঝামাঝি। বিদ্যুৎ ও গণ-উৎপাদন বহু নতুন কাজ আনে, আর শক্তিশালী শ্রমিক সংগঠন লাভ ভাগ করে (অধ্যায় ৭)। ১৯৮০ সালের পর দুই খুঁটিই দুর্বল হয়। ডিজিটাল যন্ত্র মূলত নিয়মমাফিক কাজের কর্মীদের সরায়, বৈষম্য বাড়ে, অথচ উৎপাদনশীলতা বাড়ে ধীরেই (অধ্যায় ৮)।",
+   "en": "The middle of the twentieth century was the best period. Electricity and mass production created many new tasks, and strong unions shared the gains (Chapter 7). After 1980 both supports weakened. Digital tools mainly replaced routine workers, inequality rose, and productivity still grew slowly (Chapter 8)."
+  },
+  {
+   "bn": "কৃত্রিম বুদ্ধিমত্তা একই ধারার পুনরাবৃত্তি করতে পারে। লেখকেরা চান মানুষের নকল নয়, কাজের যন্ত্র; আর সতর্ক করেন, এখনকার নকশা দরিদ্র দেশের জন্য বেমানান (অধ্যায় ৯)। তাঁরা এ-ও দেখান, নজরদারি ও বিজ্ঞাপন জনবিতর্কের কী ক্ষতি করেছে (অধ্যায় ১০)। শেষ অধ্যায়ে আছে প্রতিকার: নতুন গল্প, শক্তিশালী নাগরিক গোষ্ঠী এবং কর, প্রশিক্ষণ, উপাত্ত ও প্রতিযোগিতার নীতি (অধ্যায় ১১)। লেখকদের বিশ্বাস, ভবিষ্যৎ এখনো খোলা।",
+   "en": "Artificial intelligence may repeat this pattern. The authors ask for useful machines instead of machines that imitate people, and warn that current designs suit poor countries badly (Chapter 9). They also show how surveillance and advertising have harmed public debate (Chapter 10). The last chapter offers remedies: a new story, stronger citizens' groups and policies on tax, training, data and competition (Chapter 11). The authors believe that the future is still open."
+  },
+  {
+   "bn": "পাঠকের জানা দরকার, বইটি একটি যুক্তি তুলে ধরে, নিরপেক্ষ পর্যালোচনা নয়। অন্য অর্থনীতিবিদেরা বাণিজ্য, দক্ষতা বা প্রবৃদ্ধির দীর্ঘমেয়াদি সুফলকে বেশি গুরুত্ব দেন, আর কেউ কেউ কৃত্রিম বুদ্ধিমত্তার কাছে অনেক বেশি আশা করেন। বিষয়ভিত্তিক পাতাগুলোতে এসব মত বইয়ের বক্তব্যের পাশে রাখা হয়েছে, যাতে পাঠক নিজেই ওজন করে নিতে পারেন।",
+   "en": "Readers should know that this is an argument, not a neutral survey. Other economists give more weight to trade, skills or the long-run benefits of growth, and some expect far more from artificial intelligence. The topic pages set these views beside the book's own, so that each reader can weigh them."
+  }
+ ],
+ "summarySource": {
+  "bn": "প্রস্তাবনা ও ১১টি অধ্যায় অবলম্বনে লেখা। গ্রন্থপঞ্জি-প্রবন্ধ, তথ্যসূত্র ও আলোকচিত্রের পাতার সারসংক্ষেপ করা হয়নি। পড়া হয়েছে ই-বুক সংস্করণ, তাই নোটে মুদ্রিত পৃষ্ঠার বদলে অধ্যায়ের উল্লেখ আছে। বইটির সর্বস্বত্ব সংরক্ষিত (© ২০২৩ Daron Acemoglu ও Simon Johnson), তাই বইয়ের নিজস্ব পাঠ, সারণি ও চিত্র এখানে দেওয়া হয়নি।",
+  "en": "Based on the prologue and all 11 chapters. The bibliographic essay, reference list and photo pages were not summarised. The text read was an ebook copy, so notes cite chapters, not printed page numbers. The book is under full copyright (© 2023 Daron Acemoglu and Simon Johnson), so its own text, tables and figures are not reproduced."
+ },
+ "chapters": [
+  {
+   "title": {
+    "bn": "প্রস্তাবনা: প্রগতি কী?",
+    "en": "Prologue: What Is Progress?"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 12
+  },
+  {
+   "n": 1,
+   "title": {
+    "bn": "প্রযুক্তির নিয়ন্ত্রণ",
+    "en": "Control over Technology"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 19,
+   "page": "productivity-bandwagon"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "খালের দূরদৃষ্টি",
+    "en": "Canal Vision"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 48,
+   "page": "vision-and-technology-choice"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "প্ররোচনার ক্ষমতা",
+    "en": "Power to Persuade"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 75,
+   "page": "power-to-persuade"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "দুর্দশার চাষ",
+    "en": "Cultivating Misery"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 107,
+   "page": "farm-progress-and-the-surplus"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "মাঝারি স্তরের মানুষের বিপ্লব",
+    "en": "A Middling Sort of Revolution"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 148,
+   "page": "middling-sort-and-industrial-revolution"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "প্রগতির বলি",
+    "en": "Casualties of Progress"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 182,
+   "page": "costs-of-early-industry"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "বিরোধপূর্ণ পথ",
+    "en": "The Contested Path"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 220,
+   "page": "shared-prosperity-and-new-tasks"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "ডিজিটাল ক্ষতি",
+    "en": "Digital Damage"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 261,
+   "page": "digital-automation-and-inequality"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "কৃত্রিম সংগ্রাম",
+    "en": "Artificial Struggle"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 305,
+   "page": "machine-usefulness-and-ai"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "গণতন্ত্রে ভাঙন",
+    "en": "Democracy Breaks"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 347,
+   "page": "surveillance-social-media-democracy"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "প্রযুক্তির মোড় ঘোরানো",
+    "en": "Redirecting Technology"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "startPage": 391,
+   "page": "redirecting-technology"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "productivity-bandwagon",
+   "type": "topic",
+   "title": {
+    "bn": "যন্ত্র কখন মজুরি বাড়ায়? উৎপাদনশীলতার জোয়ারের তত্ত্ব",
+    "en": "When do machines raise wages? The productivity bandwagon"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "19–47 (ebook copy, chapter 1)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অনেকে ধরে নেন, যন্ত্র দেশকে বেশি উৎপাদনশীল করলে মজুরি নিজে থেকেই বাড়বে। লেখকেরা এই বিশ্বাসের নাম দিয়েছেন উৎপাদনশীলতার জোয়ার (productivity bandwagon) (অধ্যায় ১)। ধারণাটি হলো, জোয়ার এলে সব নৌকাই ভাসবে।",
+       "en": "Many people assume that when machines make a country more productive, wages will follow by themselves. The authors call this belief the \"productivity bandwagon\" (Chapter 1). Everyone is supposed to climb on and ride along."
+      },
+      {
+       "bn": "বইটি বলে না যে বিশ্বাসটি সব সময় ভুল। বলে, এটি দুটি ধাপের ওপর দাঁড়িয়ে, আর যেকোনো ধাপই ভেঙে পড়তে পারে। প্রথমত, উৎপাদনশীলতা বাড়লে নিয়োগকর্তাকে বেশি কর্মী চাইতে হবে। দ্বিতীয়ত, সেই চাহিদাকে বেশি মজুরিতে রূপ নিতে হবে (অধ্যায় ১)। তাই নীতিনির্ধারকের আসল প্রশ্ন \"যন্ত্রটি কি উৎপাদনশীল?\" নয়, বরং \"এটি দুই ধাপের কোনটি পার হবে?\"",
+       "en": "The book does not say the belief is always false. It says the belief rests on two steps, and either step can fail. First, higher productivity must make employers want more workers. Second, that wish must turn into higher pay (Chapter 1). A good policy question is therefore not \"Is this machine productive?\" but \"Which of the two steps will it pass?\""
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রথম ধাপটি নির্ভর করে এমন এক পার্থক্যের ওপর, যা সহজে চোখ এড়ায়। গড় উৎপাদনশীলতা (average productivity) হলো মোট উৎপাদনকে কর্মীসংখ্যা দিয়ে ভাগ করা ফল। আর প্রান্তিক উৎপাদনশীলতা (marginal productivity) হলো আরও একজন কর্মী নিলে যে বাড়তি উৎপাদন হয়; নিয়োগের সময় মালিক এটিই দেখেন। একটি যন্ত্র প্রথমটি বাড়িয়ে দ্বিতীয়টি কমাতে পারে। প্রায় কর্মীহীন কারখানার গড় বিশাল, অথচ নতুন লোক নেওয়ার কারণ সামান্য (অধ্যায় ১)।",
+       "en": "Step one turns on a difference that is easy to miss. Average productivity is output divided by workers. Marginal productivity (the extra output from one more worker) is what an employer looks at when hiring. A machine can lift the first and lower the second. A factory with almost no staff has a huge average and little reason to hire (Chapter 1)."
+      },
+      {
+       "bn": "স্বয়ংক্রিয়করণ (automation) মানে মানুষের কাজ যন্ত্রের হাতে যাওয়া; এতে কর্মীরা কাজ হারান। নতুন কাজ (new tasks) তাঁদের ফিরিয়ে আনে। প্রযুক্তি যখন নকশা, মেরামত বা গ্রাহকসেবার মতো নতুন কাজের দরজা খোলে, তখন বাড়তি কর্মীর দাম আবার বাড়ে। আর স্বয়ংক্রিয়করণে সাশ্রয় সামান্য হলে, নতুন কাজও না এলে, বইটি তাকে বলে মাঝারি মানের স্বয়ংক্রিয়করণ (so-so automation) (অধ্যায় ১)।",
+       "en": "Automation (a machine doing a task people did) pushes workers out of tasks. New tasks pull them back in. When a technology opens fresh work such as design, repair or customer care, extra workers become valuable again. When automation saves little money and creates no new work, the book calls it \"so-so automation\" (Chapter 1)."
+      },
+      {
+       "bn": "দ্বিতীয় ধাপ ক্ষমতার বিষয়। কর্মীর মূল্য বাড়লেও মজুরি বাড়ে তখনই, যখন তিনি অন্য মালিকের কাছে যেতে পারেন অথবা বর্তমান মালিকের সঙ্গে দর-কষাকষি করতে পারেন। বাড়তি মুনাফার ভাগ কর্মীদের দেওয়াকে বলে মুনাফা ভাগাভাগি (rent sharing)।",
+       "en": "Step two is about power. Even when workers are worth more, pay rises only if they can move to another employer or bargain with the present one. Sharing the extra profit with staff is called rent sharing."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি প্যাকিং কেন্দ্রে ১০ জন কর্মী দিনে ১,০০০ বাক্স বাঁধেন, অর্থাৎ গড়ে জনপ্রতি ১০০ বাক্স। একাদশ কর্মী এলে বাড়ত ৮০ বাক্স। মালিক যন্ত্র ক অথবা যন্ত্র খ কিনতে পারেন।",
+       "en": "This example is invented. A packing house has 10 workers who pack 1,000 boxes a day, so the average is 100 boxes each. An eleventh worker would add 80 boxes. The owner may buy Machine A or Machine B."
+      },
+      {
+       "bn": "যন্ত্র ক নিজেই বাক্স বাঁধে। এখন ৪ জন কর্মী তাতে মাল জোগান, উৎপাদন ১,০০০ বাক্সই থাকে। গড় লাফিয়ে ওঠে জনপ্রতি ২৫০ বাক্সে, অথচ আরও একজন কর্মী যোগ করবেন মাত্র ৫ বাক্স। ছয়জন চাকরি হারান, আর কারও মজুরি বাড়ানোর কারণ থাকে না।",
+       "en": "Machine A packs by itself. Now 4 workers feed it and output stays at 1,000. The average jumps to 250 boxes per worker, yet one more worker would add only 5 boxes. Six people lose their jobs, and nobody has a reason to raise pay."
+      },
+      {
+       "bn": "যন্ত্র খ বাক্স তোলে ও লেবেল লাগায়, ফলে প্রত্যেক কর্মী দ্রুত কাজ করেন। ১০ জনে উৎপাদন হয় ১,৬০০ বাক্স, গড় ১৬০। একাদশ কর্মী এখন যোগ করবেন ১৩০ বাক্স। মালিক লোক নিতে চান, প্রতিদ্বন্দ্বীরাও একই লোক চান। গড় উৎপাদনশীলতায় এগিয়ে যন্ত্র ক। মজুরির বিচারে এগিয়ে যন্ত্র খ।",
+       "en": "Machine B lifts and labels boxes so that each worker packs faster. With 10 workers output is 1,600, an average of 160. An eleventh worker would now add 130 boxes. The owner wants to hire, and rivals want the same people. On average productivity Machine A wins. For wages, Machine B wins."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "এ নিয়ে অর্থনীতিবিদদের তর্ক দুই শতকের। ডেভিড রিকার্ডো প্রথমে ভেবেছিলেন যন্ত্রে সব শ্রেণিরই লাভ, পরে ১৮২১ সালে মত বদলান (অধ্যায় ১)। আশাবাদীদের জবাব, দীর্ঘ মেয়াদে কর্মসংস্থান যন্ত্রের সঙ্গে তাল মিলিয়েই চলেছে।",
+       "en": "Economists have argued about this for two centuries. David Ricardo first thought machines would help all classes, then changed his mind in 1821 (Chapter 1). Optimists answer that, over the long run, employment has kept up with machines."
+      },
+      {
+       "bn": "কাজভিত্তিক উপাত্ত নিয়ে গবেষণা মাঝামাঝি একটি মত সমর্থন করে। Acemoglu ও Restrepo (২০১৯) দেখান, স্বয়ংক্রিয়করণ আয়ে শ্রমের অংশ সব সময় কমায়, আর নতুন কাজ তা সব সময় বাড়ায়। কোনটির জোর বেশি, ফল নির্ভর করে তার ওপর। Autor ও সহলেখকেরা (২০২৪) জানান, আমেরিকার বর্তমান চাকরির বেশির ভাগই এমন বিশেষায়িত কাজে, যা ১৯৪০ সালে ছিল না। অর্থাৎ নতুন কাজ সত্যিই আসে, তবে আসবেই এমন নিশ্চয়তা নেই।",
+       "en": "Research with task-level data supports a middle view. Acemoglu and Restrepo (2019) find that automation always reduces labour's share of income, while new tasks always raise it. The balance between them decides the result. Autor and co-authors (2024) report that most current American jobs are in specialities that did not exist in 1940. So new work is real, but it is not guaranteed."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "নতুন প্রযুক্তিকে শুধু মাথাপিছু উৎপাদন দিয়ে নয়, পরবর্তী কর্মী নিয়োগে তার প্রভাব দিয়ে বিচার করুন।",
+       "en": "Judge a new technology by what it does to the next worker hired, not by output per head alone."
+      },
+      {
+       "bn": "স্বয়ংক্রিয়করণের প্রতিটি প্রস্তাবে নতুন কী কাজ আসবে এবং কোন দক্ষতা লাগবে, তার তালিকা চান।",
+       "en": "Ask for a list of new tasks in every automation proposal, with the skills each one needs."
+      },
+      {
+       "bn": "কর্মীর চাকরি বদলানোর ও দর-কষাকষির সুযোগ রক্ষা করুন, কারণ তা ছাড়া উৎপাদনশীলতার লাভ মজুরিতে পৌঁছায় না।",
+       "en": "Protect workers' ability to change jobs and to bargain, because productivity gains do not reach pay without it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। বাংলাদেশে দ্বিতীয় ধাপটিই বেশি দুর্বল মনে হয়। ২০২৬ সালের মে মাসে প্রকাশিত প্রতিবেদনে উদ্ধৃত বাংলাদেশ পরিসংখ্যান ব্যুরোর তথ্যে প্রায় ৮৪.০৭ শতাংশ কর্মী অনানুষ্ঠানিক কাজে যুক্ত। অনানুষ্ঠানিক কর্মীদের ৯৫ শতাংশের কোনো নিয়োগপত্র নেই।",
+       "en": "Own comment. In Bangladesh the second step looks like the weaker one. Bangladesh Bureau of Statistics data, as reported in May 2026, show about 84.07 percent of workers in informal jobs. Among informal workers, 95 percent have no appointment letter."
+      },
+      {
+       "bn": "নিয়োগপত্র না থাকলে চাকরির প্রমাণ দেওয়া কঠিন, লাভের ভাগ চাওয়ার জোরও কম। আধুনিক যন্ত্রপাতির জন্য সরকারি সহায়তা পর্যালোচনার সময় একজন কর্মকর্তা সহজ কিছু শর্ত জুড়তে পারেন, যেমন লিখিত চুক্তি এবং নতুন কাজের জন্য প্রশিক্ষণ পরিকল্পনা।",
+       "en": "A worker without a letter has little proof of a job and little power to ask for a share. An officer reviewing support for modern machinery could attach simple conditions, such as written contracts and a training plan for new tasks."
+      }
+     ],
+     "src": {
+      "t": "Bonik Barta, 1 May 2026, reporting Bangladesh Bureau of Statistics data",
+      "u": "https://en.bonikbarta.com/bangladesh/WyzU66qZ4d2xHfDN"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Acemoglu, D. and Restrepo, P. (2019) Automation and New Tasks: How Technology Displaces and Reinstates Labor, Journal of Economic Perspectives 33(2), 3–30 (abstract)",
+       "en": "Acemoglu, D. and Restrepo, P. (2019) Automation and New Tasks: How Technology Displaces and Reinstates Labor, Journal of Economic Perspectives 33(2), 3–30 (abstract)"
+      },
+      {
+       "bn": "Autor, D., Chin, C., Salomons, A. and Seegmiller, B. (2024) New Frontiers: The Origins and Content of New Work, 1940–2018, Quarterly Journal of Economics 139(3), 1399–1465 (abstract)",
+       "en": "Autor, D., Chin, C., Salomons, A. and Seegmiller, B. (2024) New Frontiers: The Origins and Content of New Work, 1940–2018, Quarterly Journal of Economics 139(3), 1399–1465 (abstract)"
+      },
+      {
+       "bn": "Bonik Barta (1 May 2026) Higher education rises in Bangladesh, but over 84% of jobs remain informal",
+       "en": "Bonik Barta (1 May 2026) Higher education rises in Bangladesh, but over 84% of jobs remain informal"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "উৎপাদনশীলতার জোয়ার",
+      "en": "Productivity bandwagon"
+     },
+     "meaning": {
+      "bn": "উৎপাদনশীলতা বাড়লে মজুরি নিজে থেকেই বাড়ে, এই বিশ্বাস",
+      "en": "The belief that higher productivity raises wages by itself"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রান্তিক উৎপাদনশীলতা",
+      "en": "Marginal productivity"
+     },
+     "meaning": {
+      "bn": "আরও একজন কর্মী থেকে পাওয়া বাড়তি উৎপাদন",
+      "en": "Extra output from one more worker"
+     }
+    },
+    {
+     "term": {
+      "bn": "মাঝারি মানের স্বয়ংক্রিয়করণ",
+      "en": "So-so automation"
+     },
+     "meaning": {
+      "bn": "যে স্বয়ংক্রিয়করণ মানুষ সরায়, কিন্তু সাশ্রয় করে সামান্য",
+      "en": "Automation that replaces people but saves little"
+     }
+    },
+    {
+     "term": {
+      "bn": "মুনাফা ভাগাভাগি",
+      "en": "Rent sharing"
+     },
+     "meaning": {
+      "bn": "প্রতিষ্ঠানের বাড়তি মুনাফার একাংশ কর্মীদের দেওয়া",
+      "en": "Passing part of a firm's extra profit to workers"
+     }
+    }
+   ],
+   "related": [
+    "x-labour",
+    "t-el",
+    "x-prod",
+    "x-unemp"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 1. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "vision-and-technology-choice",
+   "type": "topic",
+   "title": {
+    "bn": "দূরদৃষ্টি ও প্রযুক্তি বাছাই: দুই খালের শিক্ষা",
+    "en": "Vision and technology choice: lessons from two canals"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "48–74 (ebook copy, chapter 2)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্রযুক্তি কোনো একটিমাত্র সঠিক ব্যবহার নিয়ে আসে না। কাউকে ঠিক করতে হয় কোন সমস্যার সমাধান চাই, সাফল্য বলতে কী বুঝব আর কোন খরচ গোনায় ধরব। পথ দেখানো এই ছবিকেই লেখকেরা বলেন দূরদৃষ্টি (vision)। অধ্যায় ২-এ আছেন একজন নেতা, তাঁর একটি দূরদৃষ্টি এবং দুটি ফল: সুয়েজে সাফল্য, পানামায় বিপর্যয়।",
+       "en": "Technology does not arrive with a single correct use. Someone must decide which problem to solve, what counts as success and which costs matter. The authors call this guiding picture a vision. Chapter 2 studies one leader with one vision and two results: triumph at Suez and disaster in Panama."
+      },
+      {
+       "bn": "ফার্দিনান্দ দ্য লেসেপস সুয়েজ খালের উদ্যোক্তা; খালটি খোলে ১৮৬৯ সালের নভেম্বরে (অধ্যায় ২)। তাঁর আস্থা ছিল বেসরকারি পুঁজিতে, জাহাজের অবাধ চলাচলে আর এই ধারণায় যে দরকার হলে নতুন যন্ত্র ঠিকই এসে যাবে। মিসরের সমতল মরুতে সবই কাজ করেছিল। তারপর একই বিশ্বাস, একটুও না বদলে, তিনি নিয়ে গেলেন ভেজা ও পাহাড়ি এক দেশে।",
+       "en": "Ferdinand de Lesseps promoted the Suez Canal, which opened in November 1869 (Chapter 2). He believed in private money, free passage for ships and the power of new machines to appear when needed. All of that worked in the flat Egyptian desert. He then carried the same beliefs, unchanged, to a wet and mountainous land."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "দূরদৃষ্টি কাজে লাগে, কারণ তা মানুষ, টাকা ও শ্রমকে এক লক্ষ্যে জড়ো করে। কিন্তু প্রমাণ বাছাইয়ের ছাঁকনি হয়ে উঠলে এই শক্তিই দুর্বলতা। পানামায় প্রকৌশলীরা নদী, পাথর ও রোগ নিয়ে সতর্ক করেছিলেন। তবু লকবিহীন, সমুদ্রসমতলের খালের পরিকল্পনাই এগোয়। প্রায় ২২,০০০ মৃত্যুর পর ১৮৮৯ সালে কাজ ভেঙে পড়ে (অধ্যায় ২)।",
+       "en": "A vision helps because it gathers people, money and effort around one goal. The same strength becomes a weakness when it filters the evidence. In Panama, engineers warned about the river, the rock and disease. The plan for a canal at sea level, with no locks, went ahead anyway. Work collapsed in 1889 after about 22,000 deaths (Chapter 2)."
+      },
+      {
+       "bn": "পানামা খাল কর্তৃপক্ষের নিজস্ব ইতিহাসও মূল কারণ নিয়ে একমত। সেখানে ব্যর্থতার প্রধান কারণ বলা হয়েছে সমুদ্রসমতলের পরিকল্পনায় অনড় থাকা; এরপর অর্থসংকট। পরে মার্কিন দল লক ও কৃত্রিম হ্রদ বেছে নেয়, আর মশার বিরুদ্ধে লড়ে।",
+       "en": "The Panama Canal Authority's own history agrees on the main cause. It names the insistence on a sea-level plan as the principal reason for failure, followed by a lack of funds. The later American team chose locks and an artificial lake, and fought mosquitoes."
+      },
+      {
+       "bn": "তিনটি ছাঁকনি চিনে রাখা ভালো। অতীতের সাফল্য নেতাকে অতি নিশ্চিত করে। সবার মুগ্ধতা সন্দিহানদের চুপ রাখে। আর ক্ষতি যাঁদের ঘাড়ে পড়ে, যেমন শ্রমিক ও স্থানীয় মানুষ, তাঁরা আলোচনার ঘরে থাকেন না। তৃতীয় ছাঁকনিটি সুয়েজেও ছিল: সেখানে শুরুতে মিসরীয় কৃষকদের জোর করে খাটিয়ে মাটি কাটানো হয় (অধ্যায় ২)।",
+       "en": "Three filters are worth naming. Past success makes a leader sure. Shared admiration keeps doubters quiet. And the people who carry the harm, such as labourers and local residents, are not in the room. The third filter also worked at Suez, where Egyptian peasants were first made to dig under forced labour (Chapter 2)."
+      },
+      {
+       "bn": "ফাঁদ এড়াতে একটি সহজ অভ্যাস কাজে দেয়। কাজ শুরুর আগেই লিখে রাখুন, কোন প্রমাণ পেলে পরিকল্পনা বদলাবেন, আর সে প্রমাণ কে জোগাড় করবেন। এমন নিয়ম না থাকলে প্রতিটি নতুন সতর্কবার্তাকে নেতার ওপর ব্যক্তিগত আক্রমণ বলে মনে হয়।",
+       "en": "A simple habit helps to avoid the trap. Before work starts, write down what evidence would make you change the plan, and who will collect it. Without such a rule, every new warning looks like an attack on the leader."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি শহরে জলাবদ্ধতা থামাতে হবে। পরিকল্পনা ক একটি বড় পাম্প স্টেশন, খরচ ১০০ কোটি টাকা। পরিকল্পনা খ-তে খাল উদ্ধার ও ছোট পাম্প বসানো, খরচ ৭০ কোটি।",
+       "en": "This example is invented. A town must stop flooding. Plan A is a single large pump station costing 100 crore taka. Plan B restores canals and adds small pumps for 70 crore."
+      },
+      {
+       "bn": "নকশার পূর্বাভাসে ক ক্ষতি বাঁচায় ১৮০ কোটি, খ বাঁচায় ১৩০ কোটি। নিট লাভ যথাক্রমে ৮০ ও ৬০ কোটি, তাই ক ভালো দেখায়। এবার দ্বিতীয় একটি পরিস্থিতি যোগ করুন: ঝড়ের সময় বিদ্যুৎ চলে গেল, যার সম্ভাবনা আধাআধি। তখন ক বাঁচায় মাত্র ৪০ কোটি, কিন্তু খ তখনো ১১০ কোটি।",
+       "en": "Under the design forecast, A saves 180 crore in damage and B saves 130. Net gains are 80 and 60 crore, so A looks better. Now add a second case in which power fails during storms, with a chance of one in two. In that case A saves only 40 crore and B still saves 110."
+      },
+      {
+       "bn": "প্রত্যাশিত সাশ্রয় দাঁড়ায় ক-এর ১১০ কোটি, খ-এর ১২০ কোটি। খরচ বাদে ক-এর লাভ ১০ কোটি, খ-এর ৫০ কোটি। পাম্পের কিছুই বদলায়নি। উত্তর বদলেছে, কারণ কাউকে প্রশ্ন করতে দেওয়া হয়েছে: ধারণাটি ভুল হলে কী হবে?",
+       "en": "The expected saving is 110 crore for A and 120 for B. After costs, A gains 10 crore and B gains 50. Nothing about the pumps changed. The answer changed because somebody was allowed to ask what happens when the vision is wrong."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বড় প্রকল্পে কি সাহসী নেতা লাগে না? সমর্থকেরা বলেন, অতি সাবধানতা অনেক দরকারি কাজ থামিয়ে দিত। সমালোচকেরা দেখান অতীতের হিসাব। Flyvbjerg (২০১৪) বৃহৎ প্রকল্প (megaproject) নিয়ে পাওয়া প্রমাণের সারকথা বলেন এভাবে: বাজেট ছাড়ায়, সময় ছাড়ায়, আর তা বারবার। এ খাতে বছরে খরচ হয় ৬ থেকে ৯ লাখ কোটি (trillion) ডলার।",
+       "en": "Are bold leaders not needed for big projects? Defenders say caution would have stopped many useful works. Critics point to the record. Flyvbjerg (2014) sums up the evidence on megaprojects as \"over budget, over time, over and over again\", in a field that spends 6 to 9 trillion dollars a year."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক দায় নিয়ে। কেউ কেউ পানামাকে রোগের দুর্ভাগ্য বলে দেখেন। লেখকেরা দেখেন কথা না শোনার ব্যর্থতা, কারণ কোদাল পড়ার আগেই সতর্কবার্তা ছিল। ন্যায্য বিচার সম্ভবত এই: ভাগ্যের ভূমিকা ছিল, কিন্তু পরিকল্পনায় দুর্ভাগ্য সামলানোর কোনো জায়গাই রাখা হয়নি।",
+       "en": "A second debate is about blame. Some see Panama as bad luck with disease. The authors see a failure of listening, since the warnings existed before the first spade went in. A fair reading is that luck mattered, but the plan had removed every margin for bad luck."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিটি বড় প্রকল্পের বিপক্ষে যুক্তি দেওয়ার দায়িত্ব নির্দিষ্ট একজনকে দিন, আর জবাব লিখে রাখুন।",
+       "en": "Give one named person the duty to argue against each large project, and record the reply."
+      },
+      {
+       "bn": "আগের সাফল্যের সঙ্গে যেখানে পরিস্থিতির মিল নেই, পরিকল্পনা সেখানেই যাচাই করুন।",
+       "en": "Test the plan where conditions differ from the last success, not where they match it."
+      },
+      {
+       "bn": "শ্রমিক ও বাসিন্দাদের ক্ষতি আর্থিক খরচের সঙ্গে একই সারণিতে দেখান।",
+       "en": "Count the losses of workers and residents in the same table as financial costs."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। পানি নিয়ে বাংলাদেশেরও দীর্ঘমেয়াদি দূরদৃষ্টি আছে। পরিকল্পনা কমিশনের বাংলাদেশ ব-দ্বীপ পরিকল্পনা ২১০০-এর বিনিয়োগ পরিকল্পনায় ২০৩০ সাল পর্যন্ত ৮০টি প্রকল্প রয়েছে। এর ৬৫টি অবকাঠামো, ১৫টি জ্ঞান ও প্রতিষ্ঠানবিষয়ক। মোট ব্যয় প্রায় ৩৭.৫ বিলিয়ন মার্কিন ডলার।",
+       "en": "Own comment. Bangladesh has its own long vision for water. The Planning Commission's investment plan for the Bangladesh Delta Plan 2100 lists 80 projects up to 2030. Of these, 65 are infrastructure and 15 concern knowledge and institutions. The total cost is about 37.5 billion US dollars."
+      },
+      {
+       "bn": "এত বড় পরিকল্পনা পানামা থেকে শিখতে পারে। নদী সরে যায়, পূর্বাভাস পুরোনো হয়। তাই নকশা বদলানোর ক্ষমতাসহ পর্যালোচনার একটি নির্দিষ্ট তারিখ নকশার মতোই মূল্যবান। জ্ঞানবিষয়ক ১৫টি প্রকল্পই সবচেয়ে সহজে কাটা পড়ে, অথচ ভুল পথ সবার আগে ধরবে সেগুলোই।",
+       "en": "A plan of this size can learn from Panama. Rivers move and forecasts age, so a review date with power to change the design is worth as much as the design. The 15 knowledge projects are the ones most easily cut, and the ones that would catch a wrong turn first."
+      }
+     ],
+     "src": {
+      "t": "General Economics Division, Planning Commission, BDP 2100 investment planning slides (2021)",
+      "u": "https://gedkp.gov.bd/wp-content/uploads/2023/02/BDP-2100-finance-and-investment.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Flyvbjerg, B. (2014) What You Should Know About Megaprojects, and Why: An Overview, arXiv 1409.0003 (abstract)",
+       "en": "Flyvbjerg, B. (2014) What You Should Know About Megaprojects, and Why: An Overview, arXiv 1409.0003 (abstract)"
+      },
+      {
+       "bn": "Panama Canal Authority, The French Canal Construction (history page)",
+       "en": "Panama Canal Authority, The French Canal Construction (history page)"
+      },
+      {
+       "bn": "General Economics Division, Bangladesh Planning Commission (2021) Bangladesh Delta Plan 2100: Investment Planning, Financing and Implementation Strategy",
+       "en": "General Economics Division, Bangladesh Planning Commission (2021) Bangladesh Delta Plan 2100: Investment Planning, Financing and Implementation Strategy"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "দূরদৃষ্টি",
+      "en": "Vision"
+     },
+     "meaning": {
+      "bn": "প্রযুক্তি কীসের জন্য, তার পথনির্দেশক ছবি",
+      "en": "A guiding picture of what technology is for"
+     }
+    },
+    {
+     "term": {
+      "bn": "বৃহৎ প্রকল্প",
+      "en": "Megaproject"
+     },
+     "meaning": {
+      "bn": "অতি বড় ও জটিল বিনিয়োগ প্রকল্প",
+      "en": "A very large and complex investment project"
+     }
+    },
+    {
+     "term": {
+      "bn": "জবরদস্তি শ্রম",
+      "en": "Forced labour"
+     },
+     "meaning": {
+      "bn": "ইচ্ছার বিরুদ্ধে মানুষকে দিয়ে করানো কাজ",
+      "en": "Work that people are made to do against their will"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রত্যাশিত মান",
+      "en": "Expected value"
+     },
+     "meaning": {
+      "bn": "সম্ভাবনা অনুযায়ী গুরুত্ব দিয়ে ফলাফলের গড়",
+      "en": "The average of outcomes, weighted by their chances"
+     }
+    }
+   ],
+   "related": [
+    "x-cba",
+    "x-bdplan",
+    "x-impact"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 2. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "power-to-persuade",
+   "type": "topic",
+   "title": {
+    "bn": "আলোচ্যসূচি ঠিক করে কে? ক্ষমতা, প্ররোচনা ও প্রযুক্তি",
+    "en": "Who sets the agenda? Power, persuasion and technology"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "75–106 (ebook copy, chapter 3)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কোনো কোনো দূরদৃষ্টি জেতে, আবার কোনোটি কারও কানেই পৌঁছায় না কেন? তৃতীয় অধ্যায়ের উত্তর: আধুনিক সমাজে ক্ষমতা মূলত প্ররোচনার ক্ষমতা (power to persuade)। বলপ্রয়োগ ও টাকার গুরুত্ব আছে, তবে যে নেতা অন্যকে নিজের মতো করে ভাবাতে পারেন, তাঁর এ দুটির দরকার কমই পড়ে।",
+       "en": "Why do some visions win while others are never heard? The third chapter answers that in modern societies power is mostly the power to persuade. Force and money matter, but a leader who can make others want the same thing rarely needs either."
+      },
+      {
+       "bn": "প্ররোচনার উৎস দুটি। একটি ধারণার শক্তি: পরিষ্কার ও রোমাঞ্চকর গল্প ছড়ায়। অন্যটি আলোচ্যসূচি নির্ধারণ (agenda setting), অর্থাৎ কোন প্রশ্ন উঠবে আর কারা কথা বলবেন তা ঠিক করা। ঘরে যাঁর আসন আছে, ভোটাভুটির আগেই তিনি সিদ্ধান্তকে প্রভাবিত করতে পারেন (অধ্যায় ৩)।",
+       "en": "Persuasion has two sources. One is the power of ideas: a clear and exciting story spreads. The other is agenda setting (deciding which questions are discussed, and by whom). A person with a seat in the room can shape a decision before any vote is taken (Chapter 3)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আলোচ্যসূচির ক্ষমতা সাধারণত আসে মর্যাদা ও প্রতিষ্ঠান থেকে। যাঁরা সফল দেখান, নামী প্রতিষ্ঠানে পড়েছেন বা উঁচু পদে আছেন, মানুষ তাঁদের কথা শোনে। সাফল্য শ্রোতা আনে, আর শ্রোতা আনে আরও সাফল্য।",
+       "en": "Agenda power usually comes from status and institutions. People listen to those who look successful, went to the right schools or hold the right office. Success brings an audience, and an audience brings more success."
+      },
+      {
+       "bn": "বইটির প্রধান আধুনিক দৃষ্টান্ত ওয়াল স্ট্রিট। ২০০৮ সালের সংকটের আগে বড় ব্যাংকগুলো বলত, নতুন আর্থিক পণ্য ও হালকা নিয়ন্ত্রণে সবার লাভ। বহু নিয়ন্ত্রকও এ মত মেনে নিয়েছিলেন। লোকসান যখন এল, তখনো পরামর্শের জন্য ডাক পড়ল সেই ব্যাংকারদেরই, আর উদ্ধার পরিকল্পনা আগে রক্ষা করল তাঁদের (অধ্যায় ৩)।",
+       "en": "The book's main modern case is Wall Street. Before the crisis of 2008, big banks argued that new products and light rules served everyone. Many regulators had come to share that view. When the losses came, the same bankers were still the experts to be consulted, and rescue plans protected them first (Chapter 3)."
+      },
+      {
+       "bn": "প্রতিষ্ঠান এই ক্ষমতা ছড়িয়ে দিতে পারে, আবার জমিয়েও রাখতে পারে। ভোট, স্বাধীন গণমাধ্যম, আদালত ও শ্রমিক সংগঠন এমন মানুষের কথা শোনার ব্যবস্থা করে, যাঁদের ক্ষমতাবানেরা উপেক্ষা করতে চাইতেন। লেখকদের আরেক সতর্কতা: ক্ষমতা মানুষকে বদলে দেয়, নিজের ওপর আস্থা বাড়ায় আর অন্যের প্রতি যত্ন কমায়। তাই তাঁদের ভরসা উন্নততর নেতায় নয়, বহু কণ্ঠস্বরে।",
+       "en": "Institutions can spread agenda power or concentrate it. Voting, a free press, courts and unions give a hearing to people whom the powerful would rather ignore. The authors also warn that power changes its holders: it makes them surer of themselves and less careful about others. This is why they place their hope in many voices, not in better leaders."
+      },
+      {
+       "bn": "প্রযুক্তির বেলায় বিষয়টি জরুরি, কারণ বেশির ভাগ মানুষ নতুন ব্যবস্থার মুখোমুখি হন তা কেনার পরে। ততক্ষণে দরকারি প্রশ্নগুলোর সময় শেষ। কে এটি চেয়েছিল, এতে কার সুবিধা, আর এই টাকায় অন্য কী করা যেত?",
+       "en": "This matters for technology because most people meet a new system only after it has been bought. By then the useful questions have closed. Who asked for it, whom does it serve and what else could the money do?"
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি শহরের পরিবহন খাতে বরাদ্দ ৯০ কোটি টাকা। প্রতি ১০০ জন বাসিন্দার ৬০ জন বাসে, ২৫ জন হেঁটে আর ১৫ জন গাড়িতে চলেন। ব্যবহারকারী অনুযায়ী ভাগ করলে বাস পেত ৫৪ কোটি, ফুটপাত ২২.৫ কোটি আর গাড়ির রাস্তা ১৩.৫ কোটি।",
+       "en": "This example is invented. A city has 90 crore taka to spend on transport. Of every 100 residents, 60 travel by bus, 25 walk and 15 go by car. If money followed users, buses would get 54 crore, footpaths 22.5 and car roads 13.5."
+      },
+      {
+       "bn": "পরিকল্পনা সভায় সদস্য দশজন, তাঁদের নয়জনই গাড়ি চালান। সামনে রাখা কাগজে তিনটি উড়ালসড়কের নকশার তুলনা। তিনটিরই খরচ প্রায় ৮০ কোটি। সদস্যরা সততার সঙ্গে তর্ক করেন এবং ন্যায্য ভোটে সেরা নকশাটি বেছে নেন।",
+       "en": "The planning meeting has ten members, and nine of them drive. The paper before them compares three flyover designs. All three cost about 80 crore. The members argue honestly and choose the best design by fair vote."
+      },
+      {
+       "bn": "কেউ কারচুপি করেননি, তবু বাসযাত্রী ও পথচারী মিলে পেলেন ১০ কোটি। সিদ্ধান্ত হয়ে গিয়েছিল কাগজ লেখার সময়, ভোটের সময় নয়। \"বাসযাত্রীদের কী দরকার?\" শিরোনামের একটি পাতা যোগ হলে যতটা বদলাত, আরও একটি ভোট যোগ হলে ততটা বদলাত না।",
+       "en": "Nobody cheated, yet bus riders and walkers share 10 crore. The decision was made when the paper was written, not when the vote was taken. Adding one page titled \"What do bus users need?\" would change more than adding one more vote."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "প্রভাবের উৎস কি জ্ঞান, না যোগাযোগ? প্রতিষ্ঠানগুলো বলে, তদবিরকারীরা (lobbyists) দরকারি জ্ঞান জোগান। Bertrand, Bombardini ও Trebbi (২০১৪) মার্কিন তদবিরকারীদের অনুসরণ করে দেখেন, পরিচিত রাজনীতিকের কমিটি বদলালে অনেকে নিজেদের বিষয়ও বদলে ফেলেন। দক্ষতার চেয়ে যোগাযোগের বাড়তি আয়ও বেশি নিয়মিত। তবে তাঁরা এমন একদল প্রকৃত বিশেষজ্ঞও পেয়েছেন, যাঁদের কথা সব দলই শোনে।",
+       "en": "Is influence about knowledge or access? Firms say that lobbyists bring useful expertise. Bertrand, Bombardini and Trebbi (2014) followed American lobbyists and found that many move their attention when their political contacts change committees. Connections also earn a steadier premium than expertise. Yet they also found a group of true experts who are heard across party lines."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক: ব্যাপক অংশগ্রহণ কি প্রবৃদ্ধি কমায়? Acemoglu, Naidu, Restrepo ও Robinson (২০১৯) হিসাব করেন, গণতন্ত্রে উত্তরণ দীর্ঘ মেয়াদে মাথাপিছু আয় প্রায় ২০ শতাংশ বাড়ায়; সহায়ক হয় বাড়তি শিক্ষা, স্বাস্থ্য ও বিনিয়োগ। সমালোচকদের জবাব, দ্রুত বেড়ে ওঠা কিছু দেশ গণতান্ত্রিক ছিল না, আর গড়ের আড়ালে বড় বড় তফাত লুকিয়ে থাকে।",
+       "en": "A second debate asks whether wide participation slows growth. Acemoglu, Naidu, Restrepo and Robinson (2019) estimate that becoming a democracy raises income per person by about 20 percent in the long run, helped by more schooling, health and investment. Critics reply that some fast growers were not democracies, and that averages hide large differences."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শুধু টেবিলে রাখা বিকল্প নয়, সভার আগেই বাদ পড়া বিকল্পগুলোও প্রকাশ করুন।",
+       "en": "Publish the options that were rejected before a meeting, not only the ones on the table."
+      },
+      {
+       "bn": "আগে দেখুন সেবাটি কারা ব্যবহার করবেন, তারপর দেখুন নকশা কমিটিতে কারা বসেন।",
+       "en": "Check who will use a service, then check who sits on the committee that designs it."
+      },
+      {
+       "bn": "স্বার্থ আছে এমন পক্ষের বিশেষজ্ঞ পরামর্শ নিন, তবে মনে রাখুন তার ঝোঁক কোন দিকে।",
+       "en": "Treat expert advice from an interested party as useful evidence with a known tilt."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। সাধারণ মানুষের জন্য আলোচ্যসূচি খুলে দেওয়ার একটি আইনি হাতিয়ার বাংলাদেশে আছে। তথ্য অধিকার আইন ২০০৯-এর ধারা ৪ প্রত্যেক নাগরিককে তথ্য পাওয়ার অধিকার দেয়। ধারা ৯ অনুযায়ী ২০ কার্যদিবসের মধ্যে তথ্য দিতে হয়, একাধিক ইউনিট জড়িত থাকলে ৩০ কার্যদিবসে।",
+       "en": "Own comment. Bangladesh has a legal tool that opens the agenda to ordinary people. Section 4 of the Right to Information Act 2009 gives every citizen a right to information. Section 9 asks offices to supply it within 20 working days, or 30 when more than one unit is involved."
+      },
+      {
+       "bn": "আবেদনের জন্য বসে থাকার দরকার নেই। সিদ্ধান্ত খোলা থাকতেই সম্ভাব্যতা সমীক্ষা ও খসড়া নকশা অনলাইনে দিলে কৃষক, যাত্রী ও ছোট ব্যবসায়ীরা সময় থাকতেই মত দিতে পারেন।",
+       "en": "An office need not wait for a request. Putting feasibility studies and draft designs online while choices are still open would let farmers, commuters and small firms speak in time to matter."
+      }
+     ],
+     "src": {
+      "t": "Right to Information Act 2009, text in the ADB Law and Policy Reform library",
+      "u": "https://lpr.adb.org/resource/right-information-act-2009-bangladesh"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Bertrand, M., Bombardini, M. and Trebbi, F. (2014) Is It Whom You Know or What You Know? An Empirical Assessment of the Lobbying Process, American Economic Review 104(12), 3885–3920 (abstract)",
+       "en": "Bertrand, M., Bombardini, M. and Trebbi, F. (2014) Is It Whom You Know or What You Know? An Empirical Assessment of the Lobbying Process, American Economic Review 104(12), 3885–3920 (abstract)"
+      },
+      {
+       "bn": "Acemoglu, D., Naidu, S., Restrepo, P. and Robinson, J. A. (2019) Democracy Does Cause Growth, Journal of Political Economy 127(1), 47–100 (abstract)",
+       "en": "Acemoglu, D., Naidu, S., Restrepo, P. and Robinson, J. A. (2019) Democracy Does Cause Growth, Journal of Political Economy 127(1), 47–100 (abstract)"
+      },
+      {
+       "bn": "Government of Bangladesh (2009) Right to Information Act 2009, English text",
+       "en": "Government of Bangladesh (2009) Right to Information Act 2009, English text"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্ররোচনার ক্ষমতা",
+      "en": "Power to persuade"
+     },
+     "meaning": {
+      "bn": "অন্যকে নিজের মত গ্রহণ করানোর সামর্থ্য",
+      "en": "The ability to make others adopt your view"
+     }
+    },
+    {
+     "term": {
+      "bn": "আলোচ্যসূচি নির্ধারণ",
+      "en": "Agenda setting"
+     },
+     "meaning": {
+      "bn": "কোন প্রশ্ন আলোচনায় আসবে তা ঠিক করা",
+      "en": "Deciding which questions are discussed"
+     }
+    },
+    {
+     "term": {
+      "bn": "তদবির",
+      "en": "Lobbying"
+     },
+     "meaning": {
+      "bn": "সরকারি সিদ্ধান্তে প্রভাব ফেলার সংগঠিত চেষ্টা",
+      "en": "Organised efforts to influence public decisions"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রতিষ্ঠান",
+      "en": "Institutions"
+     },
+     "meaning": {
+      "bn": "আচরণ গড়ে দেয় এমন স্থায়ী নিয়ম ও সংস্থা",
+      "en": "Lasting rules and bodies that shape behaviour"
+     }
+    }
+   ],
+   "related": [
+    "x-polecon",
+    "x-inst",
+    "x-crises"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 3. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "farm-progress-and-the-surplus",
+   "type": "topic",
+   "title": {
+    "bn": "উন্নত খামার, দরিদ্র কৃষক: উদ্বৃত্ত যায় কার ঘরে?",
+    "en": "Better farms, poor farmers: who keeps the surplus?"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "107–147 (ebook copy, chapter 4)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ইতিহাসের বেশির ভাগ সময় কৃষিই ছিল দৈনন্দিন জীবনের প্রধান প্রযুক্তি। এর উন্নতি হয়েছে বহুবার। তবু চতুর্থ অধ্যায়ের যুক্তি, মাঠের মানুষের লাভ প্রায়ই হয়েছে সামান্য, কারণ উদ্বৃত্ত (surplus), অর্থাৎ চাষির খাওয়ার পর যা থাকে, নিয়ে গেছে অন্যেরা।",
+       "en": "For most of history, farming was the main technology of daily life. It improved many times. Yet the fourth chapter argues that the people in the fields often gained little, because others took the surplus (what is left after the growers have eaten)."
+      },
+      {
+       "bn": "প্রধান দৃষ্টান্ত মধ্যযুগের ইংল্যান্ড। পানিকল ও বায়ুকল ছড়াল, হেক্টরপ্রতি ফলন বাড়ল। কিন্তু কলের মালিক আর শ্রমের নিয়ন্তা ছিলেন জমিদার ও গির্জা, তাই কৃষকের না বলার সহজ পথ ছিল না। বাড়তি শস্যে উঠল ক্যাথেড্রাল, চলল অভিজাতের সংসার (অধ্যায় ৪)।",
+       "en": "Medieval England is the main case. Water mills and windmills spread and yields per hectare rose. But lords and the church owned the mills and commanded labour, so peasants had no easy way to refuse. The extra grain paid for cathedrals and noble households (Chapter 4)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "লাভ কার কাছে থাকবে, তা ঠিক করে দুটি বিষয়। প্রথমটি নতুন যন্ত্রের মালিকানা। দ্বিতীয়টি চাষির বিকল্প সুযোগ (outside option), অর্থাৎ কাজ ছেড়ে দিলে তিনি আর কী করতে পারেন। একমাত্র কলটি যদি জমিদারের হয় আর জমিদারি ছাড়া নিষেধ থাকে, তবে ভালো কল শুধু জমিদারের আয় বাড়ায়।",
+       "en": "Two things decide who keeps the gain. The first is ownership of the new tool. The second is the grower's outside option (what a person can do if they walk away). If the only mill belongs to the lord and leaving the manor is forbidden, a better mill simply raises the lord's income."
+      },
+      {
+       "bn": "কালো মৃত্যু (Black Death) দেখায় উল্টো ছবি। চতুর্দশ শতকের এই প্লেগে ইংল্যান্ডের জনসংখ্যার বড় একটি অংশ মারা যায়। কাজের লোকের অভাব দেখা দেয়, আর ১৩৫১ সালের শ্রমিক আইন ঠেকানোর চেষ্টা করলেও মজুরি বাড়ে (অধ্যায় ৪)। কোনো যন্ত্রের উন্নতি হয়নি। বেড়েছিল কর্মীর বিকল্প সুযোগ।",
+       "en": "The Black Death shows the reverse. The plague of the fourteenth century killed a large part of England's people. Hands became scarce, and wages rose even though the Statute of Labourers of 1351 tried to stop them (Chapter 4). No machine had improved. The workers' outside option had."
+      },
+      {
+       "bn": "পরের দৃষ্টান্তগুলোতেও একই ধারা। তুলা ছাড়ানোর কল (cotton gin) আমেরিকার দক্ষিণে তুলাকে লাভজনক করে, আর খামারমালিকেরা জবাবে দাসপ্রথা বাড়ান। সোভিয়েত পরিকল্পনাকারীরা শিল্পের খরচ মেটাতে যৌথ খামার থেকে শস্য তুলে নেন, পিছু পিছু আসে দুর্ভিক্ষ (অধ্যায় ৪)। প্রতিবারই কৌশলটি কাজ করেছে, ভুগেছেন চাষি।",
+       "en": "The pattern returns in later cases. The cotton gin made cotton profitable in the American South, and planters answered by extending slavery. Soviet planners took grain from collective farms to pay for industry, and famine followed (Chapter 4). In each case the technique worked and the growers suffered."
+      },
+      {
+       "bn": "আজকের যেকোনো কৃষি প্রকল্পে একই পরীক্ষা চালানো যায়। জিজ্ঞেস করুন, পাম্প, ফসল কাটার যন্ত্র বা হিমাগারের মালিক কে। তারপর দেখুন, শর্ত পছন্দ না হলে চাষির অন্য কোথাও যাওয়ার জায়গা আছে কি না। দুই উত্তরই যদি একজন ক্ষমতাবান ক্রেতা বা ঋণদাতার দিকে যায়, তবে প্রযুক্তি যত ভালোই হোক, লাভের বেশির ভাগ সেখানেই গিয়ে থামবে।",
+       "en": "The same test can be used today for any farm project. Ask who owns the pump, the harvester or the cold store. Then ask whether a grower who dislikes the terms has somewhere else to go. If both answers point to one powerful buyer or lender, expect most of the gain to end there, however good the technology is."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। রহিমা এক একর জমি বর্গা নিয়ে ৪০ মণ ধান তোলেন। অর্ধেক দেন মালিককে, আর বীজ-সারে খরচ করেন ৮ মণের সমান, পুরোটাই নিজের। তাঁর থাকে ১২ মণ।",
+       "en": "This example is invented. Rahima rents one acre and harvests 40 maunds of rice. She gives half to the owner and spends 8 maunds' worth on inputs, which she pays alone. She keeps 12."
+      },
+      {
+       "bn": "নতুন বীজে ফলন হয় ৫৬ মণ, তবে উপকরণের খরচ বেড়ে হয় ১৪। তাঁর অর্ধেক এখন ২৮, হাতে থাকে ১৪ মণ। খরচ বাদে মোট লাভ ১০ মণ। এর ২ মণ পান তিনি, ৮ মণ পান মালিক।",
+       "en": "A new seed lifts the harvest to 56 maunds, but input costs rise to 14. Her half is now 28, and she keeps 14. The total gain after costs is 10 maunds. She receives 2 of them, and the owner receives 8."
+      },
+      {
+       "bn": "এবার ধরুন, উপকরণের খরচও দুজনে সমান ভাগ করেন। রহিমা দেন ৭, হাতে থাকে ২১ মণ। বীজের আগে একই নিয়মে তাঁর থাকত ১৬ মণ। ১০ মণ লাভের ৫ মণ এবার তাঁর। বীজ একই। দারিদ্র্য কমবে কি না, ঠিক করে চুক্তি।",
+       "en": "Now let the two share input costs equally as well. Rahima pays 7 and keeps 21 maunds. Before the seed, under the same rule, she would have kept 16. Her gain is 5 of the 10. The seed is identical. The contract decides whether it reduces poverty."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সবচেয়ে পুরোনো প্রতিদ্বন্দ্বী ব্যাখ্যা ম্যালথাসের: লাভ যা হতো, বাড়তি জনসংখ্যা তা খেয়ে ফেলত। লেখকেরা একে সাধারণ নিয়ম হিসেবে মানেন না, কারণ মধ্যযুগের উদ্বৃত্ত গরিবের বাড়তি মুখে নয়, গেছে অভিজাত ও গির্জার হাতে (অধ্যায় ৪)।",
+       "en": "The oldest rival explanation comes from Malthus: any gain was eaten up by population growth. The authors reject this as a general law, because medieval surpluses went to nobles and the church rather than to extra mouths among the poor (Chapter 4)."
+      },
+      {
+       "bn": "দ্বিতীয় প্রশ্ন, শ্রমের অভাব কি সব সময় কর্মীকে মুক্ত করে? Acemoglu ও Wolitzky (২০১১) দেখান, দুই দিকেই যেতে পারে। বিকল্প সুযোগ বাড়লে জবরদস্তি (coercion) কমে, কিন্তু শ্রমের চাহিদা বাড়লে তা বাড়তেও পারে। Jedwab, Johnson ও Koyama (২০২২) যোগ করেন, কালো মৃত্যুর পর মজুরি বেড়েছিল, তবে তা টিকেছে ইউরোপের কেবল কিছু অংশে। শেষ কথা এখানেও প্রতিষ্ঠানের।",
+       "en": "A second question is whether scarce labour always frees workers. Acemoglu and Wolitzky (2011) show that it can go either way. Better outside options reduce coercion, but stronger demand for labour can increase it. Jedwab, Johnson and Koyama (2022) add that wages rose after the Black Death, yet the rise lasted only in some parts of Europe. Institutions again decide."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "নতুন বীজ বা যন্ত্র চালুর আগে বর্গার শর্ত দেখুন, আর লাভের হিসাব দিন মালিক, বর্গাদার ও দিনমজুর আলাদা করে।",
+       "en": "Study tenancy terms before launching a new seed or machine, and report gains by tenure group."
+      },
+      {
+       "bn": "একটি যন্ত্রে যেখানে পুরো গ্রামের চলে, সেখানে যৌথ বা সমবায় মালিকানায় সহায়তা দিন।",
+       "en": "Support shared or cooperative ownership where one machine can serve a whole village."
+      },
+      {
+       "bn": "আয়ের অন্য পথ তৈরি করাও কৃষিনীতি, কারণ তাতে চাষির দর-কষাকষির জোর বাড়ে।",
+       "en": "Other ways to earn are farm policy too, because they raise the grower's bargaining power."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। ধানে বাংলাদেশ লড়াইয়ের প্রথম অর্ধেক আগেই জিতেছে। বাংলাদেশ ধান গবেষণা ইনস্টিটিউটের ২০২১-২২ সালের পর্যালোচনায় দেখা যায়, আধুনিক জাত পৌঁছেছে বোরোর ৯৯.৫২ শতাংশ ও রোপা আমনের ৮৮.০২ শতাংশ জমিতে।",
+       "en": "Own comment. In rice, Bangladesh has already won the first half of the battle. A Bangladesh Rice Research Institute review for 2021-22 reports that modern varieties covered 99.52 percent of the Boro area and 88.02 percent of the T. Aman area."
+      },
+      {
+       "bn": "জাত গ্রহণ প্রায় সম্পূর্ণ, তাই কঠিন প্রশ্নটি এখন বণ্টনের। খাজনা, সেচের ফি ও ঋণের কিস্তি দেওয়ার পর বাড়তি ফলনের কতটা বর্গাচাষির ঘরে থাকে, পরিবীক্ষণ প্রতিবেদনে তা রাখা যায়। ওই একটি কলামই দেখাবে, মাঠের অগ্রগতি ঘরের অগ্রগতি হচ্ছে কি না।",
+       "en": "With adoption nearly complete, the harder question is distribution. Monitoring reports could ask how much of a yield gain stays with the tenant after rent, irrigation fees and loan payments. That single column would show whether progress in the field is progress in the home."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Rice Research Institute, Annual Research Review 2021-22, Agricultural Economics Division",
+      "u": "https://brri.portal.gov.bd/sites/default/files/files/brri.portal.gov.bd/page/5d7cc8e2_ccc0_4756_acd5_0ca39d265adc/2022-12-30-06-39-9b2c603b35b03bcc6407bc5611a4be9c.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Acemoglu, D. and Wolitzky, A. (2011) The Economics of Labor Coercion, Econometrica 79(2), 555–600 (abstract)",
+       "en": "Acemoglu, D. and Wolitzky, A. (2011) The Economics of Labor Coercion, Econometrica 79(2), 555–600 (abstract)"
+      },
+      {
+       "bn": "Jedwab, R., Johnson, N. D. and Koyama, M. (2022) The Economic Impact of the Black Death, Journal of Economic Literature 60(1), 132–178 (abstract)",
+       "en": "Jedwab, R., Johnson, N. D. and Koyama, M. (2022) The Economic Impact of the Black Death, Journal of Economic Literature 60(1), 132–178 (abstract)"
+      },
+      {
+       "bn": "Bangladesh Rice Research Institute (2022) Annual Research Review Workshop 2021-2022, Agricultural Economics Division",
+       "en": "Bangladesh Rice Research Institute (2022) Annual Research Review Workshop 2021-2022, Agricultural Economics Division"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "উদ্বৃত্ত",
+      "en": "Surplus"
+     },
+     "meaning": {
+      "bn": "উৎপাদকের নিজের প্রয়োজন মেটানোর পর যা থাকে",
+      "en": "Output left after the producers' own needs"
+     }
+    },
+    {
+     "term": {
+      "bn": "বিকল্প সুযোগ",
+      "en": "Outside option"
+     },
+     "meaning": {
+      "bn": "কোনো শর্ত না মানলে একজন আর যা করতে পারেন",
+      "en": "What a person can do if they refuse a deal"
+     }
+    },
+    {
+     "term": {
+      "bn": "শ্রমে জবরদস্তি",
+      "en": "Labour coercion"
+     },
+     "meaning": {
+      "bn": "বল বা ভয় দেখিয়ে কাজ করানো",
+      "en": "Using force or threats to make people work"
+     }
+    },
+    {
+     "term": {
+      "bn": "বর্গাচাষ",
+      "en": "Sharecropping"
+     },
+     "meaning": {
+      "bn": "ফসলের ভাগের বিনিময়ে জমি চাষ",
+      "en": "Renting land for a share of the crop"
+     }
+    }
+   ],
+   "related": [
+    "x-agri",
+    "x-inst",
+    "x-polecon",
+    "x-bdpov"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 4. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "middling-sort-and-industrial-revolution",
+   "type": "topic",
+   "title": {
+    "bn": "শিল্পবিপ্লব ব্রিটেনে কেন? সাধারণ ঘরের উচ্চাভিলাষীদের সমাজ",
+    "en": "Why Britain first? A society of upstarts"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "148–181 (ebook copy, chapter 5)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "১৭০০ সালের দিকে ব্রিটেন পৃথিবীর সবচেয়ে ধনী, শিক্ষিত বা বিজ্ঞানে অগ্রসর দেশ ছিল না। তবু শিল্পবিপ্লব শুরু হয় সেখানেই। পঞ্চম অধ্যায় জানতে চায় কেন, আর উত্তরটি সামাজিক: ব্রিটেনে সাধারণ ঘরের বহু মানুষ তৈরি হয়েছিলেন, যাঁরা বিশ্বাস করতেন ওপরে ওঠা সম্ভব।",
+       "en": "Around 1700 Britain was not the richest, best educated or most scientific country in the world. Yet the Industrial Revolution began there. The fifth chapter asks why, and its answer is social: Britain had produced a large group of people from modest homes who believed that they could rise."
+      },
+      {
+       "bn": "এঁদের জন্য বইটি একটি পুরোনো শব্দবন্ধ ধার করে: মাঝারি স্তরের মানুষ (middling sort) (অধ্যায় ৫)। তাঁরা কারিগর, ছোট ব্যবসায়ী ও কৃষকের সন্তান। অধ্যায়টির আদর্শ চরিত্র জর্জ স্টিফেনসন, যিনি কয়লাখনিতে ইঞ্জিনের কাজ শিখে পরে রেলপথ গড়েন। বড় শিল্পপ্রতিষ্ঠানের ২২৬ জন প্রতিষ্ঠাতার মধ্যে মাত্র দুজন এসেছিলেন অভিজাত পরিবার থেকে (অধ্যায় ৫)।",
+       "en": "The book borrows an old phrase for them, the \"middling sort\" (Chapter 5). They were the children of craftsmen, small traders and farmers. George Stephenson, who learned engines in the coal mines and went on to build railways, is the chapter's model case. Of 226 founders of large industrial firms, only two came from the peerage (Chapter 5)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "একটি সমাজ উঠতি মানুষের জন্য খোলে কীভাবে? লেখকেরা ধীর এক ঘটনাশৃঙ্খল দেখান। সামন্ত বন্ধন শিথিল হলো। রাজা গির্জার ক্ষমতা ভেঙে তার জমি বেচলেন। সমুদ্রবাণিজ্যে ধনী হলেন এমন বণিকেরা, যাঁরা অভিজাত নন। গৃহযুদ্ধ ও ১৬৮৮ সালের বন্দোবস্ত রাজার ক্ষমতা সীমিত করল (অধ্যায় ৫)। প্রতি ধাপে আরও কয়েকটি দরজা খুলল।",
+       "en": "How does a society become open to upstarts? The authors trace a slow chain of events. Feudal ties weakened. The crown broke the church's power and sold its lands. Overseas trade enriched merchants who were not nobles. Civil war and the settlement of 1688 limited the king (Chapter 5). At each step a few more doors opened."
+      },
+      {
+       "bn": "দরজা খোলা থাকলে মেধাবী মানুষ সময় কাটান অন্যভাবে। মর্যাদা জন্মসূত্রে বাঁধা হলে মেধা যায় পৃষ্ঠপোষককে খুশি করতে। উন্নত পাম্প বানিয়ে টাকা ও সম্মান মিললে মেধা যায় পাম্পে। তখন হাজারো কাজের মানুষ ছোট ছোট উন্নতির চেষ্টা করেন, তাঁদের কয়েকজন বিরাট সফল হন।",
+       "en": "Open doors change what clever people do with their time. If rank is fixed, talent goes into pleasing a patron. If money and status can come from a better pump, talent goes into pumps. Thousands of practical people then try small improvements, and a few succeed greatly."
+      },
+      {
+       "bn": "গল্পটিতে একটি কাঁটা আছে। উঠতি মানুষেরা উঁচু শ্রেণিতে ঢুকতে চেয়েছিলেন, তা ভাঙতে নয়। গরিব শ্রমিক তাঁদের চোখে ছিলেন খরচ, কথা বলার অংশীদার নন। তাই যে খোলা দরজা শিল্পের সূচনা করল, তা ফল ভাগ করল না। পরের পাতার বিষয় সেটিই।",
+       "en": "There is a sting in this story. The upstarts wanted to join the upper class, not to abolish it. They saw poor workers as a cost and gave them no voice. So the same openness that started industry did not share its fruits, which is the subject of the next page."
+      },
+      {
+       "bn": "সাফল্য শেখায়ও। একজন মিস্ত্রি উন্নত ইঞ্জিন বানিয়ে ধনী হলে প্রতিবেশীরা শুধু ইঞ্জিন নয়, চেষ্টাটাও অনুকরণ করেন। এমন উচ্চাভিলাষ কোনো সরকারি পরিকল্পনা ছাড়াই এক শহর থেকে আরেক শহরে ছড়ায়।",
+       "en": "Success also teaches. When neighbours see a mechanic grow rich through a better engine, they copy the effort as well as the engine. Ambition of this kind spreads from town to town without any government plan."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। দুটি দেশে ১,০০০ জন করে মানুষের মাথায় কাজে লাগানোর মতো ধারণা আছে। দুই দেশেই চেষ্টা করলে ২ শতাংশ ধারণা সফল হয়, আর প্রতিটি সাফল্যে তৈরি হয় ৫০টি চাকরি।",
+       "en": "This example is invented. Two countries each have 1,000 people with a workable idea. In both, 2 percent of ideas succeed when tried, and each success creates 50 jobs."
+      },
+      {
+       "bn": "দেশ ক-তে লাইসেন্স, ঋণ ও কারখানার জায়গা পান কেবল যাঁদের যোগাযোগ আছে। তাই চেষ্টা করেন ১০০ জন, সফল হন ২ জন, চাকরি হয় ১০০টি। দেশ খ-তে একই ধাপগুলো সবার জন্য খোলা, চেষ্টা করেন ৬০০ জন। সফল হন বারোজন, চাকরি হয় ৬০০টি।",
+       "en": "In Country A only the well connected can get a licence, a loan and a workshop. So 100 people try, 2 succeed and 100 jobs appear. In Country B the same steps are open to all, and 600 try. Twelve succeed and 600 jobs appear."
+      },
+      {
+       "bn": "দুই দেশের মানুষ সমান মেধাবী, ধারণার ঝুঁকিও সমান। দেশ খ শুধু লটারির টিকিট কেনে বেশি। দেশ ক সাফল্যের হার দ্বিগুণ করলেও পেত ২০০টি চাকরি, তখনো অনেক পেছনে।",
+       "en": "People in the two countries are equally talented, and ideas are equally risky. Country B simply buys more tickets in the lottery. Doubling the success rate in Country A would still leave it far behind, with 200 jobs."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "প্রতিদ্বন্দ্বী উত্তর অনেক। লেখকেরা ভূগোল, সংস্কৃতি, প্রাকৃতিক সম্পদ, অর্থনৈতিক কারণ ও সরকারি নীতি একে একে পরীক্ষা করে প্রতিটিকেই অসম্পূর্ণ মনে করেন (অধ্যায় ৫)। যেমন, একই সুবিধার অনেকগুলোই চীনেরও ছিল।",
+       "en": "Many rival answers exist. The authors examine geography, culture, natural resources, economic factors and government policy, and find each one incomplete (Chapter 5). China, for instance, had many of the same advantages."
+      },
+      {
+       "bn": "সবচেয়ে জোরালো প্রতিদ্বন্দ্বী মত রবার্ট অ্যালেনের। তাঁর যুক্তি, বাণিজ্যের কল্যাণে ব্রিটেনে মজুরি ছিল চড়া আর কয়লা সস্তা; তাই শ্রম বাঁচানো, জ্বালানি পোড়ানো যন্ত্র লাভজনক ছিল কেবল ব্রিটেনেই। Acemoglu, Johnson ও Robinson (২০০৫) বেশি জোর দেন প্রতিষ্ঠানে: যেখানে রাজার ক্ষমতা আগে থেকেই সীমিত, সেখানে আটলান্টিক বাণিজ্য বণিকদের শক্তি বাড়ায়, আর বণিকেরা আদায় করেন সম্পত্তির নিরাপদ অধিকার। মতগুলো মেলানো যায়। কোন যন্ত্র বানানো লাভজনক, তা বলে দাম; কে বানাতে পারবেন, তা বলে সামাজিক পরিবর্তন।",
+       "en": "The strongest rival is Robert Allen's. He argues that trade gave Britain high wages and cheap coal, so machines that saved labour and burned fuel paid off in Britain and nowhere else. Acemoglu, Johnson and Robinson (2005) put more weight on institutions: Atlantic trade strengthened merchants where kings were already limited, and merchants then won safer property rights. The views can be joined. Prices explain which machines were worth building, and social change explains who was free to build them."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কত প্রতিষ্ঠান সফল হলো শুধু তা নয়, কতজন চেষ্টা করলেন তা-ও গুনুন।",
+       "en": "Count how many people try to start a firm, not only how many firms succeed."
+      },
+      {
+       "bn": "যেসব ধাপে যোগাযোগ থাকলে সুবিধা, যেমন একেকজনের জন্য একেক রকম লাইসেন্স সিদ্ধান্ত, সেগুলো বাদ দিন।",
+       "en": "Remove steps that favour the well connected, such as licences decided case by case."
+      },
+      {
+       "bn": "হাতে-কলমে দক্ষতাকে মর্যাদা দিন, কারণ অনেক বড় উন্নতি এসেছে বিশ্ববিদ্যালয় নয়, কারখানা থেকে।",
+       "en": "Respect practical skill, because many great improvements came from workshops rather than universities."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। চেষ্টা করেন এমন মানুষে বাংলাদেশ এমনিতেই ভরা। বাংলাদেশ পরিসংখ্যান ব্যুরোর অর্থনৈতিক শুমারি ২০২৪-এ গোনা হয়েছে ১১,৭০২,৭৯২টি অর্থনৈতিক ইউনিট, ২০১৩ সালের চেয়ে ৪৯.৬৮ শতাংশ বেশি। মোটের ৫৬.৬৭ শতাংশ মাইক্রো আর ৩৮.৭৪ শতাংশ কুটির।",
+       "en": "Own comment. Bangladesh is already full of people who try. The Economic Census 2024 of the Bangladesh Bureau of Statistics counted 11,702,792 economic units, up 49.68 percent from 2013. Micro units were 56.67 percent of the total and cottage units 38.74 percent."
+      },
+      {
+       "bn": "অর্থাৎ শুরু করা সাধারণ ঘটনা, বড় হওয়া বিরল। ব্রিটেনের শিক্ষা ইঙ্গিত করে মইয়ের মাঝখানটার দিকে। ছোট কারখানার মালিককে পরের মাঝারি প্রতিষ্ঠান হতে হলে ঋণ, জমি, বিদ্যুৎ ও ক্রেতার কাছে পৌঁছানোর ন্যায্য সুযোগ লাগে। প্রতিবছর কতটি মাইক্রো ইউনিট আকারে এক ধাপ ওপরে উঠল, একজন কর্মকর্তা তা নজরে রাখতে পারেন।",
+       "en": "Starting is common, then, but growing is rare. The British lesson points to the middle of the ladder. A workshop owner needs fair access to credit, land, electricity and buyers to become the next medium firm. An officer could track how many micro units move up a size class each year."
+      }
+     ],
+     "src": {
+      "t": "United News of Bangladesh, 7 April 2026, reporting the BBS Economic Census 2024",
+      "u": "https://unb.com.bd/category/Bangladesh/economic-census-2024-report-released-economic-units-grew-nearly-50-in-a-decade/183102"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Allen, R. C., Why was the Industrial Revolution British?, VoxEU column, Centre for Economic Policy Research",
+       "en": "Allen, R. C., Why was the Industrial Revolution British?, VoxEU column, Centre for Economic Policy Research"
+      },
+      {
+       "bn": "Acemoglu, D., Johnson, S. and Robinson, J. (2005) The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth, American Economic Review 95(3), 546–579 (abstract)",
+       "en": "Acemoglu, D., Johnson, S. and Robinson, J. (2005) The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth, American Economic Review 95(3), 546–579 (abstract)"
+      },
+      {
+       "bn": "United News of Bangladesh (7 April 2026) Economic Census 2024 report released: economic units grew nearly 50% in a decade",
+       "en": "United News of Bangladesh (7 April 2026) Economic Census 2024 report released: economic units grew nearly 50% in a decade"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "মাঝারি স্তরের মানুষ",
+      "en": "Middling sort"
+     },
+     "meaning": {
+      "bn": "আধুনিক যুগের শুরুর ইংল্যান্ডে সাধারণ ঘরের, তবে গরিব নন এমন মানুষ",
+      "en": "People of modest birth but not poor, in early modern England"
+     }
+    },
+    {
+     "term": {
+      "bn": "সামাজিক গতিশীলতা",
+      "en": "Social mobility"
+     },
+     "meaning": {
+      "bn": "এক সামাজিক অবস্থান থেকে অন্যটিতে যাওয়া",
+      "en": "Movement between social positions"
+     }
+    },
+    {
+     "term": {
+      "bn": "সামন্তপ্রথা",
+      "en": "Feudalism"
+     },
+     "meaning": {
+      "bn": "সেবার বিনিময়ে জমি ভোগের ব্যবস্থা",
+      "en": "A system of land held in return for service"
+     }
+    },
+    {
+     "term": {
+      "bn": "সম্পত্তির অধিকার",
+      "en": "Property rights"
+     },
+     "meaning": {
+      "bn": "মানুষের মালিকানার আইনি সুরক্ষা",
+      "en": "Legal protection of what people own"
+     }
+    }
+   ],
+   "related": [
+    "x-industrial",
+    "x-endog",
+    "x-inst",
+    "x-dev"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 5. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "costs-of-early-industry",
+   "type": "topic",
+   "title": {
+    "bn": "শিল্পায়নের শুরুর মূল্য এবং মোড় ঘোরার গল্প",
+    "en": "The costs of early industry and how they were turned around"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "182–219 (ebook copy, chapter 6)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ব্রিটেনে কারখানা-জীবনের প্রথম কয়েক দশক ছিল কঠিন। মানুষ কাজ করতেন বেশি সময়, শ্বাস নিতেন খারাপ বাতাসে, থাকতেন ঠাসাঠাসি শহরে। বছরে গড় কাজের সময় অষ্টাদশ শতকের মাঝামাঝি ছিল প্রায় ২,৭৬০ ঘণ্টা; ১৮৩০ সালের দিকে তা দাঁড়ায় ৩,৩৬৬ ঘণ্টায়, অথচ বেশির ভাগ মানুষের আয় প্রায় নড়েনি (অধ্যায় ৬)।",
+       "en": "The first decades of factory life in Britain were hard. People worked longer, breathed worse air and lived in crowded towns. The average working year grew from about 2,760 hours in the middle of the eighteenth century to 3,366 by about 1830, while the incomes of most people hardly moved (Chapter 6)."
+      },
+      {
+       "bn": "তারপর দিক বদলায়। ১৮৪০ থেকে ১৯০০ সালের মধ্যে কর্মীপ্রতি উৎপাদন বাড়ে ৯০ শতাংশ, আর প্রকৃত মজুরি (real wage) ১২৩ শতাংশ (অধ্যায় ৬)। অধ্যায়টির মূল প্রশ্ন, মাঝখানে কী ঘটেছিল? উত্তর ধৈর্য নয়। প্রযুক্তি নতুন পথ নিয়েছিল, আর শ্রমিক পেয়েছিলেন কথা বলার সুযোগ।",
+       "en": "Then the direction changed. Between 1840 and 1900 output per worker rose by 90 percent and real wages by 123 percent (Chapter 6). The chapter's main question is what happened in between. The answer is not patience. Technology took a new path and workers gained a voice."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রথম পর্বে যন্ত্র মূলত দক্ষ হাতের জায়গা নেয়। সুতা কাটার যন্ত্র আগে সুতাকাটুনিদের, পরে তাঁতিদের সরায়। শিশু ও নারীরা কড়া শাসনে কম মজুরিতে খাটতেন। চুক্তি ভাঙলে শ্রমিকের বিরুদ্ধে মামলা হতে পারত, আর শ্রমিক সংগঠন ছিল দুর্বল বা নিষিদ্ধ। যন্ত্র ভাঙা লাডাইটরা (Luddites) প্রকৃত ক্ষতির কথাই জানাচ্ছিলেন, সেটি প্রগতির প্রতি অন্ধ ঘৃণা ছিল না।",
+       "en": "In the first phase machines mostly replaced skilled hands. Spinning machines pushed out spinners and later weavers. Children and women worked under strict discipline for low pay. Workers who broke contracts could be prosecuted, and unions were weak or banned. The Luddites who smashed machines were expressing a real loss, not a simple hatred of progress."
+      },
+      {
+       "bn": "দ্বিতীয় পর্বে ভারসাম্য বদলায় রেলপথ। তাতে দরকার হয় চালক, গার্ড, কেরানি, নির্মাণকর্মী ও স্টেশনকর্মী; সঙ্গে বাড়ে কয়লা, লোহা ও বাণিজ্য। পুরোনো কাজ যত হারায়, নতুন কাজ আসে তার চেয়ে দ্রুত। একই সময়ে সংস্কারক ও শ্রমিকেরা সংগঠিত হন। চার্টিস্টরা (Chartists) ১৮৩৮ সাল থেকে ভোটাধিকার চান, শ্রমিক সংগঠন বৈধ হয়, শহরে শহরে বসে পয়োনালি (অধ্যায় ৬)।",
+       "en": "In the second phase railways changed the balance. They needed drivers, guards, clerks, builders and station staff, and they pulled coal, iron and trade along with them. New tasks grew faster than old ones vanished. At the same time reformers and workers organised. Chartists asked for the vote from 1838, unions became legal, and cities built sewers (Chapter 6)."
+      },
+      {
+       "bn": "এমন গোষ্ঠীকে বইটি বলে পাল্টা শক্তি (countervailing powers), অর্থাৎ মালিকপক্ষের ভারসাম্য রাখা সংগঠিত শক্তি। তারা শুধু মজুরি বাড়ায়নি। কঠোর পদ্ধতিকে ব্যয়বহুল করে তারা প্রতিষ্ঠানকে এমন যন্ত্রের দিকে ঠেলেছে, যা কর্মীকে আরও কাজের করে তোলে।",
+       "en": "The book calls such groups countervailing powers (organised forces that balance the owners). They did more than raise pay. By making harsh methods costly, they pushed firms towards machines that made workers more useful."
+      },
+      {
+       "bn": "জনস্বাস্থ্যও একই পথে এগিয়েছে। নোংরা পানি আর ধোঁয়া যন্ত্রের অনিবার্য মূল্য ছিল না। ছিল নালা ছাড়া শহর গড়ার মূল্য, আর ভোটার ও সংস্কারকেরা ভালো কিছু দাবি করার পর তা কমেছে।",
+       "en": "Public health followed the same road. Dirty water and smoke were not the price of machines as such. They were the price of building towns without drains, and they fell once voters and reformers demanded better."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি মিল প্রতি কর্মীর দৈনিক উৎপাদন থেকে পায় ১০০ টাকা, মজুরি দেয় ৪০। নতুন যন্ত্রে উৎপাদন ওঠে ১৫০ টাকায়। মালিক এটি দুইভাবে চালাতে পারেন।",
+       "en": "This example is invented. A mill earns 100 taka from each worker's daily output and pays 40. A new frame lifts output to 150. The owner has two ways to run it."
+      },
+      {
+       "bn": "কঠোর পথে কাজের সময় ১০ থেকে বেড়ে হয় ১৩ ঘণ্টা, মজুরি থাকে ৪০, আর অসুস্থতায় প্রতি পরিবারের ক্ষতি দিনে ৫ টাকা। ঘণ্টাপ্রতি মজুরি ৪.০ থেকে নেমে হয় প্রায় ৩.১ টাকা। উৎপাদন বেড়েছে অর্ধেক, পরিবার আছে আগের চেয়ে খারাপ।",
+       "en": "In the harsh way the shift grows from 10 to 13 hours, pay stays at 40 and illness costs each family 5 a day. The worker's hourly pay falls from 4.0 to about 3.1 taka. Output has risen by half and the family is worse off."
+      },
+      {
+       "bn": "এবার ধরুন, আইন কাজের সময় ১০ ঘণ্টায় বেঁধে দিল, আর শ্রমিক সংগঠন বাড়তি ৫০ টাকার অর্ধেক আদায় করল। মজুরি হলো ৬৫, অর্থাৎ ঘণ্টায় ৬.৫ টাকা। মালিকের তবু প্রতি কর্মীতে দিনে লাভ বাড়ে ২৫ টাকা। যন্ত্র বদলায়নি, বদলেছে তার চারপাশের নিয়ম।",
+       "en": "Now suppose a law caps the shift at 10 hours and a union wins half of the extra 50 taka. Pay becomes 65, or 6.5 an hour. The owner still gains 25 a day from each worker. The machine did not change. The rules around it did."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "থমকে থাকার কথা অর্থনীতিবিদেরা মানেন, কারণ নিয়ে একমত নন। Allen (২০০৯) এর নাম দেন এঙ্গেলসের বিরতি (Engels' pause)। তাঁর মডেলে এটি প্রযুক্তিগত অগ্রগতিরই ফল: মুনাফা দ্বিগুণ হয়, সেই মুনাফায় বিনিয়োগ চলে, আর শতাব্দীর মাঝামাঝির পর মজুরি ধরে ফেলে। এ ব্যাখ্যায় মোড় ঘোরা অনেকটাই আপনা-আপনি।",
+       "en": "Economists agree on the pause and disagree on the cause. Allen (2009) calls it \"Engels' pause\". In his model it follows from technical progress itself: profits doubled, those profits paid for investment, and wages caught up after the middle of the century. On that reading the turn was largely automatic."
+      },
+      {
+       "bn": "Acemoglu ও Johnson-এর জবাব, রাজনীতি ও প্রযুক্তির ধরন ছিল অপরিহার্য। আইনগুলোই দেখায় বদল কত ধীর ও বিরোধপূর্ণ ছিল। ১৮৩৩ সালের কারখানা আইন নয় বছরের কম বয়সীদের কারখানার কাজ নিষিদ্ধ করে, কিন্তু চারজন পরিদর্শকের সামনে ছিল প্রায় ৪,০০০ মিল। ১৮৪২ সালের আইন নারী, মেয়েশিশু ও ১০ বছরের কম বয়সী ছেলেদের খনির নিচে কাজ বন্ধ করে।",
+       "en": "Acemoglu and Johnson reply that politics and the type of technology were essential. The laws themselves show how slow and contested the change was. The Factory Act of 1833 banned factory work under the age of nine, but four inspectors faced about 4,000 mills. The Act of 1842 kept women, girls and boys under 10 out of the mines."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শ্রম আইন পাসের সময়ই পরিদর্শকের বরাদ্দ দিন, কারণ পরিদর্শন ছাড়া নিয়ম কম মানুষকেই রক্ষা করে।",
+       "en": "Fund inspectors when passing a labour law, since a rule without visits protects few."
+      },
+      {
+       "bn": "উৎপাদনের পাশে কাজের ঘণ্টা, স্বাস্থ্য ও বাসস্থানের হিসাব রাখুন, যাতে প্রবৃদ্ধির লুকানো মূল্য আগেই ধরা পড়ে।",
+       "en": "Track hours, health and housing beside output, so that hidden costs of growth are seen early."
+      },
+      {
+       "bn": "এমন বিনিয়োগকে গুরুত্ব দিন যা একসময়ের রেলপথের মতো বহু সংযুক্ত কাজ তৈরি করে।",
+       "en": "Favour investments that create many linked jobs, as railways once did."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। অধ্যায়টিতে বাংলার কথা সরাসরি আছে। সস্তা ব্রিটিশ কাপড় ভারতের কারিগরদের সর্বনাশ করে। রেলপথ চলে ঔপনিবেশিক বাণিজ্যের স্বার্থে, অথচ ১৯৪০-এর দশকের দুর্ভিক্ষে সময়মতো শস্য পৌঁছায়নি। একই যন্ত্র এক দেশে কাজ তৈরি করে, অন্য দেশে নির্ভরতা।",
+       "en": "Own comment. The chapter touches Bengal directly. Cheap British cloth ruined Indian artisans, and railways served colonial trade while grain was not moved in time during the famine of the 1940s. The same tool can create jobs in one country and dependence in another."
+      },
+      {
+       "bn": "শিশুদের কাজের পুরোনো সমস্যাও রয়ে গেছে। বাংলাদেশ পরিসংখ্যান ব্যুরোর জাতীয় শিশুশ্রম জরিপ ২০২২-এ শিশুশ্রমে পাওয়া গেছে ১.৭৮ মিলিয়ন শিশু, যাদের ১.০৭ মিলিয়ন ঝুঁকিপূর্ণ কাজে। ব্রিটেনের মতোই, আইনের পেছনে চাই পরিদর্শক, স্কুল ও পরিবারের আয়।",
+       "en": "The old problem of child work remains too. The National Child Labour Survey 2022 of the Bangladesh Bureau of Statistics found 1.78 million children in child labour, 1.07 million of them in hazardous work. As in Britain, a law needs inspectors, schools and family income behind it."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Sangbad Sangstha, 14 March 2024, reporting the BBS National Child Labour Survey 2022",
+      "u": "https://www.bssnews.net/news/178787"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Allen, R. C. (2009) Engels' pause: Technical change, capital accumulation, and inequality in the British industrial revolution, Explorations in Economic History 46(4), 418–435 (abstract)",
+       "en": "Allen, R. C. (2009) Engels' pause: Technical change, capital accumulation, and inequality in the British industrial revolution, Explorations in Economic History 46(4), 418–435 (abstract)"
+      },
+      {
+       "bn": "UK Parliament, Living Heritage: The 1833 Factory Act; Coal mines (web pages)",
+       "en": "UK Parliament, Living Heritage: The 1833 Factory Act; Coal mines (web pages)"
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha (14 March 2024) 1.78m children engage in child labour: BBS",
+       "en": "Bangladesh Sangbad Sangstha (14 March 2024) 1.78m children engage in child labour: BBS"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রকৃত মজুরি",
+      "en": "Real wage"
+     },
+     "meaning": {
+      "bn": "মজুরি দিয়ে কতটা কেনা যায়, সেই মাপ",
+      "en": "Pay measured by what it can buy"
+     }
+    },
+    {
+     "term": {
+      "bn": "লাডাইট",
+      "en": "Luddites"
+     },
+     "meaning": {
+      "bn": "প্রতিবাদে যন্ত্র ভাঙা ইংরেজ শ্রমিকেরা",
+      "en": "English workers who broke machines in protest"
+     }
+    },
+    {
+     "term": {
+      "bn": "পাল্টা শক্তি",
+      "en": "Countervailing power"
+     },
+     "meaning": {
+      "bn": "ক্ষমতাবানের ভারসাম্য রাখা সংগঠিত শক্তি",
+      "en": "An organised force that balances the powerful"
+     }
+    },
+    {
+     "term": {
+      "bn": "বিশিল্পায়ন",
+      "en": "Deindustrialisation"
+     },
+     "meaning": {
+      "bn": "অর্থনীতিতে শিল্পের অংশ কমে যাওয়া",
+      "en": "A shrinking share of industry in an economy"
+     }
+    }
+   ],
+   "related": [
+    "x-industrial",
+    "x-labour",
+    "x-dev",
+    "x-cycles"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 6. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "shared-prosperity-and-new-tasks",
+   "type": "topic",
+   "title": {
+    "bn": "বিশ শতকে সমৃদ্ধি ভাগাভাগি হয়েছিল কীভাবে",
+    "en": "How prosperity was shared in the twentieth century"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "220–260 (ebook copy, chapter 7)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "দ্বিতীয় বিশ্বযুদ্ধের পরের কয়েক দশকে পশ্চিমা অর্থনীতি দ্রুত বেড়েছে, আর লাভও ছড়িয়েছে ব্যাপকভাবে। ১৯৪৯ থেকে ১৯৭৩ সালের মধ্যে আমেরিকায় প্রকৃত মজুরি বছরে প্রায় ৩ শতাংশ হারে বাড়ে (অধ্যায় ৭)। যাঁদের পড়াশোনা কম, তাঁদের লাভও ব্যবস্থাপকদের কাছাকাছি ছিল। কেন তা সম্ভব হলো, সপ্তম অধ্যায় সেটাই বোঝায়।",
+       "en": "In the decades after the Second World War, Western economies grew fast and the gains were widely shared. American real wages rose by almost 3 percent a year between 1949 and 1973 (Chapter 7). Workers without much schooling gained about as much as managers. The seventh chapter explains why this was possible."
+      },
+      {
+       "bn": "উত্তরের দুই ভাগ, দুটিই একসঙ্গে থাকা দরকার ছিল। প্রযুক্তি যত দ্রুত পুরোনো কাজ সরিয়েছে, তত দ্রুত নতুন কাজও এনেছে। আর প্রতিষ্ঠান, বিশেষ করে শ্রমিক সংগঠন ও সরকারি নিয়ম, নিশ্চিত করেছে যে লাভের ভাগ কর্মীরাও পান।",
+       "en": "The answer has two parts, and both had to hold. Technology created new work as fast as it removed old work. And institutions, above all unions and public rules, made sure that firms shared the gains."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রথম উদাহরণ বিদ্যুৎ। এতে প্রতিটি যন্ত্রের নিজস্ব মোটর সম্ভব হয়, তাই কারখানা নতুন করে সাজানো যায়। এই পুনর্বিন্যাসে লাগে প্রকৌশলী, পরিকল্পনাকারী, মেরামতকর্মী ও কেরানি। শিল্পকর্মীদের মধ্যে দাপ্তরিক কর্মীর অংশ ১৯১০ সালের প্রায় ১৩ শতাংশ থেকে ১৯৪০ সালে হয় প্রায় ২১ শতাংশ (অধ্যায় ৭)।",
+       "en": "Electricity is the first example. It allowed each machine to have its own motor, so factories could be laid out afresh. This redesign needed engineers, planners, repair staff and clerks. The white-collar share of manufacturing workers grew from almost 13 percent in 1910 to almost 21 percent in 1940 (Chapter 7)."
+      },
+      {
+       "bn": "দ্বিতীয় উদাহরণ গণ-উৎপাদন (mass production)। ফোর্ডের সংযোজন সারি গাড়ি সস্তা করে, কিন্তু কর্মীরা টিকতেন না। ১৯১৩ সালে কর্মী বদলের হার পৌঁছায় ৩৮০ শতাংশে (অধ্যায় ৭)। ফোর্ড তখন মজুরি বাড়িয়ে করেন দিনে পাঁচ ডলার। সস্তা গাড়ি আবার আনে রাস্তা, গ্যারেজ, জ্বালানি স্টেশন ও শহরতলি, আর সবখানেই দরকার হয় মানুষ। এক শিল্পের সঙ্গে অন্য শিল্পের এমন টানকে বলে সংযোগ (linkages)।",
+       "en": "Mass production is the second. Ford's assembly line made cars cheap, but workers kept leaving. Turnover reached 380 percent in 1913 (Chapter 7). Ford then raised pay to five dollars a day. Cheap cars in turn created roads, garages, fuel stations and suburbs, and all of these needed people. Links of this kind between industries are called linkages."
+      },
+      {
+       "bn": "ভাগাভাগির কাজটি করেছে প্রতিষ্ঠান। যুক্তরাষ্ট্রে ১৯৩৫ সালের ওয়াগনার আইন সংগঠিত হওয়ার অধিকার রক্ষা করে। সুইডেনে মালিক ও শ্রমিক সংগঠন ১৯৩৮ সালে সালৎশোবাদেনে বসে পুরো শিল্প ধরে দর-কষাকষিতে রাজি হয় (অধ্যায় ৭)। একটি শিল্পের সব প্রতিষ্ঠান একই মজুরি দিলে বড় হওয়ার পথ মজুরি কমানো নয়, উৎপাদনশীলতা বাড়ানো।",
+       "en": "Institutions did the sharing. In the United States the Wagner Act of 1935 protected the right to organise. In Sweden employers and unions met at Saltsjöbaden in 1938 and agreed to bargain for whole industries (Chapter 7). When every firm in an industry pays the same wage, a firm grows by raising productivity, not by cutting pay."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। প্রতিষ্ঠান ক কর্মীপ্রতি ঘণ্টায় আয় করে ১২০ টাকা, প্রতিষ্ঠান খ ৮০ টাকা। আলাদা আলাদা মজুরি ঠিক হলে ক দেয় ৬০, খ দেয় ৪৫। কম মজুরি দিয়েই খ টিকে থাকে, উন্নতির চাপ পায় না।",
+       "en": "This example is invented. Firm A earns 120 taka per worker each hour and Firm B earns 80. If each firm sets pay alone, A pays 60 and B pays 45. B survives by paying less and feels no pressure to improve."
+      },
+      {
+       "bn": "পুরো শিল্পে একটিই মজুরি ৫৫ হলে ক-এর হাতে ঘণ্টায় থাকে ৬০-এর জায়গায় ৬৫, বাড়ানোর টাকা বেশি। খ-এর থাকে ৩৫-এর জায়গায় ২৫। তাকে ভালো যন্ত্র কিনতে ও কর্মীদের প্রশিক্ষণ দিতে হবে, নয়তো কর্মী চলে যাবেন ক-তে।",
+       "en": "With one industry wage of 55, Firm A keeps 65 per hour instead of 60 and has more money to expand. Firm B keeps 25 instead of 35. It must buy better machines and train staff, or lose workers to A."
+      },
+      {
+       "bn": "ধরুন দুই প্রতিষ্ঠানে শুরুতে ১০০ জন করে কর্মী, আর ৪০ জন খ ছেড়ে ক-তে গেলেন। কর্মীপ্রতি গড় উৎপাদন ১০০ থেকে বেড়ে হয় ১০৮ টাকা, গড় মজুরি ৫২.৫ থেকে ৫৫। কর্মীরা সত্যিই সরতে পারলে তবেই নিয়মটি কাজ করে, তাই পাশে চাই চাকরি খুঁজে দেওয়া ও প্রশিক্ষণের ব্যবস্থা।",
+       "en": "Suppose 100 workers start in each firm and 40 move from B to A. Average output per worker rises from 100 to 108 taka, and average pay rises from 52.5 to 55. The rule helps only if workers can really move, so it needs job placement and training beside it."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "এই স্বর্ণযুগ কি নীতির সাফল্য, না দৈবাৎ? Goldin ও Margo (১৯৯২) দেখান, বদলটি ছিল কত তীব্র। শ্বেতাঙ্গ মার্কিন পুরুষদের মধ্যে বেশি ও কম আয়কারীর ফারাক ১৯৪০-এর দশকে দ্রুত কমে, আর ১৯৮৫ সালের মধ্যে তা ১৯৪০ সালের জায়গায় ফিরে আসে। ফারাক কমার সময়টি যুদ্ধ ও নিয়ন্ত্রণের একটিমাত্র দশক, যা বিশেষ পরিস্থিতির ইঙ্গিত দেয়।",
+       "en": "Was this golden age a policy success or an accident? Goldin and Margo (1992) show how sharp the change was. The gap between high and low earners among white American men fell steeply in the 1940s, and by 1985 it was back at its 1940 level. They date the narrowing to a single decade of war and controls, which suggests special conditions."
+      },
+      {
+       "bn": "Autor ও সহলেখকেরা (২০২৪) গল্পটির প্রযুক্তির দিককে সমর্থন করেন। তাঁরা দেখেন, কর্মীকে সহায়তা করা উদ্ভাবন কর্মীর চাহিদা বাড়ায়, আর স্বয়ংক্রিয়করণের উদ্ভাবন তা কমায়; গত চার দশকে দ্বিতীয় প্রভাবটি জোরালো হয়েছে। বইটি এ-ও মানে যে এই বন্দোবস্ত থেকে বাদ পড়েছিলেন বহু নারী, কৃষ্ণাঙ্গ মার্কিন ও অভিবাসী।",
+       "en": "Autor and co-authors (2024) support the technology side of the story. They find that inventions which assist workers raise demand for them, while inventions which automate reduce it, and that the second effect has grown stronger in the last four decades. The book also admits that the bargain left out many women, Black Americans and immigrants."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোন প্রযুক্তিকে সহায়তা দেবেন তা বাছতে দেখুন, অন্য শিল্পের সঙ্গে তার সংযোগ কতটা জোরালো।",
+       "en": "Look for technologies with strong links to other industries when choosing what to support."
+      },
+      {
+       "bn": "শিল্প ধরে ন্যূনতম মজুরি ঠিক করুন, সঙ্গে দিন এমন প্রশিক্ষণ, যাতে দুর্বল প্রতিষ্ঠান এগোতে পারে।",
+       "en": "Set wage floors by industry, together with training that helps weaker firms catch up."
+      },
+      {
+       "bn": "দর-কষাকষির টেবিলে কারা নেই দেখুন, আর তাঁদের যুক্ত করুন।",
+       "en": "Check who is missing from the bargain, and bring those workers in."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। তৈরি পোশাকশিল্পে পুরো শিল্পের জন্য মজুরি নির্ধারণের ব্যবস্থা আগে থেকেই আছে। সরকার ১ ডিসেম্বর ২০২৩ থেকে মাসিক ন্যূনতম ১২,৫০০ টাকা প্রজ্ঞাপন দিয়ে কার্যকর করে, আর গ্রেড ২০১৮ সালের সাতটি থেকে কমিয়ে করে চারটি।",
+       "en": "Own comment. The garment industry already has a wage for the whole industry. The government notified a minimum of 12,500 taka a month from 1 December 2023, and cut the number of grades to four from seven in 2018."
+      },
+      {
+       "bn": "ন্যূনতম মজুরি সুইডিশ ভাবনার অর্ধেক মাত্র। বাকি অর্ধেক হলো ধারাবাহিক উন্নতি, যেখানে কম কিন্তু অর্থপূর্ণ গ্রেড ওপরে ওঠার পথ দেখায়। নিয়মিত পর্যালোচনার তারিখ, আর সাহায্যকারীকে অপারেটর ও অপারেটরকে কারিগর বানানোর প্রশিক্ষণ মজুরিকে উৎপাদনশীলতার সঙ্গে জুড়তে পারে।",
+       "en": "A floor is only half of the Swedish idea. The other half is steady upgrading, with fewer grades that lead somewhere. Regular review dates, plus training that turns a helper into an operator and an operator into a technician, would connect the wage to productivity."
+      }
+     ],
+     "src": {
+      "t": "The Financial Express, 20 December 2023, reporting the Labour and Employment Ministry gazette",
+      "u": "https://thefinancialexpress.com.bd/economy/minimum-wage-for-workers-gazetted"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Goldin, C. and Margo, R. A. (1992) The Great Compression: The Wage Structure in the United States at Mid-Century, Quarterly Journal of Economics 107(1), 1–34 (abstract of NBER Working Paper 3817)",
+       "en": "Goldin, C. and Margo, R. A. (1992) The Great Compression: The Wage Structure in the United States at Mid-Century, Quarterly Journal of Economics 107(1), 1–34 (abstract of NBER Working Paper 3817)"
+      },
+      {
+       "bn": "Autor, D., Chin, C., Salomons, A. and Seegmiller, B. (2024) New Frontiers: The Origins and Content of New Work, 1940–2018, Quarterly Journal of Economics 139(3), 1399–1465 (abstract)",
+       "en": "Autor, D., Chin, C., Salomons, A. and Seegmiller, B. (2024) New Frontiers: The Origins and Content of New Work, 1940–2018, Quarterly Journal of Economics 139(3), 1399–1465 (abstract)"
+      },
+      {
+       "bn": "The Financial Express (20 December 2023) Minimum wage for workers gazetted",
+       "en": "The Financial Express (20 December 2023) Minimum wage for workers gazetted"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "গণ-উৎপাদন",
+      "en": "Mass production"
+     },
+     "meaning": {
+      "bn": "একই মানের পণ্য বিপুল পরিমাণে সস্তায় তৈরি",
+      "en": "Making large numbers of standard goods cheaply"
+     }
+    },
+    {
+     "term": {
+      "bn": "সংযোগ",
+      "en": "Linkages"
+     },
+     "meaning": {
+      "bn": "এক শিল্প অন্য শিল্পের জন্য যে চাহিদা তৈরি করে",
+      "en": "Demand that one industry creates for others"
+     }
+    },
+    {
+     "term": {
+      "bn": "যৌথ দর-কষাকষি",
+      "en": "Collective bargaining"
+     },
+     "meaning": {
+      "bn": "সংগঠিত কর্মী ও মালিকের মধ্যে মজুরি আলোচনা",
+      "en": "Wage talks between organised workers and employers"
+     }
+    },
+    {
+     "term": {
+      "bn": "কর্মী বদলের হার",
+      "en": "Labour turnover"
+     },
+     "meaning": {
+      "bn": "কর্মীরা কত ঘন ঘন যান ও নতুন লোক আসেন",
+      "en": "How often workers leave and are replaced"
+     }
+    }
+   ],
+   "related": [
+    "x-labour",
+    "t-gini",
+    "x-systems",
+    "x-prod"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 7. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "digital-automation-and-inequality",
+   "type": "topic",
+   "title": {
+    "bn": "কম্পিউটার, বৈষম্য ও হারানো উৎপাদনশীলতা",
+    "en": "Computers, inequality and the missing productivity"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "261–304 (ebook copy, chapter 8)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "আশা ছিল, কম্পিউটার বিদ্যুতের সাফল্যের পুনরাবৃত্তি করবে। তার বদলে, অষ্টম অধ্যায় বলে, ডিজিটাল প্রযুক্তি হয়ে ওঠে সবার সমৃদ্ধির কবরস্থান (অধ্যায় ৮)। আমেরিকায় মধ্যম প্রকৃত মজুরি (median real wage) ১৯৪৯ থেকে ১৯৭৩ পর্যন্ত বছরে ২.৫ শতাংশের বেশি হারে বেড়েছিল। ১৯৮০ সালের পর বেড়েছে বছরে মাত্র ০.৪৫ শতাংশ (অধ্যায় ৮)।",
+       "en": "Computers were expected to repeat the success of electricity. Instead, the eighth chapter says, digital technology became \"the graveyard of shared prosperity\" (Chapter 8). American median real wages had grown by more than 2.5 percent a year from 1949 to 1973. After 1980 they grew by only 0.45 percent a year (Chapter 8)."
+      },
+      {
+       "bn": "এদিকে সবচেয়ে ধনীরা ভালোই করেছেন। ওপরের ১ শতাংশ ১৯৮০ সালে পেত জাতীয় আয়ের প্রায় ১০ শতাংশ, ২০১৯ সালে ১৯ শতাংশ (অধ্যায় ৮)। অধ্যায়টির দাবি, এটি প্রকৃতির নিয়ম নয়। যন্ত্র কীভাবে ব্যবহার হবে আর প্রতিষ্ঠান কীভাবে চলবে, সেই সিদ্ধান্তেরই ফল।",
+       "en": "Meanwhile the richest did well. The top 1 percent took about 10 percent of national income in 1980 and 19 percent in 2019 (Chapter 8). The chapter's claim is that this was not a law of nature. It followed from choices about how to use machines and how to run firms."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আগের যুগের দুই খুঁটি একসঙ্গে নড়ে যায়। সফটওয়্যার ও রোবট তাক করা হয় কারখানা আর অফিসের নিয়মমাফিক কাজের (routine tasks) দিকে, কিন্তু সেসব কাজের মানুষের জন্য নতুন কাজ আসে সামান্য। একই সময়ে শ্রমিক সংগঠনের সদস্য কমে: ১৯৮০-এর দশকের শুরুতে মার্কিন বেতনভোগী কর্মীর প্রায় ২০ শতাংশ, ২০২১ সালে ১০ শতাংশ (অধ্যায় ৮)।",
+       "en": "Both supports of the earlier period gave way together. Software and robots were aimed at routine jobs on the factory floor and in the office, and few new tasks appeared for the people who had done them. At the same time unions shrank from about 20 percent of American wage and salary workers in the early 1980s to 10 percent in 2021 (Chapter 8)."
+      },
+      {
+       "bn": "ধারণাও বদলায়। ১৯৭০ সাল থেকে মিল্টন ফ্রিডম্যানের মত, প্রতিষ্ঠানের দায়িত্ব শেয়ারমালিকের প্রতি, ব্যবসায় শিক্ষায় স্বাভাবিক হয়ে যায়। শ্রমের খরচ কমানোকেই মনে হয় ভালো ব্যবস্থাপনা। করব্যবস্থাও একই দিকে ঠেলে, কারণ যন্ত্র কেনার চেয়ে মানুষ নিয়োগে কর ছিল অনেক বেশি।",
+       "en": "Ideas moved too. From 1970 Milton Friedman's view that a firm's duty is to its shareholders became normal in business schools. Cutting labour cost looked like good management. The tax system pushed the same way, since hiring people was taxed far more than buying equipment."
+      },
+      {
+       "bn": "অন্য পথ যে খোলা ছিল, দেখায় জার্মানি। শিল্পকর্মীপ্রতি সেখানে রোবট যুক্তরাষ্ট্রের দ্বিগুণের বেশি, তবু প্রতিষ্ঠানগুলো কর্মীদের কারিগরি ও দাপ্তরিক কাজের জন্য নতুন করে প্রশিক্ষণ দেয়, আর গাড়িশিল্পে চাকরি ২০০০ থেকে ২০১৮ সালের মধ্যে বাড়ে (অধ্যায় ৮)।",
+       "en": "Germany shows that another path was open. It has more than twice as many robots per industrial worker as the United States, yet its firms retrained staff for technical and office work, and jobs in its car industry rose between 2000 and 2018 (Chapter 8)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি অফিসে ২০ জন কেরানি, মাসিক বেতন ৩০,০০০ টাকা, মোট বেতন ৬০০,০০০। আয় ১,০০০,০০০ টাকা। শ্রমের অংশ ৬০ শতাংশ।",
+       "en": "This example is invented. An office has 20 clerks paid 30,000 taka a month, so wages cost 600,000. It earns 1,000,000. Labour's share is 60 percent."
+      },
+      {
+       "bn": "মাসে ২৭০,০০০ টাকা খরচে সফটওয়্যার ১০ জন কেরানির জায়গা নিতে পারে। মোট খরচ ৬০০,০০০ থেকে নামে ৫৭০,০০০-এ। সাশ্রয় মাত্র ৩০,০০০, আয়ের ৩ শতাংশ। অথচ বেতন নেমে আসে ৩০০,০০০-এ, শ্রমের অংশ হয় ৩০ শতাংশ। উৎপাদনশীলতা প্রায় নড়ে না, বৈষম্য লাফ দেয়।",
+       "en": "Software can replace 10 clerks at a cost of 270,000 a month. Total cost falls from 600,000 to 570,000. The saving is only 30,000, or 3 percent of income. Yet wages drop to 300,000 and labour's share falls to 30 percent. Productivity hardly moves, and inequality jumps."
+      },
+      {
+       "bn": "একই টাকার আরেক ব্যবহারে ২০ জন কেরানিই থাকেন, আর এমন বিরোধ মেটান যার জন্য গ্রাহক টাকা দেবেন। আয় ওঠে ১,৩৫০,০০০ টাকায়। সফটওয়্যারের ২৭০,০০০ বাদ দিয়ে প্রত্যেক কেরানিকে ৩৫,০০০ টাকা দিলেও প্রতিষ্ঠানের থাকে ৩৮০,০০০, শুরুর ৪০০,০০০-এর প্রায় সমান।",
+       "en": "Another use of the same budget keeps all 20 clerks and lets them handle disputes that customers will pay for. Income rises to 1,350,000. After 270,000 for software, each clerk could be paid 35,000 and the firm would still keep 380,000, almost as much as the 400,000 it kept at first."
+      },
+      {
+       "bn": "দ্বিতীয় ফারাকটি গুরুত্বপূর্ণ। একা ছেড়ে দিলে মালিক মাসে ৫০,০০০ টাকার জন্য প্রথম পরিকল্পনাই বেছে নেবেন। প্রযুক্তি বাছাই এ কারণেই জনস্বার্থের প্রশ্ন।",
+       "en": "That second gap matters. Left alone, the owner prefers the first plan by 50,000 a month. This is why the choice of technology is a public question."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "স্বয়ংক্রিয়করণের ভূমিকা কতটা? Acemoglu ও Restrepo (২০২২) হিসাব করেন, চার দশকে মার্কিন মজুরি কাঠামোর পরিবর্তনের ৫০ থেকে ৭০ শতাংশ এসেছে দ্রুত স্বয়ংক্রিয় হওয়া শিল্পে নিয়মমাফিক কাজ করা গোষ্ঠীগুলো থেকে। অন্যেরা জোর দেন চীনা আমদানি, দক্ষতার চাহিদা বা দুর্বল শ্রমিক সংগঠনের ওপর। লেখকেরা মানেন বাণিজ্যে ক্ষতি হয়েছে, আর বলেন দুটি একসঙ্গে কাজ করেছে।",
+       "en": "How much did automation matter? Acemoglu and Restrepo (2022) estimate that between 50 and 70 percent of changes in the American wage structure over four decades came from groups doing routine work in fast-automating industries. Others stress imports from China, the demand for skills or weaker unions. The authors accept that trade hurt, and say the two worked together."
+      },
+      {
+       "bn": "দ্বিতীয় ধাঁধা দুর্বল প্রবৃদ্ধি। কম্পিউটার সবখানে, অথচ উৎপাদনশীলতার পরিসংখ্যান প্রায় নড়েনি। কেউ বলেন, ভালো ধারণা ফুরিয়ে আসছে। Brynjolfsson, Rock ও Syverson (২০২১) বলেন, লাভের একাংশ লুকানো, কারণ প্রতিষ্ঠান প্রথমে নতুন কর্মপদ্ধতির মতো অপরিমেয় সম্পদ (intangibles) গড়ে। এটি ধরলে ২০১৭ সালের শেষে উৎপাদনশীলতা সরকারি হিসাবের চেয়ে ১৫.৯ শতাংশ বেশি হয়। বইয়ের লেখকেরা দায়ী করেন উদ্ভাবনের ভারসাম্যহীনতাকে, যেখানে মানুষ সরানোর ঝোঁক বেশি।",
+       "en": "The second puzzle is weak growth. Computers were everywhere, but productivity statistics barely moved. Some say good ideas are running out. Brynjolfsson, Rock and Syverson (2021) say the gains are partly hidden, because firms first build unmeasured assets such as new routines. Correcting for this puts productivity 15.9 percent above the official level by the end of 2017. The authors of the book blame a poor mix of innovation, with too much replacing of people."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সফটওয়্যার বসানোর পর কর্মীরা কী করবেন, সরবরাহকারীর কাছে জানতে চান এবং উত্তর চুক্তিতে লিখুন।",
+       "en": "Ask software suppliers what staff will do afterwards, and write the answer into the contract."
+      },
+      {
+       "bn": "একজন মানুষ নিয়োগের কর আর একটি যন্ত্র কেনার কর পাশাপাশি তুলনা করুন।",
+       "en": "Compare the tax on hiring a person with the tax on buying a machine."
+      },
+      {
+       "bn": "শুধু গড় আয় নয়, আয়ে শ্রমের অংশ ও মধ্যম মজুরিও নজরে রাখুন।",
+       "en": "Watch labour's share and median pay, not only average income."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। বাংলাদেশে আয়বৈষম্য বাড়ছে। বাংলাদেশ পরিসংখ্যান ব্যুরোর খানা আয় ও ব্যয় জরিপ ২০২২-এ আয়ের গিনি সহগ (Gini coefficient) ০.৪৯৯; ২০১৬ সালে ছিল ০.৪৮২, ২০১০ সালে ০.৪৫৮। শহরে তা ০.৫৩৯, গ্রামের ০.৪৪৬-এর চেয়ে বেশি।",
+       "en": "Own comment. Income inequality in Bangladesh has been rising. The Household Income and Expenditure Survey 2022 of the Bangladesh Bureau of Statistics puts the income Gini coefficient at 0.499, against 0.482 in 2016 and 0.458 in 2010. It is higher in towns, at 0.539, than in villages, at 0.446."
+      },
+      {
+       "bn": "এই সংখ্যাগুলো বলে না যে যন্ত্রই কারণ। তবে বলে, ব্যবধান বাড়ায় এমন প্রযুক্তির জায়গা কম। সরকারি দপ্তর অনেক সফটওয়্যার কেনে। সেবা ডেস্ক বন্ধ করতে নয়, নাগরিককে দ্রুত জবাব দিতে তা ব্যবহার করে তারা দৃষ্টান্ত গড়তে পারে।",
+       "en": "These figures do not say that machines are the cause. They do say that there is little room for technology that widens the gap. Government offices, which buy much software, can set an example by using it to answer citizens faster rather than to close service desks."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Sangbad Sangstha, 27 December 2023, reporting the BBS HIES 2022 final report",
+      "u": "https://www.bssnews.net/news-flash/165275"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Acemoglu, D. and Restrepo, P. (2022) Tasks, Automation, and the Rise in U.S. Wage Inequality, Econometrica 90(5) (abstract)",
+       "en": "Acemoglu, D. and Restrepo, P. (2022) Tasks, Automation, and the Rise in U.S. Wage Inequality, Econometrica 90(5) (abstract)"
+      },
+      {
+       "bn": "Brynjolfsson, E., Rock, D. and Syverson, C. (2021) The Productivity J-Curve: How Intangibles Complement General Purpose Technologies, American Economic Journal: Macroeconomics 13(1), 333–372 (abstract)",
+       "en": "Brynjolfsson, E., Rock, D. and Syverson, C. (2021) The Productivity J-Curve: How Intangibles Complement General Purpose Technologies, American Economic Journal: Macroeconomics 13(1), 333–372 (abstract)"
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha (27 December 2023) Household's income doubled in 6 years: BBS",
+       "en": "Bangladesh Sangbad Sangstha (27 December 2023) Household's income doubled in 6 years: BBS"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নিয়মমাফিক কাজ",
+      "en": "Routine task"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট ধাপ মেনে করা কাজ",
+      "en": "Work that follows fixed steps"
+     }
+    },
+    {
+     "term": {
+      "bn": "আয়ে শ্রমের অংশ",
+      "en": "Labour share"
+     },
+     "meaning": {
+      "bn": "আয়ের যে ভাগ কর্মীরা পান",
+      "en": "The part of income paid to workers"
+     }
+    },
+    {
+     "term": {
+      "bn": "মধ্যম মজুরি",
+      "en": "Median wage"
+     },
+     "meaning": {
+      "bn": "যে মজুরির ওপরে অর্ধেক ও নিচে অর্ধেক কর্মী থাকেন",
+      "en": "The wage with half of workers above and half below"
+     }
+    },
+    {
+     "term": {
+      "bn": "উৎপাদনশীলতার ধাঁধা",
+      "en": "Productivity paradox"
+     },
+     "meaning": {
+      "bn": "কম্পিউটার ছড়ায়, অথচ মাপা উৎপাদনশীলতা বাড়ে ধীরে",
+      "en": "Computers spread, but measured productivity grows slowly"
+     }
+    }
+   ],
+   "related": [
+    "t-gini",
+    "x-digital",
+    "x-prod",
+    "x-labour"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 8. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "machine-usefulness-and-ai",
+   "type": "topic",
+   "title": {
+    "bn": "কাজের যন্ত্র, না চতুর যন্ত্র? কৃত্রিম বুদ্ধিমত্তার পরীক্ষা",
+    "en": "Useful machines or clever machines? A test for artificial intelligence"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "305–346 (ebook copy, chapter 9)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কৃত্রিম বুদ্ধিমত্তাকে (artificial intelligence, AI) সাধারণত বিচার করা হয় একটি প্রশ্নে: যন্ত্র কি মানুষের সমান পারে? নবম অধ্যায়ের মতে প্রশ্নটিই ভুল। যে যন্ত্র মানুষকে ভালো নকল করে, তা মানুষ সরানোর আমন্ত্রণ জানায়। লেখকদের প্রস্তাব, বিচার হোক যন্ত্রের উপযোগিতা (machine usefulness) দিয়ে: মানুষকে নিজের লক্ষ্যে পৌঁছাতে যন্ত্রটি কতটা সাহায্য করে (অধ্যায় ৯)।",
+       "en": "Artificial intelligence is usually judged by asking whether a machine can match a person. The ninth chapter thinks this is the wrong question. A machine that imitates people well invites firms to replace them. The authors suggest judging by \"machine usefulness\", which asks how far a tool helps people reach their own goals (Chapter 9)."
+      },
+      {
+       "bn": "উল্টো বিশ্বাসটির নাম তাঁরা দেন এআই-বিভ্রম (AI illusion) (অধ্যায় ৯)। এর মূল কথা, যন্ত্র শিগগির প্রায় সবকিছু ভালো করবে, আর তাতে সবার ভালো হবেই। এসব যন্ত্র যে শক্তিশালী, বইটি তা অস্বীকার করে না। মানুষকে নকল করাই এর সেরা ব্যবহার কি না, সন্দেহ সেখানে।",
+       "en": "They call the opposite belief the \"AI illusion\" (Chapter 9). It holds that machines will soon do almost everything better, and that this must be good for all. The book does not deny that these tools are powerful. It doubts that copying people is their best use."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মানুষ সরিয়ে প্রায়ই এত কম সাশ্রয় হয় কেন? কারণ বেশির ভাগ কাজে মানুষ দক্ষ। মানুষ পরিস্থিতি বোঝেন, অস্বাভাবিক কিছু হলে টের পান, রাগী গ্রাহককে শান্ত করেন। এর অনেকটাই অব্যক্ত জ্ঞান (tacit knowledge), যা লিখে বোঝানো কঠিন। অতীতের উপাত্তে শেখা প্রোগ্রাম পরিস্থিতি বদলালে হোঁচট খেতে পারে।",
+       "en": "Why does replacing people often save so little? Because people are good at most jobs. They read a situation, notice what is odd and calm an angry customer. Much of this is tacit knowledge (skill that is hard to write down). A program trained on past data can fail when conditions change."
+      },
+      {
+       "bn": "ডিজিটাল যন্ত্র কাজে লাগার চারটি পথ অধ্যায়টিতে আছে। বর্তমান কাজে কর্মীকে আরও দক্ষ করা, যেমন নকশার সফটওয়্যার। নতুন কাজ তৈরি করা, যেমন প্রত্যেক শিক্ষার্থীর উপযোগী পাঠ সাজানো শিক্ষকের জন্য। সিদ্ধান্তের জন্য মানুষকে সঠিক তথ্য দেওয়া। আর মানুষকে মানুষের সঙ্গে জোড়া প্ল্যাটফর্ম গড়া (অধ্যায় ৯)।",
+       "en": "The chapter lists four ways in which digital tools can be useful. They can make workers better at present tasks, as design software does. They can create new tasks, for example for teachers who fit lessons to each pupil. They can give people accurate information for decisions. And they can build platforms that connect people (Chapter 9)."
+      },
+      {
+       "bn": "এই ব্যবহারগুলো পিছিয়ে পড়ে বাস্তব কারণে। খরচ কমানোর চাপে থাকা প্রতিষ্ঠান এমন যন্ত্র চায় না, যাতে আরও শিক্ষক বা নার্স লাগে। গবেষকের খ্যাতি আসে মানুষের সমকক্ষ যন্ত্র বানালে। আবার একই ব্যবস্থায় কর্মীর ওপর কড়া নজর রাখা যায়, যা বাড়তি উৎপাদন ছাড়াই আয় সরিয়ে দেয় মালিকের দিকে (অধ্যায় ৯)।",
+       "en": "These uses lose out for practical reasons. Organisations under pressure to cut costs do not want tools that require more teachers or nurses. Researchers win fame for matching humans. And the same systems can watch workers closely, which shifts income to the employer without producing more (Chapter 9)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি ক্লিনিকে ১,০০০টি চোখের স্ক্যান দেখা হয়, যার ১০০টিতে রোগ আছে। চিকিৎসক একা ধরেন ৮০টি। প্রোগ্রাম একা ধরে ৮৫টি, তবে ৯০ জন সুস্থ মানুষকে ভুল করে রোগী বলে; চিকিৎসকের ক্ষেত্রে এমন ভুল ৩০টি।",
+       "en": "This example is invented. A clinic checks 1,000 eye scans, and 100 of them show disease. A doctor alone finds 80. A program alone finds 85, but it wrongly alarms 90 healthy people, while the doctor alarms 30."
+      },
+      {
+       "bn": "প্রথম প্রশ্নে বিচার করলে প্রোগ্রাম জেতে ৫টিতে, ক্লিনিক চিকিৎসককে বাদও দিতে পারে। এবার প্রোগ্রাম সন্দেহজনক স্ক্যান চিহ্নিত করুক, সিদ্ধান্ত নিন চিকিৎসক। একসঙ্গে তাঁরা ধরেন ৯৪টি, ভুল হয় ২০টিতে।",
+       "en": "Judged by the first question, the program wins by 5 cases, and the clinic may dismiss the doctor. Now let the program mark doubtful scans and the doctor decide. Together they find 94 and alarm 20."
+      },
+      {
+       "bn": "একা প্রোগ্রামের তুলনায় এই জুটি আরও ৯ জন রোগী ধরে, আর ৭০ জন সুস্থ মানুষকে অকারণ ভয় থেকে বাঁচায়। যন্ত্র বনাম চিকিৎসকের প্রতিযোগিতায় এই লাভ কখনো চোখে পড়ে না। চোখে পড়ে কেবল যখন জিজ্ঞেস করি, জুটি মিলে কী পারে।",
+       "en": "Compared with the program alone, the pair catches 9 more patients and spares 70 healthy people a needless fright. That gain never appears in a contest of machine against doctor. It appears only when we ask what the pair can do."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বই প্রকাশের পরের প্রমাণ দুই দিকেই যায়। Brynjolfsson, Li ও Raymond (২০২৩) ৫,১৭৯ জন গ্রাহকসেবা কর্মীকে নিয়ে গবেষণা করেন। এআই সহকারী ঘণ্টাপ্রতি সমাধান বাড়ায় গড়ে ১৪ শতাংশ, নতুন ও কম দক্ষ কর্মীদের ক্ষেত্রে ৩৪ শতাংশ। যন্ত্রের উপযোগিতা একেই বলে, কারণ সেরা কর্মীদের অভ্যাস যন্ত্রটি নতুনদের কাছে পৌঁছে দেয়।",
+       "en": "Evidence since the book appeared cuts both ways. Brynjolfsson, Li and Raymond (2023) studied 5,179 customer support agents. An AI assistant raised problems solved per hour by 14 percent on average and by 34 percent for new and low-skilled agents. This is machine usefulness at work, because the tool shared the habits of the best staff with beginners."
+      },
+      {
+       "bn": "পুরো অর্থনীতির হিসাবে Acemoglu (২০২৫) সাবধানী। তাঁর অনুমান, দশ বছরে মোট উৎপাদনশীলতা বাড়বে বড়জোর ০.৬৬ শতাংশ, আর পুঁজি ও শ্রমের আয়ের ফারাক বাড়বে। বহু প্রযুক্তিবিদের আশা এর চেয়ে অনেক বেশি। তাঁদের যুক্তি, আসল লাভ আসবে পুরোনো কাজ সস্তা হওয়ায় নয়, নতুন পণ্যে। এ বিতর্ক মেটানোর সময় এখনো আসেনি।",
+       "en": "At the level of a whole economy Acemoglu (2025) is cautious. He expects total productivity gains of no more than 0.66 percent over ten years, and a wider gap between income from capital and income from work. Many technologists expect far more. They argue that new products, not cheaper old tasks, will bring the real gains. It is too early to settle this."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "যন্ত্র পরীক্ষা করুন ব্যবহারকারীর হাতে, আর তুলনা করুন মানুষ ও যন্ত্রের জুটির সঙ্গে একা যন্ত্রের।",
+       "en": "Test a tool with its users, and compare the team against the machine alone."
+      },
+      {
+       "bn": "অধিকার, স্বাস্থ্য বা আয়ে প্রভাব ফেলে এমন সিদ্ধান্তে একজন মানুষকে দায়িত্বে রাখুন।",
+       "en": "Keep a person responsible for decisions that affect rights, health or income."
+      },
+      {
+       "bn": "কর্মক্ষেত্রে নজরদারি সীমিত রাখুন নিরাপত্তা ও সেবার প্রকৃত প্রয়োজনে।",
+       "en": "Limit monitoring at work to what safety and service truly need."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। বাংলাদেশ এখনই নিজের নিয়ম লিখছে। ২০২৬ থেকে ২০৩০ মেয়াদের জাতীয় এআই নীতির খসড়া ২০২৬ সালের জানুয়ারিতে মতামতের জন্য উন্মুক্ত করা হয়। সংবাদ প্রতিবেদন অনুযায়ী এর লক্ষ্য উদ্ভাবন ও উন্নত সরকারি সেবা; পরিকল্পনায় আছে বাংলা ভাষার মডেল ও ২০০ থেকে ২৫০ কোটি টাকার উদ্ভাবন তহবিল।",
+       "en": "Own comment. Bangladesh is writing its rules now. A draft National AI Policy for 2026 to 2030 was opened for public comment in January 2026. According to press reports it aims at innovation and better public services, plans a Bangla language model, and proposes an innovation fund of 200 to 250 crore taka."
+      },
+      {
+       "bn": "যন্ত্রের উপযোগিতার পরীক্ষাটি এই তহবিলকে পথ দেখাতে পারে। যেসব প্রকল্পে কৃষি সম্প্রসারণ কর্মকর্তা, নার্স বা প্রাথমিক শিক্ষক আরও বেশি পারেন, সেগুলো আসুক সেবা কাউন্টার তুলে দেওয়া প্রকল্পের আগে। যাঁরা ইংরেজি ফরম পড়তে পারেন না, বাংলা মডেল সবচেয়ে বেশি দরকার তাঁদের।",
+       "en": "The usefulness test could guide that fund. Projects that help an extension officer, a nurse or a primary teacher do more should come before projects that remove a service counter. A Bangla model matters most where people cannot read English forms."
+      }
+     ],
+     "src": {
+      "t": "The Daily Star, 26 January 2026, on the draft National AI Policy",
+      "u": "https://www.thedailystar.net/business/economy/news/draft-ai-policy-targets-innovation-better-public-services-4090431"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Brynjolfsson, E., Li, D. and Raymond, L. R. (2023) Generative AI at Work, NBER Working Paper 31161, later in Quarterly Journal of Economics 140(2), 889–942 (abstract)",
+       "en": "Brynjolfsson, E., Li, D. and Raymond, L. R. (2023) Generative AI at Work, NBER Working Paper 31161, later in Quarterly Journal of Economics 140(2), 889–942 (abstract)"
+      },
+      {
+       "bn": "Acemoglu, D. (2025) The simple macroeconomics of AI, Economic Policy 40(121), 13–58 (abstract)",
+       "en": "Acemoglu, D. (2025) The simple macroeconomics of AI, Economic Policy 40(121), 13–58 (abstract)"
+      },
+      {
+       "bn": "The Daily Star (26 January 2026) Draft AI policy targets innovation, better public services",
+       "en": "The Daily Star (26 January 2026) Draft AI policy targets innovation, better public services"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "যন্ত্রের উপযোগিতা",
+      "en": "Machine usefulness"
+     },
+     "meaning": {
+      "bn": "মানুষকে লক্ষ্যে পৌঁছাতে যন্ত্র কতটা সাহায্য করে",
+      "en": "How much a tool helps people reach their goals"
+     }
+    },
+    {
+     "term": {
+      "bn": "অব্যক্ত জ্ঞান",
+      "en": "Tacit knowledge"
+     },
+     "meaning": {
+      "bn": "যে দক্ষতা নিয়মে লেখা কঠিন",
+      "en": "Skill that is hard to put into rules"
+     }
+    },
+    {
+     "term": {
+      "bn": "সৃজনশীল এআই",
+      "en": "Generative AI"
+     },
+     "meaning": {
+      "bn": "লেখা, ছবি বা কোড তৈরি করে এমন ব্যবস্থা",
+      "en": "Systems that produce text, images or code"
+     }
+    },
+    {
+     "term": {
+      "bn": "এআই-বিভ্রম",
+      "en": "AI illusion"
+     },
+     "meaning": {
+      "bn": "যন্ত্র শিগগির মানুষকে ছাড়াবে ও সবার ভালো করবে, এই বিশ্বাস",
+      "en": "The belief that machines will soon outdo people and help everyone"
+     }
+    }
+   ],
+   "related": [
+    "x-ml",
+    "x-digital",
+    "x-labour",
+    "x-edu"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 9. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "inappropriate-technology-and-development",
+   "type": "topic",
+   "title": {
+    "bn": "ধার করা যন্ত্র: দরিদ্র দেশের উপযোগী প্রযুক্তি",
+    "en": "Borrowed machines: technology for poorer countries"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "305–346 (ebook copy, chapter 9)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "দরিদ্র দেশকে প্রায়ই বলা হয়, আধুনিক প্রযুক্তি আমদানি করুন, এগিয়ে যান। নবম অধ্যায়ের শেষ অংশ জানতে চায়, আমদানি করা যন্ত্র খাপ খায় কি না। বেশির ভাগ গবেষণা হয় ধনী দেশে, তাদের নিজের প্রয়োজনে। যেখানে পুঁজি বেশি, কর্মী কম, সেখানকার মানানসই যন্ত্র উল্টো পরিস্থিতির দেশে ভুল হতে পারে।",
+       "en": "Poorer countries are often told to import modern technology and catch up. The last part of the ninth chapter asks whether the imported tools fit. Most research is done in rich countries for their own needs. A tool that suits a place with much capital and few workers may be wrong for a place with the reverse."
+      },
+      {
+       "bn": "এমন বেমানান প্রযুক্তিকে অর্থনীতিবিদেরা বলেন অনুপযোগী প্রযুক্তি (inappropriate technology); ১৯৭০-এর দশকে ধারণাটি গড়ে তোলেন ফ্রান্সেস স্টুয়ার্ট (অধ্যায় ৯)। এখনকার এআইকে লেখকেরা বলেন সব অনুপযোগী প্রযুক্তির জননী (অধ্যায় ৯)। এতে বাড়ে পুঁজি ও উঁচু দক্ষতার চাহিদা, যা দরিদ্র দেশে কম। আর তাদের প্রধান সম্পদ, কাজ করতে ইচ্ছুক মানুষ, পড়ে থাকে অব্যবহৃত।",
+       "en": "Economists call a poor fit inappropriate technology, an idea that Frances Stewart developed in the 1970s (Chapter 9). The authors describe present-day AI as \"the mother of all inappropriate technologies\" (Chapter 9). It raises demand for capital and advanced skills, which poor countries lack, and leaves their main resource, willing workers, unused."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বেমানান প্রযুক্তি ক্ষতি করে দুইভাবে। কখনো যন্ত্রটি ব্যবহারই হয় না, দরিদ্র দেশ আরও পিছিয়ে পড়ে। কখনো তা ব্যবহার করে অল্প কিছু আধুনিক প্রতিষ্ঠান, যারা বেতন ভালো দেয় কিন্তু লোক নেয় কম; বেশির ভাগ মানুষ থেকে যান কম আয়ের কাজে। এই বিভাজনকে বলে দ্বৈত অর্থনীতি (dual economy)।",
+       "en": "A bad fit does harm in two ways. Sometimes the tool is simply not used, so the poor country falls further behind. Sometimes it is used by a few modern firms, which pay well and hire little, while most people stay in low-paid work. This split is called a dual economy."
+      },
+      {
+       "bn": "ভালো পথ দেখায় সবুজ বিপ্লব (Green Revolution)। পশ্চিমা ধান এশিয়ার মাটি ও জলবায়ুতে মানায়নি, তাই এশিয়ার গবেষকেরা নতুন জাত তৈরি করেন। IR8 জাতটি আসে ১৯৬৬ সালে এবং ফিলিপাইনে ধানের উৎপাদন দ্রুত দ্বিগুণ করে (অধ্যায় ৯)। বিজ্ঞান ছিল আধুনিক, তবে সমস্যাটি স্থানীয়।",
+       "en": "The Green Revolution shows the better way. Western rice did not suit Asian soils and climates, so researchers in Asia bred new types. The variety IR8 appeared in 1966 and quickly doubled rice output in the Philippines (Chapter 9). The science was modern, but the problem it solved was local."
+      },
+      {
+       "bn": "সরল ডিজিটাল যন্ত্রও একই কাজ করেছে। কেরালায় মাছ ধরার নৌকাগুলো ১৯৯৭ সাল থেকে মোবাইল ফোনে জেনে নেয় কোন ঘাটে মাছ লাগবে, আর অপচয় অনেক কমে। কেনিয়ায় ২০০৭ সালে শুরু হওয়া এম-পেসা (M-Pesa) সেবায় মানুষ ফোনে টাকা পাঠান (অধ্যায় ৯)। কোনোটিই কারও দক্ষতার জায়গা নেয়নি। দুটিই সাধারণ কর্মীকে দিয়েছে ভালো তথ্য বা সস্তা লেনদেন।",
+       "en": "Simple digital tools have done the same. In Kerala, fishing boats began to use mobile phones from 1997 to learn which beach needed fish, and far less was wasted. In Kenya the M-Pesa service, begun in 2007, let people send money by phone (Chapter 9). Neither tool replaced anyone's skill. Both gave ordinary workers better information or cheaper trade."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একজন বিনিয়োগকারীর হাতে খাদ্য কারখানার জন্য ১২ কোটি টাকা আছে, নকশা দুটি। নকশা ক-এর খরচ ১২ কোটি, কর্মী ৪০ জন, বছরে মূল্য সংযোজন ৬ কোটি।",
+       "en": "This example is invented. An investor has 12 crore taka for a food plant and can choose between two designs. Design A costs 12 crore, employs 40 people and adds 6 crore of value a year."
+      },
+      {
+       "bn": "নকশা খ সরল। একটি ইউনিটের খরচ ৩ কোটি, কর্মী ৬০ জন, বছরে মূল্য সংযোজন ২ কোটি। কর্মীপ্রতি হিসাবে নকশা ক অনেক ভালো দেখায়: জনপ্রতি ১৫ লাখ টাকা, খ-তে প্রায় ৩.৩ লাখ।",
+       "en": "Design B is simpler. One unit costs 3 crore, employs 60 people and adds 2 crore a year. Per worker, Design A looks far better, with 15 lakh taka each against about 3.3 lakh."
+      },
+      {
+       "bn": "কিন্তু এখানে টান আসলে পুঁজির। একই ১২ কোটিতে খ-এর চারটি ইউনিট হয়, যেখানে কাজ পান ২৪০ জন, বছরে মূল্য সংযোজন ৮ কোটি। নকশা খ দেয় বেশি উৎপাদন, আর ছয় গুণ চাকরি। যে দেশে পুঁজি প্রচুর, কর্মী কম, সেখানে নকশা ক-ই ঠিক হতে পারে।",
+       "en": "But capital is what is scarce here. The same 12 crore buys four B units, which employ 240 people and add 8 crore a year. Design B gives more output and six times the jobs. In a country where capital is plentiful and workers are few, Design A could be right."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সমস্যাটি কত বড়? Moscona ও Sastry (২০২৫) বিভিন্ন দেশের ফসল ও পোকামাকড়ের তুলনা করেন। তাঁদের সিদ্ধান্ত, দেশে দেশে কৃষি উৎপাদনশীলতার তফাতের ১৫ থেকে ২০ শতাংশ ব্যাখ্যা করে অনুপযোগী প্রযুক্তি। অংশটি বড়, তবে বেশির ভাগ ব্যবধানের কারণ থেকে যায় অন্যত্র, যেমন রাস্তা, শিক্ষা ও প্রতিষ্ঠান।",
+       "en": "How large is the problem? Moscona and Sastry (2025) compare crops and pests across countries. They conclude that inappropriate technology explains 15 to 20 percent of the differences in farm productivity between countries. That is large, but it leaves most of the gap to other causes such as roads, schooling and institutions."
+      },
+      {
+       "bn": "আশাবাদীরা বলেন, আমদানি করা যন্ত্রকে ব্যবহারকারীরা নিজের মতো গড়ে নেন। ফোনের প্রমাণ তাঁদের পক্ষে। Jensen (২০০৭) দেখেন, কেরালার মাছের বাজারগুলোর দামের ফারাক দ্রুত কমে। Suri ও Jack (২০১৬) হিসাব করেন, মোবাইলে টাকা লেনদেনের সুযোগ কেনিয়ার ১৯৪,০০০ পরিবারকে, অর্থাৎ প্রায় ২ শতাংশকে, দারিদ্র্য থেকে তুলেছে। সন্দিহানদের জবাব, এগুলো ব্যতিক্রম, আর পরের ডিজিটাল অর্থসেবা চড়া সুদের ঋণও এনেছে।",
+       "en": "Optimists add that imported tools can be reshaped by users. Evidence on phones helps them. Jensen (2007) found that price gaps between Kerala's fish markets fell sharply. Suri and Jack (2016) estimate that access to mobile money lifted 194,000 Kenyan households, about 2 percent, out of poverty. Sceptics reply that these are the exceptions, and that later digital finance has also brought costly loans."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "নকশার তুলনা করুন কর্মীপ্রতি নয়, পুঁজির প্রতি টাকায় চাকরি ও উৎপাদন দিয়ে।",
+       "en": "Compare designs by jobs and output for each taka of capital, not for each worker."
+      },
+      {
+       "bn": "স্থানীয় পোকা, মাটি, ভাষা ও রোগ নিয়ে স্থানীয় গবেষণায় টাকা দিন, কারণ অন্য কেউ তা করবে না।",
+       "en": "Fund local research on local pests, soils, languages and diseases, which no one else will do."
+      },
+      {
+       "bn": "বিদেশি বিনিয়োগকারীকে জিজ্ঞেস করুন, স্থানীয় পরিস্থিতির জন্য নকশায় কী বদলাবে।",
+       "en": "Ask foreign investors how the design will change for local conditions."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। এ ধরনের সাফল্য বাংলাদেশেরও আছে। সবচেয়ে স্পষ্ট মোবাইলে আর্থিক সেবা। ২০২৫-২৬ সালের জাতীয় বাজেট বক্তৃতায় জানানো হয়, ২০২৫ সালের জানুয়ারিতে নিবন্ধিত হিসাব ছিল ২৩৯.৩ মিলিয়ন, যার প্রায় ৪২ শতাংশ নারীর। একজনের একাধিক হিসাব থাকতে পারে, তাই এটি মানুষের সংখ্যা নয়।",
+       "en": "Own comment. Bangladesh has its own successes of this kind. Mobile financial services are the clearest. The national budget speech for 2025-26 reported 239.3 million registered accounts in January 2025, about 42 percent of them held by women. One person may hold several accounts, so this is not a count of people."
+      },
+      {
+       "bn": "সেবাটি ছড়িয়েছে স্থানীয় এক প্রয়োজন মিটিয়ে, অর্থাৎ বাড়িতে মজুরির টাকা পাঠানো, আর তা মানুষের চেনা দোকানদারের মাধ্যমে। আমদানি করা যেকোনো ব্যবস্থার বেলায় একই প্রশ্ন চলে। আমাদের যা প্রচুর আছে তা কি এতে কাজে লাগে, নাকি লাগে শুধু যা আমাদের নেই?",
+       "en": "The service spread because it met a local need, sending wages home, through shopkeepers whom people already knew. The same question suits any imported system. Does it use what we have plenty of, or only what we lack?"
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Sangbad Sangstha, 2 June 2025, reporting the national budget speech 2025-26",
+      "u": "https://b.bssnews.net/national-budget-2025-2026/279502"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Moscona, J. and Sastry, K. A. (2025) Inappropriate Technology: Evidence from Global Agriculture, NBER Working Paper 33500 (abstract)",
+       "en": "Moscona, J. and Sastry, K. A. (2025) Inappropriate Technology: Evidence from Global Agriculture, NBER Working Paper 33500 (abstract)"
+      },
+      {
+       "bn": "Jensen, R. (2007) The Digital Provide: Information (Technology), Market Performance, and Welfare in the South Indian Fisheries Sector, Quarterly Journal of Economics 122(3), 879–924 (abstract)",
+       "en": "Jensen, R. (2007) The Digital Provide: Information (Technology), Market Performance, and Welfare in the South Indian Fisheries Sector, Quarterly Journal of Economics 122(3), 879–924 (abstract)"
+      },
+      {
+       "bn": "Suri, T. and Jack, W. (2016) The long-run poverty and gender impacts of mobile money, Science 354, 1288 onwards (abstract)",
+       "en": "Suri, T. and Jack, W. (2016) The long-run poverty and gender impacts of mobile money, Science 354, 1288 onwards (abstract)"
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha (2 June 2025) Number of registered MFS accounts stand at 239.3 million in January",
+       "en": "Bangladesh Sangbad Sangstha (2 June 2025) Number of registered MFS accounts stand at 239.3 million in January"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অনুপযোগী প্রযুক্তি",
+      "en": "Inappropriate technology"
+     },
+     "meaning": {
+      "bn": "ব্যবহারকারীর চেয়ে ভিন্ন পরিস্থিতির জন্য বানানো যন্ত্র",
+      "en": "Tools designed for conditions unlike the user's"
+     }
+    },
+    {
+     "term": {
+      "bn": "দ্বৈত অর্থনীতি",
+      "en": "Dual economy"
+     },
+     "meaning": {
+      "bn": "বড় দরিদ্র খাতের পাশে ছোট আধুনিক খাত",
+      "en": "A small modern sector beside a large poor one"
+     }
+    },
+    {
+     "term": {
+      "bn": "সবুজ বিপ্লব",
+      "en": "Green Revolution"
+     },
+     "meaning": {
+      "bn": "১৯৬০-এর দশক থেকে উচ্চফলনশীল ফসলের বিস্তার",
+      "en": "The spread of high-yield crops from the 1960s"
+     }
+    },
+    {
+     "term": {
+      "bn": "পুঁজির নিবিড়তা",
+      "en": "Capital intensity"
+     },
+     "meaning": {
+      "bn": "কর্মীপ্রতি ব্যবহৃত পুঁজি",
+      "en": "Capital used for each worker"
+     }
+    }
+   ],
+   "related": [
+    "x-dev",
+    "x-agri",
+    "x-fintech",
+    "x-fdi"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 9. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "surveillance-social-media-democracy",
+   "type": "topic",
+   "title": {
+    "bn": "উপাত্ত, মনোযোগ ও গণতন্ত্র",
+    "en": "Data, attention and democracy"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "347–390 (ebook copy, chapter 10)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্রযুক্তি যদি ক্ষমতার পথে চলে, তবে সমাজে এমন নাগরিক দরকার, যাঁরা ক্ষমতাকে প্রশ্ন করতে পারেন। দশম অধ্যায়ের যুক্তি, সাম্প্রতিক ডিজিটাল যন্ত্র কাজটি কঠিন করেছে। এগুলো সরকার ও বড় প্রতিষ্ঠানকে মানুষের ওপর নজর রাখতে সাহায্য করে, আর বিভেদ বাড়ানো বিষয়বস্তুকে পুরস্কৃত করে।",
+       "en": "If technology follows power, then a society needs citizens who can question power. The tenth chapter argues that recent digital tools have made this harder. They help governments and large firms to watch people, and they reward content that divides."
+      },
+      {
+       "bn": "লেখকেরা জোর দিয়ে বলেন, ইন্টারনেট স্বভাবে গণতন্ত্রের শত্রু নয়। শুরুর দিকে এটি প্রতিবাদকারীদের সংগঠিত হতে সাহায্য করেছে। বদলেছে এর ব্যবহার আর আয়ের ধরন। নজরদারির যন্ত্র সম্পর্কে তাঁদের মন্তব্য, এর সবই ছিল বেছে নেওয়া পথ (অধ্যায় ১০)।",
+       "en": "The authors stress that the internet is not an enemy of democracy by nature. In its early years it helped protesters to organise. What changed was how it was used and paid for. Of the surveillance tools they write, \"All of this was a choice\" (Chapter 10)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রথম পথ নজরদারি (surveillance), অর্থাৎ নিয়ম করে মানুষের ওপর চোখ রাখা। রাষ্ট্র যখন বিপুল পরিমাণে নজরদারির সফটওয়্যার কেনে, উদ্ভাবকেরা আরও বেশি বানান। তারপর তা বিক্রি হয় অন্য দেশে। তাই অল্প কয়েকজন ক্রেতার চাহিদাই পুরো বিশ্বের গবেষণার দিক ঠিক করে দিতে পারে।",
+       "en": "The first channel is surveillance (systematic watching). When states buy large amounts of monitoring software, inventors build more of it. The tools are then sold abroad. Demand from a few buyers can therefore steer research for the whole world."
+      },
+      {
+       "bn": "দ্বিতীয় পথ বিজ্ঞাপননির্ভর ব্যবসা। ব্যবহারকারীর জন্য বিনা মূল্যের সেবা টাকা আয় করে তাঁর মনোযোগ বেচে। মানুষ যত বেশি সময় থাকেন, আয় তত বাড়ে; তাই সফটওয়্যার শেখে যা ধরে রাখে তা-ই দেখাতে। রাগ ও বিস্ময় মানুষকে ভালোই ধরে রাখে। অধ্যায়টির চোখে সমস্যার গোড়া খারাপ ব্যবহারকারী নয়, এই ব্যবসার ধরন (অধ্যায় ১০)।",
+       "en": "The second channel is the advertising model. A service that is free to users earns money by selling their attention. The longer people stay, the more it earns, so its software learns to show whatever holds them. Anger and surprise hold people well. The chapter sees this business model as the root of the trouble, not bad users (Chapter 10)."
+      },
+      {
+       "bn": "ফল হতে পারে মতের বুদ্‌বুদ (filter bubble), যেখানে মানুষ কেবল নিজের মতো মতই দেখেন। মিয়ানমারে এর মূল্য ছিল ভয়াবহ। রোহিঙ্গাদের বিরুদ্ধে ঘৃণাভাষণ ফেসবুকে ছড়িয়েছে, অথচ দেশটির ওপর নজর রাখার জন্য বর্মি ভাষা জানা কর্মী প্রতিষ্ঠানটিতে ছিলেন মাত্র একজন (অধ্যায় ১০)।",
+       "en": "The result can be a filter bubble (seeing only views like one's own). In Myanmar the cost was terrible. Hate speech against the Rohingya spread on Facebook while the company had only one employee monitoring the country who spoke Burmese (Chapter 10)."
+      },
+      {
+       "bn": "দুটি পথ একে অন্যকে শক্তি জোগায়। প্রতিষ্ঠান উপাত্ত জমায় বিজ্ঞাপন বেচতে, আবার কে কী বলেছেন জানতে চাওয়া রাষ্ট্রও সেই উপাত্ত কাজে লাগাতে পারে। নজরে আছেন মনে হলে মানুষ কম খোলামেলা কথা বলেন, আর সবচেয়ে উঁচু গলাগুলো উঠে আসে সবার ওপরে। জনবিতর্ক তখন হারায় শান্ত সমালোচকদের, হারায় সবার মানা তথ্যও। প্রযুক্তি নিয়ে অস্বস্তিকর প্রশ্ন ক্ষমতাবানদের কমই শুনতে হয়।",
+       "en": "The two channels feed each other. Firms collect data to sell advertising, and the same data can serve a state that wants to know who said what. People who feel watched speak less freely, while the loudest voices are pushed to the top. Public debate then loses both its quiet critics and its shared facts, and the powerful face fewer awkward questions about technology itself."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি সাইট প্রত্যেক দর্শককে দুটি পোস্টের একটি দেখায়। যত্ন করে লেখা প্রতিবেদন পাঠককে ধরে রাখে ২ মিনিট, শেয়ার করেন ১০০ জনে ৩ জন। মিথ্যা কিন্তু চমকপ্রদ পোস্ট ধরে রাখে ৫ মিনিট, শেয়ার করেন ১০০ জনে ১২ জন।",
+       "en": "This example is invented. A site shows each visitor one of two posts. A careful report keeps a reader for 2 minutes and is shared by 3 readers in 100. A false but shocking post keeps a reader for 5 minutes and is shared by 12 in 100."
+      },
+      {
+       "bn": "প্রতি মিনিটে বিজ্ঞাপনে আয় ০.১০ টাকা। ১০০,০০০ দর্শকে প্রতিবেদনটি আনে ২০,০০০ টাকা, মিথ্যা পোস্টটি ৫০,০০০। মিনিট বাড়াতে বলা সফটওয়্যার প্রতিবারই মিথ্যা পোস্ট বাছবে। প্রতিষ্ঠানের কাউকে তা চাইতে হয় না।",
+       "en": "Advertising earns 0.10 taka for each minute. With 100,000 visitors the report earns 20,000 taka and the false post earns 50,000. Software told to maximise minutes will choose the false post every time. No one at the company needs to want this."
+      },
+      {
+       "bn": "এবার ধরুন, সাইটটি ৫০ টাকায় গ্রাহক নেয়, আর আস্থা থাকলে দর্শকের ১ শতাংশ গ্রাহক হন। যত্নশীল প্রতিবেদনে আসে ৫০,০০০ টাকা। আস্থা কমলে গ্রাহক নামেন ০.৩ শতাংশে, আয় ১৫,০০০-এ। আয়ের পথ বদলাতেই একই সফটওয়্যারের সত্যকে পছন্দ করার কারণ তৈরি হলো।",
+       "en": "Now suppose the site sells subscriptions at 50 taka, and 1 percent of visitors subscribe when they trust it. That brings 50,000 taka with the careful report. If trust falls, subscriptions fall to 0.3 percent and income to 15,000. The same software, paid in another way, now has a reason to prefer the truth."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "মিথ্যা খবর কি সত্যিই বেশি দূর যায়? Vosoughi, Roy ও Aral (২০১৮) ২০০৬ থেকে ২০১৭ সালের মধ্যে টুইটারের প্রায় ১২৬,০০০টি খবর পরীক্ষা করে দেখেন, মিথ্যা ছড়ায় সত্যের চেয়ে দ্রুত ও ব্যাপকভাবে। স্বয়ংক্রিয় অ্যাকাউন্ট দুটিই ছড়ায় সমান হারে, তাই তফাতের দায় মানুষের।",
+       "en": "Does false news really travel further? Vosoughi, Roy and Aral (2018) studied about 126,000 stories on Twitter from 2006 to 2017 and found that falsehood spread faster and more widely than truth. Automated accounts spread both kinds at the same rate, so people were responsible for the difference."
+      },
+      {
+       "bn": "সামাজিক মাধ্যমে কি ভালোও হয়? Allcott ও সহলেখকেরা (২০২০) ২০১৮ সালের মার্কিন নির্বাচনের আগে কয়েক সপ্তাহ ফেসবুক ছাড়তে মানুষকে টাকা দেন। যাঁরা ছাড়েন, তাঁরা ভালো বোধ করেন, মতের মেরুকরণও কমে; তবে খবর জানতেনও কম। অর্থাৎ সরল নিষেধাজ্ঞারও মূল্য আছে। প্ল্যাটফর্মের সমর্থকেরা যোগ করেন, সস্তা যোগাযোগে ছোট দোকান ও দূরে থাকা পরিবারের অনেক লাভ।",
+       "en": "Does social media also do good? Allcott and co-authors (2020) paid people to leave Facebook for several weeks before an American election in 2018. Those who left felt better and were less polarised, but they also knew less of the news. So simple bans carry a cost. Defenders of the platforms add that small shops and distant families gain a great deal from cheap contact."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "একেকটি পোস্ট বিচার করার আগে নিয়ম আনুন প্ল্যাটফর্মের আয় ও বাছাইয়ের পদ্ধতিতে।",
+       "en": "Regulate how platforms earn and rank, before trying to judge single posts."
+      },
+      {
+       "bn": "প্ল্যাটফর্ম যে দেশে বড়, সেখানে স্থানীয় ভাষা জানা কর্মী রাখা বাধ্যতামূলক করুন।",
+       "en": "Require staff who know the local language in every country where a platform is large."
+      },
+      {
+       "bn": "সরকারি নজরদারির যন্ত্র ব্যবহারে স্পষ্ট আইনি সীমা ও স্বাধীন তদারকি রাখুন।",
+       "en": "Set clear legal limits and independent checks on public use of surveillance tools."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। অনলাইনে মানুষ দ্রুত বাড়ছে। বাংলাদেশ পরিসংখ্যান ব্যুরোর ২০২৬ সালের এপ্রিল থেকে জুনের জরিপে পাঁচ বছর ও তার বেশি বয়সীদের ৫৯.২ শতাংশ ইন্টারনেট ব্যবহার করেছেন, এক বছর আগে ছিল ৫৫ শতাংশ। পরিবারের হিসাবে সংযোগ ৫৮.২ শতাংশ।",
+       "en": "Own comment. The number of people online is growing quickly. A Bangladesh Bureau of Statistics survey for April to June 2026 found that 59.2 percent of people aged five and above used the internet, up from 55 percent a year earlier. Household access was 58.2 percent."
+      },
+      {
+       "bn": "এঁদের অনেকেই নতুন ব্যবহারকারী, পড়েন মূলত বাংলায়। বাস্তব পদক্ষেপের মধ্যে আছে স্কুলে দাবি যাচাইয়ের ছোট পাঠ, গুজবের দ্রুত সরকারি জবাব, আর প্ল্যাটফর্মের সঙ্গে সমঝোতায় বাংলা ভাষার তদারকি। নিয়ম এমন হওয়া দরকার, যা একই সঙ্গে ব্যবহারকারীর উপাত্ত ও সমালোচনার স্বাধীনতা রক্ষা করে।",
+       "en": "Many of these users are new and read mainly in Bangla. Practical steps include short lessons in checking a claim at school, fast official answers to rumours, and local-language moderation agreed with platforms. Rules should protect users' data and their freedom to criticise at the same time."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Sangbad Sangstha, 16 October 2026, reporting the BBS ICT survey 2025-26",
+      "u": "https://www.bssnews.net/special-stories/435476"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Vosoughi, S., Roy, D. and Aral, S. (2018) The spread of true and false news online, Science 359(6380) (summary)",
+       "en": "Vosoughi, S., Roy, D. and Aral, S. (2018) The spread of true and false news online, Science 359(6380) (summary)"
+      },
+      {
+       "bn": "Allcott, H., Braghieri, L., Eichmeyer, S. and Gentzkow, M. (2020) The Welfare Effects of Social Media, American Economic Review 110(3), 629–676 (abstract)",
+       "en": "Allcott, H., Braghieri, L., Eichmeyer, S. and Gentzkow, M. (2020) The Welfare Effects of Social Media, American Economic Review 110(3), 629–676 (abstract)"
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha (16 October 2026) Bangladesh's digital access widens as mobile phone, internet use grow",
+       "en": "Bangladesh Sangbad Sangstha (16 October 2026) Bangladesh's digital access widens as mobile phone, internet use grow"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নজরদারি",
+      "en": "Surveillance"
+     },
+     "meaning": {
+      "bn": "মানুষ বা তাদের উপাত্তের ওপর নিয়মিত চোখ রাখা",
+      "en": "Systematic watching of people or their data"
+     }
+    },
+    {
+     "term": {
+      "bn": "মনোযোগের অর্থনীতি",
+      "en": "Attention economy"
+     },
+     "meaning": {
+      "bn": "মনোযোগ ধরে রেখে তা বেচার ব্যবসা",
+      "en": "Business built on holding and selling attention"
+     }
+    },
+    {
+     "term": {
+      "bn": "মতের বুদ্‌বুদ",
+      "en": "Filter bubble"
+     },
+     "meaning": {
+      "bn": "নিজের মতের সঙ্গে মেলে এমন বিষয়ই বেশি দেখানো",
+      "en": "A feed that shows mostly views one already holds"
+     }
+    },
+    {
+     "term": {
+      "bn": "মেরুকরণ",
+      "en": "Polarisation"
+     },
+     "meaning": {
+      "bn": "মতামত দুই বিপরীত প্রান্তে সরে যাওয়া",
+      "en": "Views moving to opposite extremes"
+     }
+    }
+   ],
+   "related": [
+    "x-digital",
+    "x-polecon",
+    "x-inst",
+    "x-public"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 10. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  },
+  {
+   "slug": "redirecting-technology",
+   "type": "topic",
+   "title": {
+    "bn": "প্রযুক্তির মোড় ঘোরানো: নীতির হাতিয়ার",
+    "en": "Redirecting technology: a policy toolkit"
+   },
+   "authors": "Daron Acemoglu and Simon Johnson",
+   "bookPages": "391–430 (ebook copy, chapter 11)",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "শেষ অধ্যায় রোগনির্ণয় ছেড়ে করণীয়তে আসে। বার্তাটি হলো, প্রযুক্তির দিক বদলানো যায়, কারণ আগেও বদলেছে। লেখকেরা ফিরে তাকান ১৯০০ সালের আশপাশের মার্কিন সংস্কারকদের দিকে, যাঁরা বিশাল প্রতিষ্ঠান ও দুর্নীতিগ্রস্ত রাজনীতির মুখেও নতুন আইন আদায় করেন।",
+       "en": "The final chapter turns from diagnosis to action. Its message is that the direction of technology can be changed, because it has been changed before. The authors look back at the American reformers of around 1900, who faced giant firms and corrupt politics and still won new laws."
+      },
+      {
+       "bn": "সেই ইতিহাস থেকে তাঁরা পান তিন ভাগের এক সূত্র। প্রথমত, প্রগতি কীসের জন্য, সেই গল্প বদলান। দ্বিতীয়ত, শ্রমিক সংগঠন ও নাগরিক গোষ্ঠীর মতো পাল্টা শক্তি (countervailing powers) গড়ুন। তৃতীয়ত, নতুন গল্পের সঙ্গে মেলে এমন কার্যকর নীতি নিন (অধ্যায় ১১)। ক্রমটি জরুরি, কারণ সমর্থনহীন নীতি বেশি দিন টেকে না।",
+       "en": "From that history they draw a three-part formula. First, change the story about what progress is for. Second, build countervailing powers such as unions and civic groups. Third, adopt practical policies that follow from the new story (Chapter 11). The order matters, since a policy without support is soon undone."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সূত্রটি যে কাজ করে, তার প্রমাণ পরিচ্ছন্ন জ্বালানি। কিছুকাল আগেও সৌর ও বায়ুবিদ্যুতের খরচ ছিল কয়লা বা গ্যাসের বহু গুণ। মানুষের উদ্বেগ বাড়ল, সরকার গবেষণায় টাকা দিল ও কার্বনে কর (carbon tax) বসাল, ক্রেতারা বাজারের নিশ্চয়তা দিলেন। তারপর প্রতিষ্ঠান কাজ করতে করতে শিখল (learning by doing), আর খরচ ধসে পড়ল (অধ্যায় ১১)।",
+       "en": "Clean energy is the proof that this can work. Not long ago solar and wind power cost many times more than coal or gas. Public concern grew, governments paid for research and taxed carbon, and buyers guaranteed a market. Firms then learned by doing, and costs collapsed (Chapter 11)."
+      },
+      {
+       "bn": "ডিজিটাল প্রযুক্তির জন্য অধ্যায়টি একটি তালিকা দেয়। কর্মীকে আরও কাজের করে এমন যন্ত্রে সহায়তা দিন, আর সাফল্য মাপুন আয়ে শ্রমের অংশ দিয়ে। কর সমান করুন, যাতে নিয়োগ শাস্তি না পায়, যন্ত্রও বাড়তি সুবিধা না পায়। কর্মী প্রশিক্ষণের জন্য প্রতিষ্ঠানকে টাকা দিন। উপাত্তের ওপর মানুষের নিয়ন্ত্রণ বাড়ান। সবচেয়ে বড় প্ল্যাটফর্মের ক্ষমতা সীমিত করুন, আর ডিজিটাল বিজ্ঞাপনে কর বসান, যাতে অন্য ধরনের ব্যবসাও প্রতিযোগিতা করতে পারে (অধ্যায় ১১)।",
+       "en": "For digital technology the chapter offers a list. Support tools that make workers more useful, and measure success by labour's share of income. Even out taxes, so that hiring is not punished and machines are not favoured. Pay firms to train staff. Give people more control over their data. Limit the power of the largest platforms, and tax digital advertising so that other business models can compete (Chapter 11)."
+      },
+      {
+       "bn": "সর্বজনীন মৌলিক আয় (universal basic income), অর্থাৎ সবাইকে নিয়মিত ভাতা, নিয়ে লেখকেরা উৎসাহী নন। তাঁদের ভয়, এতে এমন এক পৃথিবী মেনে নেওয়া হয় যেখানে বেশির ভাগ মানুষের দরকার নেই। তাঁরা চান ভালো কাজ, পাশে আরও মজবুত নিরাপত্তাবেষ্টনী (অধ্যায় ১১)।",
+       "en": "The authors are cool towards universal basic income (a regular payment to everyone). They fear that it accepts a world in which most people are not needed. They prefer better work, with a stronger safety net beside it (Chapter 11)."
+      },
+      {
+       "bn": "তালিকার কোনো একটি একা যথেষ্ট নয়। প্রশিক্ষণ ছাড়া কর সংস্কারে কর্মী অপ্রস্তুত থাকেন, আর নতুন কাজ ছাড়া প্রশিক্ষণ তাঁকে তৈরি করে এমন চাকরির জন্য, যার অস্তিত্ব নেই।",
+       "en": "No single item on the list is enough. Tax reform without training leaves workers unprepared, and training without new tasks prepares them for jobs that do not exist."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি কাজ করা যায় ১০০ টাকা মজুরির কর্মী দিয়ে, অথবা ১১০ টাকা খরচের যন্ত্রে। সমাজের জন্য কর্মীই সস্তা, ১০ টাকায়।",
+       "en": "This example is invented. A firm can do a job with a worker who costs 100 taka in wages or a machine that costs 110. The worker is the cheaper way for society, by 10 taka."
+      },
+      {
+       "bn": "এবার কর যোগ করুন। শ্রমে কর ২৫ শতাংশ, যন্ত্রে ৫ শতাংশ। কর্মীর জন্য প্রতিষ্ঠানের খরচ ১২৫ টাকা, যন্ত্রের জন্য ১১৫.৫, তাই সে যন্ত্র কেনে। সিদ্ধান্তটি নিল প্রযুক্তি নয়, করব্যবস্থা, আর প্রতিবার সমাজ হারাল ১০ টাকা।",
+       "en": "Now add taxes. Work is taxed at 25 percent and machines at 5 percent. The firm pays 125 for the worker and 115.5 for the machine, so it buys the machine. The tax code, not technology, made the choice, and society loses 10 taka each time."
+      },
+      {
+       "bn": "দুটিতেই এক হার করুন, ১৫ শতাংশ। কর্মীর খরচ ১১৫, যন্ত্রের ১২৬.৫। প্রতিষ্ঠান কর্মী নেয়, রাষ্ট্র ৫.৫ টাকার বদলে পায় ১৫ টাকা। যন্ত্রের দাম ৮০ হলে সমান করেও যন্ত্রই জিতত, অর্থাৎ ভালো স্বয়ংক্রিয়করণ আটকায় না।",
+       "en": "Set one rate of 15 percent for both. The worker costs 115 and the machine 126.5. The firm hires, and the state collects 15 taka instead of 5.5. If the machine cost 80, it would still win at equal rates, so good automation is not blocked."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "করের ব্যবধান কি সত্যি? Acemoglu, Manera ও Restrepo (২০২০) হিসাব করেন, আমেরিকায় শ্রমে কর ২৮.৫ শতাংশের ওপরে, যন্ত্রপাতি ও সফটওয়্যারে প্রায় ৫ শতাংশ। তাঁদের হিসাবে এই পক্ষপাত সরালে কর্মসংস্থান বাড়বে ৬.৫ শতাংশ। সমালোচকদের জবাব, এমন ফল নির্ভর করে মডেলের ওপর, আর যন্ত্রে কর প্রবৃদ্ধি কমাতে পারে।",
+       "en": "Is the tax gap real? Acemoglu, Manera and Restrepo (2020) estimate that American taxes on labour are above 28.5 percent, while equipment and software pay about 5 percent. They calculate that removing the bias would raise employment by 6.5 percent. Critics answer that such results depend on the model, and that taxing machines may slow growth."
+      },
+      {
+       "bn": "সরকার কি বুঝেশুনে দিক বাছতে পারে? জ্বালানি খাত আশা জাগায়। আন্তর্জাতিক নবায়নযোগ্য জ্বালানি সংস্থা জানায়, ২০২৪ সালে চালু হওয়া নতুন নবায়নযোগ্য বিদ্যুৎ প্রকল্পের ৯১ শতাংশ ছিল যেকোনো নতুন জীবাশ্ম বিকল্পের চেয়ে সস্তা। সন্দিহানেরা মনে করান, বিদ্যুতের লক্ষ্য একটিই ও স্পষ্ট: পরিচ্ছন্ন, সস্তা বিদ্যুৎ। কিন্তু \"কর্মীবান্ধব\" সফটওয়্যারের সংজ্ঞা কঠিন, ভান করা সহজ।",
+       "en": "Can governments choose directions wisely? Energy gives hope. The International Renewable Energy Agency reports that 91 percent of new renewable power projects started in 2024 were cheaper than any new fossil alternative. Doubters point out that power has one clear goal, clean and cheap electricity, while \"worker-friendly\" software is harder to define and easier to fake."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আগে গল্প ও জোট তৈরি করুন, আইনের খসড়া আসুক তার পরে।",
+       "en": "Start with the story and the coalition, and bring the draft law after them."
+      },
+      {
+       "bn": "হাতিয়ারগুলো মিলিয়ে ব্যবহার করুন, কারণ গবেষণার টাকা, কর ও নিশ্চিত ক্রয় একসঙ্গে ভালো কাজ করে।",
+       "en": "Combine tools, because research money, tax and guaranteed purchase work better together."
+      },
+      {
+       "bn": "ভর্তুকি শুরুর আগেই সাফল্যের একটি সহজ মাপকাঠি প্রকাশ করুন, আর ব্যর্থ হলে থামুন।",
+       "en": "Publish a simple measure of success before any subsidy begins, and stop what fails."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। জ্বালানির উদাহরণটি সরাসরি প্রযোজ্য। টেকসই ও নবায়নযোগ্য জ্বালানি উন্নয়ন কর্তৃপক্ষের (স্রেডা) তথ্য, যা সেন্টার ফর পলিসি ডায়ালগ উদ্ধৃত করেছে, বলছে ২০২৬ সালের মে মাসে নবায়নযোগ্য সক্ষমতা ছিল প্রায় ১,৭৪৫ মেগাওয়াট। মোট স্থাপিত সক্ষমতার তা ৫.৩৯ শতাংশ।",
+       "en": "Own comment. The energy example applies directly. Figures of the Sustainable and Renewable Energy Development Authority, quoted by the Centre for Policy Dialogue, show about 1,745 megawatts of renewable capacity in May 2026. That was 5.39 percent of all installed capacity."
+      },
+      {
+       "bn": "সস্তা সৌর প্যানেলের সুফল পেতে বাংলাদেশকে তা উদ্ভাবন করতে হবে না। সিদ্ধান্তের জায়গা হলো যন্ত্রাংশের শুল্ক, ছাদের সংযোগের নিয়ম ও স্থাপনকারীদের প্রশিক্ষণ। করের শিক্ষাও এখানে খাটে। যন্ত্রপাতির আমদানি শুল্ক কমানোর সময় প্রশ্ন করা ন্যায্য: নিয়োগ ও প্রশিক্ষণে ছাড় কতটা?",
+       "en": "Bangladesh need not invent solar panels to benefit from cheaper ones. Its choices lie in duties on parts, rules for rooftop connections and training for installers. The tax lesson also travels. When import duty on machinery is cut, it is fair to ask what relief is given for hiring and training."
+      }
+     ],
+     "src": {
+      "t": "Centre for Policy Dialogue (2026), quoting SREDA capacity data for May 2026",
+      "u": "https://cpd.org.bd/resources/2026/05/PPT_Renewable-Energy-in-the-National-Budget-2026-27.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Acemoglu, D., Manera, A. and Restrepo, P. (2020) Does the U.S. Tax Code Favor Automation?, Brookings Papers on Economic Activity, Spring, 231–300 (summary)",
+       "en": "Acemoglu, D., Manera, A. and Restrepo, P. (2020) Does the U.S. Tax Code Favor Automation?, Brookings Papers on Economic Activity, Spring, 231–300 (summary)"
+      },
+      {
+       "bn": "International Renewable Energy Agency (22 July 2025) 91% of New Renewable Projects Now Cheaper Than Fossil Fuels Alternatives, press release on Renewable Power Generation Costs in 2024",
+       "en": "International Renewable Energy Agency (22 July 2025) 91% of New Renewable Projects Now Cheaper Than Fossil Fuels Alternatives, press release on Renewable Power Generation Costs in 2024"
+      },
+      {
+       "bn": "Centre for Policy Dialogue (2026) Renewable Energy in the National Budget 2026-27: Overshadowed by Fossil Fuels? (slides)",
+       "en": "Centre for Policy Dialogue (2026) Renewable Energy in the National Budget 2026-27: Overshadowed by Fossil Fuels? (slides)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "কাজ করতে করতে শেখা",
+      "en": "Learning by doing"
+     },
+     "meaning": {
+      "bn": "অভিজ্ঞতা বাড়ার সঙ্গে উৎপাদকের খরচ কমা",
+      "en": "Costs fall as producers gain experience"
+     }
+    },
+    {
+     "term": {
+      "bn": "কার্বন কর",
+      "en": "Carbon tax"
+     },
+     "meaning": {
+      "bn": "গ্রিনহাউস গ্যাস দূষণের ওপর কর",
+      "en": "A charge on greenhouse gas pollution"
+     }
+    },
+    {
+     "term": {
+      "bn": "সর্বজনীন মৌলিক আয়",
+      "en": "Universal basic income"
+     },
+     "meaning": {
+      "bn": "প্রত্যেক মানুষকে নিয়মিত নগদ অর্থ দেওয়া",
+      "en": "A regular cash payment to every person"
+     }
+    },
+    {
+     "term": {
+      "bn": "নিরাপত্তাবেষ্টনী",
+      "en": "Safety net"
+     },
+     "meaning": {
+      "bn": "কষ্টে থাকা মানুষের জন্য সরকারি সহায়তা",
+      "en": "Public support for people in hardship"
+     }
+    }
+   ],
+   "related": [
+    "x-green",
+    "x-revexp",
+    "x-industrial",
+    "x-polecon"
+   ],
+   "source": "Acemoglu, Daron and Johnson, Simon (2023) Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity, 1st edition, New York: PublicAffairs, Chapter 11. Page numbers above refer to the ebook copy that was read and differ from the printed edition. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/"
+  }
+ ]
+}
