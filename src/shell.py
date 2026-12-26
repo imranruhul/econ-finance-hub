@@ -22,7 +22,7 @@ VIDS = video_json(D, [g['k'] for g in G] + list(intro))
 src = src.replace('<meta name="viewport" content="width=device-width, initial-scale=1">',
  '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
  '<meta name="apple-mobile-web-app-status-bar-style" content="default">', 1)
-src = src.replace('<title>Economics & Finance Knowledge Hub</title>', '<title>Economics & Finance Knowledge Hub</title>\n'
+src = src.replace('<title>Ecofinhub | Economics and Finance Knowledge Hub</title>', '<title>Ecofinhub | Economics and Finance Knowledge Hub</title>\n'
  '<meta name="claude:search" content="An economics and finance learning app with tabs for nine subject areas, from foundations and macroeconomics to finance, econometrics and the Bangladesh economy. '
  'Each topic opens its own page with explanations, interactive charts, mind maps, a video lesson and links to go deeper. Works like an online course or study handbook on phone and desktop.">', 1)
 
@@ -126,7 +126,7 @@ body.pm .topic>summary h3,body.pm .topic>summary .cat{display:none}
 .lead{font-size:17px;color:var(--muted);max-width:760px}.comp li{margin:6px 0}.comps .icard h3{font-size:17px}
 .wiki-intro{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:10px 0}
 a.bigbtn{display:inline-flex;align-items:center;text-decoration:none}
-@media(max-width:600px){.brand strong{font-size:22px!important;line-height:1.1}.brand .ef{display:block;white-space:nowrap}.brand .kh{display:block;font-size:15px;letter-spacing:1.5px;color:#cfe0f2;margin-top:2px}.brand svg{width:48px!important;height:48px!important}}
+.brand .ef{display:block;white-space:nowrap}.brand .kh{display:block;font-size:12px;font-weight:400;letter-spacing:.3px;color:#cfe0f2;margin-top:2px;text-wrap:balance}@media(max-width:600px){.brand strong{font-size:26px!important;line-height:1.1}.brand svg{width:48px!important;height:48px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 '''
