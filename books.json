@@ -151,6 +151,25 @@
    "licence": "All rights reserved",
    "file": "books/econometric-analysis-greene.json",
    "pages": 13
+  },
+  {
+   "slug": "economics-stiglitz-walsh",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "অর্থনীতি",
+    "en": "Economics"
+   },
+   "authors": "Joseph E. Stiglitz and Carl E. Walsh",
+   "year": 2006,
+   "publisher": "W. W. Norton & Company, New York",
+   "field": {
+    "bn": "অর্থনীতির মূলনীতি",
+    "en": "Principles of economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/economics-stiglitz-walsh.json",
+   "pages": 20
   }
  ]
 }
