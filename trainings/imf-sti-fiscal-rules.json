@@ -192,5 +192,47 @@
   "t-fis",
   "t-debtmgt"
  ],
- "file": "trainings/imf-sti-fiscal-rules.json"
+ "file": "trainings/imf-sti-fiscal-rules.json",
+ "materials": [
+  {
+   "t": "Fiscal Rules and Frameworks (FF), course ST 26.18",
+   "pub": "IMF–Singapore Regional Training Institute",
+   "year": 2026,
+   "u": "https://www.imf.org/en/capacity-development/training/icdtc/schedule/st/2026/ffst26-18",
+   "d": {
+    "en": "The official IMF course page: topics, audience and dates.",
+    "bn": "আইএমএফের দাপ্তরিক কোর্স-পাতা: বিষয়বস্তু, অংশগ্রহণকারী ও তারিখ।"
+   }
+  },
+  {
+   "t": "IMF Fiscal Rules Dataset",
+   "pub": "International Monetary Fund",
+   "year": 2025,
+   "u": "https://www.imf.org/en/Topics/fiscal-policies/Fiscal-Rules-Dataset",
+   "d": {
+    "en": "How fiscal rules are designed in 123 economies, from 1985 to 2024.",
+    "bn": "১৯৮৫ থেকে ২০২৪ পর্যন্ত ১২৩টি অর্থনীতিতে রাজস্ব নিয়মের নকশা।"
+   }
+  },
+  {
+   "t": "How to Calibrate Fiscal Rules: A Primer",
+   "pub": "International Monetary Fund",
+   "year": 2018,
+   "u": "https://www.imf.org/en/Publications/Fiscal-Affairs-Department-How-To-Notes/Issues/2018/03/15/How-to-Calibrate-Fiscal-Rules-A-Primer-45551",
+   "d": {
+    "en": "How to set the numerical limits in debt, balance and expenditure rules.",
+    "bn": "ঋণ, ভারসাম্য ও ব্যয় নিয়মে সংখ্যাগত সীমা কীভাবে নির্ধারণ করা হয়।"
+   }
+  },
+  {
+   "t": "The Return to Fiscal Rules (Staff Discussion Note 2022/002)",
+   "pub": "International Monetary Fund",
+   "year": 2022,
+   "u": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2022/10/11/The-Return-to-Fiscal-Rules-523709",
+   "d": {
+    "en": "Why and how to restore fiscal rules after the pandemic, within a risk-based medium-term framework.",
+    "bn": "ঝুঁকিভিত্তিক মধ্যমেয়াদি কাঠামোর মধ্যে মহামারির পরে রাজস্ব নিয়ম কেন ও কীভাবে ফিরিয়ে আনা যায়।"
+   }
+  }
+ ]
 }
