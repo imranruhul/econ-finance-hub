@@ -143,6 +143,7 @@ body.scrolled #tabwrap{display:none}body.scrolled #fbtn{display:block}
 body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top)}body.tabsopen #fbtn{display:none}}
 </style>
 <style>.bookpg details.q{background:var(--surface2);border-radius:6px;padding:6px 10px;margin:6px 0}.bookpg details.q summary{cursor:pointer;font-weight:600}.blang{display:flex;gap:8px;margin:14px 0 4px}.blang button{min-height:44px;min-width:88px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}.blang button[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}.bookpg{max-width:760px}.bookpg[lang=bn]{line-height:1.8;font-family:"Noto Sans Bengali","Nirmala UI","Kohinoor Bangla","Bangla Sangam MN",var(--sans)}.bookpg[lang=bn] :is(h2,h3,h4){font-family:"Noto Serif Bengali","Nirmala UI","Kohinoor Bangla",var(--serif);line-height:1.45}.bookpg li{margin:8px 0}.bookpg a{overflow-wrap:anywhere}.bdis{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--surface2);font-weight:600}.bterms dt{font-weight:700;margin-top:12px}.bterms dd{margin:2px 0 0}.bchs{list-style:none;padding:0}.bchs small{display:block;color:var(--muted)}</style>
+<style>:root[data-lang="bn"]{--sans:"Noto Sans Bengali","Hind Siliguri","Kohinoor Bangla","Bangla Sangam MN","Nirmala UI","Vrinda",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:"Noto Serif Bengali","Noto Sans Bengali","Kohinoor Bangla","Bangla Sangam MN","Nirmala UI","Vrinda",Georgia,serif}:root[data-lang="bn"] body{line-height:1.75}:root[data-lang="bn"] h1,:root[data-lang="bn"] h2,:root[data-lang="bn"] h3{line-height:1.4}:root[data-lang="bn"] .chip,:root[data-lang="bn"] .tabs a{white-space:nowrap}#langBtn{font-weight:600}</style>
 </head>
 <body>
 <header>
@@ -150,6 +151,7 @@ body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-
 <a href="#" class="brand" style="display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none"><svg aria-hidden="true" style="width:34px;height:34px;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="20 40 184 150"><path d="M30 70 Q80 52 112 72 L112 176 Q80 156 30 174 Z" fill="#8db4e2"/><path d="M194 70 Q144 52 112 72 L112 176 Q144 156 194 174 Z" fill="#4fc2b8"/><rect x="48" y="132" width="14" height="26" fill="#1f3a5f"/><rect x="70" y="114" width="14" height="44" fill="#1f3a5f"/><rect x="140" y="122" width="14" height="36" fill="#1f3a5f"/><rect x="162" y="98" width="14" height="60" fill="#1f3a5f"/><path d="M40 120 L84 92 L112 102 L184 50" fill="none" stroke="#e0b25a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="184" cy="50" r="9" fill="#e0b25a"/></svg>
 <strong style="font-family:var(--serif);font-size:22px;line-height:1.1;letter-spacing:.3px"><span class="ef">Eco<span style="color:#e0b25a">fin</span>hub</span> <span class="kh">Economics and Finance Knowledge Hub</span></strong></a>
 <nav style="display:flex;gap:14px;flex-wrap:wrap;align-items:center"><button class="browse-btn hbtn" type="button">Search and browse</button>
+<button id="langBtn" class="hbtn" type="button" lang="bn" style="padding:2px 10px;font-size:13px">বাংলা</button>
 <button id="themeBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px;cursor:pointer" aria-label="Switch between light and dark">Theme</button>
 </nav>
 </div>
@@ -1048,6 +1050,53 @@ Ecofinhub: Economics and Finance Knowledge Hub · Original explanations; externa
 </footer>
 
 <script>
+/* English / Bangla switch. Bangla text lives in bn.json beside the page: t = plain strings (data, labels), h = HTML blocks, r = patterns for sentences with numbers. */
+(function(){
+ var L='en';try{L=localStorage.getItem('hubLang')||'en'}catch(e){}
+ var D=null;
+ if(L==='bn'){try{var x=new XMLHttpRequest();x.open('GET','bn.json',false);x.send(null);if(x.status===200||x.status===0&&x.responseText)D=JSON.parse(x.responseText)}catch(e){D=null}}
+ if(!D)L='en';
+ window.HUB_LANG=L;
+ var root=document.documentElement;root.setAttribute('data-lang',L);if(L==='bn')root.lang='bn';
+ var btn=document.getElementById('langBtn');
+ if(btn){btn.textContent=L==='bn'?'English':'বাংলা';btn.setAttribute('lang',L==='bn'?'en':'bn');btn.setAttribute('aria-label',L==='bn'?'Read in English':'বাংলায় পড়ুন');
+  btn.addEventListener('click',function(){try{localStorage.setItem('hubLang',L==='bn'?'en':'bn')}catch(e){}location.reload()})}
+ if(L!=='bn')return;
+ var T=D.t||{},H=D.h||{},R=(D.r||[]).map(function(p){return [new RegExp(p[0]),p[1],p[2]]}),HR=(D.hr||[]).map(function(p){return [new RegExp(p[0]),p[1]]});
+ var BD='০১২৩৪৫৬৭৮৯';function bd(s){return s.replace(/[0-9]/g,function(d){return BD[d]})}
+ function norm(s){return s.replace(/\s+/g,' ').trim()}
+ function tr(s){if(typeof s!=='string')return s;var k=norm(s);if(T[k]!==undefined)return T[k];var o=k;for(var i=0;i<R.length;i++)if(R[i][0].test(o)){o=o.replace(R[i][0],R[i][1]);if(R[i][2])o=bd(o)}return o===k?s:o}
+ window.HUB_T=tr;
+ /* data objects: replace every string that has a translation, in place */
+ function td(o,seen){if(!o||typeof o!=='object')return o;seen=seen||[];if(seen.indexOf(o)>=0)return o;seen.push(o);
+  Object.keys(o).forEach(function(k){var v=o[k];if(typeof v==='string'){var n=norm(v);if(T[n]!==undefined)o[k]=T[n]}else if(v&&typeof v==='object')td(v,seen)});return o}
+ window.HUB_TD=function(o){return td(o)};
+ /* Wikipedia notes: headings, overview text, mind-map branches */
+ window.HUB_TNP=function(j){var x=window.fetch?fetch('bn-notes.json').then(function(r){return r.ok?r.json():{t:{}}}):Promise.resolve({t:{}});return x.catch(function(){return {t:{}}}).then(function(n){Object.keys(n.t||{}).forEach(function(k){if(T[k]===undefined)T[k]=n.t[k]});return window.HUB_TN(j)})};
+ window.HUB_TN=function(j){Object.keys(j||{}).forEach(function(k){var w=j[k];
+   (function sec(a){(a||[]).forEach(function(s){if(s.h)s.h=tr(s.h);s.p=(s.p||[]).map(tr);s.l=(s.l||[]).map(tr);sec(s.s)})})(w.sec);
+   (function mm(a){(a||[]).forEach(function(b){if(b.t)b.t=tr(b.t);mm(b.c)})})(w.mm)});return j};
+ /* chart labels inside the interactive labs */
+ window.HUB_TL=function(o){o.xl=tr(o.xl);o.yl=tr(o.yl);o.title=tr(o.title);(o.lines||[]).forEach(function(l){if(l.label)l.label=tr(l.label)});(o.dots||[]).forEach(function(d){if(d.t)d.t=tr(d.t)});return o};
+ /* page text: a block whose whole HTML has a translation is replaced; otherwise look inside it */
+ var DONE=window.WeakSet?new WeakSet():{has:function(){return false},add:function(){}};
+ var SKIP={SCRIPT:1,STYLE:1,INPUT:1,TEXTAREA:1,SELECT:1,IFRAME:1,NOSCRIPT:1};
+ function attrs(el){['placeholder','aria-label','title'].forEach(function(a){var v=el.getAttribute&&el.getAttribute(a);if(v){var n=tr(v);if(n!==v)el.setAttribute(a,n)}})}
+ function tx(el){if(!el||el.nodeType!==1||SKIP[el.tagName]){if(el&&el.nodeType===1&&el.tagName==='INPUT')attrs(el);return}
+  if(el.hasAttribute('data-notr')||DONE.has(el))return;attrs(el);
+  if(el.textContent.length<8000){var k=norm(el.innerHTML);if(H[k]!==undefined){if(H[k]!==k)el.innerHTML=H[k];DONE.add(el);return}for(var i=0;i<HR.length;i++)if(HR[i][0].test(k)){el.innerHTML=k.replace(HR[i][0],HR[i][1]);DONE.add(el);return}}
+  if(!el.firstElementChild){var t=el.textContent,n=tr(t);if(n!==t&&norm(n)!==norm(t))el.textContent=n;return}
+  for(var c=el.firstChild;c;){var nx=c.nextSibling;if(c.nodeType===1)tx(c);else if(c.nodeType===3&&/[A-Za-z]/.test(c.nodeValue)){var v=c.nodeValue,m=tr(v);if(m!==v&&norm(m)!==norm(v))c.nodeValue=v.match(/^\s*/)[0]+m+v.match(/\s*$/)[0]}c=nx}}
+ window.HUB_TX=tx;
+ tx(document.body);
+ var busy=false;
+ new MutationObserver(function(ms){if(busy)return;busy=true;try{ms.forEach(function(m){
+   if(m.type==='characterData'){var p=m.target.parentNode;if(p&&p.nodeType===1&&!p.firstElementChild)tx(p);return}
+   for(var i=0;i<m.addedNodes.length;i++){var n=m.addedNodes[i];if(n.nodeType===1)tx(n);else if(n.nodeType===3&&n.parentNode&&n.parentNode.nodeType===1)tx(n.parentNode)}})}finally{busy=false}})
+  .observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
+<script>
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var store={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -1078,7 +1127,7 @@ $('#lq').addEventListener('input',libf);$$('#lchips .chip').forEach(function(c){
 /* ---------- plotting helpers ---------- */
 function css(v){return getComputedStyle(root).getPropertyValue(v).trim()||'#888'}
 function f(x,d){d=d===undefined?2:d;return isFinite(x)?Number(x).toLocaleString(undefined,{maximumFractionDigits:d,minimumFractionDigits:0}):'—'}
-function plot(el,o){
+function plot(el,o){if(window.HUB_TL)HUB_TL(o);
  var W=560,H=340,L=52,R=16,T=14,B=44,pw=W-L-R,ph=H-T-B;
  var X=function(x){return L+(x-o.x0)/(o.x1-o.x0)*pw},Y=function(y){return T+ph-(y-o.y0)/(o.y1-o.y0)*ph};
  var ink=css('--ink'),mu=css('--muted'),ln=css('--line');
@@ -1099,7 +1148,7 @@ var uid=0;
 function build(box,ctrls,draw){
  var form=document.createElement('div');form.className='ctrls';var st={};
  ctrls.forEach(function(c){var id='c'+(uid++),lab=document.createElement('label');var type=c.num?'number':'range';
-  lab.innerHTML=c.l+(c.num?'':': <b></b>')+'<input id="'+id+'" type="'+type+'" min="'+c.min+'" max="'+c.max+'" step="'+c.s+'" value="'+c.v+'">';form.appendChild(lab);
+  lab.innerHTML=(window.HUB_T?HUB_T(c.l):c.l)+(c.num?'':': <b></b>')+'<input id="'+id+'" type="'+type+'" min="'+c.min+'" max="'+c.max+'" step="'+c.s+'" value="'+c.v+'">';form.appendChild(lab);
   var inp=$('input',lab),out=$('b',lab);st[c.k]=+c.v;if(out)out.textContent=c.v;
   inp.addEventListener('input',function(){st[c.k]=+inp.value;if(out)out.textContent=inp.value;go()})});
  var ch=document.createElement('div');ch.id='ch'+(uid++);var res=document.createElement('div');res.className='out';
@@ -1296,7 +1345,7 @@ var QUIZ={"t-ppf": [["An economy produces at a point inside its PPF. What does t
 /* Topic pages in three views (quick / detailed / sources), zoomable mind maps, Wikipedia notes, extra figures. */
 var NOTES=null,notesP=null;
 function loadNotes(){if(window.HUB_NOTES)NOTES=window.HUB_NOTES;if(NOTES)return Promise.resolve(NOTES);
- if(!notesP)notesP=(window.fetch?fetch('notes.json').then(function(r){if(!r.ok)throw 0;return r.json()}):Promise.reject(0)).then(function(j){NOTES=j;return j}).catch(function(){NOTES={};return NOTES});return notesP}
+ if(!notesP)notesP=(window.fetch?fetch('notes.json').then(function(r){if(!r.ok)throw 0;return r.json()}):Promise.reject(0)).then(function(j){return window.HUB_TNP?HUB_TNP(j):j}).then(function(j){NOTES=j;return j}).catch(function(){NOTES={};return NOTES});return notesP}
 var MODE='q';try{MODE=localStorage.getItem('hubMode')||'q'}catch(e){}
 function setMode(m){MODE=m;try{localStorage.setItem('hubMode',m)}catch(e){}}
 /* ---------- extra schematic figures for study guides without one ---------- */
@@ -1317,7 +1366,7 @@ function drawExtra(k,id){var f=FIGFOR[k],el=document.getElementById(id);if(f&&el
 /* ---------- interactive mind map: tap to expand, pinch / buttons to zoom, drag to move ---------- */
 function wrapTxt(t,n){var w=String(t).split(/\s+/),L=[],c='';w.forEach(function(x){if((c+' '+x).trim().length>n){if(c)L.push(c);c=x}else c=(c+' '+x).trim()});if(c)L.push(c);if(L.length>4){L=L.slice(0,4);L[3]+='…'}return L}
 function mmTree(el,root){var uid=0;
- (function walk(n,d,ci){n.id=uid++;n.d=d;n.ci=ci;n.open=d<1;(n.c||[]).forEach(function(k,i){walk(k,d+1,d===0?i:ci)})})(root,0,0);
+ (function walk(n,d,ci){if(window.HUB_T)n.t=HUB_T(n.t);n.id=uid++;n.d=d;n.ci=ci;n.open=d<1;(n.c||[]).forEach(function(k,i){walk(k,d+1,d===0?i:ci)})})(root,0,0);
  var TK=root.c||[],tot=0,acc=0;TK.forEach(function(k){k.wt=1+(k.c||[]).length;tot+=k.wt});TK.forEach(function(k){k.side=acc<tot/2?0:1;acc+=k.wt});
  el.innerHTML='<div class="mmz"><div class="mmbar"><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="fit">Fit</button><button type="button" data-a="all">Open all</button><button type="button" data-a="none">Close all</button></div><svg class="mmsvg" role="img" aria-label="Mind map of '+esc(root.t)+'"><g></g></svg></div><p class="note">Tap a branch to open or close it. Pinch, scroll or use + and − to zoom; drag to move around.</p>';
  var svg=el.querySelector('svg'),g=svg.querySelector('g'),tx=12,ty=12,sc=1,lay,COL=['--c1','--c2','--c3','--c4','--accent','--gold','--red'];
@@ -1497,6 +1546,7 @@ H:{env:0,resource:1,energy:2,climate:3,bdclim:4},
 I:{math:0,stats:0,ols:1,ts:1,panel:1,cross:1,spatial:1,impact:2,'t-did':2,iv:2,rd:2,psm:2,ml:3,io:3,cba:3,'t-gdp':4,'t-cpi':4,'t-debt':4,'t-gini':4},
 J:{classical:0,neoclass:0,austrian:0,newclass:0,supply:0,keynes:1,newk:1,postk:1,mmt:1,monetarism:2,endog:3,schump:3,marxian:4,'t-schools':'Comparing the schools'}};
 /* area mind map: theme branches, each holding its own topics; a topic not listed above goes to a separate branch so nothing is lost */
+if(window.HUB_TD){[GUIDES,AREAS,NAV,AOV,QUIZ,FIGS,FIGX,ATHEME].forEach(function(o){HUB_TD(o)})}
 function areaTree(a){var A=NAV[a],B=AOV[a][1].map(function(c){return {t:c[0],c:[]}}),M=ATHEME[a]||{};
  A.items.forEach(function(it){var g=GD[it.k],n={t:it.t,c:g?g.c.slice(0,4).map(function(x){return {t:x,leaf:1}}):[{t:it.s,leaf:1}]},i=M[it.k],b=typeof i==='number'?B[i]:null;
   if(!b){var nm=typeof i==='string'?i:'Other topics';b=B.filter(function(x){return x.t===nm})[0];if(!b){b={t:nm,c:[]};B.push(b)}}b.c.push(n)});
@@ -1524,7 +1574,7 @@ function renderTopic(k,sub){var T=topicInfo(k),a=T.area,g=T.g,gp=sect('gpage');l
  var credit=w?'<p class="credit">Notes adapted from the Wikipedia article <a href="'+w.u+'" target="_blank" rel="noopener">'+esc(w.n)+'</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, shortened for this hub.</p>':'';
  var head=function(extra,curTab,title){return crumb(cr.slice(0,extra.length?2:2).concat(extra.length?extra:[['',T.title]]))+'<p class="xcat">'+esc(AREAS[a])+(T.m?' · Full module':' · Study guide')+(levelOf(k)?' · '+levelOf(k):'')+'</p><h2 class="sec-h">'+esc(title)+'</h2>'+topicRow(k,curTab)+areaRow(a,k)};
  if(!sub){var fig=(g&&g.f&&FIGS[g.f]?'<h4>Figure</h4><div id="xfig'+k+'" class="xfig"></div><p class="note">'+FIGS[g.f].cap+'</p>':'')+(g?extraFig(k,'xf2'+k):'');
-  var intro=T.m?(($('#'+k+' .tb > p')||{}).textContent||''):g.s,ideas=T.m?'':'<h4>Key ideas</h4><ol>'+g.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ol>';
+  var intro=T.m?(($('#'+k+' .tb > p')||{}).textContent||'').replace(/^\s*ভূমিকা।\s*/,''):g.s,ideas=T.m?'':'<h4>Key ideas</h4><ol>'+g.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ol>';
   gp.innerHTML=head([],'',T.title)+
    '<div class="vbox">'+vidHTML(k)+'</div><h4>Overall concept</h4><p>'+esc(intro.replace(/^Introduction\.\s*/,''))+'</p>'+(w&&w.sec[0]?'<div class="wiki-intro">'+paras(w.sec[0])+credit+'</div>':'')+ideas+
    '<h4>Mind map</h4><div class="mmwrap"></div>'+fig+bdBlock(k,a)+
@@ -1584,13 +1634,13 @@ function fieldGrid(){return '<div id="fieldgrid"><button type="button" class="fo
  function onScroll(){var g=sect('fieldgrid'),home=sect('homebox')&&sect('homebox').style.display!=='none';var past=!home||!g||g.getBoundingClientRect().bottom<0;document.body.classList.toggle('gridup',!past);document.body.classList.toggle('onhome',home);document.body.classList.toggle('scrolled',window.scrollY>90);if(document.body.classList.contains('tabsopen')&&Math.abs(window.scrollY-y0)>60)document.body.classList.remove('tabsopen')}
  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('hashchange',function(){close();document.body.classList.remove('tabsopen');setTimeout(onScroll,0)});setTimeout(onScroll,0)})();
 /* ---------- books: index, book page, chapter or topic page; text is stored as {bn,en} in books.json and books/<slug>.json ---------- */
-var BOOKS=null,BOOK={},BLANG='bn';try{BLANG=localStorage.getItem('hubBookLang')==='en'?'en':'bn'}catch(e){}
+var BOOKS=null,BOOK={},BLANG='bn';try{BLANG=localStorage.getItem('hubBookLang')==='en'?'en':'bn'}catch(e){}try{var gl=localStorage.getItem('hubLang');if(gl==='bn'||gl==='en')BLANG=gl}catch(e){}
 var BL={books:{bn:'বই',en:'Books'},home:{bn:'হোম',en:'Home'},lead:{bn:'বইভিত্তিক স্বতন্ত্র অধ্যয়ন নোট, বাংলা ও ইংরেজিতে।',en:'Independent study notes on books, in Bangla and English.'},overview:{bn:'বইটি সম্পর্কে',en:'Overview'},who:{bn:'কারা পড়বেন',en:'Who should read it'},sum:{bn:'পুরো বইয়ের সারসংক্ষেপ',en:'Summary of the book'},chs:{bn:'অধ্যায়সূচি',en:'Chapters'},pages:{bn:'প্রকাশিত নোট',en:'Published notes'},terms:{bn:'মূল পরিভাষা',en:'Key terms'},rel:{bn:'হাবের সম্পর্কিত বিষয়',en:'Related topics in this hub'},src:{bn:'সূত্র ও লাইসেন্স',en:'Source and licence'},own:{bn:'এই অংশ নোট-লেখকের নিজস্ব মন্তব্য, বইয়ের বক্তব্য নয়।',en:"This section is the note writer's own comment, not the book's view."},fig:{bn:'তথ্যসূত্র',en:'Source for figures'},ch:{bn:'অধ্যায়',en:'Chapter'},pg:{bn:'পৃ.',en:'pp.'},load:{bn:'লোড হচ্ছে…',en:'Loading…'},err:{bn:'এই পাতা লোড করা গেল না। পরে আবার চেষ্টা করুন।',en:'This page could not be loaded. Please try again later.'}};
 function bt(o){return esc((o&&(o[BLANG]||o.en))||'')}
 function bUrl(u){return /^https:\/\//.test(u||'')?esc(u).replace(/"/g,'&quot;'):'#books'}
 function bNum(n){n=String(n);return BLANG==='bn'?n.replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]}):n}
 function bGet(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json()})}
-function bShow(html,h,fn){var gp=sect('gpage');gp.innerHTML='<div class="blang" role="group" aria-label="Language">'+[['bn','বাংলা'],['en','English']].map(function(l){return '<button type="button" lang="'+l[0]+'" data-l="'+l[0]+'" aria-pressed="'+(l[0]===BLANG)+'">'+l[1]+'</button>'}).join('')+'</div><div class="bookpg" lang="'+BLANG+'">'+html+'</div>';
+function bShow(html,h,fn){var gp=sect('gpage');gp.innerHTML='<div class="blang" role="group" aria-label="Language">'+[['bn','বাংলা'],['en','English']].map(function(l){return '<button type="button" lang="'+l[0]+'" data-l="'+l[0]+'" aria-pressed="'+(l[0]===BLANG)+'">'+l[1]+'</button>'}).join('')+'</div><div class="bookpg" data-notr lang="'+BLANG+'">'+html+'</div>';
  $$('.blang button',gp).forEach(function(b){b.onclick=function(){BLANG=b.dataset.l;try{localStorage.setItem('hubBookLang',BLANG)}catch(e){}(fn||renderBooks)(h);var n=$('.blang [data-l="'+BLANG+'"]');if(n)n.focus()}})}
 function bParts(s){return (s.p||[]).map(function(x){return '<p>'+bt(x)+'</p>'}).join('')+(s.l?'<ul>'+s.l.map(function(x){return '<li>'+bt(x)+'</li>'}).join('')+'</ul>':'')}
 function bFoot(B,P){var L=B.licence;return '<h4>'+bt(BL.src)+'</h4><p lang="en">'+(P?esc(P.source)+' <a href="'+bUrl(P.sourceUrl)+'" target="_blank" rel="noopener">'+esc(P.sourceUrl)+'</a>':esc(B.authors)+' ('+B.year+') '+esc(B.title.en)+'. '+esc(B.edition)+'. '+esc(B.publisher)+'. ISBN '+esc(B.isbn)+'. <a href="'+bUrl(B.doi)+'" target="_blank" rel="noopener">'+esc(B.doi)+'</a>')+'</p>'+(L?'<p class="credit"><span lang="en">'+esc(L.attribution)+' <a href="'+bUrl(L.url)+'" target="_blank" rel="noopener">'+esc(L.name)+'</a>.</span> '+bt(L.note)+'</p>':'')}
