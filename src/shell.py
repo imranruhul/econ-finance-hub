@@ -64,7 +64,7 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
 .tmenu{border:1px solid var(--line);background:var(--surface2);font-size:18px;cursor:pointer;padding:0 13px}
 .tabs a.on-tab{background:var(--brand);color:var(--bg);font-weight:600}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.chips.wrapc{flex-wrap:wrap;overflow:visible}
+.chips.wrapc{flex-wrap:wrap;overflow:visible}.chips.wrapc .chip{white-space:normal;max-width:100%;padding-block:6px}
 .chip{flex:none;scroll-snap-align:start;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
 .chip .lab{margin-left:6px;font-size:11px;padding:1px 6px;border-radius:999px;background:var(--surface2);color:var(--muted)}.chip.cur .lab{background:rgba(255,255,255,.25);color:#fff}.chip.cur{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .crumb{font-size:14px;color:var(--muted);margin:0 0 8px}.crumb a{color:var(--accent);text-decoration:none}
