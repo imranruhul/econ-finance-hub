@@ -23,11 +23,11 @@ function pager(a,k){var L=NAV[a].items,i=-1;L.forEach(function(it,j){if(it.k===k
 /* ---------- level 1: subject area landing ---------- */
 function renderArea(a){var A=NAV[a],O=AOV[a];lastArea=a;var mods=A.items.filter(function(i){return i.m}).length;
  sect('areapage').innerHTML=crumb([['#home','Home'],['',A.t]])+'<h2 class="sec-h">'+esc(A.t)+'</h2>'+
- '<p class="lead">'+esc(A.d)+' '+A.items.length+' topics'+(mods?', including '+mods+' full module'+(mods>1?'s':'')+' with interactive labs':'')+'.</p>'+(a==='J'?'<p><a class="bigbtn" href="#paths-p0">Follow the FEEM companion path</a></p>':'')+
+ '<p class="lead">'+esc(A.d)+' '+A.items.length+' topics'+(mods?', including '+mods+' full module'+(mods>1?'s':'')+' with interactive labs':'')+'.</p>'+(a==='C'?'<p><a class="bigbtn" href="#paths-p0">Follow the FEEM companion path</a></p>':'')+
  '<h4>Overall concept</h4>'+O[0].map(function(p){return '<p>'+esc(p)+'</p>'}).join('')+
  '<h4>Main components</h4><ul class="comp">'+O[1].map(function(c){return '<li><b>'+esc(c[0])+':</b> '+esc(c[1])+'</li>'}).join('')+'</ul>'+
  '<h4>Mind map of this area</h4><div class="mmwrap"></div>'+
- '<h4>Choose a topic</h4><div class="icards">'+A.items.map(function(it){return '<a class="icard" href="'+itemHref(it)+'"><span class="ty">'+(it.m?'Full module · interactive lab · quiz':'Study guide · notes · mind map')+'</span><h3>'+esc(it.t)+'</h3><p>'+esc(it.s)+'</p><span class="go">Open topic →</span></a>'}).join('')+'</div>';
+ '<h4>Choose a topic</h4>'+bdToggle()+'<div class="icards">'+A.items.filter(function(it){return !BDONLY||it.bd}).map(function(it){return '<a class="icard" href="'+itemHref(it)+'"><span class="ty">'+(it.m?'Full module · interactive lab · quiz':'Study guide · notes · mind map')+'</span><h3>'+esc(it.t)+'</h3><p>'+esc(it.s)+'</p>'+(it.bd?'<span class="bdtag">Bangladesh</span>':'')+'<span class="go">Open topic →</span></a>'}).join('')+'</div>';bindBd(function(){renderArea(a)});
  mmTree($('#areapage .mmwrap'),{t:A.t.replace(/^[A-J]\. /,''),c:O[1].map(function(c){return {t:c[0],c:[{t:c[1],leaf:1}]}}).concat([{t:'All topics ('+A.items.length+')',c:A.items.map(function(it){var g=GD[it.k];return {t:it.t,c:g?g.c.slice(0,4).map(function(x){return {t:x,leaf:1}}):[{t:it.s,leaf:1}]}})}])})}
 /* ---------- level 2 and deeper: topic, component, sub-component ---------- */
 function topicInfo(k){var m=k.indexOf('t-')===0,g=GD[k];return {m:m,g:g,title:m?$('#'+k+' h3').textContent:g.t,href:'#'+(m?k:'x-'+k),area:areaOf(k)||(g&&g.a)}}
@@ -47,7 +47,7 @@ function renderTopic(k,sub){var T=topicInfo(k),a=T.area,g=T.g,gp=sect('gpage');l
   var intro=T.m?(($('#'+k+' .tb > p')||{}).textContent||''):g.s,ideas=T.m?'':'<h4>Key ideas</h4><ol>'+g.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ol>';
   gp.innerHTML=head([],'',T.title)+
    '<div class="vbox">'+vidHTML(k)+'</div><h4>Overall concept</h4><p>'+esc(intro.replace(/^Introduction\.\s*/,''))+'</p>'+(w&&w.sec[0]?'<div class="wiki-intro">'+paras(w.sec[0])+credit+'</div>':'')+ideas+
-   '<h4>Mind map</h4><div class="mmwrap"></div>'+fig+(g&&g.b?'<h4>Bangladesh context</h4><p>'+esc(g.b)+'</p>':'')+
+   '<h4>Mind map</h4><div class="mmwrap"></div>'+fig+bdBlock(k,a)+
    (T.m?'<p><a class="bigbtn" href="'+T.href+'-mod">Open the full module with its interactive lab →</a></p>':'')+
    (w&&w.sec.length>1?'<h4>Components of this topic</h4><p class="note">Pick a component for its own page, or use the row of tabs above.</p>'+compCards(function(i){return T.href+'-s'+i},w.sec,1):'')+'<div id="morev"></div>'+endBox(k)+pager(a,k);store.set('last',k);moreVideos(k);
   if(g){drawGuideFig(k);drawExtra(k,'xf2'+k)}mmTree($('#gpage .mmwrap'),T.m?moduleTree(k):guideTree(k));return true}
@@ -79,7 +79,9 @@ function route(){var h=decodeURIComponent(location.hash.slice(1));pageMode=false
  else if(h==='learn'){showOnly(['learn']);setTab('learn')}
  else if(h==='videos'){renderVideos();showOnly([h]);setTab(h)}
  else if(h==='progress'){renderProgress();showOnly([h]);setTab(h)}
+ else if(h==='books'||h.indexOf('book-')===0){renderBooks(h);showOnly(['gpage']);setTab('books')}
  else if(h==='more'){renderMore();showOnly([h]);setTab(h)}
+ else if(h==='bangladesh'){renderBd();showOnly(['areapage']);setTab(h)}
  else if(/^area-[A-J]$/.test(h)){renderArea(h.slice(5));showOnly(['areapage']);setTab(h)}
  else if(m&&m[2]==='mod'&&renderModule(m[1])){pageMode=true;showOnly(['topics']);setTab('area-'+lastArea)}
  else if(m&&m[2]!=='mod'&&(GD[m[1].slice(2)]&&m[1].indexOf('x-')===0||m[1].indexOf('t-')===0&&sect(m[1]))&&renderTopic(m[1].indexOf('x-')===0?m[1].slice(2):m[1],m[2]||'')){showOnly(['gpage']);setTab('area-'+lastArea)}
@@ -100,7 +102,7 @@ function closeBrowse(){var b=sect('browse');if(b&&b.classList.contains('open')){
 function filterBrowse(q){var h=searchAll(q);sect('bres').innerHTML=h;sect('ball').hidden=!!h}
 (function(){var b=sect('browse');b.innerHTML='<div class="bhead"><strong>Search and browse</strong><button type="button" id="bclose" aria-label="Close menu">✕</button></div><input id="bq" type="search" placeholder="Search topics, terms, videos, sources" aria-label="Search the hub"><div id="bres" class="sres"></div><div id="ball">'+
  Object.keys(NAV).map(function(a){var A=NAV[a];return '<details><summary>'+esc(A.t)+' <span>'+A.items.length+'</span></summary><ul><li><a href="#area-'+a+'"><b>Open the '+esc(A.short)+' page</b></a></li>'+A.items.map(function(it){return '<li><a href="'+itemHref(it)+'">'+esc(it.t)+(it.m?' <em>module</em>':'')+'</a></li>'}).join('')+'</ul></details>'}).join('')+
- '<ul class="bmore"><li><a href="#glossary">Glossary</a></li><li><a href="#library">Library</a></li><li><a href="#paths">Learning paths</a></li><li><a href="#reading">My reading list</a></li><li><a href="#progress">My progress</a></li><li><a href="#videos">Video library</a></li><li><a href="#guide">About and roadmap</a></li></ul></div>';
+ '<ul class="bmore"><li><a href="#books">Books</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#library">Library</a></li><li><a href="#paths">Learning paths</a></li><li><a href="#reading">My reading list</a></li><li><a href="#progress">My progress</a></li><li><a href="#videos">Video library</a></li><li><a href="#guide">About and roadmap</a></li></ul></div>';
  sect('bclose').onclick=closeBrowse;sect('bq').addEventListener('input',function(){filterBrowse(this.value)});
  $$('.browse-btn').forEach(function(x){x.addEventListener('click',openBrowse)});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeBrowse()});

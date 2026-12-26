@@ -54,7 +54,7 @@ function mmTree(el,root){var uid=0;
  draw();fit()}
 function cutTxt(t,n){t=String(t);return t.length<=n?t:t.slice(0,n).replace(/\s+\S*$/,'')+'…'}
 function guideTree(k){var g=GD[k],w=NOTES&&NOTES[k],c=[{t:'Key ideas',c:g.c.map(function(x){return {t:x,leaf:1}})}];
- if(g.b)c.push({t:'Bangladesh context',c:[{t:cutTxt(g.b,160),leaf:1}]});
+ if(g.b)c.push({t:'Bangladesh in practice',c:[{t:cutTxt(g.b,160),leaf:1}]});
  if(w&&w.mm)w.mm.forEach(function(b){c.push(b)});
  c.push({t:'Foundational reading',c:g.r.slice(0,5).map(function(r){return {t:cutTxt(r,90),leaf:1}})});
  return {t:g.t.replace(/^Bangladesh: /,''),c:c}}

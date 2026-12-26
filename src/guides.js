@@ -1,5 +1,5 @@
 /* ---------- study guides, mind maps, figures ---------- */
-var AREAS={A:'A · Foundations',B:'B · Fields & Branches',C:'C · Macroeconomic Analysis',D:'D · Finance',E:'E · Schools of Thought',F:'F · Quantitative Methods',G:'G · Indicators & Data',H:'H · Bangladesh Economy',I:'I · International & Global',J:'J · Ministry of Finance'};
+var AREAS={"A": "A · Foundations & Micro", "B": "B · Macro & Growth", "C": "C · Public Finance", "D": "D · Money & Banking", "E": "E · Finance & Markets", "F": "F · International & Trade", "G": "G · Development & Welfare", "H": "H · Environment & Climate", "I": "I · Methods & Data", "J": "J · Ideas & History"};
 var GD={};GUIDES.forEach(function(g){GD[g.k]=g});
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function wrapTxt(s,n){var w=s.split(' '),L=[],c='';w.forEach(function(x){if((c+' '+x).trim().length>n&&c){L.push(c);c=x}else c=(c+' '+x).trim()});if(c)L.push(c);return L.slice(0,3)}
@@ -44,8 +44,8 @@ function links(t,a){var q=encodeURIComponent(t.replace(/^Bangladesh: /,'Banglade
  ['IMF publications','https://www.google.com/search?q=site%3Aimf.org+'+q],
  ['World Bank Open Knowledge','https://www.google.com/search?q=site%3Aopenknowledge.worldbank.org+'+q],
  ['YouTube: MIT OCW, Khan, MRU lectures','https://www.youtube.com/results?search_query='+q+'+economics+lecture']];
- if(a==='D'||a==='G')L.splice(2,0,['Investopedia','https://www.investopedia.com/search?q='+q]);
- if(a==='H')L.unshift(['Bangladesh Bank, BBS and Finance Division','https://www.google.com/search?q=%28site%3Abb.org.bd+OR+site%3Abbs.gov.bd+OR+site%3Amof.gov.bd%29+'+encodeURIComponent(t.replace(/^Bangladesh: /,''))]);
+ if(a==='D'||a==='E')L.splice(2,0,['Investopedia','https://www.investopedia.com/search?q='+q]);
+ if(/^Bangladesh/.test(t)||a==='C')L.unshift(['Bangladesh Bank, BBS and Finance Division','https://www.google.com/search?q=%28site%3Abb.org.bd+OR+site%3Abbs.gov.bd+OR+site%3Amof.gov.bd%29+'+encodeURIComponent(t.replace(/^Bangladesh: /,''))]);
  return '<ul class="xl-links">'+L.map(function(l){return '<li><a target="_blank" rel="noopener" href="'+l[1]+'">'+l[0]+'</a></li>'}).join('')+'</ul>'}
 /* study guide page body (rendered by the router into #gpage) */
 function guideHTML(k){var g=GD[k];if(!g)return '';
