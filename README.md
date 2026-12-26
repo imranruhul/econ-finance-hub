@@ -6,6 +6,8 @@ An interactive learning site for economics and finance: 19 full modules at three
 
 The site is `index.html` plus its app icons and `manifest.webmanifest`. It needs no server code and no paid services.
 
+Developed by **Imran Ruhul**. © 2026 Imran Ruhul. All rights reserved for the original content; external resources belong to their publishers and are linked with attribution.
+
 ## Files
 
 | Path | What it is |
@@ -116,3 +118,7 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - The Books list shows each book's cover small; each book page shows it full size with its source under it.
 - Cover files are in `images/books/<slug>.jpg`; `books.json` gives each book a `cover` entry (`f` file, `w`/`h` size, `src` and `u` for the source). `cover: null` shows a plain placeholder with the title's initials.
 - Sources: Open Library Covers (looked up by ISBN) for nine books; the LSE Press book page for *The London Consensus*. No cover was found for *Behavioural Economics* (Bleichrodt).
+
+## Developer credit (Dec 26)
+- The footer on every page now shows "Developed by Imran Ruhul · © 2026 Imran Ruhul. All rights reserved." (Bangla text in `bn.json`).
+- `index.html` also has `author` and `copyright` meta tags for Imran Ruhul.
