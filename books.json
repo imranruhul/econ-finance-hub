@@ -113,6 +113,25 @@
    "licence": null,
    "file": "books/macroeconomics-in-emerging-markets.json",
    "pages": 12
+  },
+  {
+   "slug": "econometric-analysis-of-panel-data",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "প্যানেল উপাত্তের অর্থমিতিক বিশ্লেষণ",
+    "en": "Econometric Analysis of Panel Data"
+   },
+   "authors": "Badi H. Baltagi",
+   "year": 2021,
+   "publisher": "Springer, Cham",
+   "field": {
+    "bn": "অর্থমিতি",
+    "en": "Econometrics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/econometric-analysis-of-panel-data.json",
+   "pages": 12
   }
  ]
 }
