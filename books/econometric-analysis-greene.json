@@ -1,0 +1,2943 @@
+{
+ "slug": "econometric-analysis-greene",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "অর্থমিতিক বিশ্লেষণ",
+  "en": "Econometric Analysis"
+ },
+ "authors": "William H. Greene",
+ "year": 2018,
+ "edition": "8th edition",
+ "publisher": "Pearson, New York",
+ "isbn": "978-0-13-446136-6",
+ "doi": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "অর্থমিতির স্নাতকোত্তর পর্যায়ের প্রধান পাঠ্যবইগুলোর একটি এটি। উইলিয়াম গ্রিন শুরু করেন রৈখিক নির্ভরণ মডেল দিয়ে। তারপর একে একে দেখান, এর আরামদায়ক অনুমানগুলো ভাঙলে কী হয়। বিস্তার অসম হতে পারে, কারণ জট পাকাতে পারে, একই মানুষকে বছরের পর বছর দেখা হতে পারে, ফল হতে পারে হ্যাঁ বা না, আর তথ্য বাদ পড়তে পারে নিয়মের কারণে। প্রতিটি সমস্যার জন্য তিনি দেন একটি মডেল, হিসাবের পদ্ধতি, যাচাই ও বাস্তব প্রয়োগ।",
+   "en": "This is one of the standard graduate textbooks of econometrics. William Greene starts with the linear regression model and asks what happens each time one of its comfortable assumptions fails. The spread may be uneven, causes may be tangled, people may be followed for years, outcomes may be yes or no, and data may be missing by rule. For each problem he gives a model, a way to estimate it, tests and a real application."
+  },
+  {
+   "bn": "অষ্টম সংস্করণে পাঁচ ভাগে ২১টি অধ্যায়। এই নোটে সেগুলো ১৩টি বিষয়ে সাজানো, সহজ ভাষায় ও নতুন উদাহরণে। ক্রম বইয়ের মতোই, তবে প্রমাণের জন্য মূল বই দেখতে হবে। উদ্দেশ্য হলো কোন পদ্ধতি কখন কাজে লাগে আর কখন ঠকায়, তা বোঝা।",
+   "en": "The eighth edition has 21 chapters in five parts. These notes group them into 13 topics, in plain words and with new examples. They keep the book's order and leave the proofs to the book. The aim is to see when each method helps and when it misleads."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "অর্থনীতির স্নাতকোত্তর ও পিএইচডি শিক্ষার্থী, খানা বা প্রতিষ্ঠান জরিপ নিয়ে কাজ করা গবেষক, আর যেসব কর্মকর্তাকে পরিসংখ্যানভিত্তিক গবেষণা বিচার করতে হয়। মূল বইয়ের জন্য ম্যাট্রিক্স বীজগণিত, ক্যালকুলাস ও প্রাথমিক পরিসংখ্যান জানা চাই। এই নোটের জন্য তা লাগে না, তাই আগে এটি পড়ে নেওয়া যায়। যাঁরা গবেষণা করেন না, শুধু পড়েন, তাঁরাও এতে উপকার পাবেন।",
+  "en": "Master's and doctoral students of economics, researchers who work with household or firm surveys, and officials who must judge statistical studies. The book itself needs matrix algebra, calculus and basic statistics. These notes do not, so they can be read first. People who only read research and never produce it should gain as well."
+ },
+ "summary": [
+  {
+   "bn": "অর্থমিতি এমন তথ্য থেকে অর্থনীতিকে বুঝতে চায়, যে তথ্য কেউ পরীক্ষার জন্য সাজায়নি। গ্রিনের উত্তর হলো একটি মডেল লেখা, তার অনুমান পরিষ্কার করে বলা, আর তথ্য যতটা দেয় ততটা যাচাই করা। ভিত্তি হলো রৈখিক মডেল। এটি সরল, কিন্তু ঢালের অর্থ থাকে শুধু তখনই, যখন বাদ পড়া কারণগুলো মডেলের চলকের সঙ্গে সম্পর্কহীন। সম্পর্ক থাকলে কী করতে হবে, বইয়ের বড় অংশ জুড়ে সেই আলোচনা।",
+   "en": "Econometrics tries to learn about the economy from data that nobody designed. Greene's answer is to write down a model, say clearly what it assumes, and test it as far as the data allow. The linear model is the base. It is simple, but each slope means something only if the forces left out are unrelated to those put in. Much of the book is about what to do when they are related."
+  },
+  {
+   "bn": "বইয়ের প্রথম ভাগ এই মডেল গড়ে, তার অনিশ্চয়তা মাপে, আর লগ, ডামি চলক ও বক্ররেখা দিয়ে তাকে বাড়ায়। পার্থক্যের পার্থক্য ও নির্ভরণ বিচ্ছিন্নতা দেখায়, তুলনার দলটি খাঁটি হলে সরল একটি সমীকরণ দিয়েও নীতির মূল্যায়ন করা যায়।",
+   "en": "The first part of the book builds this model, measures its uncertainty and stretches it with logs, dummy variables and curves. Difference in differences and regression discontinuity show how a simple equation can evaluate a policy, if the comparison group is honest."
+  },
+  {
+   "bn": "এরপর আসে ভাঙনের গল্প। কারণ জট পাকালে সহায়ক চলক তা ছাড়াতে পারে, তবে পেছনে ভালো যুক্তি চাই। বিস্তার অসম হলে দৃঢ় আদর্শ ত্রুটি সিদ্ধান্তকে রক্ষা করে। কয়েকটি ফল একসঙ্গে ঠিক হলে সমীকরণগুলোও একসঙ্গে দেখতে হয়। একই এককে বারবার দেখা গেলে প্যানেল পদ্ধতি এমন স্থায়ী বৈশিষ্ট্যও সরাতে পারে, যা কেউ মাপেনি।",
+   "en": "Then come the failures. When causes are tangled, instrumental variables can separate them, but only with a good argument. When spread is uneven, robust standard errors protect the conclusions. When several outcomes are settled together, their equations must be studied together. When the same units are seen many times, panel methods can remove lasting traits that nobody measured."
+  },
+  {
+   "bn": "মাঝের ভাগ জানায়, প্রাক্কলন কীভাবে তৈরি হয়। সর্বোচ্চ সম্ভাব্যতা তথ্যের পুরো বর্ণনা ধরে নেয়, বিনিময়ে দেয় নির্ভুলতা। মোমেন্ট পদ্ধতি ধরে নেয় কম। সিমুলেশন ও বেইজীয় পদ্ধতি কঠিন মডেলকেও কাজের উপযোগী করে, আর বড় নমুনায় সাধারণত ধ্রুপদি উত্তরের সঙ্গে মিলে যায়।",
+   "en": "The middle part explains how estimates are produced. Maximum likelihood assumes a full description of the data and rewards it with precision. The method of moments assumes less. Simulation and Bayesian methods make hard models workable, and in large samples they usually agree with the classical answers."
+  },
+  {
+   "bn": "শেষের দিকের অধ্যায়গুলো বাছাই, গণনা ও অসম্পূর্ণ তথ্য নিয়ে। এখানে সহগ আর প্রভাব এক নয়, পাঠককে জানতে চাইতে হয় সম্ভাবনার বদল। নমুনায় কে আছে তার চেয়ে কে নেই, তা বেশি জরুরি হতে পারে।",
+   "en": "The later chapters turn to choices, counts and incomplete data. Here a coefficient is no longer an effect, and the reader must ask for changes in probability. Who is missing from the sample can matter more than who is in it."
+  },
+  {
+   "bn": "শেষ অধ্যায় দুটি স্মৃতিধর তথ্য নিয়ে। দুটি সারি কোনো কারণ ছাড়াই একসঙ্গে বাড়তে পারে, আবার সত্যিকারের দীর্ঘমেয়াদি বাঁধনেও বাঁধা থাকতে পারে। কোনটি ঠিক, তা বুঝতে বিশেষ যাচাই লাগে। প্রথম ধরনের সম্পর্কের ওপর দাঁড়ানো পূর্বাভাস কাকতাল ফুরোলেই ভেঙে পড়ে।",
+   "en": "The last chapters treat data with memory. Two series can rise together for no reason at all, or be bound by a true long-run link, and special tests help to tell which. Forecasts built on the first kind fail as soon as the accident ends."
+  },
+  {
+   "bn": "পুরো বইয়ে একটি শিক্ষা বারবার ফিরে আসে। দুর্বল প্রশ্ন বা দুর্বল তুলনাকে উন্নত সূত্র উদ্ধার করতে পারে না। আগে চাই গবেষকের বিচারবুদ্ধি। শুধু এটুকু মনে রাখলেও কী কাজ করে আর কী করে না, এমন দাবি করা যেকোনো গবেষণাকে পাঠক আরও ধারালো প্রশ্ন করতে পারবেন।",
+   "en": "One lesson runs through the whole book. Better formulas cannot rescue a poor question or a poor comparison. The analyst's judgement comes first. A reader who remembers only this will already ask sharper questions of any study that claims to show what works."
+  }
+ ],
+ "summarySource": {
+  "bn": "২১টি অধ্যায়ের মূল পাঠ (পৃ. ১–১০৫৩) অবলম্বনে লেখা। অনুশীলনী, গ্রন্থপঞ্জি ও অনলাইন পরিশিষ্ট ব্যবহার করা হয়নি। বইটির সর্বস্বত্ব সংরক্ষিত (© ২০১৮ Pearson Education, Inc.), তাই বইয়ের নিজস্ব পাঠ, সারণি ও চিত্র এখানে দেওয়া হয়নি।",
+  "en": "Based on the main text of all 21 chapters (pp. 1–1053). The exercises, the reference list and the online appendices were not used. The book is under full copyright (© 2018 Pearson Education, Inc.), so its own text, tables and figures are not reproduced."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "অর্থমিতি",
+    "en": "Econometrics"
+   },
+   "authors": "William H. Greene",
+   "startPage": 1,
+   "page": "linear-model-and-least-squares"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "রৈখিক নির্ভরণ মডেল",
+    "en": "The Linear Regression Model"
+   },
+   "authors": "William H. Greene",
+   "startPage": 12,
+   "page": "linear-model-and-least-squares"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "ন্যূনতম বর্গ নির্ভরণ",
+    "en": "Least Squares Regression"
+   },
+   "authors": "William H. Greene",
+   "startPage": 28,
+   "page": "linear-model-and-least-squares"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "ন্যূনতম বর্গে নির্ভরণ মডেলের প্রাক্কলন",
+    "en": "Estimating the Regression Model by Least Squares"
+   },
+   "authors": "William H. Greene",
+   "startPage": 54,
+   "page": "inference-testing-and-model-choice"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "অনুকল্প যাচাই ও মডেল বাছাই",
+    "en": "Hypothesis Tests and Model Selection"
+   },
+   "authors": "William H. Greene",
+   "startPage": 113,
+   "page": "inference-testing-and-model-choice"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "ফাংশনের রূপ, পার্থক্যের পার্থক্য ও কাঠামোগত পরিবর্তন",
+    "en": "Functional Form, Difference in Differences, and Structural Change"
+   },
+   "authors": "William H. Greene",
+   "startPage": 153,
+   "page": "difference-in-differences-and-structural-change"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "অরৈখিক, আধা-পরামিতিক ও অপরামিতিক নির্ভরণ মডেল",
+    "en": "Nonlinear, Semiparametric, and Nonparametric Regression Models"
+   },
+   "authors": "William H. Greene",
+   "startPage": 202,
+   "page": "nonlinear-quantile-and-nonparametric-regression"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "অন্তর্জাততা ও সহায়ক চলকে প্রাক্কলন",
+    "en": "Endogeneity and Instrumental Variable Estimation"
+   },
+   "authors": "William H. Greene",
+   "startPage": 242,
+   "page": "endogeneity-and-instrumental-variables"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "সাধারণীকৃত নির্ভরণ মডেল ও অসম বিস্তার",
+    "en": "The Generalized Regression Model and Heteroscedasticity"
+   },
+   "authors": "William H. Greene",
+   "startPage": 297,
+   "page": "heteroscedasticity-and-systems-of-equations"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "নির্ভরণ সমীকরণের ব্যবস্থা",
+    "en": "Systems of Regression Equations"
+   },
+   "authors": "William H. Greene",
+   "startPage": 326,
+   "page": "heteroscedasticity-and-systems-of-equations"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "প্যানেল তথ্যের মডেল",
+    "en": "Models for Panel Data"
+   },
+   "authors": "William H. Greene",
+   "startPage": 373,
+   "page": "panel-data-models"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "অর্থমিতিতে প্রাক্কলনের কাঠামো",
+    "en": "Estimation Frameworks in Econometrics"
+   },
+   "authors": "William H. Greene",
+   "startPage": 465,
+   "page": "maximum-likelihood-and-gmm"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "ন্যূনতম দূরত্ব প্রাক্কলন ও সাধারণীকৃত মোমেন্ট পদ্ধতি",
+    "en": "Minimum Distance Estimation and the Generalized Method of Moments"
+   },
+   "authors": "William H. Greene",
+   "startPage": 488,
+   "page": "maximum-likelihood-and-gmm"
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "সর্বোচ্চ সম্ভাব্যতা প্রাক্কলন",
+    "en": "Maximum Likelihood Estimation"
+   },
+   "authors": "William H. Greene",
+   "startPage": 537,
+   "page": "maximum-likelihood-and-gmm"
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "সিমুলেশনভিত্তিক প্রাক্কলন ও অনুমিতি এবং দৈব পরামিতি মডেল",
+    "en": "Simulation-Based Estimation and Inference and Random Parameter Models"
+   },
+   "authors": "William H. Greene",
+   "startPage": 641,
+   "page": "simulation-and-bayesian-estimation"
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "বেইজীয় প্রাক্কলন ও অনুমিতি",
+    "en": "Bayesian Estimation and Inference"
+   },
+   "authors": "William H. Greene",
+   "startPage": 694,
+   "page": "simulation-and-bayesian-estimation"
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "দ্বিমান ফল ও বিচ্ছিন্ন বাছাই",
+    "en": "Binary Outcomes and Discrete Choices"
+   },
+   "authors": "William H. Greene",
+   "startPage": 725,
+   "page": "binary-choice-models"
+  },
+  {
+   "n": 18,
+   "title": {
+    "bn": "বহুমুখী বাছাই ও ঘটনার গণনা",
+    "en": "Multinomial Choices and Event Counts"
+   },
+   "authors": "William H. Greene",
+   "startPage": 826,
+   "page": "multinomial-choice-and-counts"
+  },
+  {
+   "n": 19,
+   "title": {
+    "bn": "সীমিত নির্ভরশীল চলক: ছাঁটাই, সীমাবদ্ধতা ও নমুনা বাছাই",
+    "en": "Limited Dependent Variables: Truncation, Censoring, and Sample Selection"
+   },
+   "authors": "William H. Greene",
+   "startPage": 918,
+   "page": "censoring-selection-and-duration"
+  },
+  {
+   "n": 20,
+   "title": {
+    "bn": "ধারাবাহিক সহসম্পর্ক",
+    "en": "Serial Correlation"
+   },
+   "authors": "William H. Greene",
+   "startPage": 981,
+   "page": "time-series-and-nonstationary-data"
+  },
+  {
+   "n": 21,
+   "title": {
+    "bn": "অস্থিত তথ্য",
+    "en": "Nonstationary Data"
+   },
+   "authors": "William H. Greene",
+   "startPage": 1022,
+   "page": "time-series-and-nonstationary-data"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "linear-model-and-least-squares",
+   "type": "topic",
+   "title": {
+    "bn": "রৈখিক মডেল ও ন্যূনতম বর্গ পদ্ধতি",
+    "en": "The linear model and least squares"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "1–53",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অর্থমিতি (econometrics) তিনটি জিনিসকে এক করে: অর্থনৈতিক তত্ত্ব, গণিত ও পরিসংখ্যান। বইয়ের শুরুতেই আছে রাগনার ফ্রিশের কথা: তিনটিই দরকার, কিন্তু একা কোনোটিই যথেষ্ট নয় (পৃ. ১)। বড় তথ্যভান্ডার এসেও এই সত্য বদলায়নি। তত্ত্ব ছাড়া কম্পিউটার ধরন খুঁজে পায়, কিন্তু তার অর্থ বলতে পারে না (পৃ. ২)।",
+       "en": "Econometrics joins three things: economic theory, mathematics and statistics. Ragnar Frisch, whose view opens the book, held that each is needed and that none is enough alone (p. 1). Large data sets have not changed this. Without a theory, a computer can find patterns but cannot say what they mean (p. 2)."
+      },
+      {
+       "bn": "মূল হাতিয়ারটি হলো রৈখিক নির্ভরণ মডেল (linear regression model)। কয়েকটি চলকের সঙ্গে আরেকটি চলকের গড় কীভাবে বদলায়, এটি তা দেখায়। তালিকার চলকগুলো যা ব্যাখ্যা করতে পারে না, তা যায় বিচ্যুতি পদে (disturbance): বাদ পড়া প্রভাব, মাপের ভুল আর নিছক দৈবঘটনা (পৃ. ১২–১৪)।",
+       "en": "The basic tool is the linear regression model. It describes how the average of one variable moves with several others. What the listed variables do not explain goes into a disturbance: omitted influences, errors of measurement and pure chance (pp. 12–14)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মডেলটি ছয়টি অনুমানের ওপর দাঁড়িয়ে (পৃ. ১৭)। সম্পর্কটি পরামিতির দিক থেকে রৈখিক। কোনো ব্যাখ্যামূলক চলক অন্যগুলোর হুবহু নকল নয়। বিচ্যুতির সঙ্গে ব্যাখ্যামূলক চলকের কোনো সম্পর্ক নেই। বিচ্যুতির বিস্তার সব জায়গায় সমান, আর একটি পর্যবেক্ষণের বিচ্যুতি দেখে আরেকটির বিচ্যুতি আন্দাজ করা যায় না। শেষ দুটি অনুমান তথ্যের উৎস আর স্বাভাবিক বণ্টন নিয়ে। প্রায়োগিক কাজে সবচেয়ে বেশি ভার বহন করে তৃতীয়টি, অর্থাৎ বহির্জাততা (exogeneity)। স্বাভাবিক বণ্টন ধরে নিলে সুবিধা হয়, তবে তা অপরিহার্য নয় (পৃ. ২৫–২৬)।",
+       "en": "The model rests on six assumptions (p. 17). The relation is linear in its parameters. No explanatory variable is an exact copy of the others. The disturbance has nothing to do with the explanatory variables. Its spread is constant and one observation's disturbance does not predict another's. The last two concern how the data arise and the normal distribution. The third, exogeneity, carries most of the weight in applied work; normality is convenient but not essential (pp. 25–26)."
+      },
+      {
+       "bn": "রৈখিক মানে মূল তথ্যে সোজা রেখা থাকতেই হবে, এমন নয়। দুই পাশের লগারিদম নিলেও মডেল রৈখিক থাকে। তখন ঢালটি হয় স্থিতিস্থাপকতা (elasticity), অর্থাৎ একটি জিনিস এক শতাংশ বদলালে অন্যটি কত শতাংশ বদলায় (পৃ. ১৮–১৯)।",
+       "en": "Linear does not mean a straight line in the raw data. Taking logarithms of both sides keeps the model linear and turns the slope into an elasticity, the percentage change in one thing for a one per cent change in another (pp. 18–19)."
+      },
+      {
+       "bn": "ন্যূনতম বর্গ পদ্ধতি (least squares) এমন রেখা বেছে নেয়, যাতে ভুলগুলোর বর্গের যোগফল সবচেয়ে কম হয় (পৃ. ২৯–৩০)। চলক কয়েকটি হলে প্রতিটি ঢাল দেখায়, বাকিগুলো স্থির রেখে একটির প্রভাব কত। একটি বিখ্যাত উপপাদ্য এর কৌশলটি বোঝায়: অন্য চলকগুলো যতটুকু ব্যাখ্যা করে, আগে দুই চলক থেকেই তা বাদ দিন, তারপর যা বাকি থাকে তার সম্পর্ক দেখুন (পৃ. ৩৬–৩৭)। এ কারণেই নতুন চলক ঢুকলে ঢালের মান, এমনকি চিহ্নও বদলে যেতে পারে (পৃ. ৩২)।",
+       "en": "Least squares picks the line that makes the sum of squared errors as small as possible (pp. 29–30). With several variables, each slope shows the effect of one while the others are held constant. A famous theorem explains how: first remove from both variables everything the other variables explain, then relate what is left (pp. 36–37). That is why a slope can change size, and even sign, when another variable enters (p. 32)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। পাঁচটি পরিবারের মাসিক আয় ২০, ৩০, ৪০, ৫০ ও ৬০ হাজার টাকা। তাদের খরচ ১৯, ২৬, ৩২, ৪০ ও ৪৩ হাজার। গড় আয় ৪০, গড় খরচ ৩২।",
+       "en": "These figures are invented. Five families have monthly incomes of 20, 30, 40, 50 and 60 thousand taka. They spend 19, 26, 32, 40 and 43 thousand. The average income is 40 and the average spending is 32."
+      },
+      {
+       "bn": "ন্যূনতম বর্গ পদ্ধতিতে ঢাল আসে ০.৬২, শুরুর মান ৭.২। অর্থাৎ আয় ১,০০০ টাকা বেশি হলে খরচ ৬২০ টাকা বেশি দেখা যায়। আয় ৪৫ হাজার হলে প্রত্যাশিত খরচ ৭.২ যোগ ০.৬২ গুণ ৪৫, অর্থাৎ ৩৫.১ হাজার। খরচের ওঠানামার প্রায় ৯৯ শতাংশ রেখাটি ব্যাখ্যা করে। শুনতে দারুণ, কিন্তু পাঁচটি বিন্দু দিয়ে বেশি কিছু প্রমাণ হয় না, আর পরিবারের আকার এখানে বাদ পড়েছে। বড় পরিবার যদি বেশি আয়ও করে, বেশি খরচও করে, তবে ওই ০.৬২-এর একাংশ আসলে পরিবারের আকারের প্রভাব।",
+       "en": "Least squares gives a slope of 0.62 and a starting value of 7.2. So an extra Tk 1,000 of income goes with Tk 620 more spending, and a family with 45 thousand is expected to spend 7.2 plus 0.62 times 45, or 35.1 thousand. The line explains almost 99 per cent of the variation. That sounds impressive, yet five points cannot prove much, and family size has been left out. If larger families both earn and spend more, part of the 0.62 belongs to family size."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "মডেল কতটা খাপ খেল, তা মাপব কীভাবে? অকেজো হলেও নতুন চলক যোগ করলে ব্যাখ্যার অংশ (R squared) কখনো কমে না (পৃ. ৪৫–৪৬)। জাতীয় কালীন সারিতে উঁচু মান খুব সাধারণ, অথচ খানা জরিপে ০.২ মানও নজর কাড়তে পারে (পৃ. ৪৮)।",
+       "en": "How should fit be judged? The share of variation explained never falls when a variable is added, however useless the variable (pp. 45–46). High values are routine in national time series, while in household surveys a value of 0.2 can be worth attention (p. 48)."
+      },
+      {
+       "bn": "আরও গভীর প্রশ্ন হলো, পরীক্ষাগার ছাড়া তত্ত্ব যাচাই করা যায় কি না। নোবেল কমিটির মতে, উত্তরটি দেন ত্রিগভে হাভেলমো: তত্ত্বকে সম্ভাবনার ভাষায় বলতে হবে, যাতে তথ্য তার বিপক্ষে সাক্ষ্য দিতে পারে। গ্রিনও মানেন, প্রমাণ কোনো মডেলের বিপক্ষে যেতে পারে, কিন্তু মডেলকে চূড়ান্তভাবে সত্য প্রমাণ করতে পারে না (পৃ. ৭)।",
+       "en": "A deeper question is whether theory can be tested without experiments. The Nobel committee credits Trygve Haavelmo with the answer that theories should be stated in terms of probability, so that data can speak against them. Greene agrees that evidence can weigh against a model but never confirm it (p. 7)."
+      }
+     ],
+     "src": {
+      "t": "Nobel Prize, 1989 economic sciences, press release",
+      "u": "https://www.nobelprize.org/prizes/economic-sciences/1989/press-release/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোনো ঢালে ভরসা করার আগে জিজ্ঞেস করুন, বিচ্যুতি পদে কী কী লুকিয়ে আছে।",
+       "en": "Ask what sits in the disturbance before trusting a slope."
+      },
+      {
+       "bn": "কে কত বেশি ওঠানামা ব্যাখ্যা করল, তা দিয়ে গবেষণার মান বিচার করবেন না।",
+       "en": "Do not rank studies by how much variation they explain."
+      },
+      {
+       "bn": "ঢালকে এমন এককে লিখুন, যা সিদ্ধান্তগ্রহীতা কাজে লাগাতে পারেন, যেমন টাকা বা শতাংশ।",
+       "en": "Report slopes in units that a decision-maker can use, such as taka or percentages."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালের খানা আয় ও ব্যয় জরিপে (HIES) পরিবারপ্রতি গড় মাসিক আয় ৩২,৪২২ টাকা, ভোগব্যয় ৩০,৬০৩ টাকা। ২০১৬ সালে তা ছিল ১৫,৯৮৮ ও ১৫,৪২০ টাকা।",
+       "en": "The household income and expenditure survey of 2022 puts average monthly household income at Tk 32,422 and consumption spending at Tk 30,603. In 2016 the figures were Tk 15,988 and Tk 15,420."
+      },
+      {
+       "bn": "খরচকে আয় দিয়ে ভাগ করে সেটিকেই আয়ের প্রভাব বলার লোভ হয়। আমার মতে, তা ভুল। গড় অনুপাত আর ঢাল এক নয়। আয় বাড়লে খরচ কতটা সাড়া দেয়, তা জানতে পরিবারভিত্তিক মূল তথ্য লাগবে, আর পরিবারের আকার, এলাকা ও সম্পদ স্থির রাখতে হবে।",
+       "en": "It is tempting to divide spending by income and call the result the effect of income. In my view that is a mistake. An average ratio is not a slope. To learn how spending responds, one needs the household records, with family size, location and assets held constant."
+      }
+     ],
+     "src": {
+      "t": "BBS, Household Income and Expenditure Survey 2022, final report",
+      "u": "https://file-khulna.portal.gov.bd/uploads/3eaa290c-fbed-454c-8f7d-3512306d5e45//659/23d/0c1/65923d0c15851326838909.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Royal Swedish Academy of Sciences (1989), press release on the prize to Trygve Haavelmo, NobelPrize.org.",
+       "en": "Royal Swedish Academy of Sciences (1989), press release on the prize to Trygve Haavelmo, NobelPrize.org."
+      },
+      {
+       "bn": "Royal Swedish Academy of Sciences (1969), prize summary for Ragnar Frisch and Jan Tinbergen, NobelPrize.org.",
+       "en": "Royal Swedish Academy of Sciences (1969), prize summary for Ragnar Frisch and Jan Tinbergen, NobelPrize.org."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report.",
+       "en": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "বিচ্যুতি পদ",
+      "en": "disturbance"
+     },
+     "meaning": {
+      "bn": "ফলের যে অংশ তালিকার চলকগুলো ব্যাখ্যা করতে পারে না।",
+      "en": "The part of the outcome that the listed variables do not explain."
+     }
+    },
+    {
+     "term": {
+      "bn": "বহির্জাততা",
+      "en": "exogeneity"
+     },
+     "meaning": {
+      "bn": "ব্যাখ্যামূলক চলক থেকে বিচ্যুতি সম্পর্কে কিছুই জানা যায় না।",
+      "en": "The explanatory variables carry no information about the disturbance."
+     }
+    },
+    {
+     "term": {
+      "bn": "ন্যূনতম বর্গ পদ্ধতি",
+      "en": "least squares"
+     },
+     "meaning": {
+      "bn": "ভুলের বর্গের যোগফল সবচেয়ে কম হয় এমন রেখা বাছাই।",
+      "en": "Choosing the line with the smallest sum of squared errors."
+     }
+    },
+    {
+     "term": {
+      "bn": "ব্যাখ্যার অংশ",
+      "en": "R squared"
+     },
+     "meaning": {
+      "bn": "ফলের মোট ওঠানামার যতটা অংশ মডেল ব্যাখ্যা করে।",
+      "en": "The share of variation in the outcome that the model accounts for."
+     }
+    }
+   ],
+   "related": [
+    "x-ols",
+    "x-stats",
+    "x-cross",
+    "x-math"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapters 1, 2, 3, pp. 1–53. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "inference-testing-and-model-choice",
+   "type": "topic",
+   "title": {
+    "bn": "অনুমিতি, যাচাই ও মডেল বাছাই",
+    "en": "Inference, testing and choosing a model"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "54–152",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "একটি নমুনা থেকে নির্ভরণ একটি সংখ্যা দেয়। আরেকটি নমুনা নিলে সংখ্যাটি হতো অন্য রকম। আমাদের সংখ্যা সত্য থেকে কত দূরে থাকতে পারে, তা বলার কাজটিই অনুমিতি (inference)। প্রাক্কলকের কাছে এখানে তিনটি প্রশ্ন: গড়ে তা ঠিক কি না, নমুনা বড় হলে তা সত্যের কাছে গিয়ে থামে কি না, আর তা কতটা ছড়ায় (পৃ. ৫৫–৬৭)?",
+       "en": "A regression gives one number from one sample. Another sample would give another number. Inference is the work of saying how far our number may lie from the truth. It asks three things of an estimator: is it right on average, does it settle on the truth as the sample grows, and how widely does it scatter (pp. 55–67)?"
+      },
+      {
+       "bn": "যাচাইও (hypothesis testing) একই তথ্য ব্যবহার করে, তবে সিদ্ধান্ত নিতে। আমরা একটি শর্ত বলি, যেমন এই নীতির কোনো প্রভাব নেই। তারপর দেখি, তথ্য এর সঙ্গে সাংঘর্ষিক কি না। বাতিল করতে না পারা মানেই মেনে নেওয়া নয় (পৃ. ১১৪)।",
+       "en": "Testing uses the same information for a decision. We state a restriction, for instance that a policy has no effect, and ask whether the data clash with it. Failing to reject is not the same as accepting (p. 114)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "দরকারি কোনো চলক বাদ পড়লে এবং তা মডেলের অন্য চলকের সঙ্গে সম্পর্কিত হলে ঢালে পক্ষপাত (bias) আসে। বইয়ের পেট্রলের তথ্যে আয় যোগ করার আগে দামের প্রভাবের চিহ্নই উল্টো আসে (পৃ. ৫৯–৬০)। অদরকারি চলক যোগ করলে অন্যগুলোতে পক্ষপাত আসে না, তবে নির্ভুলতা কমে (পৃ. ৬১)।",
+       "en": "If a relevant variable is left out and it is related to those left in, the slopes are biased. In the book's petrol data the price effect even has the wrong sign until income is added (pp. 59–60). Adding an irrelevant variable does not bias the others, but makes them less precise (p. 61)."
+      },
+      {
+       "bn": "এই ছড়ানো মাপে আদর্শ ত্রুটি (standard error)। সাধারণ সূত্রটির জন্য সমান বিস্তার আর পরস্পর স্বাধীন পর্যবেক্ষণ লাগে। হোয়াইটের দৃঢ় (robust) সূত্রে প্রথম শর্তটি লাগে না (পৃ. ৭৪)। আর গুচ্ছভিত্তিক (clustered) সূত্রে একই গোষ্ঠীর সদস্যদের মধ্যে মিল থাকতে পারে (পৃ. ৭৫–৭৭)। ৫৯৫ জনের মজুরির একটি তথ্যে গুচ্ছ ধরলে আদর্শ ত্রুটি ৫০ থেকে ১০০ শতাংশ বড় হয় (পৃ. ৭৮)।",
+       "en": "The standard error measures the scatter. The textbook formula needs constant spread and independent observations. White's robust version drops the first condition (p. 74), and the clustered version allows members of a group to resemble one another (pp. 75–77). In a wage panel of 595 people, clustering makes the standard errors 50 to 100 per cent larger (p. 78)."
+      },
+      {
+       "bn": "যাচাই দুভাবে ভুল হতে পারে: সত্য দাবি বাতিল করা, কিংবা মিথ্যা দাবি রেখে দেওয়া। প্রথম ঝুঁকিটি গবেষক আগেই ঠিক করেন, দ্বিতীয়টি তাঁর হাতে থাকে না (পৃ. ১১৬)। যাচাইয়ের পথ তিনটি। একটি দেখে প্রাক্কলন আর দাবির দূরত্ব, একটি দেখে দাবি মানলে মডেলের খাপ কতটা কমে, আর একটি শুরু করে শুধু শর্তযুক্ত মডেল থেকে (পৃ. ১১৭–১১৮)।",
+       "en": "A test can fail in two ways: rejecting a true claim or keeping a false one. The analyst picks the first risk in advance but does not control the second (p. 116). Three routes lead to a test. One looks at the distance between estimate and claim, one at how much fit is lost under the claim, and one starts from the restricted model alone (pp. 117–118)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সব সংখ্যা কাল্পনিক। একটি কর্মসূচি ৪০টি গ্রামে যাচাই করা হলো, প্রতি গ্রামে ২০টি পরিবার, মোট ৮০০। কর্মসূচির গ্রামে পরিবারের খরচ ৩০০ টাকা বেশি। সাধারণ আদর্শ ত্রুটি ১০০ টাকা। তাই টি অনুপাত (t ratio) ৩.০, ফলটি পাকাপোক্ত মনে হয়।",
+       "en": "All numbers are invented. A programme is tested in 40 villages with 20 households each, 800 in all. Households in treated villages spend Tk 300 more. The simple standard error is Tk 100, so the t ratio is 3.0 and the result looks firm."
+      },
+      {
+       "bn": "কিন্তু কর্মসূচি পেয়েছে গোটা গ্রাম, আর প্রতিবেশীরা একে অন্যের মতো। ধরা যাক, গ্রামের ভেতরে সহসম্পর্ক ০.১০। প্রতি গ্রামে ২০টি পরিবার থাকলে আদর্শ ত্রুটি বাড়ে ১ যোগ ১৯ গুণ ০.১০-এর বর্গমূল অনুপাতে, প্রায় ১.৭ গুণ। তা দাঁড়ায় ১৭০ টাকায়, টি অনুপাত নামে ১.৭৬-এ, আর ৯৫ শতাংশ আস্থা ব্যবধি হয় ঋণাত্মক ৩৩ থেকে ৬৩৩। প্রাক্কলন বদলায়নি, বদলেছে আমাদের নিশ্চয়তা।",
+       "en": "But the whole village was treated, and neighbours are alike. Suppose the correlation inside a village is 0.10. With 20 households per village the standard error grows by the square root of 1 plus 19 times 0.10, about 1.7. It becomes Tk 170, the t ratio falls to 1.76, and the 95 per cent interval runs from minus 33 to 633. The estimate has not changed. Our confidence has."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "পি-মানের (p-value) ওপর কতটা ভরসা করা উচিত? ২০১৬ সালে আমেরিকান স্ট্যাটিস্টিক্যাল অ্যাসোসিয়েশন জানায়, পি-মান প্রভাবের আকার মাপে না, দাবিটি সত্য হওয়ার সম্ভাবনাও বলে না। শুধু একটি সীমা পেরোনো দেখে নীতি ঠিক করা উচিত নয়।",
+       "en": "How much weight should a p-value carry? In 2016 the American Statistical Association said that a p-value does not measure the size of an effect, nor the chance that a claim is true, and that policy should not hang only on crossing a threshold."
+      },
+      {
+       "bn": "আরেকটি বিতর্ক, কখন গুচ্ছ ধরতে হবে। আবাদি ও তাঁর সহলেখকদের মতে, তা নির্ভর করে নমুনা কীভাবে নেওয়া হয়েছে বা কর্মসূচি কীভাবে বণ্টিত হয়েছে তার ওপর। ভুলগুলো সম্পর্কিত দেখাচ্ছে কি না, সেটি আসল কথা নয়।",
+       "en": "Another debate is when to cluster. Abadie and co-authors argue that it depends on how the sample was drawn or how treatment was assigned, not on whether errors look correlated."
+      },
+      {
+       "bn": "মডেল বাছাইয়ে গ্রিনের পছন্দ বড় মডেল থেকে ধাপে ধাপে ছোট করা। হাতের কাছের সব চলক ঢেলে দিলে কিছু চলক নিছক দৈবক্রমেই গুরুত্বপূর্ণ দেখাবে (পৃ. ১৪৩)।",
+       "en": "On model choice, Greene prefers to start general and simplify. Throwing in everything will make some variables look important by accident (p. 143)."
+      }
+     ],
+     "src": {
+      "t": "Abadie, Athey, Imbens and Wooldridge (2017), When Should You Adjust Standard Errors for Clustering?, NBER Working Paper 24003",
+      "u": "https://www.nber.org/papers/w24003"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শুধু রায় নয়, ব্যবধিও দেখতে চান। চওড়া ব্যবধি মানে তথ্যের বলার মতো কথা কম।",
+       "en": "Ask for the interval as well as the verdict. A wide interval means that the data have little to say."
+      },
+      {
+       "bn": "কর্মসূচি গ্রাম ধরে দেওয়া হলে পরিবার নয়, গ্রামের সংখ্যা গুনুন।",
+       "en": "When a programme is given to villages, count villages and not households."
+      },
+      {
+       "bn": "যে মডেল বেছে নেওয়া হলো, তার সঙ্গে চেষ্টা করা অন্য মডেলগুলোও প্রকাশ করুন।",
+       "en": "Publish the models that were tried, along with the one that was chosen."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালের খানা জরিপে ছিল ১৪,৪০০টি পরিবার, অর্ধেক গ্রামের, অর্ধেক শহরের। ২০১৬ সালে নমুনা ছিল ৪৬,০৮০।",
+       "en": "The 2022 household survey covered 14,400 households, half of them rural and half urban. In 2016 the sample was 46,080."
+      },
+      {
+       "bn": "নমুনা ছোট হলেই জরিপ খারাপ হয় না, তবে ফলকে কত ভাগে ভাঙা যাবে, তার একটি সীমা দাঁড়ায়। আমার মতে, এই জরিপ ব্যবহার করলে প্রতিটি সংখ্যার পেছনে কয়টি নমুনা এলাকা আছে তা বলা উচিত, আর আদর্শ ত্রুটি সেই এলাকা ধরে হিসাব করা উচিত। হাতে গোনা কয়েকটি এলাকা থেকে জেলা নিয়ে কোনো দাবি করলে সাবধান হওয়া দরকার। ছোট নমুনার সঙ্গে জোরালো কথা মানায় না।",
+       "en": "A smaller sample is not automatically worse, but it limits how finely results can be split. In my view, any study that uses the survey should state how many sampling areas stand behind each figure, and cluster its standard errors on those areas. A district-level claim from a handful of areas deserves caution. Small samples and strong words do not go together."
+      }
+     ],
+     "src": {
+      "t": "BBS, Household Income and Expenditure Survey 2022, final report",
+      "u": "https://file-khulna.portal.gov.bd/uploads/3eaa290c-fbed-454c-8f7d-3512306d5e45//659/23d/0c1/65923d0c15851326838909.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Abadie, A., Athey, S., Imbens, G. and Wooldridge, J. (2017), 'When Should You Adjust Standard Errors for Clustering?', NBER Working Paper 24003.",
+       "en": "Abadie, A., Athey, S., Imbens, G. and Wooldridge, J. (2017), 'When Should You Adjust Standard Errors for Clustering?', NBER Working Paper 24003."
+      },
+      {
+       "bn": "American Statistical Association (7 March 2016), news release on its statement about p-values, EurekAlert.",
+       "en": "American Statistical Association (7 March 2016), news release on its statement about p-values, EurekAlert."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report.",
+       "en": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "আদর্শ ত্রুটি",
+      "en": "standard error"
+     },
+     "meaning": {
+      "bn": "নমুনা বদলালে প্রাক্কলন কতটা এদিক-ওদিক হতো তার মাপ।",
+      "en": "How much an estimate would vary from sample to sample."
+     }
+    },
+    {
+     "term": {
+      "bn": "গুচ্ছভিত্তিক আদর্শ ত্রুটি",
+      "en": "clustered standard error"
+     },
+     "meaning": {
+      "bn": "একই গোষ্ঠীর মানুষের মধ্যে মিল ধরে নিয়ে করা হিসাব।",
+      "en": "A version that allows people in the same group to resemble one another."
+     }
+    },
+    {
+     "term": {
+      "bn": "যাচাইয়ের ক্ষমতা",
+      "en": "power"
+     },
+     "meaning": {
+      "bn": "মিথ্যা দাবিকে বাতিল করতে পারার সম্ভাবনা।",
+      "en": "The chance that a test rejects a claim that is false."
+     }
+    },
+    {
+     "term": {
+      "bn": "বাদ পড়া চলকের পক্ষপাত",
+      "en": "omitted variable bias"
+     },
+     "meaning": {
+      "bn": "সম্পর্কিত কোনো প্রভাব বাদ পড়ায় ঢালে আসা ভুল।",
+      "en": "Error in a slope because a related influence was left out."
+     }
+    }
+   ],
+   "related": [
+    "x-ols",
+    "x-stats",
+    "x-exper",
+    "x-cross"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapters 4, 5, pp. 54–152. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "difference-in-differences-and-structural-change",
+   "type": "topic",
+   "title": {
+    "bn": "ডামি চলক, পার্থক্যের পার্থক্য ও কাঠামোগত পরিবর্তন",
+    "en": "Dummy variables, difference in differences and structural change"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "153–201",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "নীতিতে যা গুরুত্বপূর্ণ, তার অনেক কিছুই পরিমাণ নয়। একজন মানুষ কর্মসূচিতে আছেন বা নেই। একটি বছর সংস্কারের আগের বা পরের। ডামি চলক (dummy variable) এসব তথ্যকে নির্ভরণে আনে। এর মান হয় এক, নয় শূন্য (পৃ. ১৫৩)। এই ছোট কৌশলেই রৈখিক মডেল দিয়ে গোষ্ঠীর তুলনা করা যায়, সংস্কারের ফল মাপা যায়, ইতিহাসের বাঁকও ধরা যায়।",
+       "en": "Many of the things that matter in policy are not quantities. A person is in a programme or not. A year falls before a reform or after it. A dummy variable, worth one or zero, brings such facts into a regression (p. 153). With this small device the linear model can compare groups, measure a reform and detect a break in history."
+      },
+      {
+       "bn": "সবচেয়ে পরিচিত ব্যবহার হলো পার্থক্যের পার্থক্য (difference in differences)। যারা নীতির সুবিধা পেয়েছে, সময়ের সঙ্গে তাদের বদল নিন। একই সময়ে যারা পায়নি, তাদের বদল তা থেকে বাদ দিন। যা থাকে, তাকেই নীতির ফল ধরা হয় (পৃ. ১৬৭–১৬৯)।",
+       "en": "The best known use is difference in differences. Take the change over time for those who got the policy. Subtract the change over the same time for those who did not. What remains is credited to the policy (pp. 167–169)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "পদ্ধতিটির জন্য এমন একটি বিশ্বাস লাগে, যা প্রমাণ করা যায় না: নীতি না এলে দুই দলেরই বদল হতো সমান। একে বলে সমান্তরাল ধারার অনুমান (parallel trends)। বইয়ের উদাহরণে এর আকর্ষণ ও সংশয় দুটিই আছে। নিউ জার্সি ১৯৯২ সালে ন্যূনতম মজুরি ৪.২৫ ডলার থেকে ৫.০৫ ডলার করে। পেনসিলভানিয়ার তুলনায় সেখানকার ফাস্ট ফুডে চাকরি কমেনি। পরের একটি গবেষণা প্রশ্ন তোলে, দুই রাজ্যের ধারা আদৌ এক ছিল কি না (পৃ. ১৭০–১৭১)।",
+       "en": "The method needs one belief that cannot be proved: without the policy, both groups would have changed by the same amount. This is the parallel trends assumption. The book's cases show both the appeal and the doubt. New Jersey raised its minimum wage from $4.25 to $5.05 in 1992, and jobs in fast food did not fall relative to Pennsylvania. A later study questioned whether the two states had shared a common trend (pp. 170–171)."
+      },
+      {
+       "bn": "নির্ভরণ বিচ্ছিন্নতা (regression discontinuity) কাজে লাগায় একটি সীমারেখা। পাস নম্বরের ঠিক ওপরে আর ঠিক নিচে থাকা মানুষ প্রায় একই রকম। তাই ওই নম্বরে ফলের কোনো লাফ দেখা গেলে তাকে প্রভাব হিসেবে পড়া যায় (পৃ. ১৭৯)।",
+       "en": "Regression discontinuity uses a cutoff instead. People just above and just below a pass mark are nearly alike, so a jump at the mark can be read as an effect (p. 179)."
+      },
+      {
+       "bn": "কাঠামোগত পরিবর্তনের (structural change) প্রশ্ন হলো, পুরো সময়ের জন্য একই ঢাল খাটে কি না। চাও যাচাই (Chow test) একটি তারিখের আগে ও পরে মডেলটি আলাদা করে হিসাব করে, তারপর ভুলগুলোর তুলনা করে। বইয়ের তথ্যে ১৯৭৩ সালের পর যুক্তরাষ্ট্রের পেট্রলের বাজার স্পষ্টই আলাদা (পৃ. ১৯১–১৯২)। যাচাইটি ধরে নেয়, দুই পর্বে ভুলের বিস্তার সমান। দৃঢ় সংস্করণে সেই শর্ত লাগে না (পৃ. ১৯৩)।",
+       "en": "Structural change asks whether one set of slopes fits the whole period. The Chow test fits the model separately before and after a date and compares the errors. In the book, the American petrol market is clearly different after 1973 (pp. 191–192). The test assumes that the spread of the errors is the same in both periods; a robust version avoids this (p. 193)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। কয়েকটি উপজেলায় স্কুল উপবৃত্তি চালু হলো। সেখানে মেয়েদের উপস্থিতি ৬২ থেকে বেড়ে ৭৪ শতাংশ হলো। উপবৃত্তি ছাড়া উপজেলায় তা ৬৫ থেকে ৭০ শতাংশ হলো।",
+       "en": "The figures are made up. A school stipend starts in some upazilas. Girls' attendance there rises from 62 to 74 per cent. In upazilas without the stipend it rises from 65 to 70 per cent."
+      },
+      {
+       "bn": "শুধু পরের অবস্থা তুলনা করলে লাভ মনে হয় ৪ শতাংশ বিন্দু। আগে ও পরে তুলনা করলে ১২। পার্থক্যের পার্থক্য দেয় ১২ বাদ ৫, অর্থাৎ ৭ শতাংশ বিন্দু। প্রথম সংখ্যাটি ভুলে যায়, উপবৃত্তির এলাকা শুরুতেই পিছিয়ে ছিল। দ্বিতীয়টি এমন বৃদ্ধিও গুনে ফেলে, যা এমনিতেই আসত।",
+       "en": "Comparing the two groups afterwards suggests a gain of 4 points. Comparing before and after suggests 12. Difference in differences gives 12 minus 5, which is 7 points. The first figure ignores that the stipend areas began lower. The second counts a general rise that would have come anyway."
+      },
+      {
+       "bn": "এককের ব্যাপারে একটি সতর্কতা: ফলটি লগে থাকলে ডামির সহগ ০.৩০ মানে প্রায় ৩৫ শতাংশ বৃদ্ধি, ৩০ নয়। কারণ সঠিক হিসাবে সূচকীয় ফাংশন লাগে।",
+       "en": "One warning on units: when the outcome is in logs, a dummy coefficient of 0.30 means a rise of about 35 per cent, not 30, because the exact figure needs the exponential."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সাম্প্রতিক গবেষণা পদ্ধতিটির ব্যবহার বদলে দিয়েছে। বিভিন্ন জায়গায় নীতি যদি বিভিন্ন সময়ে চালু হয় আর প্রভাবও আলাদা হয়, তবে প্রচলিত দ্বিমুখী নির্ভরণ নতুন এলাকার তুলনা করতে পারে আগেই সুবিধা পাওয়া এলাকার সঙ্গে। তখন কিছু প্রভাব ঋণাত্মক ওজন পায়। রথ ও তাঁর সহলেখকেরা এর সমাধানগুলো গুছিয়ে লিখেছেন। তাঁরা সতর্কও করেন, নীতির আগের ধারা সমান ছিল কি না, সেই যাচাইয়ের ক্ষমতা প্রায়ই কম।",
+       "en": "Recent research has changed how the method is used. When places adopt a policy at different dates and effects differ, the usual two-way regression can compare new adopters with places already treated, and so give some effects negative weight. Roth and co-authors review the repairs. They also warn that tests for equal trends before the policy often have little power."
+      },
+      {
+       "bn": "সীমারেখাভিত্তিক নকশারও নিজস্ব সীমা আছে। অ্যাংগ্রিস্ট জোর দেন, এসব প্রাক্কলন নির্দিষ্ট কিছু মানুষের জন্যই খাটে। পাস নম্বরের কাছের ফল অনেক দূরের শিক্ষার্থীর বেলায় না-ও খাটতে পারে।",
+       "en": "Cutoff designs have their own limit. Angrist stresses that such estimates are valid for particular people. The result near a pass mark need not hold for a student far from it."
+      }
+     ],
+     "src": {
+      "t": "Roth, Sant'Anna, Bilinski and Poe (2023), What's Trending in Difference-in-Differences?, arXiv 2201.01194",
+      "u": "https://arxiv.org/abs/2201.01194"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কর্মসূচি শুরুর আগেই তথ্য সংগ্রহ করুন, কর্মসূচির এলাকায় আর তার বাইরে, দুই জায়গাতেই।",
+       "en": "Collect data before a programme starts, in places with it and places without it."
+      },
+      {
+       "bn": "নীতির আগের কয়েক বছরের দুই দলের রেখা আঁকুন এবং ছবিটি দেখান।",
+       "en": "Plot both groups for several years before the policy, and show the picture."
+      },
+      {
+       "bn": "সংকট বা সংজ্ঞা বদলের দুই পাশে যাচাই ছাড়া একই সমীকরণ টেনে নেবেন না।",
+       "en": "Do not stretch one equation across a crisis or a change of definition without testing it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাঁক শুধু অর্থনীতিতে নয়, পরিসংখ্যানের হিসাবেও আসতে পারে। পরিসংখ্যান ব্যুরো জাতীয় হিসাবের ভিত্তি বছর ২০০৫-০৬ থেকে ২০১৫-১৬-তে নিয়েছে। তাদের হিসাবে, পুরোনো ভিত্তির তুলনায় অর্থনীতির আকার ১৮ শতাংশ বড়।",
+       "en": "A break can come from the statistician as well as the economy. The Bureau of Statistics moved the base year of the national accounts from 2005-06 to 2015-16 and reports that the economy is 18 per cent larger than under the old base."
+      },
+      {
+       "bn": "আমার নিজের পরামর্শ সহজ: পুরোনো ও নতুন ভিত্তির সংখ্যা এক সারিতে জুড়বেন না। কর-জিডিপি বা ঋণ-জিডিপির মতো অনুপাত জোড়ার জায়গায় লাফ দেবে, আর নির্ভরণ সেই লাফকে মানুষের আচরণের বদল মনে করবে। ব্যুরোর পেছনে টানা সারি (back series) ব্যবহার করুন, নয়তো ডামি যোগ করুন এবং তা লিখে জানান।",
+       "en": "My own advice is simple: never join old-base and new-base figures in one series. Ratios such as tax to GDP or debt to GDP will jump at the join, and a regression will read the jump as a change in behaviour. Use the Bureau's back series, or add a dummy and say so."
+      }
+     ],
+     "src": {
+      "t": "BBS (October 2022), Fifty Years of National Accounts Statistics of Bangladesh",
+      "u": "https://bbs.portal.gov.bd/sites/default/files/files/bbs.portal.gov.bd/page/cdaa3ae6_cb65_4066_8c61_d97e22cb836c/2023-02-13-09-10-f14282f129439180f80f5e445c46ae33.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Roth, J., Sant'Anna, P., Bilinski, A. and Poe, J. (2023), 'What's Trending in Difference-in-Differences? A Synthesis of the Recent Econometrics Literature', arXiv 2201.01194.",
+       "en": "Roth, J., Sant'Anna, P., Bilinski, A. and Poe, J. (2023), 'What's Trending in Difference-in-Differences? A Synthesis of the Recent Econometrics Literature', arXiv 2201.01194."
+      },
+      {
+       "bn": "Angrist, J. (2022), 'Empirical Strategies in Economics: Illuminating the Path from Cause to Effect', NBER Working Paper 29726.",
+       "en": "Angrist, J. (2022), 'Empirical Strategies in Economics: Illuminating the Path from Cause to Effect', NBER Working Paper 29726."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2022), Fifty Years of National Accounts Statistics of Bangladesh.",
+       "en": "Bangladesh Bureau of Statistics (2022), Fifty Years of National Accounts Statistics of Bangladesh."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ডামি চলক",
+      "en": "dummy variable"
+     },
+     "meaning": {
+      "bn": "একটি গোষ্ঠীর জন্য এক, বাকিদের জন্য শূন্য, এমন চলক।",
+      "en": "A variable equal to one for a group and zero for everyone else."
+     }
+    },
+    {
+     "term": {
+      "bn": "সমান্তরাল ধারা",
+      "en": "parallel trends"
+     },
+     "meaning": {
+      "bn": "নীতি না এলে দুই দলের বদল সমান হতো, এই বিশ্বাস।",
+      "en": "The belief that both groups would have changed equally without the policy."
+     }
+    },
+    {
+     "term": {
+      "bn": "নির্ভরণ বিচ্ছিন্নতা",
+      "en": "regression discontinuity"
+     },
+     "meaning": {
+      "bn": "সীমারেখার ঠিক দুই পাশের মানুষের তুলনা।",
+      "en": "Comparing people just either side of a cutoff."
+     }
+    },
+    {
+     "term": {
+      "bn": "চাও যাচাই",
+      "en": "Chow test"
+     },
+     "meaning": {
+      "bn": "দুই পর্ব বা দুই দলে একই ঢাল খাটে কি না, তার যাচাই।",
+      "en": "A test of whether the same slopes hold in two periods or groups."
+     }
+    }
+   ],
+   "related": [
+    "t-did",
+    "x-impact",
+    "x-rd",
+    "x-exper"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapter 6, pp. 153–201. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "nonlinear-quantile-and-nonparametric-regression",
+   "type": "topic",
+   "title": {
+    "bn": "গড় রেখার বাইরে: অরৈখিক, বিভাজক ও অপরামিতিক নির্ভরণ",
+    "en": "Beyond the average line: nonlinear, quantile and nonparametric regression"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "202–241",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "রৈখিক মডেল সবার জন্য একটিই ঢাল দেয়, আর কথা বলে শুধু গড় নিয়ে। দুটিই বিভ্রান্ত করতে পারে। কোনো প্রভাব কম আয়ে প্রবল, বেশি আয়ে দুর্বল হতে পারে। আবার প্রভাবটি হয়তো টের পায় শুধু একেবারে নিচের বা একেবারে ওপরের মানুষ, অথচ গড় প্রায় নড়েই না। যে গবেষণা একটিমাত্র ঢাল জানায়, তার চোখে এই দুটি ঘটনার কোনোটিই ধরা পড়বে না।",
+       "en": "The linear model gives one slope for everybody, and it speaks about the average. Both features can mislead. An effect may be strong at low incomes and weak at high ones. It may also be felt mostly by people at the bottom or the top of the distribution, while the average barely moves. A study that reports one slope will miss both stories."
+      },
+      {
+       "bn": "অধ্যায়টি তিন ধাপে মডেলের বাঁধন আলগা করে: জানা আকৃতির বক্ররেখা, গড় ছাড়া অন্য বিন্দুর নির্ভরণ, আর এমন পদ্ধতি যেখানে তথ্য নিজেই রেখা আঁকে।",
+       "en": "This chapter loosens the model in three steps: curves with a known shape, regressions for points other than the average, and methods that let the data draw the curve."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "অরৈখিক নির্ভরণে (nonlinear regression) পরামিতিগুলো এমনভাবে থাকে যে চলক বদলে সোজা করা যায় না। তাই কম্পিউটারকে ধাপে ধাপে সেরা মান খুঁজতে হয় (পৃ. ২০৭)। বড় ফাঁদটি ফল পড়ায়। সহগ আর ঢাল থাকে না। কাজের পরিমাণটি হলো আংশিক প্রভাব (partial effect), অর্থাৎ একটি চলক বদলালে প্রত্যাশিত ফল কতটা বদলায়। মানুষভেদে তা আলাদা (পৃ. ২১৫–২১৮)। বইয়ের জার্মান আয়ের তথ্যে নারীর সহগ ধনাত্মক, অথচ নারীর অনুমিত আয় কম। কারণ মডেলের অন্য জায়গায় একটি পারস্পরিক প্রভাব আছে (পৃ. ২১৮)।",
+       "en": "In a nonlinear regression the parameters enter in a way that no change of variables can straighten out, so the computer must search for the best values step by step (p. 207). The main trap is in reading the output. The coefficients are no longer slopes. The useful quantity is the partial effect, the change in the expected outcome when one variable moves, and it differs from person to person (pp. 215–218). In the book's German income data the coefficient for women is positive, yet predicted income is lower for women, because of an interaction elsewhere in the model (p. 218)."
+      },
+      {
+       "bn": "বিভাজক নির্ভরণ (quantile regression) গড়ের জায়গায় বণ্টনের একটি বেছে নেওয়া বিন্দু বসায়, যেমন মধ্যমা বা সবচেয়ে গরিব দশ ভাগের এক ভাগ। মধ্যমার বেলায় ভুলের বর্গ নয়, পরম মান যোগ করা হয়। তাই একটি চরম মান রেখাকে বেশি টানতে পারে না (পৃ. ২২৫–২৩৩)।",
+       "en": "Quantile regression replaces the average by a chosen point of the distribution, such as the median or the poorest tenth. The median version adds up absolute errors instead of squares, so one extreme value cannot pull the line far (pp. 225–233)."
+      },
+      {
+       "bn": "সবচেয়ে দূর যায় অপরামিতিক পদ্ধতি (nonparametric methods)। কোনো বিন্দুতে রেখার উচ্চতা পেতে তা আশপাশের পর্যবেক্ষণের গড় নেয়। সবকিছু নির্ভর করে জানালার প্রস্থের (bandwidth) ওপর, অর্থাৎ কতটা কাছে থাকলে কাছে ধরা হবে। প্রস্থ বেশি হলে আসল বৈশিষ্ট্য মুছে যায়, কম হলে রেখা এলোমেলো ওঠানামার পেছনে ছোটে (পৃ. ২৩৬–২৩৮)।",
+       "en": "Nonparametric methods go furthest. To estimate the curve at a point, they average the outcomes of nearby observations. Everything depends on the bandwidth, which says how near is near. A wide one smooths away real features and a narrow one follows noise (pp. 236–238)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি কাল্পনিক ঘটনা দেখি। সাতজন দোকানির মাসিক আয় ৮, ১০, ১২, ১৪, ১৬, ২০ ও ৬০ হাজার টাকা। গড় ২০, মধ্যমা ১৪। প্রশিক্ষণের পর আয় দাঁড়াল ৮, ১০, ১২, ১৪, ১৬, ২৬ ও ৯৬।",
+       "en": "Here is an invented case. Seven shopkeepers earn 8, 10, 12, 14, 16, 20 and 60 thousand taka a month. The mean is 20 and the median is 14. After a training course the incomes are 8, 10, 12, 14, 16, 26 and 96."
+      },
+      {
+       "bn": "এখন গড় ২৬, বেড়েছে ৬ হাজার বা ৩০ শতাংশ। গড়ের নির্ভরণ একে সাফল্য বলবে। অথচ মধ্যমা এখনো ১৪। সাতজনের পাঁচজন কিছুই পাননি, পুরোটা গেছে সবচেয়ে সচ্ছল দুজনের কাছে। নিচের, মাঝের ও ওপরের বিন্দুতে বিভাজক নির্ভরণ দেখাত শূন্য, শূন্য আর বড় প্রভাব। প্রশিক্ষণটি যদি ছোট ব্যবসায়ীর জন্য হয়ে থাকে, তবে এই ফলটিই আসল। ভালো প্রতিবেদনে আরও একটি প্রশ্ন থাকত: সবচেয়ে ছোট দোকানগুলো কিছু পেল না কেন? হয়তো যা শিখেছে, তা কাজে লাগানোর মতো পুঁজি তাদের ছিল না।",
+       "en": "The mean is now 26, a rise of 6 thousand or 30 per cent. An average regression would report success. The median is still 14. Five of the seven gained nothing, and the two richest took it all. Quantile regressions at the lower, middle and upper points would show zero, zero and a large effect. If the course was meant for small traders, that is the result that matters. A good report would also ask why the smallest shops gained nothing: perhaps they had no money to act on what they learned."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "মডেল কতটা নমনীয় হওয়া উচিত? নমনীয় রেখার জন্য অনেক বেশি তথ্য লাগে। আর চলক বেশি হলে কোনো বিন্দুর কাছাকাছি প্রতিবেশী কমে যায়। আংশিক রৈখিক মডেল (partially linear model) একটি আপস: এক চলকের জন্য মুক্ত রেখা, বাকিগুলোর জন্য সোজা রেখা (পৃ. ২৩৪–২৩৫)।",
+       "en": "How flexible should a model be? Flexible curves need much more data, and with many variables the neighbours of any point become few. A partially linear model is a compromise: a free curve for one variable and straight lines for the rest (pp. 234–235)."
+      },
+      {
+       "bn": "ছবিতেও একই সমস্যা। জনপ্রিয় গুচ্ছ বিন্দুচিত্রে (binned scatter plot) আনুভূমিক চলকটিকে ভাগ করে প্রতি ভাগে ফলের গড় দেখানো হয়। কাত্তানেও ও তাঁর সহলেখকেরা দেখান, অন্য চলকের জন্য ছবিটি সমন্বয়ের প্রচলিত উপায় কেবল তখনই খাটে, যখন আসল সম্পর্কটি আগেই রৈখিক। যে ছবি সোজা দেখায়, তা হয়তো হিসাবের কারণেই সোজা হয়েছে।",
+       "en": "Charts carry the same problem. The popular binned scatter plot averages the outcome within groups of the horizontal variable. Cattaneo and co-authors show that the common way of adjusting it for other variables is justified only when the true relation is already linear. A picture that looks straight may have been made straight."
+      }
+     ],
+     "src": {
+      "t": "Cattaneo, Crump, Farrell and Feng, On Binscatter, arXiv 1902.09608",
+      "u": "https://arxiv.org/pdf/1902.09608"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "গড়ে কত লাভ হলো শুধু তা নয়, কে লাভ পেল সেটিও জিজ্ঞেস করুন।",
+       "en": "Ask who gained, not only how much was gained on average."
+      },
+      {
+       "bn": "মডেল বাঁকা হলে সাধারণ মানুষের বেলায় প্রভাব কত, তা জানতে চান। কাঁচা সহগ উদ্ধৃত করবেন না।",
+       "en": "When a model is curved, ask for effects at typical values and never quote raw coefficients."
+      },
+      {
+       "bn": "সূত্র বাছার আগে তথ্যের ছবি আঁকুন।",
+       "en": "Draw the data before choosing a formula."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালের খানা জরিপে আয়ের জিনি সহগ সারা দেশে ০.৪৯৯, গ্রামে ০.৪৪৬, শহরে ০.৫৩৯। ২০১০ সালে জাতীয় মান ছিল ০.৪৫৮।",
+       "en": "The 2022 household survey reports an income Gini of 0.499 for the country, 0.446 in rural areas and 0.539 in towns. The national figure in 2010 was 0.458."
+      },
+      {
+       "bn": "আয় যখন এতটা অসম, গড় পরিবার তখন সাধারণ পরিবার নয়। আমার মতে, বাংলাদেশে শিক্ষা, ঋণ বা প্রবাসী আয় নিয়ে গবেষণায় গড় প্রভাবের পাশে নিচের দিকের বিভাজকের প্রভাবও দেওয়া উচিত। যে কর্মসূচি গড় বাড়ায়, তা সবচেয়ে গরিব এক-পঞ্চমাংশকে আগের জায়গাতেই রেখে দিতে পারে। জরিপের তথ্য দিয়ে এ কাজ এখনই করা যায়। বাধাটি তথ্যের নয়, অভ্যাসের।",
+       "en": "With incomes this unequal, the average household is not a typical one. In my view studies of schooling, credit or remittances in Bangladesh should report effects at the lower quantiles next to the average effect. A programme that lifts the mean can still leave the poorest fifth where it was. The survey records already allow such work, so the obstacle is habit and not data."
+      }
+     ],
+     "src": {
+      "t": "BBS, Household Income and Expenditure Survey 2022, final report",
+      "u": "https://file-khulna.portal.gov.bd/uploads/3eaa290c-fbed-454c-8f7d-3512306d5e45//659/23d/0c1/65923d0c15851326838909.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Koenker, R. and Hallock, K. (2001), 'Quantile Regression', Journal of Economic Perspectives 15(4), 143–156 (abstract read).",
+       "en": "Koenker, R. and Hallock, K. (2001), 'Quantile Regression', Journal of Economic Perspectives 15(4), 143–156 (abstract read)."
+      },
+      {
+       "bn": "Cattaneo, M., Crump, R., Farrell, M. and Feng, Y. (2024 version), 'On Binscatter', arXiv 1902.09608.",
+       "en": "Cattaneo, M., Crump, R., Farrell, M. and Feng, Y. (2024 version), 'On Binscatter', arXiv 1902.09608."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report.",
+       "en": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "আংশিক প্রভাব",
+      "en": "partial effect"
+     },
+     "meaning": {
+      "bn": "একটি চলক বদলালে প্রত্যাশিত ফলের যে বদল হয়।",
+      "en": "The change in the expected outcome when one variable moves."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিভাজক নির্ভরণ",
+      "en": "quantile regression"
+     },
+     "meaning": {
+      "bn": "গড়ের বদলে বণ্টনের কোনো বিন্দুর, যেমন মধ্যমার, নির্ভরণ।",
+      "en": "Regression for a chosen point of the distribution, such as the median."
+     }
+    },
+    {
+     "term": {
+      "bn": "জানালার প্রস্থ",
+      "en": "bandwidth"
+     },
+     "meaning": {
+      "bn": "কোনো বিন্দুর রেখা আঁকতে কত দূর পর্যন্ত তথ্য নেওয়া হবে।",
+      "en": "How far from a point data are still used to estimate the curve there."
+     }
+    },
+    {
+     "term": {
+      "bn": "অপরামিতিক",
+      "en": "nonparametric"
+     },
+     "meaning": {
+      "bn": "আগে থেকে ঠিক করা সূত্রে বাঁধা নয়।",
+      "en": "Not tied to a formula chosen in advance."
+     }
+    }
+   ],
+   "related": [
+    "x-ols",
+    "x-stats",
+    "t-gini",
+    "x-ml"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapter 7, pp. 202–241. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "endogeneity-and-instrumental-variables",
+   "type": "topic",
+   "title": {
+    "bn": "অন্তর্জাততা ও সহায়ক চলক",
+    "en": "Endogeneity and instrumental variables"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "242–296",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কোনো চলক যখন মডেলে বাদ পড়া বিষয়ের সঙ্গে বাঁধা থাকে, তখন তাকে অন্তর্জাত (endogenous) বলে। ন্যূনতম বর্গ তখন অন্যের কৃতিত্ব এর ঘাড়ে চাপায়। বইটি কয়েকটি উৎসের কথা বলে: বাদ পড়া প্রভাব, মানুষের নিজের ইচ্ছায় কর্মসূচিতে যোগ দেওয়া, দুটি চলকের একে অন্যকে প্রভাবিত করা, মাপের ভুল, আর এমন নমুনা যেখান থেকে কিছু মানুষ বাদ যায় বা ঝরে পড়ে (পৃ. ২৪২–২৪৫)।",
+       "en": "A variable is endogenous when it is tied to the things the model leaves out. Then least squares credits it with effects that belong elsewhere. The book lists several sources: omitted influences, people choosing their own treatment, two variables that cause each other, errors of measurement, and samples that lose or exclude certain people (pp. 242–245)."
+      },
+      {
+       "bn": "ক্ষতি এক জায়গায় আটকে থাকে না। একটি অন্তর্জাত চলক সমীকরণের সব সহগ বিকৃত করতে পারে (পৃ. ২৪৯)। নমুনা বড় করেও লাভ নেই, কারণ এই ভুল কমে না।",
+       "en": "The damage is not local. One endogenous variable can distort every coefficient in the equation (p. 249). A larger sample does not help, because the error does not shrink."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সহায়ক চলক (instrumental variable) হলো তৃতীয় একটি চলক। তা সন্দেহভাজন চলকটিকে নাড়ায়, কিন্তু ফলের সঙ্গে তার আর কোনো যোগ নেই। তাকে প্রাসঙ্গিক হতে হবে, যা তথ্য থেকে দেখা যায়। তাকে বহির্জাতও হতে হবে, যা তথ্য থেকে সরাসরি দেখা যায় না; এর ভিত্তি যুক্তি (পৃ. ২৪৭, ২৫১)। ১৮৫৩ ও ১৮৫৪ সালে লন্ডনের কলেরা নিয়ে জন স্নোর গবেষণা এর প্রাচীন উদাহরণ। কোন বাড়িতে কোন কোম্পানি পানি দেয়, তার সঙ্গে পরিবারের তেমন সম্পর্ক ছিল না, অথচ পানি কতটা পরিষ্কার তা ঠিক হতো এতেই (পৃ. ২৫২–২৫৪)।",
+       "en": "An instrument is a third variable that moves the suspect variable but has no other link to the outcome. It must be relevant, which the data can show. It must also be exogenous, which the data cannot show directly; that rests on argument (pp. 247, 251). John Snow's study of cholera in London in 1853 and 1854 is an early case. Which water company served a house had little to do with the family, yet it decided how clean the water was (pp. 252–254)."
+      },
+      {
+       "bn": "দুই ধাপের ন্যূনতম বর্গ (two-stage least squares) ধারণাটিকে কাজে লাগায়। প্রথম ধাপে সহায়ক চলক দিয়ে সন্দেহভাজন চলকের মান অনুমান করা হয়। দ্বিতীয় ধাপে আসল চলকের বদলে সেই অনুমিত মান বসে (পৃ. ২৫৭–২৫৮)।",
+       "en": "Two-stage least squares puts the idea to work. The first stage predicts the suspect variable from the instrument. The second uses the prediction in place of the variable itself (pp. 257–258)."
+      },
+      {
+       "bn": "কর্মসূচির বেলায় মূল সমস্যা হলো না-ঘটা অবস্থাটি (counterfactual): একই মানুষকে কর্মসূচিসহ ও কর্মসূচি ছাড়া, দুই অবস্থায় দেখা যায় না (পৃ. ২৬৩)। জোড় মেলানো (matching) প্রত্যেক অংশগ্রহণকারীর পাশে একই রকম একজন অ-অংশগ্রহণকারী বসায়। যে পার্থক্য তথ্যে আছে তা এতে সামলানো যায়, যা নেই সে বিষয়ে পদ্ধতিটি নীরব (পৃ. ২৭০, ২৭৪)।",
+       "en": "For programmes, the central problem is the missing counterfactual: nobody is seen both with and without the treatment (p. 263). Matching pairs each participant with a similar non-participant. It handles differences that were recorded and is silent about those that were not (pp. 270, 274)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "প্রতিটি সংখ্যা কাল্পনিক। একটি প্রশিক্ষণকেন্দ্র খুলল। যাঁরা প্রশিক্ষণ নেন, তাঁরা অন্যদের চেয়ে মাসে ৩,৫০০ টাকা বেশি আয় করেন। কিন্তু উদ্যমী মানুষই তো প্রশিক্ষণে যান। তাই পার্থক্যটি প্রশিক্ষণকে বাড়িয়ে দেখায়।",
+       "en": "Every figure is invented. A training centre opens and people who attend earn Tk 3,500 more a month than those who do not. But eager people attend, so the gap flatters the course."
+      },
+      {
+       "bn": "ধরা যাক, কেন্দ্রের জায়গা ঠিক হয়েছিল লটারিতে। কাছের মানুষদের ৪০ শতাংশ প্রশিক্ষণ নেন, গড় আয় ১০,৫০০ টাকা। দূরের মানুষদের ১৫ শতাংশ নেন, গড় আয় ১০,০০০ টাকা। কাছে থাকলে অংশগ্রহণ বাড়ে ২৫ শতাংশ বিন্দু, আয় বাড়ে ৫০০ টাকা। ৫০০-কে ০.২৫ দিয়ে ভাগ করলে বাড়তি প্রতি প্রশিক্ষণার্থীর লাভ আসে ২,০০০ টাকা।",
+       "en": "Suppose the location was drawn by lot. Among people living near it, 40 per cent attend and average earnings are Tk 10,500. Among those far away, 15 per cent attend and the average is Tk 10,000. Living near raises attendance by 25 points and earnings by Tk 500. Dividing 500 by 0.25 gives Tk 2,000 for each extra trainee."
+      },
+      {
+       "bn": "এটি সেই মানুষদের জন্য প্রভাব, দূরত্ব যাঁদের সিদ্ধান্ত বদলায়; সবার জন্য নয়। আর কেন্দ্রের কাছে অংশগ্রহণ যদি হতো মাত্র ১৭ শতাংশ, তবে একই ৫০০ টাকাকে ০.০২ দিয়ে ভাগ করে আসত ২৫,০০০ টাকা। দুর্বল সহায়ক চলক ছোট দৈবঘটনাকেও অদ্ভুত উত্তরে বদলে দেয়।",
+       "en": "This is the effect for people whom distance persuades, not for everyone. And if attendance near the centre had been only 17 per cent, the same Tk 500 would be divided by 0.02 and give Tk 25,000. A weak instrument turns small accidents into wild answers."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সহায়ক চলকে কি ভরসা করা যায়? প্রচলিত সতর্কসংকেত হলো প্রথম ধাপের এফ মান ১০-এর কম হওয়া (পৃ. ২৮০)। অ্যান্ড্রুজ, স্টক ও সান ২০১৪ থেকে ২০১৮ সালে প্রকাশিত প্রবন্ধ পরীক্ষা করে দেখেন, দুর্বল সহায়ক চলক তখনো বাস্তব সমস্যা।",
+       "en": "Can instruments be trusted? The usual warning sign is a first-stage F below 10 (p. 280). Andrews, Stock and Sun examined articles published from 2014 to 2018 and found that weak instruments were still a practical problem."
+      },
+      {
+       "bn": "প্রভাবটি কার? অ্যাংগ্রিস্টের উত্তর: পদ্ধতিটি ঠিকঠাক বলে দেয় কাদের জন্য প্রাক্কলনটি খাটে, আর এই সততাই এর শক্তি। গ্রিনের উদ্ধৃত সমালোচকদের ভয় অন্য জায়গায়। মানুষ কীভাবে সিদ্ধান্ত নেয় তা না ভেবে চতুর একটি সহায়ক চলক বসালে মিথ্যা নিশ্চয়তা জন্মায় (পৃ. ২৯১–২৯২)।",
+       "en": "Whose effect is it? Angrist's reply is that the method tells us exactly for whom the estimate is valid, and that this honesty is a strength. Critics quoted by Greene fear a false sense of certainty when a clever instrument replaces thinking about how people decide (pp. 291–292)."
+      }
+     ],
+     "src": {
+      "t": "Andrews, Stock and Sun (2019), Weak Instruments in IV Regression: Theory and Practice",
+      "u": "https://stock.scholars.harvard.edu/publications/weak-instruments-iv-regression-theory-and-practice"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "যাঁরা নিজে থেকে এসেছেন আর যাঁরা আসেননি, তাঁদের পার্থক্যকে কখনো প্রভাব বলবেন না।",
+       "en": "Never compare volunteers with non-volunteers and call the gap an effect."
+      },
+      {
+       "bn": "কর্মসূচি একসঙ্গে সবার কাছে পৌঁছাতে না পারলে লটারিতে জায়গা বাছুন। এটি ন্যায্য, আবার প্রমাণও তৈরি করে।",
+       "en": "When a programme cannot reach everyone at once, choose places by lot. It is fair and it creates evidence."
+      },
+      {
+       "bn": "সহায়ক চলকের পেছনের যুক্তি এক সহজ বাক্যে শুনতে চান। তা না থাকলে ফলে সন্দেহ রাখুন।",
+       "en": "Ask for the story behind an instrument in one plain sentence. If there is none, doubt the result."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালে যেসব পরিবারের প্রধান সাক্ষর, সেখানে দারিদ্র্যের হার ১৪.২ শতাংশ; যেখানে নিরক্ষর, সেখানে ২৬.৯ শতাংশ।",
+       "en": "In 2022, the poverty rate was 14.2 per cent where the head of the household was literate and 26.9 per cent where the head was not."
+      },
+      {
+       "bn": "শুধু সাক্ষরতাই দারিদ্র্য ১২.৭ শতাংশ বিন্দু কমায়, এমন বলা ভুল হবে। সাক্ষর প্রধানেরা প্রায়ই বয়সে তরুণ, থাকেন সচ্ছল এলাকায়, তাঁদের মা-বাবাও ছিলেন তুলনামূলক সচ্ছল। আমার মতে, সংখ্যাটি দেখায় কাদের কাছে পৌঁছাতে হবে। বয়স্ক সাক্ষরতা কর্মসূচিতে কতটা কাজ হয় জানতে হলে এমন নিয়ম বা লটারি লাগবে, যা ঠিক করে দেয় কে আগে সুযোগ পাবে।",
+       "en": "It would be wrong to say that literacy alone cuts poverty by 12.7 points. Literate heads are often younger, live in better-off places and had better-off parents. In my view the figure shows whom to reach. To learn what adult literacy classes achieve, the country would need a rule or a lottery that decides who gets them first."
+      }
+     ],
+     "src": {
+      "t": "BBS, Household Income and Expenditure Survey 2022, final report",
+      "u": "https://file-khulna.portal.gov.bd/uploads/3eaa290c-fbed-454c-8f7d-3512306d5e45//659/23d/0c1/65923d0c15851326838909.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Andrews, I., Stock, J. and Sun, L. (2019), 'Weak Instruments in IV Regression: Theory and Practice', Annual Review of Economics (abstract read).",
+       "en": "Andrews, I., Stock, J. and Sun, L. (2019), 'Weak Instruments in IV Regression: Theory and Practice', Annual Review of Economics (abstract read)."
+      },
+      {
+       "bn": "Angrist, J. (2022), 'Empirical Strategies in Economics: Illuminating the Path from Cause to Effect', NBER Working Paper 29726.",
+       "en": "Angrist, J. (2022), 'Empirical Strategies in Economics: Illuminating the Path from Cause to Effect', NBER Working Paper 29726."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report.",
+       "en": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অন্তর্জাততা",
+      "en": "endogeneity"
+     },
+     "meaning": {
+      "bn": "ব্যাখ্যামূলক চলকের সঙ্গে মডেলের বাদ পড়া বিষয়ের যোগ।",
+      "en": "A link between an explanatory variable and what the model leaves out."
+     }
+    },
+    {
+     "term": {
+      "bn": "সহায়ক চলক",
+      "en": "instrument"
+     },
+     "meaning": {
+      "bn": "যে চলক কারণটিকে নাড়ায়, কিন্তু অন্য কোনো পথে ফলকে ছোঁয় না।",
+      "en": "A variable that shifts the cause but touches the outcome in no other way."
+     }
+    },
+    {
+     "term": {
+      "bn": "না-ঘটা অবস্থা",
+      "en": "counterfactual"
+     },
+     "meaning": {
+      "bn": "কর্মসূচি না পেলে একই মানুষের যা হতো।",
+      "en": "What would have happened to the same person without the programme."
+     }
+    },
+    {
+     "term": {
+      "bn": "দুর্বল সহায়ক চলক",
+      "en": "weak instrument"
+     },
+     "meaning": {
+      "bn": "যে সহায়ক চলক মূল চলকটিকে প্রায় নাড়ায়ই না।",
+      "en": "An instrument that barely moves the variable of interest."
+     }
+    }
+   ],
+   "related": [
+    "x-iv",
+    "x-endog",
+    "x-psm",
+    "x-impact"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapter 8, pp. 242–296. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "heteroscedasticity-and-systems-of-equations",
+   "type": "topic",
+   "title": {
+    "bn": "অসম বিস্তার ও সমীকরণব্যবস্থা",
+    "en": "Unequal variances and systems of equations"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "297–372",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "এই দুই অধ্যায়ে দুটি আরামদায়ক অভ্যাস ছাড়তে হয়। প্রথমটি হলো সব পর্যবেক্ষণকে সমান নির্ভরযোগ্য ভাবা। বড় প্রতিষ্ঠানের মুনাফা ছোটর চেয়ে বেশি ওঠানামা করে, ধনী পরিবারের খরচও গরিবের চেয়ে বেশি এদিক-ওদিক হয় (পৃ. ২৯৭)। একে বলে অসম বিস্তার (heteroscedasticity)।",
+       "en": "Two comfortable habits are dropped in these chapters. The first is to treat every observation as equally reliable. The profits of large firms swing more than those of small ones, and the spending of rich families varies more than that of poor ones (p. 297). This is heteroscedasticity, or unequal spread."
+      },
+      {
+       "bn": "দ্বিতীয়টি হলো একবারে একটি সমীকরণ দেখা। যে পরিবার চালে বেশি খরচ করে, মাছের জন্য তার হাতে কম থাকে। বাজারে দাম আর পরিমাণ ঠিক হয় একসঙ্গে। ফলগুলো যখন একে অন্যের সঙ্গে জড়ানো, সমীকরণগুলোকেও জুড়ে দেখা দরকার। শুধু একটি সমীকরণ দেখলে ভালো হলে তথ্যের অপচয় হয়, আর খারাপ হলে ভুল পথে যেতে হয়।",
+       "en": "The second is to study one equation at a time. A family that spends more on rice has less left for fish. A price and a quantity are settled together in the market. When outcomes hang together, the equations should too. Looking at one equation alone then wastes information at best and misleads at worst."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বিস্তার অসম হলেও ন্যূনতম বর্গের ফল গড়ে ঠিক থাকে, কিন্তু তথ্যের অপচয় হয়, আর সাধারণ আদর্শ ত্রুটি ভুল হয় (পৃ. ৩০১–৩০২)। সমাধান দুটি। একটি হলো ন্যূনতম বর্গ রেখে হোয়াইটের পদ্ধতিতে আদর্শ ত্রুটি শোধরানো। এতে বিস্তারের ধরন জানা লাগে না (পৃ. ২৯৯)। অন্যটি হলো ভারযুক্ত পদ্ধতি (weighted least squares), যেখানে নির্ভুল পর্যবেক্ষণের কথা বেশি শোনা হয় (পৃ. ৩১১)। ভার ভুল হলে বড় নমুনায় প্রাক্কলন ঠিকই থাকে, কিন্তু বাড়তি লাভটুকু হারায়। এখন প্রচলিত রীতি ন্যূনতম বর্গ আর হোয়াইটের সংশোধন (পৃ. ৩১২)।",
+       "en": "With unequal spread, least squares is still right on average, but it wastes information and its ordinary standard errors are wrong (pp. 301–302). There are two answers. One keeps least squares and corrects the standard errors by White's method, which needs no knowledge of the pattern (p. 299). The other weights each observation, giving more say to the precise ones (p. 311). If the weights are wrong the estimates remain sound in large samples, but the gain is lost. Least squares with White's correction has become standard practice (p. 312)."
+      },
+      {
+       "bn": "আপাত-অসম্পর্কিত নির্ভরণ (seemingly unrelated regressions) এমন সমীকরণ জোড়ে, যাদের মধ্যে দৃশ্যমান কোনো মিল নেই, শুধু বিচ্যুতিগুলো সম্পর্কিত। একসঙ্গে হিসাব করলে ফল আরও ধারালো হয়। লাভ সবচেয়ে বেশি যখন বিচ্যুতিগুলো ঘনিষ্ঠ, কিন্তু ব্যাখ্যামূলক চলক আলাদা (পৃ. ৩২৮–৩৩৩)।",
+       "en": "Seemingly unrelated regressions join equations that share nothing visible except related disturbances. Estimating them together sharpens the results, most of all when the disturbances are closely related and the explanatory variables differ (pp. 328–333)."
+      },
+      {
+       "bn": "যুগপৎ সমীকরণ (simultaneous equations) আরও কঠিন। জোগান ও চাহিদা মিলে দাম ঠিক করলে দাম-পরিমাণের বিন্দুগুলো কোনো একটি রেখা দেখায় না। চাহিদারেখা শনাক্ত করতে (identification) এমন কিছু লাগে, যা কেবল জোগানকে সরায়। এটি তত্ত্বের কাজ, হিসাবের আগের কাজ (পৃ. ৩৫৩–৩৫৪)। ফসল নষ্ট করা বন্যা এর ভালো উদাহরণ: তা জোগানকে সরায়, মানুষের রুচিকে ছোঁয় না।",
+       "en": "Simultaneous equations are harder. If supply and demand both fix the price, a cloud of prices and quantities is neither curve. To identify the demand curve, something must shift supply alone. This is a matter of theory and comes before any calculation (pp. 353–354). A flood that ruins a harvest is a good example: it moves supply and leaves tastes alone."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। ক গ্রামের ৪০০ পরিবারের বছরে গড় চিকিৎসা ব্যয় ১,০০০ টাকা। খ গ্রামের ১০০ পরিবারের গড় ২,০০০ টাকা। সেরা একক সংখ্যাটি কত?",
+       "en": "The numbers are invented. Village A reports average yearly medical spending of Tk 1,000 from 400 families. Village B reports Tk 2,000 from 100 families. What is the best single figure?"
+      },
+      {
+       "bn": "দুটির সাধারণ গড় ১,৫০০ টাকা। কিন্তু প্রথম সংখ্যাটির পেছনে চার গুণ পরিবার, তাই তা বেশি নির্ভুল। পরিবারের সংখ্যা দিয়ে ভার দিলে হয় ৪০০ গুণ ১,০০০ যোগ ১০০ গুণ ২,০০০, ভাগ ৫০০, অর্থাৎ ১,২০০ টাকা। একেক পরিবারের খরচের আদর্শ বিচ্যুতি ১,০০০ টাকা হলে সাধারণ গড়ের আদর্শ ত্রুটি প্রায় ৫৬ টাকা, ভারযুক্ত গড়ের প্রায় ৪৫। ভারযুক্ত সংখ্যাটি ৫০০ পরিবারের প্রকৃত গড়ও। তবে ভার ঠিক করে প্রশ্নটি: সাধারণ পরিবার নয়, সাধারণ গ্রামের কথা জানতে চাইলে ১,৫০০-ই হতো সঠিক উত্তর।",
+       "en": "The plain average of the two is Tk 1,500. Yet the first figure rests on four times as many families, so it is more precise. Weighting by the number of families gives 400 times 1,000 plus 100 times 2,000, divided by 500, which is Tk 1,200. If spending by single families has a standard deviation of Tk 1,000, the plain average has a standard error of about Tk 56 and the weighted one about Tk 45. The weighted figure is also the true mean of all 500 families. The question decides the weight: for a typical village rather than a typical family, 1,500 would be the right answer."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ভার দেওয়া ভালো, না সংশোধন? দৃঢ় অনুমিতির ত্রিশ বছর নিয়ে ম্যাকিননের পর্যালোচনায় হোয়াইটের প্রথম সূত্রটিকে ছোট নমুনার জন্য উন্নত করার চেষ্টা ও পুনর্নমুনায়ন পদ্ধতির কথা আছে। গ্রিন দেখান, একই তথ্যে অসম বিস্তারের বিভিন্ন যাচাই ভিন্ন রায় দিতে পারে (পৃ. ৩১৫)।",
+       "en": "Is it better to weight or to correct? MacKinnon's review of thirty years of robust inference describes efforts to improve White's first formula for small samples, along with resampling methods. Greene shows that tests for unequal spread can disagree on the same data (p. 315)."
+      },
+      {
+       "bn": "সমীকরণব্যবস্থা নিয়ে পুরোনো আশা ছিল, সব সমীকরণ একসঙ্গে হিসাব করাই সব সময় সেরা। পারস্পরিক যোগ উপেক্ষা করলে যে ভুল হয়, হাভেলমো তা প্রমাণ করেছিলেন। কিন্তু একসঙ্গে হিসাব করলে এক সমীকরণের ভুল বাকিগুলোতেও ছড়ায়। তাই অনেক গবেষক সহায়ক চলক দিয়ে একবারে একটি সমীকরণ নিয়ে কাজ করেন (পৃ. ৩৫৯–৩৬৫)।",
+       "en": "On systems, the old hope was that estimating all equations together would always be best. Haavelmo proved that ignoring the links misleads. But a mistake in one equation spreads to the rest when all are estimated jointly, so many researchers work one equation at a time with instruments (pp. 359–365)."
+      }
+     ],
+     "src": {
+      "t": "MacKinnon (2012), Thirty Years of Heteroskedasticity-Robust Inference, Queen's Economics Department Working Paper 1268",
+      "u": "https://ideas.repec.org/p/qed/wpaper/1268.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "স্বাভাবিক নিয়ম হিসেবেই দৃঢ় আদর্শ ত্রুটি ব্যবহার করুন, আর তা জানান।",
+       "en": "Use robust standard errors by default and say so."
+      },
+      {
+       "bn": "গড়ের গড় করলে ভার কী এবং কেন, তা লিখুন।",
+       "en": "When you average averages, state what the weight is and why."
+      },
+      {
+       "bn": "বাজারের দাম ও পরিমাণের ছবি দেখে চাহিদারেখা পড়বেন না।",
+       "en": "Do not read a demand curve off a chart of market prices and quantities."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালে পরিবারের ভোগব্যয়ের ৪৫.৮ শতাংশ গেছে খাবারে, ২০১৬ সালে যা ছিল ৪৭.৭ শতাংশ। এক অংশ কমলে আরেক অংশ বাড়তেই হবে, কারণ সব অংশের যোগফল একশ।",
+       "en": "Food took 45.8 per cent of household consumption spending in 2022, down from 47.7 per cent in 2016. When one share falls another must rise, because the shares add up to one hundred."
+      },
+      {
+       "bn": "সমীকরণব্যবস্থার জন্য এটি আদর্শ কাজ। আমার মতে, খাদ্যের ওপর কর বা খোলাবাজারে বিক্রির ফল বিচার করতে চাল, ডাল, তেল, মাছ ও অন্য পণ্যের সমীকরণ একসঙ্গে হিসাব করা উচিত। চালের দাম বাড়লে পরিবার কী ছাড়ে, শুধু চালের একটি সমীকরণ তা দেখাতে পারে না। গরিব পরিবারের বেলায় সেই আড়ালের ক্ষতি হতে পারে আমিষ বা ওষুধ।",
+       "en": "This is a natural job for a system of equations. In my view a food tax or an open market sale should be judged with equations for rice, pulses, oil, fish and other goods estimated together. A single equation for rice cannot show what families give up when its price rises. For poor families, that hidden loss may be protein or medicine."
+      }
+     ],
+     "src": {
+      "t": "BBS, Household Income and Expenditure Survey 2022, final report",
+      "u": "https://file-khulna.portal.gov.bd/uploads/3eaa290c-fbed-454c-8f7d-3512306d5e45//659/23d/0c1/65923d0c15851326838909.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "MacKinnon, J. (2012), 'Thirty Years of Heteroskedasticity-Robust Inference', Queen's Economics Department Working Paper 1268 (abstract read).",
+       "en": "MacKinnon, J. (2012), 'Thirty Years of Heteroskedasticity-Robust Inference', Queen's Economics Department Working Paper 1268 (abstract read)."
+      },
+      {
+       "bn": "Royal Swedish Academy of Sciences (1989), press release on the prize to Trygve Haavelmo.",
+       "en": "Royal Swedish Academy of Sciences (1989), press release on the prize to Trygve Haavelmo."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report.",
+       "en": "Bangladesh Bureau of Statistics, Household Income and Expenditure Survey 2022, final report."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অসম বিস্তার",
+      "en": "heteroscedasticity"
+     },
+     "meaning": {
+      "bn": "কিছু পর্যবেক্ষণে বিচ্যুতি অন্যগুলোর চেয়ে বেশি ছড়ানো।",
+      "en": "The disturbance varies more for some observations than for others."
+     }
+    },
+    {
+     "term": {
+      "bn": "ভারযুক্ত ন্যূনতম বর্গ",
+      "en": "weighted least squares"
+     },
+     "meaning": {
+      "bn": "যে পদ্ধতিতে নির্ভুল পর্যবেক্ষণের ভার বেশি।",
+      "en": "Least squares that gives more say to precise observations."
+     }
+    },
+    {
+     "term": {
+      "bn": "যুগপৎ সমীকরণ",
+      "en": "simultaneous equations"
+     },
+     "meaning": {
+      "bn": "যেসব সমীকরণের ফল একসঙ্গে ঠিক হয়।",
+      "en": "Equations whose outcomes are decided together."
+     }
+    },
+    {
+     "term": {
+      "bn": "শনাক্তকরণ",
+      "en": "identification"
+     },
+     "meaning": {
+      "bn": "তথ্য থেকে পরামিতিটি আদৌ জানা সম্ভব কি না।",
+      "en": "Whether the data could in principle reveal the parameter."
+     }
+    }
+   ],
+   "related": [
+    "x-ols",
+    "x-systems",
+    "x-endog",
+    "t-el"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapters 9, 10, pp. 297–372. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "panel-data-models",
+   "type": "topic",
+   "title": {
+    "bn": "প্যানেল তথ্য: একই এককের পিছু নেওয়া",
+    "en": "Panel data: following the same units over time"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "373–464",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্যানেল তথ্য (panel data) একই মানুষ, প্রতিষ্ঠান বা দেশকে কয়েকটি সময় ধরে অনুসরণ করে। এর বড় গুণ, যা চোখে দেখা যায় না তা-ও সামলানো যায়। কৃষকের দক্ষতা, জমির গুণ বা প্রতিষ্ঠানের সংস্কৃতি প্রতিটি ফলে ছাপ ফেলে, অথচ কোনো তথ্যভান্ডারে থাকে না। বৈশিষ্ট্যটি যদি সময়ের সঙ্গে না বদলায়, তবে বারবার দেখে তাকে বাদ দেওয়া যায় (পৃ. ৩৭৫)।",
+       "en": "A panel follows the same people, firms or countries through several periods. Its great merit is that it can deal with what we cannot see. A farmer's skill, the quality of a plot or a firm's culture may shape every result and appear in no data set. If such a trait stays the same, repeated observation lets us remove it (p. 375)."
+      },
+      {
+       "bn": "মূল প্রশ্ন হলো, লুকানো বৈশিষ্ট্যটি আমাদের চলকগুলোর সঙ্গে সম্পর্কিত কি না। প্রধান দুটি মডেল এর দুই রকম উত্তর দেয়।",
+       "en": "The key question is whether the hidden trait is related to the variables we study. The two main models answer it differently."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "স্থির প্রভাব মডেল (fixed effects) ধরে নেয়, লুকানো বৈশিষ্ট্য যেকোনো কিছুর সঙ্গে সম্পর্কিত হতে পারে। তা প্রতিটি এককের জন্য আলাদা শুরুর মান দেয়। অন্যভাবে বললে, শুধু নিজের গড়ের চারপাশে এককটির ওঠানামা দেখে। এর দাম হলো, যা কখনো বদলায় না, যেমন জন্মস্থান, তা বাদ পড়ে যায়, তার প্রভাব মাপা যায় না (পৃ. ৩৯৬)।",
+       "en": "The fixed effects model lets the hidden trait be related to anything. It gives each unit its own starting level, or, what amounts to the same, looks only at changes around each unit's own average. The price is that traits which never change, such as place of birth, drop out and cannot be studied (p. 396)."
+      },
+      {
+       "bn": "দৈব প্রভাব মডেল (random effects) বৈশিষ্ট্যটিকে আরেকটি দৈবঘটনা মনে করে, যার সঙ্গে ব্যাখ্যামূলক চলকের সম্পর্ক নেই (পৃ. ৪০৪)। তাই তা এককের ভেতরের বদলের পাশাপাশি এককে এককে পার্থক্যও কাজে লাগায় (পৃ. ৪০৭)। বিশ্বাসটি ঠিক হলে ফল বেশি নির্ভুল, ভুল হলে পক্ষপাতদুষ্ট। হাউসম্যান যাচাই (Hausman test) দুই দফা ফলের তুলনা করে। বইয়ের মজুরির তথ্যে তা দৈব প্রভাবকে জোরালোভাবে বাতিল করে (পৃ. ৪১৬)।",
+       "en": "The random effects model treats the trait as one more piece of chance, unrelated to the explanatory variables (p. 404). It then uses differences between units as well as changes within them (p. 407). If the belief is right this is more precise. If it is wrong the results are biased. The Hausman test compares the two sets of estimates, and in the book's wage panel it firmly rejects random effects (p. 416)."
+      },
+      {
+       "bn": "মাঝামাঝি একটি পথ হলো দৈব প্রভাব মডেলে প্রতিটি এককের গড় যোগ করা (পৃ. ৪১৫–৪১৬)। আরেকটি অসুবিধা আসে, যখন গত বছরের ফল এ বছরের ফলকে ব্যাখ্যা করে। সময়কাল কম হলে স্থির প্রভাবের হিসাবে তখন পক্ষপাত আসে। ৫ থেকে ১৫ পর্বের গবেষণায় তা ছিল ১৫ থেকে ৬০ শতাংশ (পৃ. ৪৩৫–৪৩৭)। আগের মানকে সহায়ক চলক বানিয়ে যেসব পদ্ধতি, সেগুলো এই সমস্যার জন্যই তৈরি (পৃ. ৪৩৬–৪৪২)।",
+       "en": "A middle way adds each unit's average to the random effects model (pp. 415–416). Another difficulty appears when last year's outcome helps to explain this year's. With few periods the fixed effects estimate is then biased, by 15 to 60 per cent in studies of 5 to 15 periods (pp. 435–437). Methods that use earlier values as instruments were built for this case (pp. 436–442)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। রহিম হেক্টরে ১০০ কেজি সার দিয়ে ৪.০ টন ধান পান। করিম ৫০ কেজি দিয়ে পান ২.৫ টন। তুলনা করলে মনে হয় ৫০ কেজিতে ১.৫ টন, অর্থাৎ প্রতি কেজি সারে ৩০ কেজি ধান।",
+       "en": "These figures are invented. Rahim uses 100 kg of fertiliser per hectare and harvests 4.0 tonnes. Karim uses 50 kg and harvests 2.5 tonnes. The comparison suggests 1.5 tonnes for 50 kg, or 30 kg of rice for each kilogram of fertiliser."
+      },
+      {
+       "bn": "পরের বছর দুজনেই ২০ কেজি করে বাড়ালেন। রহিম পেলেন ৪.২ টন, করিম ২.৭। দুজনেরই বেড়েছে ০.২ টন, অর্থাৎ প্রতি কেজি সারে ১০ কেজি ধান। রহিমের জমি আগে থেকেই ভালো ছিল, আর ভালো জমিতে সারও বেশি পড়ত। স্থির প্রভাবের ১০ থেকে জমির গুণ বাদ গেছে। সাধারণ তুলনার ৩০ থেকে যায়নি। বড় সংখ্যাটি ধরে পরামর্শ দিলে কৃষকেরা সারের পেছনে অযথা টাকা ঢালতেন।",
+       "en": "Next year both add 20 kg. Rahim gets 4.2 tonnes and Karim 2.7. Each has gained 0.2 tonnes, which is 10 kg of rice per kilogram of fertiliser. Rahim's land was better all along, and better land also received more fertiliser. The fixed effects estimate of 10 removes the land. The simple comparison of 30 does not. Advice based on the larger figure would have led farmers to waste money on fertiliser."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "অনেক অর্থনীতিবিদ অভ্যাসবশেই স্থির প্রভাব বেছে নেন। বেল, ফেয়ারব্রাদার ও জোন্স বলেন, শুরু করা উচিত এমন মডেল দিয়ে যাতে এককের ভেতরের ও এককে এককে পার্থক্য দুটিই থাকে, কারণ তিনটির মধ্যে সেটিই সবচেয়ে সাধারণ রূপ। তাঁরা আরও দেখান, ঢালের ভিন্নতা বাদ দিলে ফল বাস্তবের চেয়ে বেশি নিশ্চিত দেখাতে পারে।",
+       "en": "Many economists reach for fixed effects by habit. Bell, Fairbrother and Jones argue for starting instead from a model with both the within and the between parts, because it is the most general of the three. They also show that leaving out differences in slopes can make results look more certain than they are."
+      },
+      {
+       "bn": "গতিশীল পদ্ধতিতেও ভরসার প্রশ্ন আছে। রুডম্যানের নির্দেশিকা জানায়, এগুলো তৈরি হয়েছে অনেক একক আর অল্প সময়ের তথ্যের জন্য। গ্রিন সতর্ক করেন, সহায়ক চলক বদলালে উত্তরও বদলে যেতে পারে (পৃ. ৪৪৫)।",
+       "en": "Dynamic methods have a similar problem of trust. They were designed for many units and few periods, as Roodman's guide explains. Greene warns that their answers can shift with the choice of instruments (p. 445)."
+      }
+     ],
+     "src": {
+      "t": "Bell, Fairbrother and Jones (2019), Fixed and random effects models: making an informed choice, Quality & Quantity 53",
+      "u": "https://research-information.bris.ac.uk/ws/files/196855552/Bell2019_Article_FixedAndRandomEffectsModelsMak.pdf"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "একই পরিবারের কাছে আবার যান। কয়েকটি নতুন জরিপের চেয়ে একটি ভালো প্যানেল বেশি শেখাতে পারে।",
+       "en": "Go back to the same households. One good panel can teach more than several fresh surveys."
+      },
+      {
+       "bn": "যারা প্যানেল ছেড়ে যায়, তাদের হিসাব রাখুন, আর যারা থাকে তাদের সঙ্গে তুলনা করুন।",
+       "en": "Keep track of those who leave the panel, and compare them with those who stay."
+      },
+      {
+       "bn": "ফলটি এককের ভেতরের বদল থেকে এসেছে, নাকি এককে এককে পার্থক্য থেকে, তা বলুন।",
+       "en": "Say whether a result comes from changes within units or differences between them."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "দেশে গ্রামীণ পরিবারের একটি পরিচিত প্যানেল আছে, ইফপ্রির বাংলাদেশ সমন্বিত খানা জরিপ (BIHS)। ২০১১/১২ সালের প্রথম পর্বে ছিল ৬,৫০০ পরিবার। ২০১৫ সালের দ্বিতীয় পর্বে আবার তাদের কাছেই যাওয়া হয়। মাঝখানে বছরে ঝরে পড়েছে মাত্র ১.২৬ শতাংশ।",
+       "en": "The country has a well-known rural panel, the Bangladesh Integrated Household Survey of IFPRI. The first round in 2011/12 covered 6,500 households. The second in 2015 returned to the same ones, and only 1.26 per cent a year were lost in between."
+      },
+      {
+       "bn": "ইফপ্রি গবেষণা প্রতিষ্ঠান, সরকারি দপ্তর নয়। আমার মতে, সরকারি জরিপেরও এখান থেকে শেখা উচিত। পরিসংখ্যান ব্যুরো আয় জরিপের নমুনার একটি অংশের কাছেও যদি বারবার যেত, তবে শুধু কতজন গরিব তা নয়, কে দারিদ্র্য থেকে বেরোয় আর কে ফিরে আসে, তা-ও দেখা যেত। নীতির জন্য এই তথ্য অনেক বেশি কাজের।",
+       "en": "IFPRI is a research institute and not a government office. In my view the official surveys should learn from it. If the Bureau of Statistics revisited even a part of its income survey sample, we could see who escapes poverty and who falls back, and not only how many are poor. Policy needs that more."
+      }
+     ],
+     "src": {
+      "t": "IFPRI Bangladesh (15 December 2016), BIHS Round 2 Dataset Now Available",
+      "u": "https://bangladesh.ifpri.info/2016/12/bihs-2nd-round-dataset-now-available/"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Bell, A., Fairbrother, M. and Jones, K. (2019), 'Fixed and random effects models: making an informed choice', Quality & Quantity 53, 1051–1074.",
+       "en": "Bell, A., Fairbrother, M. and Jones, K. (2019), 'Fixed and random effects models: making an informed choice', Quality & Quantity 53, 1051–1074."
+      },
+      {
+       "bn": "Roodman, D. (2006), 'How to Do xtabond2', Center for Global Development Working Paper 103 (abstract read).",
+       "en": "Roodman, D. (2006), 'How to Do xtabond2', Center for Global Development Working Paper 103 (abstract read)."
+      },
+      {
+       "bn": "IFPRI Bangladesh (2016), 'BIHS Round 2 Dataset Now Available'.",
+       "en": "IFPRI Bangladesh (2016), 'BIHS Round 2 Dataset Now Available'."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্থির প্রভাব",
+      "en": "fixed effects"
+     },
+     "meaning": {
+      "bn": "যে মডেল এককের সব স্থায়ী বৈশিষ্ট্যের প্রভাব বাদ দেয়।",
+      "en": "A model that removes every lasting trait of a unit."
+     }
+    },
+    {
+     "term": {
+      "bn": "দৈব প্রভাব",
+      "en": "random effects"
+     },
+     "meaning": {
+      "bn": "যে মডেল স্থায়ী বৈশিষ্ট্যকে চলকের সঙ্গে সম্পর্কহীন দৈবঘটনা ধরে।",
+      "en": "A model that treats lasting traits as chance, unrelated to the variables."
+     }
+    },
+    {
+     "term": {
+      "bn": "হাউসম্যান যাচাই",
+      "en": "Hausman test"
+     },
+     "meaning": {
+      "bn": "দুটি প্রাক্কলন তুলনা করে অনুমানটি টেকে কি না দেখা।",
+      "en": "A comparison of two estimates to see whether an assumption fails."
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝরে পড়া",
+      "en": "attrition"
+     },
+     "meaning": {
+      "bn": "সময়ের সঙ্গে প্যানেল থেকে একক হারিয়ে যাওয়া।",
+      "en": "The loss of units from a panel over time."
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "t-did",
+    "x-ols",
+    "x-dev"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapter 11, pp. 373–464. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "maximum-likelihood-and-gmm",
+   "type": "topic",
+   "title": {
+    "bn": "সর্বোচ্চ সম্ভাব্যতা ও মোমেন্ট পদ্ধতি",
+    "en": "Maximum likelihood and the method of moments"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "465–640",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ন্যূনতম বর্গ একটি বড় পরিবারের একজন সদস্যমাত্র। এই অধ্যায়গুলো সেই পরিবার আর তার প্রধান দুই শাখার পরিচয় দেয়। শাখা দুটির পার্থক্য, গবেষক কতটা অনুমান করতে রাজি। কোন গবেষণা কোন শাখার, তা জানলে বোঝা যায় ভুলটি কোথায় হতে পারে।",
+       "en": "Least squares is one member of a large family. These chapters set out the family and its two leading branches. They differ in how much the researcher is willing to assume. Knowing which branch a study belongs to tells the reader where it can go wrong."
+      },
+      {
+       "bn": "সর্বোচ্চ সম্ভাব্যতা পদ্ধতি (maximum likelihood) তথ্যের পুরো সম্ভাবনা বণ্টন ধরে নেয়। তারপর এমন পরামিতি বাছে, যাতে হাতে থাকা তথ্য পাওয়ার সম্ভাবনা সবচেয়ে বেশি হয় (পৃ. ৪৬৮)। সাধারণীকৃত মোমেন্ট পদ্ধতি (generalized method of moments, GMM) অনেক কম ধরে নেয়। শুধু এটুকু যে তত্ত্ব ঠিক হলে নির্দিষ্ট কিছু গড় শূন্য হবে (পৃ. ৪৭৩)। জোরালো অনুমান ঠিক হলে জোরালো সিদ্ধান্ত দেয়, ভুল হলে ভুল সিদ্ধান্ত (পৃ. ৪৬৫)।",
+       "en": "Maximum likelihood assumes the whole probability distribution of the data. It then picks the parameter values that make the observed data most probable (p. 468). The generalized method of moments assumes far less: only that certain averages should be zero if the theory is right (p. 473). Strong assumptions bring strong conclusions when they hold, and wrong ones when they do not (p. 465)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রাক্কলনের আগে আসে শনাক্তকরণ। দুটি আলাদা পরামিতি যদি একই রকম তথ্যের জন্ম দেয়, তবে কোনো নমুনাই তাদের আলাদা করতে পারবে না (পৃ. ৪৮৪)।",
+       "en": "Before any estimation comes identification. If two different parameter values imply the same data, no sample can tell them apart (p. 484)."
+      },
+      {
+       "bn": "বড় নমুনায় সম্ভাব্যতা পদ্ধতির সুনাম আছে। ফল সত্যের কাছে গিয়ে থামে, আর সমগোত্রীয় কোনো পদ্ধতি এর চেয়ে নির্ভুল নয় (পৃ. ৫৪২)। সঙ্গে আসে তিনটি পরিচিত যাচাই। বড় নমুনায় তাদের রায় এক, ছোট নমুনায় আলাদা হতে পারে (পৃ. ৫৫২–৫৬০)।",
+       "en": "Likelihood estimates have a fine record in large samples. They settle on the truth, and no comparable method is more precise (p. 542). They also come with three standard tests, which agree in large samples and may part ways in small ones (pp. 552–560)."
+      },
+      {
+       "bn": "মোমেন্ট পদ্ধতি তত্ত্বের প্রতিটি দাবিকে এমন একটি গড়ে বদলে নেয়, যার মান শূন্য হওয়ার কথা। দাবি যদি পরামিতির চেয়ে বেশি হয়, তবে সব একসঙ্গে হুবহু মেলানো যায় না। তখন যে গড়গুলো বেশি নির্ভুলভাবে মাপা, সেগুলো বেশি ভার পায় (পৃ. ৫০৩–৫০৪)। যা অবশিষ্ট থাকে, তা থেকে একটি বাড়তি যাচাই মেলে। অবশিষ্ট খুব বড় হলে কোনো একটি দাবি মিথ্যা (পৃ. ৫১১), তবে কোনটি, তা যাচাইটি বলে না।",
+       "en": "The method of moments turns each claim of a theory into an average that should vanish. With more claims than parameters, all of them cannot be met exactly. The method then gives more weight to the averages that are measured more precisely (pp. 503–504). What remains is a free test. If the leftover is too large, some claim is false (p. 511), though the test does not say which."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি কাল্পনিক ব্যাংকের ঋণ ২০টি, তার ৩টি খেলাপি। খেলাপি হওয়ার সম্ভাবনা কত?",
+       "en": "An invented bank has 20 loans, of which 3 have failed. What is the chance of failure?"
+      },
+      {
+       "bn": "মোমেন্ট পদ্ধতি গড় মেলায়: ৩ ভাগ ২০, অর্থাৎ ০.১৫। সম্ভাব্যতা পদ্ধতি জিজ্ঞেস করে, কোন সম্ভাবনায় এই ফল সবচেয়ে স্বাভাবিক। উত্তর আবারও ০.১৫। এবার একটি মূল্যায়ন সংস্থার দাবি যাচাই করি, আসল সম্ভাবনা ০.৩০। সম্ভাব্যতার লগ ০.১৫-তে প্রায় ঋণাত্মক ৮.৪৫, ০.৩০-এ ঋণাত্মক ৯.৬৮। পার্থক্যের দ্বিগুণ প্রায় ২.৪৪। প্রচলিত ৫ শতাংশ সীমা ৩.৮৪, তাই দাবিটি বাতিল করা যায় না। বিশটি ঋণ দেখে ১৫ আর ৩০ শতাংশের তফাত ধরা যায় না।",
+       "en": "The moment approach matches the average: 3 divided by 20 is 0.15. Likelihood asks which chance makes this outcome most probable, and the answer is again 0.15. Now test the claim of a rating agency that the true chance is 0.30. The log of the likelihood is about minus 8.45 at 0.15 and minus 9.68 at 0.30. Twice the difference is about 2.44. The usual 5 per cent limit is 3.84, so the claim cannot be rejected. Twenty loans are simply too few to tell 15 per cent from 30."
+      },
+      {
+       "bn": "হিসাবটি এ-ও ধরে নিয়েছে যে ঋণগুলো একটির সঙ্গে আরেকটির সম্পর্ক ছাড়াই খেলাপি হয়। এক বন্যায় যদি দশজন ঋণগ্রহীতা একসঙ্গে ডোবেন, তবে আসল অনিশ্চয়তা আরও বেশি।",
+       "en": "The calculation also assumes that loans fail independently. If one flood can sink ten borrowers at once, the true uncertainty is larger still."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "কোন শাখা ভালো? নোবেল বক্তৃতায় লার্স হ্যানসেন নিজের পদ্ধতির বর্ণনা দেন এভাবে: সবকিছু না করেও কিছু একটা করা। পুরো অর্থনীতির মডেল না লিখেও একটি সম্পর্ক যাচাই করা যায়, যেমন মানুষ ভবিষ্যৎকে কতটা মূল্য দেয়। এর দাম হলো, আংশিক মডেল বলতে পারে না সবকিছু মিলিয়ে কী ঘটবে।",
+       "en": "Which branch is better? In his Nobel lecture Lars Hansen describes his approach as doing something without having to do everything. A researcher can test one relation, such as how people value the future, without writing down the whole economy. The cost is that a partial model cannot say how everything will move."
+      },
+      {
+       "bn": "অলড্রিচ লিখেছেন, ১৯১২ থেকে ১৯২২ সালের মধ্যে আর এ ফিশার কীভাবে সম্ভাব্যতার ধারণায় পৌঁছান। পথে তিনি এর নাম ও যুক্তি দুটিই বদলেছেন। পদ্ধতিটি কেন কাজ করে, তা বলতে এর উদ্ভাবকেরও সময় লেগেছিল।",
+       "en": "Aldrich tells how R. A. Fisher reached likelihood between 1912 and 1922, changing both its name and its justification on the way. Even its inventor needed time to say why it works."
+      },
+      {
+       "bn": "গ্রিন একটি ব্যবহারিক সতর্কতা যোগ করেন। ভুল জিনিসের প্রাক্কলনকে দৃঢ় আদর্শ ত্রুটি উদ্ধার করতে পারে না (পৃ. ৫৭১–৫৭৬)।",
+       "en": "Greene adds a practical warning. Robust standard errors do not rescue an estimate of the wrong quantity (pp. 571–576)."
+      }
+     ],
+     "src": {
+      "t": "Hansen (2013), Uncertainty Outside and Inside Economic Models, Nobel Prize lecture",
+      "u": "https://www.nobelprize.org/uploads/2018/06/hansen-lecture.pdf"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ঝুঁকির মডেল কোন বণ্টন ধরে নিয়েছে, আর তা ভুল হলে কী হবে, জিজ্ঞেস করুন।",
+       "en": "Ask which distribution a risk model assumes, and what happens if it is wrong."
+      },
+      {
+       "bn": "শুধু শান্ত সময়ে যাচাই করা মডেল থেকে সাবধান। ২০০৮ সালের আগে গুচ্ছ ঋণের জন্য ব্যবহৃত সূত্রটি একসঙ্গে অনেক খেলাপি আসতেই মুখ থুবড়ে পড়ে (পৃ. ৪৭২)।",
+       "en": "Beware of models tested only in calm years. The formula used for pooled loans before 2008 failed badly when defaults came together (p. 472)."
+      },
+      {
+       "bn": "বাড়তি শর্তের যাচাইয়ে ফেল করা মানে তত্ত্ব সম্পর্কে একটি খবর। তা লুকাবেন না।",
+       "en": "A failed overidentification test is news about the theory. Do not hide it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬ সালের সেপ্টেম্বরের ত্রৈমাসিক মুদ্রানীতি বিবৃতিতে বাংলাদেশ ব্যাংক খেলাপি ঋণের অনুপাত জানিয়েছে ৩২.৭৮ শতাংশ। এই মাত্রায় খেলাপি ঋণ যে বিচ্ছিন্ন দুর্ঘটনা নয়, তা স্পষ্ট।",
+       "en": "Bangladesh Bank's quarterly policy statement of September 2026 puts the ratio of non-performing loans at 32.78 per cent. At that level, loan failures are plainly not isolated accidents."
+      },
+      {
+       "bn": "আমার মতে, যে মডেল প্রতিটি ঋণকে আলাদা ও স্বাধীন ধরে, তা এখানে বিপদকে অনেক কম করে দেখাবে। ব্যাংক ও নিয়ন্ত্রকের উচিত ব্যবসায়ী গোষ্ঠী ও জেলা ধরে খেলাপি কীভাবে একসঙ্গে বাড়ে তা হিসাব করা, আর চাপ পরীক্ষার (stress test) পেছনের অনুমানগুলো প্রকাশ করা।",
+       "en": "In my view a bank model that treats each loan as independent would badly understate danger here. Banks and the regulator should estimate how failures move together, by business group and by district, and should publish the assumptions behind any stress test."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Hansen, L. P. (2013), 'Uncertainty Outside and Inside Economic Models', Nobel Prize lecture.",
+       "en": "Hansen, L. P. (2013), 'Uncertainty Outside and Inside Economic Models', Nobel Prize lecture."
+      },
+      {
+       "bn": "Aldrich, J. (1997), 'R. A. Fisher and the Making of Maximum Likelihood 1912–1922', Statistical Science 12(3), 162–176.",
+       "en": "Aldrich, J. (1997), 'R. A. Fisher and the Making of Maximum Likelihood 1912–1922', Statistical Science 12(3), 162–176."
+      },
+      {
+       "bn": "Bangladesh Bank (2026), Quarterly Monetary Policy Statement, October–December 2026.",
+       "en": "Bangladesh Bank (2026), Quarterly Monetary Policy Statement, October–December 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সর্বোচ্চ সম্ভাব্যতা",
+      "en": "maximum likelihood"
+     },
+     "meaning": {
+      "bn": "যে পরামিতিতে হাতে থাকা তথ্য সবচেয়ে স্বাভাবিক, তা বেছে নেওয়া।",
+      "en": "Choosing the parameters that make the observed data most probable."
+     }
+    },
+    {
+     "term": {
+      "bn": "মোমেন্ট শর্ত",
+      "en": "moment condition"
+     },
+     "meaning": {
+      "bn": "তত্ত্ব ঠিক হলে যে গড় শূন্য হওয়ার কথা।",
+      "en": "An average that should be zero if the theory holds."
+     }
+    },
+    {
+     "term": {
+      "bn": "বাড়তি শর্ত",
+      "en": "overidentification"
+     },
+     "meaning": {
+      "bn": "পরামিতির চেয়ে বেশি শর্ত থাকা, যা থেকে যাচাই সম্ভব হয়।",
+      "en": "Having more conditions than parameters, which allows a test."
+     }
+    },
+    {
+     "term": {
+      "bn": "সামঞ্জস্য",
+      "en": "consistency"
+     },
+     "meaning": {
+      "bn": "নমুনা বাড়লে প্রাক্কলন সত্যের কাছে গিয়ে থামে।",
+      "en": "The estimate settles on the truth as the sample grows."
+     }
+    }
+   ],
+   "related": [
+    "x-stats",
+    "x-math",
+    "x-ols",
+    "x-finreg"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapters 12, 13, 14, pp. 465–640. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "simulation-and-bayesian-estimation",
+   "type": "topic",
+   "title": {
+    "bn": "সিমুলেশন ও বেইজীয় প্রাক্কলন",
+    "en": "Simulation and Bayesian estimation"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "641–724",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কিছু প্রশ্নের গোছানো কোনো সূত্র নেই। আরেকটি নমুনায় এই জটিল প্রাক্কলন কতটা বদলাত? একটি বেয়াড়া ফাংশনের গড় কত? সিমুলেশন (simulation) উত্তর দেয় কম্পিউটারকে হাজারবার খেলাটি খেলিয়ে আর ফল দেখে (পৃ. ৬৪১)।",
+       "en": "Some questions have no neat formula. How much would this complicated estimate vary in another sample? What is the average of an awkward function? Simulation answers by letting the computer play the game thousands of times and watching the results (p. 641)."
+      },
+      {
+       "bn": "বেইজীয় প্রাক্কলন (Bayesian estimation) শুরু হয় অন্য জায়গা থেকে, কিন্তু শেষে একই যন্ত্র ব্যবহার করে। এখানে জ্ঞান মানে এমন কিছু, যা হালনাগাদ হয়। পরামিতি নিয়ে একটি ধারণা দিয়ে শুরু, তারপর তথ্য দেখা, শেষে সংশোধিত ধারণা (পৃ. ৬৯৪–৬৯৬)। উত্তরটি একটি সংখ্যা নয়, একটি গোটা বণ্টন।",
+       "en": "Bayesian estimation begins elsewhere but ends up using the same machinery. It treats knowledge as something to be updated. We start with a belief about a parameter, look at the data, and finish with a revised belief (pp. 694–696). The answer is a whole distribution and not a single number."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সবচেয়ে সহজ হাতিয়ার পুনর্নমুনায়ন (bootstrap)। নিজের তথ্য থেকেই নতুন নমুনা টানুন, একই পর্যবেক্ষণ বারবার আসতে পারে। তারপর আবার হিসাব করুন। কয়েক শ বার এমন করুন। উত্তরগুলোর বিস্তারই আদর্শ ত্রুটির কাজ করে (পৃ. ৬৫০)। তথ্য গুচ্ছে সাজানো থাকলে গোটা গুচ্ছ ধরে টানতে হবে, নইলে ফল বেশি আশাবাদী হবে (পৃ. ৬৫২–৬৫৩)।",
+       "en": "The bootstrap is the simplest tool. Draw a new sample from your own data, with repeats allowed, and recompute the estimate. Do it several hundred times. The spread of the answers serves as the standard error (p. 650). With grouped data, whole groups must be drawn, or the result will be too optimistic (pp. 652–653)."
+      },
+      {
+       "bn": "মন্টি কার্লো গবেষণা (Monte Carlo study) কাজটি উল্টো দিক থেকে করে। গবেষক এমন একটি জগৎ বানান, যেখানে সত্যটি জানা। তারপর বহু নমুনা তৈরি করে দেখেন, পদ্ধতিটি কতবার সত্য খুঁজে পায়। এই ফল সেই বানানো জগতের জন্য, তার বাইরে না-ও খাটতে পারে (পৃ. ৬৫৫)। শুরুর বীজসংখ্যা (seed) ঠিক করে দিলে অন্যরা হুবহু একই কাজ আবার করতে পারেন (পৃ. ৬৪৩–৬৪৪)।",
+       "en": "A Monte Carlo study turns the process round. The researcher invents a world in which the truth is known, creates many samples and sees how often a method finds it. The findings hold for that invented world and need not hold beyond it (p. 655). Setting the starting seed lets others repeat the work exactly (pp. 643–644)."
+      },
+      {
+       "bn": "বেইজীয় কাজে পূর্ব ধারণার (prior) সঙ্গে সম্ভাব্যতা মিলে তৈরি হয় উত্তর ধারণা (posterior) (পৃ. ৬৯৫)। পূর্ব ধারণা স্বাভাবিক বণ্টনের হলে উত্তর ধারণার গড় হয় পূর্ব ধারণা আর তথ্যের গড়, যার যত নির্ভুলতা তার তত ভার (পৃ. ৭০১)। অঙ্ক কঠিন হলে গিবস পদ্ধতি (Gibbs sampler) একে একে প্রতিটি পরামিতির মান টানে, বাকিগুলো ধরে রেখে, যতক্ষণ না টানা মানগুলো উত্তর ধারণাকে ফুটিয়ে তোলে (পৃ. ৭০৮–৭১০)।",
+       "en": "In Bayesian work the prior is combined with the likelihood to give the posterior (p. 695). With a normal prior, the posterior mean is an average of prior and data, each weighted by its precision (p. 701). Where the maths is hard, the Gibbs sampler draws each parameter in turn, given the others, until the draws describe the posterior (pp. 708–710)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "ক্লিনিকটি কাল্পনিক। নতুন চিকিৎসা দেওয়া হলো ১০ জনকে, সেরে উঠলেন ৮ জন। সোজা হিসাবে সুস্থতার হার ০.৮০। একই ধরনের চিকিৎসার আগের প্রমাণ, যার ওজন প্রায় ২০ জন রোগীর সমান, বলে সেরেছিলেন ১০ জন, অর্থাৎ অর্ধেক।",
+       "en": "The clinic here is imaginary. A new treatment is given to 10 patients and 8 recover. The plain estimate of the recovery rate is 0.80. Earlier evidence on similar treatments, worth about 20 patients, had 10 recoveries, a rate of one half."
+      },
+      {
+       "bn": "বেইজীয় হিসাবে দুটি যোগ হয়: ৩০ জনে ১৮ জন, অর্থাৎ ০.৬০। এবার ধরা যাক ২০০ জনের ১৬০ জন সেরে উঠলেন। যোগ করলে ২২০ জনে ১৭০ জন, প্রায় ০.৭৭। তথ্যের হার দুই ক্ষেত্রেই ০.৮০। তথ্য কম হলে পূর্ব ধারণাই চালকের আসনে, তথ্য বেশি হলে তা ফিকে হয়ে যায়। তাই নমুনা ছোট হলে কোন পূর্ব ধারণা নেওয়া হলো, তা খোলাখুলি দেখাতে হবে।",
+       "en": "A Bayesian adds the two together: 18 recoveries among 30, or 0.60. Now suppose 160 of 200 patients recover. The combined figure is 170 out of 220, about 0.77. The rate in the data is 0.80 in both cases. With little data the prior rules, and with much data it fades. That is also why the choice of prior must be shown openly when samples are small."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সম্ভাবনার অর্থ নিয়ে একসময় বেইজীয় ও ধ্রুপদি পরিসংখ্যানবিদদের তর্ক ছিল তুমুল। গ্রিনের মতে, ঝগড়াটি এখন ঠান্ডা। নমুনা ছোট না হলে দুই পক্ষ প্রায় একই উত্তর দেয়, তখন সুবিধা দেখেই বাছা যায় (পৃ. ৭২২)। পছন্দের মডেল নিয়ে ট্রেইনের পাঠ্যবইয়ে দুটিই পাশাপাশি আছে।",
+       "en": "Bayesians and classical statisticians once argued about the meaning of probability. Greene thinks the quarrel has cooled. Unless the sample is small the two give nearly the same answers, and convenience can decide (p. 722). Train's textbook on choice models presents both side by side."
+      },
+      {
+       "bn": "এখন বেশি সজীব বিতর্ক কাজের মান নিয়ে। মরিস, হোয়াইট ও ক্রাউদার সিমুলেশন আছে এমন ১০০টি প্রকাশিত প্রবন্ধ পড়ে দেখেন, অনেকগুলোর নকশা বা বর্ণনা দুর্বল। তাঁদের প্রস্তাব, আগেভাগেই লিখে রাখতে হবে উদ্দেশ্য, বানানো জগৎ, লক্ষ্য পরিমাণ, পদ্ধতি আর সাফল্যের মাপকাঠি।",
+       "en": "The livelier debate concerns quality. Morris, White and Crowther reviewed 100 published articles with simulation studies and found many poorly designed or reported. They propose a plan that states the aims, the invented world, the target, the methods and the measures of success in advance."
+      }
+     ],
+     "src": {
+      "t": "Morris, White and Crowther (2018), Using simulation studies to evaluate statistical methods, arXiv 1712.03198",
+      "u": "https://arxiv.org/abs/1712.03198v3"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "বীজসংখ্যা ও কোড রেখে দিন, যাতে সিমুলেশনের সংখ্যা যাচাই করা যায়।",
+       "en": "Record the seed and the code, so that a simulated figure can be checked."
+      },
+      {
+       "bn": "প্রমাণ কম থাকলে একাধিক পূর্ব ধারণায় ফল দেখান।",
+       "en": "Show results under more than one prior when evidence is thin."
+      },
+      {
+       "bn": "মাঝের মানের সঙ্গে পরিসরও দিন। অবস্থা কতটা খারাপ হতে পারে, সিদ্ধান্তগ্রহীতার তা জানা দরকার।",
+       "en": "Report the range as well as the centre. Decision-makers need to know how bad things could be."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সরকারি দারিদ্র্য মানচিত্র এখনই এসব হাতিয়ারের ওপর দাঁড়িয়ে। বিশ্বব্যাংক ও বিশ্ব খাদ্য কর্মসূচিকে নিয়ে পরিসংখ্যান ব্যুরো প্রকাশ করেছে ২০২২ সালের দারিদ্র্য মানচিত্র। তা খানা জরিপকে জনশুমারির সঙ্গে জোড়ে। প্রাক্কলনে লেগেছে মন্টি কার্লো সিমুলেশন, ভুলের হিসাবে পুনর্নমুনায়ন। এতে দারিদ্র্যের হার মাদারীপুরে ৫৪.৪ শতাংশ, নোয়াখালীতে ৬.১ শতাংশ।",
+       "en": "Official poverty maps already depend on these tools. The Poverty Map of 2022, published by the Bureau of Statistics with the World Bank and the World Food Programme, joins the household survey to the census. It uses Monte Carlo simulation for the estimates and the bootstrap for their errors. It puts poverty at 54.4 per cent in Madaripur and 6.1 per cent in Noakhali."
+      },
+      {
+       "bn": "আমার মতে, এই সংখ্যাগুলো একা ছাপা উচিত নয়। এগুলো মডেল থেকে পাওয়া মান, মাথা গুনে পাওয়া নয়। তাই এক শতাংশ বিন্দুর তফাতে দুই উপজেলার ক্রম সাজানোর মানে হয় না। বরাদ্দ সরানোর আগে সংবাদপত্র ও পরিকল্পনাবিদদের উচিত হারের পাশে ভুলের মাপও ছাপা। সংখ্যার চেয়ে পরিসর ছাপা ঝামেলার, তবে তাতেই সততা বেশি।",
+       "en": "In my view these figures should never travel alone. They are modelled values, not a head count, so ranking two upazilas a point apart makes little sense. Newspapers and planners should print the error next to the rate before moving funds. A range is harder to print than a number, but it is more honest."
+      }
+     ],
+     "src": {
+      "t": "BBS, World Bank and WFP (December 2024), Poverty Map of Bangladesh 2022",
+      "u": "https://docs.wfp.org/api/documents/WFP-0000164137/download"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Morris, T., White, I. and Crowther, M. (2018 version), 'Using simulation studies to evaluate statistical methods', arXiv 1712.03198 (abstract read).",
+       "en": "Morris, T., White, I. and Crowther, M. (2018 version), 'Using simulation studies to evaluate statistical methods', arXiv 1712.03198 (abstract read)."
+      },
+      {
+       "bn": "Train, K., Discrete Choice Methods with Simulation, Cambridge University Press (introduction and publisher's description read).",
+       "en": "Train, K., Discrete Choice Methods with Simulation, Cambridge University Press (introduction and publisher's description read)."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024), Poverty Map of Bangladesh 2022; district rates as reported by BSS, 30 January 2025.",
+       "en": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024), Poverty Map of Bangladesh 2022; district rates as reported by BSS, 30 January 2025."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "পুনর্নমুনায়ন",
+      "en": "bootstrap"
+     },
+     "meaning": {
+      "bn": "নিজের তথ্য থেকে বারবার নমুনা টেনে প্রাক্কলনের ওঠানামা দেখা।",
+      "en": "Resampling one's own data to see how an estimate varies."
+     }
+    },
+    {
+     "term": {
+      "bn": "মন্টি কার্লো গবেষণা",
+      "en": "Monte Carlo study"
+     },
+     "meaning": {
+      "bn": "সত্য জানা আছে এমন কৃত্রিম তথ্যে পদ্ধতি যাচাই।",
+      "en": "Testing a method on artificial data where the truth is known."
+     }
+    },
+    {
+     "term": {
+      "bn": "পূর্ব ধারণা",
+      "en": "prior"
+     },
+     "meaning": {
+      "bn": "তথ্য দেখার আগে পরামিতি নিয়ে যা মনে করা হয়।",
+      "en": "What is believed about a parameter before seeing the data."
+     }
+    },
+    {
+     "term": {
+      "bn": "উত্তর ধারণা",
+      "en": "posterior"
+     },
+     "meaning": {
+      "bn": "তথ্য হিসাবে নেওয়ার পরের ধারণা।",
+      "en": "The belief after the data have been taken into account."
+     }
+    }
+   ],
+   "related": [
+    "x-stats",
+    "x-math",
+    "x-ml",
+    "x-bdpov"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapters 15, 16, pp. 641–724. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "binary-choice-models",
+   "type": "topic",
+   "title": {
+    "bn": "হ্যাঁ না কি না: দ্বিমান ফলের মডেল",
+    "en": "Yes or no: models for binary outcomes"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "725–825",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "সবচেয়ে গুরুত্বপূর্ণ অনেক ফলই হ্যাঁ বা না। একজন নারী মজুরির কাজ করেন বা করেন না। একজন ঋণগ্রহীতা ঋণ শোধ করেন বা খেলাপি হন। এমন ফলকে কেবল এক বা শূন্য দিয়ে লেখা যায়। তাই যা ব্যাখ্যা করতে হয়, তা হলো সম্ভাবনা (পৃ. ৭২৫)।",
+       "en": "Many of the outcomes that matter most are yes or no. A woman works for pay or does not. A borrower repays or defaults. Such an outcome can only be coded as one or zero, so the thing to explain is a probability (p. 725)."
+      },
+      {
+       "bn": "অর্থনীতিবিদেরা প্রায়ই লুকানো উপযোগের (latent utility) একটি গল্প বলেন। প্রত্যেকে দুটি বিকল্প তুলনা করে ভালোটি বেছে নেন। আমরা বাছাইটি দেখি, তুলনাটি দেখি না (পৃ. ৭২৯–৭৩১)। পাল্লা যা দিয়ে ভারী হয়, তার কিছুটা আমাদের জানা, যেমন বয়স বা আয়। বাকিটা দৈবঘটনার মতো দেখায়। মডেলে দুটিরই জায়গা থাকতে হয়।",
+       "en": "Economists often tell a story about hidden utility. Each person compares two options and picks the better one. We see the choice but not the comparison (pp. 729–731). Some of what tips the balance is known to us, such as age or income, and the rest looks like chance. The model must allow for both."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রবিট (probit) ও লজিট (logit) ব্যাখ্যামূলক চলকগুলোকে S আকৃতির একটি রেখার ভেতর দিয়ে নেয়। তাই অনুমিত সম্ভাবনা সব সময় শূন্য আর একের মধ্যে থাকে। প্রবিটে লাগে স্বাভাবিক বণ্টনের রেখা, লজিটে লজিস্টিক রেখা। কোনটি নেওয়া হলো, তাতে সাধারণত তেমন তফাত হয় না (পৃ. ৭৩২–৭৩৩)। তবে দুটির সহগের মাপকাঠি আলাদা, তাই সরাসরি তুলনা করা চলে না (পৃ. ৭৩৪)।",
+       "en": "Probit and logit pass the explanatory variables through an S-shaped curve, so that the predicted probability always stays between zero and one. Probit uses the normal curve and logit the logistic. The choice between them seldom matters (pp. 732–733). Their coefficients are on different scales, so they should never be compared directly (p. 734)."
+      },
+      {
+       "bn": "সহগটিই প্রভাব নয়। রেখাটি মাঝখানে খাড়া, দুই প্রান্তে চ্যাপ্টা। তাই একই ধাক্কা দোটানায় থাকা মানুষকে অনেক নড়ায়, আগেই নিশ্চিত মানুষকে সামান্যই। কাজের সংখ্যা হলো আংশিক প্রভাব, সব মানুষের ওপর গড় করা (পৃ. ৭৩৪–৭৩৫)। লজিটে অনেকে সুযোগের অনুপাতও (odds ratio) দেন। কিন্তু একটি অনুপাত আড়াল করে যে মানুষভেদে প্রভাব আলাদা (পৃ. ৭৩৬–৭৩৯)।",
+       "en": "The coefficient is not the effect. Because the curve is steep in the middle and flat at the ends, the same push moves an undecided person far more than someone already certain. The useful figure is the partial effect, averaged over people (pp. 734–735). Logit users also report odds ratios, but one ratio hides how the effect differs from person to person (pp. 736–739)."
+      },
+      {
+       "bn": "মডেল কতটা খাপ খেল, তা বিচারেও সাবধানতা লাগে। ধরা যাক ৯৪ শতাংশ ঋণ শোধ হয়। তখন সব সময় শোধ হবে বলা নিয়মটি ৯৪ শতাংশ বার ঠিক, অথচ একেবারে অকেজো। কোনো ফল বিরল হলে অর্ধেককে সীমারেখা ধরা ভালো বাছাই নয় (পৃ. ৭৫৯–৭৬০)।",
+       "en": "Judging fit needs care too. Suppose that 94 per cent of loans are repaid. A rule that always predicts repayment is then right 94 per cent of the time and is useless. When one outcome is rare, a cut-off of one half is a poor choice (pp. 759–760)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি ক্লিনিক দেখতে চায়, কারা স্বাস্থ্যকেন্দ্রে সন্তান জন্ম দেন। তাদের লজিট মডেলে দূরে থাকা নারীর স্কোর ঋণাত্মক ১, আর গর্ভকালে প্রতিটি স্বাস্থ্য পরিদর্শনে স্কোর বাড়ে ১।",
+       "en": "These numbers are invented. A clinic studies who gives birth in a health facility. In its logit model a woman's score is minus 1 if she lives far from a clinic, plus 1 for each health visit during pregnancy."
+      },
+      {
+       "bn": "কোনো পরিদর্শন না হলে স্কোর ঋণাত্মক ১, সম্ভাবনা ০.২৭। একটি পরিদর্শনে স্কোর হয় ০, সম্ভাবনা ০.৫০, লাভ ২৩ শতাংশ বিন্দু। দ্বিতীয়টিতে সম্ভাবনা ০.৭৩, আবারও ২৩ বিন্দু। তৃতীয়টিতে স্কোর ২, সম্ভাবনা ০.৮৮, লাভ মাত্র ১৫। প্রতিবারই সহগ ছিল ১, অথচ লাভ কমে আসছে। মাঠের কাজে টাকা সীমিত হলে প্রথম দুটি পরিদর্শনেই সবচেয়ে বেশি ফল।",
+       "en": "With no visit the score is minus 1 and the probability is 0.27. One visit lifts the score to 0 and the probability to 0.50, a gain of 23 points. The second visit lifts it to 0.73, again 23 points. The third takes the score to 2 and the probability to 0.88, a gain of only 15. The coefficient was 1 each time, yet the gains shrink. If outreach money is limited, the first two visits buy the most."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সাধারণ সোজা রেখাই কি যথেষ্ট? পড়তে সহজ, কিন্তু তা শূন্যের নিচে বা একের ওপরে সম্ভাবনা দেখাতে পারে (পৃ. ৭৪১)। গোমিলার যুক্তি, হ্যাঁ-না ফলের পরীক্ষায় রৈখিক নির্ভরণই ভালো প্রথম পছন্দ। কারণ এর সহগ সরাসরি সম্ভাবনার বদল, আর তাতে পক্ষপাত নেই। ব্যাটি, কক্স ও জ্যাকসনও ন্যূনতম বর্গের পক্ষে, তবে কতগুলো অনুমান সীমার বাইরে গেল তা দেখে নিতে বলেন। গ্রিনের মন্তব্য, গবেষকেরা এ নিয়ে একমত নন, আর ঘটনা বিরল হলে সোজা রেখা সবচেয়ে খারাপ করে (পৃ. ৭৪১–৭৪২)।",
+       "en": "Is a plain straight line good enough? It is easy to read but can predict probabilities below zero or above one (p. 741). Gomila argues that for experiments with yes or no outcomes, linear regression is the better default, because its coefficients are changes in probability and are unbiased. Battey, Cox and Jackson also defend least squares, provided that one checks how many predictions fall out of range. Greene notes that researchers disagree, and that a straight line does worst when the event is rare (pp. 741–742)."
+      },
+      {
+       "bn": "স্থির প্রভাব আরেকটি দুশ্চিন্তা আনে। প্রতি জনের তথ্য মাত্র দুই পর্বের হলে আলাদা ধ্রুবকসহ লজিটের ফলে পক্ষপাত প্রায় ১০০ শতাংশ। শর্তাধীন লজিটে (conditional logit) এ সমস্যা নেই, কিন্তু যাঁদের উত্তর কখনো বদলায় না, তাঁরা সবাই বাদ পড়েন (পৃ. ৭৮৬–৭৯২)।",
+       "en": "Fixed effects raise another worry. With only two periods per person, logit estimates with separate constants are badly biased, about 100 per cent. A conditional version avoids this but drops everyone whose answer never changes (pp. 786–792)."
+      }
+     ],
+     "src": {
+      "t": "Battey, Cox and Jackson (2019), On the linear in probability model for binary data, Royal Society Open Science",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6549984/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সম্ভাবনার বদল জানতে চান, লজিটের কাঁচা সহগ নয়।",
+       "en": "Ask for changes in probability, never for raw logit coefficients."
+      },
+      {
+       "bn": "প্রভাবকে শুরুর হারের সঙ্গে তুলনা করুন। শুরুর হার ১ শতাংশ হলে ২ শতাংশ বিন্দু বৃদ্ধি অনেক বড়।",
+       "en": "Compare an effect with the base rate. A rise of 2 points is large when the starting rate is 1 per cent."
+      },
+      {
+       "bn": "ঋণের স্কোর ব্যবহারের আগে ঠিক করুন কোন ভুলের দাম বেশি: ভালো গ্রহীতাকে ফেরানো, না খারাপ গ্রহীতাকে নেওয়া।",
+       "en": "Before using a credit score, decide which mistake costs more: refusing a good borrower or accepting a bad one."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালের জনমিতি ও স্বাস্থ্য জরিপ (BDHS) বলছে, ৬৫ শতাংশ জন্ম হয়েছে স্বাস্থ্যকেন্দ্রে। ২০০৭ সালে এই হার ছিল ১৯ শতাংশ।",
+       "en": "The Demographic and Health Survey of 2022 reports that 65 per cent of births took place in a health facility, up from 19 per cent in 2007."
+      },
+      {
+       "bn": "আমার মতে, রেখার আকৃতি ঠিক এখানেই গুরুত্বপূর্ণ। যেসব পরিবার দোটানায় ছিল, তাদের বেশির ভাগ সম্ভবত এরই মধ্যে সরে এসেছে। এখনো যাঁরা বাড়িতে সন্তান জন্ম দেন, তাঁরা হয়তো রেখার মাঝখান থেকে অনেক দূরে, দূরত্ব, খরচ বা প্রথার কারণে আটকে আছেন। ছোট প্রণোদনায় তাঁদের বেলায় তেমন কাজ হবে না। অঞ্চল ও আয়ভেদে অনুমিত সম্ভাবনা বের করলে দেখা যাবে, কোথায় বড় সহায়তা দরকার।",
+       "en": "In my view this is where the shape of the curve matters. Families near the tipping point have largely moved. Those who still give birth at home may be the ones who are far from the middle of the curve, held back by distance, cost or custom. For them a small nudge will do little, and predicted probabilities by region and income would show where larger help is needed."
+      }
+     ],
+     "src": {
+      "t": "NIPORT and ICF, Bangladesh Demographic and Health Survey 2022, final report",
+      "u": "https://www.dhsprogram.com/pubs/pdf/FR386/FR386.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Gomila, R. (2021), 'Logistic or linear? Estimating causal effects of experimental treatments on binary outcomes using regression analysis', Journal of Experimental Psychology: General 150(4), 700–709 (abstract read).",
+       "en": "Gomila, R. (2021), 'Logistic or linear? Estimating causal effects of experimental treatments on binary outcomes using regression analysis', Journal of Experimental Psychology: General 150(4), 700–709 (abstract read)."
+      },
+      {
+       "bn": "Battey, H., Cox, D. and Jackson, M. (2019), 'On the linear in probability model for binary data', Royal Society Open Science.",
+       "en": "Battey, H., Cox, D. and Jackson, M. (2019), 'On the linear in probability model for binary data', Royal Society Open Science."
+      },
+      {
+       "bn": "NIPORT and ICF, Bangladesh Demographic and Health Survey 2022, final report.",
+       "en": "NIPORT and ICF, Bangladesh Demographic and Health Survey 2022, final report."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "লজিট",
+      "en": "logit"
+     },
+     "meaning": {
+      "bn": "লজিস্টিক রেখা দিয়ে স্কোরকে সম্ভাবনায় বদলানোর মডেল।",
+      "en": "A model that turns a score into a probability with the logistic curve."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রবিট",
+      "en": "probit"
+     },
+     "meaning": {
+      "bn": "একই ধারণা, তবে স্বাভাবিক বণ্টনের রেখা দিয়ে।",
+      "en": "The same idea with the normal curve."
+     }
+    },
+    {
+     "term": {
+      "bn": "রৈখিক সম্ভাবনা মডেল",
+      "en": "linear probability model"
+     },
+     "meaning": {
+      "bn": "এক বা শূন্য ফলের ওপর সাধারণ নির্ভরণ।",
+      "en": "Ordinary regression on an outcome coded one or zero."
+     }
+    },
+    {
+     "term": {
+      "bn": "সুযোগের অনুপাত",
+      "en": "odds ratio"
+     },
+     "meaning": {
+      "bn": "চলক এক বাড়লে হ্যাঁ-এর সুযোগ কত গুণ হয়।",
+      "en": "How much the odds of yes are multiplied when a variable rises by one."
+     }
+    }
+   ],
+   "related": [
+    "x-ols",
+    "x-cross",
+    "x-health",
+    "x-exper"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapter 17, pp. 725–825. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "multinomial-choice-and-counts",
+   "type": "topic",
+   "title": {
+    "bn": "অনেক বিকল্পের বাছাই ও ঘটনার গণনা",
+    "en": "Choosing among many options, and counting events"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "826–917",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "একজন যাত্রী বাস, ট্রেন বা লঞ্চে যেতে পারেন। একটি বন্ডের মান নিরাপদ থেকে ঝুঁকিপূর্ণ পর্যন্ত কয়েক ধাপে সাজানো থাকে। একজন মানুষ ডাক্তারের কাছে একবারও না গিয়ে থাকতে পারেন, আবার একবার বা দশবারও যেতে পারেন। এগুলো তিন ধরনের তথ্য: ক্রমহীন বাছাই, ক্রমযুক্ত বাছাই আর গণনা (পৃ. ৮২৬)। প্রতিটির নিজস্ব মডেল দরকার। ১, ২ ও ৩ সংকেতকে সাধারণ পরিমাণ ভাবার কোনো মানে নেই।",
+       "en": "A commuter may take a bus, a train or a launch. A bond may be rated in several steps from safe to risky. A person may visit a doctor no times, once or ten times. These are three different kinds of data: choices with no natural order, choices with an order, and counts (p. 826). Each needs its own model, because treating the codes 1, 2 and 3 as ordinary quantities makes no sense."
+      },
+      {
+       "bn": "ক্রমহীন বাছাইয়ে পথ দেখায় আবারও উপযোগের ধারণা। প্রতিটি বিকল্প কিছু তৃপ্তি দেয়, তার কিছুটা আমরা দেখি, কিছুটা দেখি না। মানুষ সেটিই বাছে, যাতে তৃপ্তি সবচেয়ে বেশি (পৃ. ৮২৭)।",
+       "en": "For unordered choices the guiding idea is again utility. Each option gives some satisfaction, part of it visible to us and part not, and people choose the option that gives most (p. 827)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ড্যানিয়েল ম্যাকফ্যাডেনের শর্তাধীন লজিট (conditional logit) বাছাই ব্যাখ্যা করে বিকল্পের বৈশিষ্ট্য দিয়ে, যেমন ভাড়া ও সময়। বহুমুখী লজিট (multinomial logit) ব্যবহার করে মানুষের বৈশিষ্ট্য। দুটি এক মডেলে মেলানো যায় (পৃ. ৮২৮–৮৩৪)।",
+       "en": "Daniel McFadden's conditional logit explains choices by the features of the options, such as fare and travel time. The multinomial logit uses the features of the person. Both can be combined in one model (pp. 828–834)."
+      },
+      {
+       "bn": "এই সরল মডেলগুলোতে একটি লুকানো শর্ত আছে। দুই বিকল্পের সম্ভাবনার অনুপাত অন্য কোনো বিকল্প থাকা না-থাকার ওপর নির্ভর করে না। একে বলে অপ্রাসঙ্গিক বিকল্প থেকে স্বাধীনতা (independence from irrelevant alternatives)। মানুষের আচরণের বর্ণনা হিসেবে গ্রিনের কাছে এটি তেমন গ্রহণযোগ্য নয় (পৃ. ৮৩৪)। স্তরযুক্ত লজিট (nested logit) কাছাকাছি বিকল্পগুলোকে এক দলে রেখে শর্তটি শিথিল করে, আর মিশ্র লজিট (mixed logit) করে মানুষভেদে রুচির ভিন্নতা মেনে নিয়ে (পৃ. ৮৩৭–৮৪৬)।",
+       "en": "These simple models carry a hidden restriction. The ratio between the chances of two options does not depend on what else is offered. This is called independence from irrelevant alternatives, and Greene finds it unattractive as a view of how people behave (p. 834). Nested logit loosens it by grouping similar options, and mixed logit by letting tastes differ among people (pp. 837–846)."
+      },
+      {
+       "bn": "ক্রমযুক্ত ফলের বেলায় একটি লুকানো মাপকাঠিকে কয়েকটি সীমায় কাটা হয়। ধাপগুলো সমান হতে হবে, এমন নয় (পৃ. ৮৬৫–৮৬৭)। গণনার জন্য শুরু হয় পোয়াসোঁ মডেল (Poisson model) দিয়ে, যেখানে ভেদাঙ্ক গড়ের সমান। বাস্তব তথ্য তা কমই মানে। তাই ঋণাত্মক দ্বিপদ মডেল (negative binomial) বাড়তি বিস্তার যোগ করে (পৃ. ৮৮৫–৮৯০)।",
+       "en": "For ordered outcomes, one hidden scale is cut at several thresholds. The steps need not be equal in size (pp. 865–867). For counts the starting point is the Poisson model, in which the variance equals the mean. Real data rarely obey, so the negative binomial adds extra spread (pp. 885–890)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "যাত্রাটি কাল্পনিক। ঢাকা থেকে দক্ষিণের একটি শহরে যেতে যাত্রীদের কাছে বাসের স্কোর ১, ট্রেনের ১.৫, লঞ্চের ০.৫। শর্তাধীন লজিটে এই স্কোর থেকে ভাগ আসে ৩১, ৫১ ও ১৯ শতাংশ (পূর্ণসংখ্যায় আনায় যোগফল ১০১)।",
+       "en": "This journey is invented. Travellers from Dhaka to a southern town score the bus at 1, the train at 1.5 and the launch at 0.5. Conditional logit turns these scores into shares of 31, 51 and 19 per cent (they add to 101 because of rounding)."
+      },
+      {
+       "bn": "এবার লঞ্চ বন্ধ হলো। মডেল বলছে, বাসে যাবেন ৩৮ শতাংশ, ট্রেনে ৬২। ট্রেন ও বাসের অনুপাত আগে-পরে একই, প্রায় ১.৬৫। কারণ মডেল লঞ্চের যাত্রীদের আনুপাতিক হারে ভাগ করে দেয়। বাস্তবে যাঁরা কম খরচে রাতের যাত্রা চাইতেন, তাঁরা হয়তো প্রায় সবাই বাসে উঠবেন। লজিটের পূর্বাভাস দেখে বাড়তি গাড়ি নামালে বাস কম পড়বে। বাস ও লঞ্চকে এক দলে রাখা স্তরযুক্ত মডেল অন্য উত্তর দিত।",
+       "en": "Now the launch stops running. The model gives 38 per cent to the bus and 62 to the train. The ratio of train to bus is about 1.65 before and after, because the model spreads launch passengers in proportion. In life, launch users who wanted a cheap night journey may nearly all turn to the bus. If the operator orders extra coaches from the logit forecast, there will be too few buses. A nested model that puts the bus and the launch in one group would give a different answer."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "মানুষ যা বাছবে বলে জানায়, তাতে কি ভরসা করা যায়? কাল্পনিক বিকল্পের জরিপে এমন জিনিস নিয়েও গবেষণা চলে, যা এখনো নেই। কিন্তু উত্তর দিতে উত্তরদাতার কোনো খরচ হয় না (পৃ. ৮৫৮)। ঘানার এক গবেষণায় দেখানো ছয়টি বৈশিষ্ট্যের সব কটি বিবেচনা করেছেন ৩ শতাংশেরও কম উত্তরদাতা (পৃ. ৮৫২)। তবু এমন জরিপের ব্যবহার ব্যাপক। ম্যান্ডেভিল ও তাঁর সহলেখকেরা স্বাস্থ্যকর্মীদের চাকরি বাছাই নিয়ে ২৭টি গবেষণা পর্যালোচনা করেন। একই ধরনের গবেষণাগুলো তুলনা করে তাঁরা দেখেন, গ্রামে কাজ নেওয়ার সিদ্ধান্তে বোনাস আর স্নাতকোত্তর প্রশিক্ষণের সুযোগ গুরুত্ব পায়।",
+       "en": "Can we trust what people say they would choose? Surveys with imagined options let researchers study things that do not yet exist, but the answers cost the respondent nothing (p. 858). In one study in Ghana, fewer than 3 per cent of respondents weighed all six features they were shown (p. 852). Even so, such surveys are widely used. Mandeville and co-authors reviewed 27 studies of health workers' job choices. Comparing similar studies, they found that bonus payments and chances for postgraduate training mattered for taking up rural posts."
+      },
+      {
+       "bn": "আরেকটি প্রশ্ন, গণনায় শূন্যের অর্থ কী। যিনি একবারও ডাক্তারের কাছে যাননি, তিনি সুস্থ হতে পারেন, আবার এমনও হতে পারে যে তিনি কখনোই ডাক্তার দেখান না। বাড়তি শূন্যের মডেল বা আলাদা প্রথম সিদ্ধান্তের মডেল এই দুই দলকে আলাদা করতে চায় (পৃ. ৯০৫–৯০৯)।",
+       "en": "Another question is what zeros mean in counts. Someone with no doctor visits may be healthy or may never use doctors at all. Models with extra zeros, or with a separate first decision, try to tell the two apart (pp. 905–909)."
+      }
+     ],
+     "src": {
+      "t": "Mandeville, Lagarde and Hanson (2014), The use of discrete choice experiments to inform health workforce policy, BMC Health Services Research 14:367",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4161911/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোনো সেবা বন্ধ করার আগে জিজ্ঞেস করুন, তার সবচেয়ে কাছের বিকল্প কোনটি।",
+       "en": "Before closing a service, ask which option is its closest substitute."
+      },
+      {
+       "bn": "ধাপগুলো সমান ধরে নিয়ে মানক্রমের গড় করবেন না।",
+       "en": "Do not average ratings as if the steps were equal."
+      },
+      {
+       "bn": "অনেকে শূন্য বললে মডেল বসানোর আগে কারণ খুঁজুন।",
+       "en": "When many people report zero, find out why before fitting a model."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালের জনমিতি ও স্বাস্থ্য জরিপে বর্তমানে বিবাহিত নারীদের ৬৪ শতাংশ কোনো না কোনো জন্মনিয়ন্ত্রণ পদ্ধতি ব্যবহার করছিলেন। ২০০৭ সালে তা ছিল ৫৬ শতাংশ।",
+       "en": "In the Demographic and Health Survey of 2022, 64 per cent of currently married women used some method of contraception, compared with 56 per cent in 2007."
+      },
+      {
+       "bn": "একটিমাত্র হার আড়াল করে রাখে নানা পদ্ধতির মধ্যে বাছাইকে, যেগুলোর খরচ, পার্শ্বপ্রতিক্রিয়া ও সরবরাহকারী আলাদা। আমার মতে, পরিবার পরিকল্পনা সেবা এই হারের চেয়ে একটি বাছাইয়ের মডেল থেকে বেশি শিখবে। ক্লিনিকে বড়ি ফুরিয়ে গেলে নারীরা কোন পদ্ধতিতে যান, নাকি কোনোটিতেই যান না, তা এতে দেখা যেত।",
+       "en": "A single rate hides a choice among many methods with different costs, side effects and suppliers. In my view family planning services would learn more from a choice model than from the rate. It could show which method women turn to when the pill runs out at a clinic, and whether they turn to another method or to none."
+      }
+     ],
+     "src": {
+      "t": "NIPORT and ICF, Bangladesh Demographic and Health Survey 2022, final report",
+      "u": "https://www.dhsprogram.com/pubs/pdf/FR386/FR386.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Royal Swedish Academy of Sciences (2000), popular information on the prize to James Heckman and Daniel McFadden.",
+       "en": "Royal Swedish Academy of Sciences (2000), popular information on the prize to James Heckman and Daniel McFadden."
+      },
+      {
+       "bn": "Mandeville, K., Lagarde, M. and Hanson, K. (2014), 'The use of discrete choice experiments to inform health workforce policy: a systematic review', BMC Health Services Research 14:367.",
+       "en": "Mandeville, K., Lagarde, M. and Hanson, K. (2014), 'The use of discrete choice experiments to inform health workforce policy: a systematic review', BMC Health Services Research 14:367."
+      },
+      {
+       "bn": "NIPORT and ICF, Bangladesh Demographic and Health Survey 2022, final report.",
+       "en": "NIPORT and ICF, Bangladesh Demographic and Health Survey 2022, final report."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "শর্তাধীন লজিট",
+      "en": "conditional logit"
+     },
+     "meaning": {
+      "bn": "বিকল্পের বৈশিষ্ট্য দিয়ে চলা বাছাইয়ের মডেল।",
+      "en": "A choice model driven by the features of the options."
+     }
+    },
+    {
+     "term": {
+      "bn": "অপ্রাসঙ্গিক বিকল্প থেকে স্বাধীনতা",
+      "en": "independence from irrelevant alternatives"
+     },
+     "meaning": {
+      "bn": "দুই বিকল্পের অনুপাত বাকি বিকল্পের ওপর নির্ভর করে না।",
+      "en": "The odds between two options ignore all other options."
+     }
+    },
+    {
+     "term": {
+      "bn": "অতিবিস্তার",
+      "en": "overdispersion"
+     },
+     "meaning": {
+      "bn": "গণনার তথ্যে গড়ের চেয়ে বড় ভেদাঙ্ক।",
+      "en": "A variance larger than the mean in count data."
+     }
+    },
+    {
+     "term": {
+      "bn": "ঘোষিত পছন্দ",
+      "en": "stated preference"
+     },
+     "meaning": {
+      "bn": "কাল্পনিক বিকল্পের মধ্যে মানুষ যা বাছবে বলে জানায়।",
+      "en": "What people say they would choose among imagined options."
+     }
+    }
+   ],
+   "related": [
+    "x-cb",
+    "x-transport",
+    "x-health",
+    "x-cross"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapter 18, pp. 826–917. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "censoring-selection-and-duration",
+   "type": "topic",
+   "title": {
+    "bn": "নিয়মে বাদ পড়া তথ্য: সীমাবদ্ধ মান, নমুনা বাছাই ও স্থায়িত্ব",
+    "en": "Missing by rule: censoring, sample selection and duration"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "918–980",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কিছু তথ্য অসম্পূর্ণ থাকে দুর্ঘটনায় নয়, নিয়মের কারণে। ধনীদের জরিপে একটি সীমার নিচের সবাই বাদ পড়েন। স্টেডিয়াম ভরে গেলে আসনের সংখ্যা জানা যায়, কতজন আসতে চেয়েছিলেন তা নয়। মজুরি দেখা যায় শুধু তাঁদের, যাঁরা কাজ করেন। প্রতিটি ক্ষেত্রেই যে নিয়ম তথ্য আড়াল করে, তা জড়িয়ে আছে ঠিক সেই জিনিসের সঙ্গে, যা আমরা মাপতে চাই।",
+       "en": "Some data are incomplete by rule and not by accident. A survey of the rich leaves out everybody below a line. A stadium that is full reports the number of seats, not the number who wanted to come. Wages are seen only for people who work. In each case the rule that hides the data is tied to the very thing we want to measure."
+      },
+      {
+       "bn": "তিনটি শব্দ ঘটনাগুলোকে আলাদা রাখে। ছাঁটাই (truncation) মানে কিছু মানুষ নমুনাতেই নেই। সীমাবদ্ধতা (censoring) মানে তাঁরা আছেন, কিন্তু তাঁদের মান লেখা হয়েছে শুধু একটি সীমা হিসেবে (পৃ. ৯১৮)। নমুনা বাছাই (sample selection) মানে মানটি দেখা যাবে কি না, তা নির্ভর করে অন্য এক সিদ্ধান্তের ওপর, যেমন চাকরি নেওয়া (পৃ. ৯৫০–৯৫১)।",
+       "en": "Three words keep the cases apart. Truncation means that some people are missing from the sample altogether. Censoring means that they are present, but their value is recorded only as a limit (p. 918). Selection means that whether we see a value depends on another decision, such as taking a job (pp. 950–951)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বণ্টনের নিচের অংশ কেটে ফেললে বাকিদের গড় হয় বেশি, বিস্তার হয় কম (পৃ. ৯২১)। এমন নমুনায় ন্যূনতম বর্গ সাধারণত ঢালকে কমিয়ে দেখায় (পৃ. ৯২৩–৯২৪)।",
+       "en": "If the lower part of a distribution is cut off, the average of the rest is too high and its spread too small (p. 921). Least squares on such a sample usually understates the slopes (pp. 923–924)."
+      },
+      {
+       "bn": "টোবিট মডেল (tobit model) সীমাবদ্ধ তথ্য সামলায়। এটি দুই ধরনের তথ্য জোড়ে: একজনের মান সীমার ওপরে থাকার সম্ভাবনা কত, আর থাকলে মানটি কত বড় (পৃ. ৯৩৩–৯৩৬)। এর দুর্বলতা, দুই অংশকেই একই দিকে সাড়া দিতে হয়। কোনো কারণ হয়তো ক্ষতির সম্ভাবনা বাড়ায় কিন্তু পরিমাণ কমায়। তখন দুই অংশের আলাদা মডেল বেশি নিরাপদ (পৃ. ৯৩৮)।",
+       "en": "The tobit model handles censoring. It joins two kinds of information: how likely a person is to be above the limit, and how large the value is if so (pp. 933–936). Its weakness is that it forces both parts to respond in the same direction. A factor may raise the chance of a loss and lower its size, and then a two-part model is safer (p. 938)."
+      },
+      {
+       "bn": "নমুনা বাছাইয়ের জন্য জেমস হেকম্যানের পদ্ধতির ধাপ দুটি। প্রথমে একটি প্রবিট বলে, কাদের তথ্য দেখা যাচ্ছে। তা থেকে আসে একটি সংশোধনী পদ, যা মাপে দেখা যাওয়া মানুষদের মধ্যে একেকজন কতটা ব্যতিক্রমী। তারপর পদটি মূল নির্ভরণে যোগ করা হয় (পৃ. ৯৫৩)।",
+       "en": "James Heckman's method for selection has two steps. First, a probit explains who is observed. From it comes a correction term that measures how unusual each person is among those observed. This term is then added to the main regression (p. 953)."
+      },
+      {
+       "bn": "স্থায়িত্বের মডেল (duration model) জিজ্ঞেস করে, বেকারত্ব বা ধর্মঘটের মতো অবস্থা কত দিন টেকে। যেগুলো এখনো শেষ হয়নি, সেগুলো সীমাবদ্ধ তথ্য। তাই শুধু শেষ হওয়াগুলোর গড় করলে ভুল হয়। মূল ধারণাটি ঝুঁকির হার (hazard): যেগুলো এখনো চলছে, তার মধ্যে কী হারে শেষ হচ্ছে (পৃ. ৯৬৫–৯৬৮)।",
+       "en": "Duration models ask how long something lasts, such as unemployment or a strike. Unfinished spells are censored, so averaging only the finished ones misleads. The central idea is the hazard: the rate at which spells end among those still going (pp. 965–968)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি কাল্পনিক গ্রাম দেখি। দশজন নারী দিনে ১০০, ২০০, ৩০০ এভাবে ১,০০০ টাকা পর্যন্ত আয় করতে পারতেন। প্রকৃত গড় ৫৫০। মজুরি ঘরে কাটানো সময়ের মূল্যের চেয়ে বেশি হলেই একজন কাজ নেন; সবার বেলায় সেই মূল্য ৪৫০। তাই যাঁরা ৫০০ বা তার বেশি পেতেন, সেই ছয়জন কাজ করেন। তাঁদের গড় মজুরি ৭৫০।",
+       "en": "Here is an invented village. Ten women could earn 100, 200, 300 and so on up to 1,000 taka a day. The true average is 550. Each takes a job only if the wage beats the value of her time at home, which is 450 for all. So the six who could earn 500 or more work, and their average wage is 750."
+      },
+      {
+       "bn": "শ্রমজীবীদের জরিপ বলবে ৭৫০, নারীদের আয়ক্ষমতা দেখাবে ২০০ টাকা বেশি। এবার একটি শিশুযত্ন কেন্দ্র খুলল, ঘরের সময়ের মূল্য নামল ২৫০-এ। আরও দুজন কাজ শুরু করলেন, ৩০০ ও ৪০০ টাকায়। গড় মজুরি নামল ৬৫০-এ। অসতর্ক পাঠক বলবেন, কেন্দ্রটি মজুরি কমিয়েছে। অথচ কারও মজুরিই বদলায়নি। বদলেছে শুধু সেই দল, যাদের আমরা দেখতে পাই।",
+       "en": "A survey of workers reports 750 and overstates the earning power of women by 200. Now a crèche opens and the value of time at home falls to 250. Two more women start work, at 300 and 400. The average wage falls to 650. A careless reader would say that the crèche lowered wages. No wage changed at all. Only the group we can see did."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "দুই ধাপের সংশোধন কি কাজ করে? সিমুলেশন গবেষণাগুলোর পর্যালোচনায় পুহানির উত্তর সাবধানী। আগে দেখুন, সংশোধনী পদটি অন্য চলকগুলোরই প্রায় পুনরাবৃত্তি কি না। তা হলে দেখা যাওয়া দলের ওপর সাধারণ ন্যূনতম বর্গ বা দুই অংশের মডেল বেশি টেকসই। তা না হলে দুই ধাপের চেয়ে সর্বোচ্চ সম্ভাব্যতায় সব একসঙ্গে হিসাব করা ভালো। বইয়ের ৭৫৩ জন বিবাহিত নারীর তথ্যে সংশোধন শিক্ষার প্রতিদানের হিসাব প্রায় বদলায়ই না (পৃ. ৯৫৬)।",
+       "en": "Does the two-step correction work? Puhani's survey of simulation studies gives a careful answer. Check first whether the correction term nearly repeats the other variables. If it does, plain least squares on the observed group or a two-part model is more robust. If it does not, estimating everything together by maximum likelihood is better than two steps. In the book's own data on 753 married women, the correction hardly changes the estimated return to schooling (p. 956)."
+      },
+      {
+       "bn": "আরও বড় সংশয় শূন্য নিয়ে। দান বা মদ্যপানের মতো ক্ষেত্রে মানুষ যদি নিজের ইচ্ছায় শূন্য বাছেন, তবে লুকানো কোনো ঋণাত্মক পরিমাণ থাকে না। তখন টোবিট ভুল জিনিসের বর্ণনা দেয় (পৃ. ৯৪০–৯৪২)।",
+       "en": "A wider doubt concerns zeros. If people freely choose zero, as with charity or alcohol, there is no hidden negative amount, and tobit describes the wrong thing (pp. 940–942)."
+      }
+     ],
+     "src": {
+      "t": "Puhani (2000), The Heckman Correction for Sample Selection and Its Critique, Journal of Economic Surveys 14(1)",
+      "u": "https://econpapers.repec.org/RePEc:bla:jecsur:v:14:y:2000:i:1:p:53-68"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "গড় পড়ার আগে জিজ্ঞেস করুন, সারণিতে কারা নেই।",
+       "en": "Ask who is missing from a table before reading the average."
+      },
+      {
+       "bn": "কাজে অংশগ্রহণ বদলালে গড় মজুরির বদলকে বেতনের বদল ভাববেন না।",
+       "en": "When participation changes, do not read a change in average wages as a change in pay."
+      },
+      {
+       "bn": "বেকারত্বের প্রতিটি পর্বের শুরুর তারিখ লিখে রাখুন, যেগুলো শেষ হয়নি সেগুলোরও।",
+       "en": "Record the start date of every spell of unemployment, including those that have not ended."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "পরিসংখ্যান ব্যুরোর চূড়ান্ত প্রতিবেদন নিয়ে সংবাদপত্রের খবর অনুযায়ী, ২০২৪ সালে শ্রমশক্তিতে ছিলেন ২৩.৬৯ মিলিয়ন (প্রায় ২ কোটি ৩৭ লাখ) নারী ও ৪৮.০২ মিলিয়ন (প্রায় ৪ কোটি ৮০ লাখ) পুরুষ। ২০১৬-১৭ সালের জরিপে অংশগ্রহণের হার ছিল নারীর ৩৬.৩ শতাংশ, পুরুষের ৮০.৫ শতাংশ।",
+       "en": "The Bureau of Statistics counted 23.69 million women and 48.02 million men in the labour force in 2024, according to press reports of its final survey report. In the 2016-17 survey the participation rate was 36.3 per cent for women and 80.5 per cent for men."
+      },
+      {
+       "bn": "আমার মতে, এই ব্যবধানের কারণে এখানে নারী-পুরুষের মজুরির সরল তুলনা নিরাপদ নয়। যে নারীদের আমরা কাজে দেখি, তাঁরা বাছাই হয়ে আসা একটি দল। বেশি মজুরির নারীরা থেকে গেলে আর কম মজুরির নারীরা সরে গেলে মাপা ব্যবধান কমতে পারে, অথচ সব মিলিয়ে নারীরা পিছিয়ে পড়েন। মজুরি ব্যবধানের প্রতিবেদনে তাই পাশে অংশগ্রহণের হারও ছাপা উচিত।",
+       "en": "In my view this gap makes any simple comparison of men's and women's wages unsafe here. The women we see at work are a selected group. If the better paid stay and the poorly paid leave, the measured gap can shrink while women as a whole lose ground. Reports on the wage gap should always print the participation rate beside it."
+      }
+     ],
+     "src": {
+      "t": "BBS, Report on Labour Force Survey 2016-17 (January 2018)",
+      "u": "https://mccibd.org/wp-content/uploads/2021/09/Labour-Force-Survey-2016-17.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Royal Swedish Academy of Sciences (2000), popular information on the prize to James Heckman and Daniel McFadden.",
+       "en": "Royal Swedish Academy of Sciences (2000), popular information on the prize to James Heckman and Daniel McFadden."
+      },
+      {
+       "bn": "Puhani, P. (2000), 'The Heckman Correction for Sample Selection and Its Critique', Journal of Economic Surveys 14(1), 53–68 (abstract read).",
+       "en": "Puhani, P. (2000), 'The Heckman Correction for Sample Selection and Its Critique', Journal of Economic Surveys 14(1), 53–68 (abstract read)."
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (January 2018), Report on Labour Force Survey 2016-17.",
+       "en": "Bangladesh Bureau of Statistics (January 2018), Report on Labour Force Survey 2016-17."
+      },
+      {
+       "bn": "The Financial Express (12 September 2025), report on the BBS Labour Force Survey 2024.",
+       "en": "The Financial Express (12 September 2025), report on the BBS Labour Force Survey 2024."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ছাঁটাই",
+      "en": "truncation"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট সীমার বাইরের ঘটনা নমুনাতেই নেই।",
+      "en": "Cases outside a range are missing from the sample."
+     }
+    },
+    {
+     "term": {
+      "bn": "সীমাবদ্ধতা",
+      "en": "censoring"
+     },
+     "meaning": {
+      "bn": "ঘটনা আছে, কিন্তু মান লেখা শুধু সীমা হিসেবে।",
+      "en": "Cases are present but recorded only at a limit."
+     }
+    },
+    {
+     "term": {
+      "bn": "নমুনা বাছাই",
+      "en": "sample selection"
+     },
+     "meaning": {
+      "bn": "যা দেখা যায়, তা নির্ভর করে সম্পর্কিত অন্য সিদ্ধান্তের ওপর।",
+      "en": "What we observe depends on a related decision."
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝুঁকির হার",
+      "en": "hazard"
+     },
+     "meaning": {
+      "bn": "এখনো চলমান অবস্থাগুলো যে হারে শেষ হয়।",
+      "en": "The rate at which spells end among those that have lasted so far."
+     }
+    }
+   ],
+   "related": [
+    "x-labour",
+    "x-gender",
+    "x-endog",
+    "x-psm"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapter 19, pp. 918–980. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  },
+  {
+   "slug": "time-series-and-nonstationary-data",
+   "type": "topic",
+   "title": {
+    "bn": "কালীন সারি: স্মৃতি, মেকি সম্পর্ক ও অভিন্ন ধারা",
+    "en": "Time series: memory, spurious links and common trends"
+   },
+   "authors": "William H. Greene",
+   "bookPages": "981–1053",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "মাসে মাসে আসা তথ্যের স্মৃতি থাকে। এ মাসের দাম গত মাসের দামের মতোই। এই সরল সত্যটি দুটি অভ্যাসকে নাড়িয়ে দেয়। পর্যবেক্ষণগুলো আর আলাদা আলাদা প্রমাণ থাকে না, আর নিশ্চয়তার প্রচলিত মাপগুলো বেশি উদার হয়ে যায়।",
+       "en": "Data that arrive month by month have memory. This month's prices resemble last month's. That simple fact upsets two habits. Observations are no longer separate pieces of evidence, and the usual measures of certainty become too generous."
+      },
+      {
+       "bn": "আরও গভীর সমস্যা দেখা দেয়, যখন কোনো সারির ফিরে যাওয়ার মতো স্থির মান থাকে না। সবচেয়ে সরল উদাহরণ দৈব চলন (random walk): আজকের মান মানে গতকালের মান আর একটি চমক (পৃ. ১০২৩)। প্রতিটি আঘাত চিরকালের জন্য থেকে যায়। এমন সারিকে বলে অস্থিত (nonstationary), বা বলা হয় এতে একক মূল (unit root) আছে (পৃ. ১০২৩–১০২৮)।",
+       "en": "A deeper problem appears when a series has no fixed level to return to. A random walk is the simplest case: today's value is yesterday's plus a surprise (p. 1023). Every shock stays for good. Such a series is called nonstationary, or is said to have a unit root (pp. 1023–1028)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ভুলগুলো সময়ের সঙ্গে সম্পর্কিত, কিন্তু মডেল অন্য সব দিকে ঠিক, এমন হলে ন্যূনতম বর্গে পক্ষপাত থাকে না, তবে সাধারণ আদর্শ ত্রুটি ভুল হয়। মডেলে আগের পর্বের ফলও থাকলে প্রাক্কলনই ভুল হতে পারে (পৃ. ৯৯৬–৯৯৮)। নিউয়ি-ওয়েস্ট সূত্র আদর্শ ত্রুটি মেরামত করে (পৃ. ৯৯৯)। গ্রিনের পছন্দ মডেলটিকেই উন্নত করা, কারণ ভুলের ধীর ওঠানামা প্রায়ই জানায় মডেলে কিছু বাদ পড়েছে (পৃ. ৯৮২, ১০০৯)।",
+       "en": "When errors are related over time but the model is otherwise sound, least squares stays unbiased and its ordinary standard errors go wrong. If last period's outcome is also in the model, the estimates themselves can fail (pp. 996–998). The Newey-West formula repairs the standard errors (p. 999). Greene's preference is to improve the model, since drifting errors often mean that something is missing from it (pp. 982, 1009)."
+      },
+      {
+       "bn": "সম্পর্কহীন দুটি দৈব চলনকেও প্রায়ই ঘনিষ্ঠ দেখায়। ১৯৭৪ সালে গ্রেঞ্জার ও নিউবোল্ড তা দেখান। একে বলে মেকি নির্ভরণ (spurious regression) (পৃ. ১০২৬)। একক মূল আছে কি না, ডিকি-ফুলার যাচাই তা দেখে নিজস্ব সারণি দিয়ে (পৃ. ১০২৯)।",
+       "en": "Two unrelated random walks will often look closely linked. Granger and Newbold showed this in 1974, and it is known as spurious regression (p. 1026). The Dickey-Fuller test checks for a unit root with its own special tables (p. 1029)."
+      },
+      {
+       "bn": "কখনো দুটি এলোমেলো সারি একে অন্যের থেকে বেশি দূরে যায় না, যেমন পথচারী আর তাঁর দড়িবাঁধা কুকুর। তখন তাদের সহসমন্বিত (cointegrated) বলা হয়, সেখানে সত্যিকারের দীর্ঘমেয়াদি সম্পর্ক আছে (পৃ. ১০৪০)। স্বল্পমেয়াদি ফাঁক কীভাবে বন্ধ হয়, তা জানায় ভুল সংশোধন মডেল (error correction model) (পৃ. ১০৪৪)।",
+       "en": "Sometimes two wandering series never drift far apart, like a walker and a dog on a lead. They are then cointegrated, and a real long-run link exists (p. 1040). An error correction model describes how each short-run gap is closed (p. 1044)."
+      },
+      {
+       "bn": "অস্থিরতারও স্মৃতি আছে। আর্চ ও গার্চ মডেলে (ARCH, GARCH) শান্ত ও ঝোড়ো সময় একের পর এক আসতে পারে, যেমন মুদ্রাবাজারে (পৃ. ১০১০–১০১৭)।",
+       "en": "Volatility has memory too. ARCH and GARCH models let calm and stormy periods follow one another, as in currency markets (pp. 1010–1017)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "দামগুলো কাল্পনিক। দীর্ঘ মেয়াদে শহরে পেঁয়াজের দাম মানে খামারের দাম আর ২০ টাকা। এই নিয়ম থেকে যতটা ফাঁক থাকে, প্রতি মাসে তার এক-চতুর্থাংশ বন্ধ হয়।",
+       "en": "These prices are invented. In the long run the city price of onions is the farm price plus 20 taka. Each month one quarter of any gap from that rule is closed."
+      },
+      {
+       "bn": "খামারের দাম ৬০, শহরের ৮০। হঠাৎ খামারের দাম ১০০ হয়ে সেখানেই থাকল। শহরের দাম শেষে হওয়ার কথা ১২০, অর্থাৎ ফাঁক ৪০। এক মাস পর শহরের দাম ১০ বেড়ে ৯০। ফাঁক এখন ৩০, পরের মাসে বাড়ে ৭.৫, দাম হয় ৯৭.৫। তিন মাস পর তা প্রায় ১০৩।",
+       "en": "The farm price is 60 and the city price 80. Then the farm price jumps to 100 and stays there. The city price should end at 120, so the gap is 40. After one month the city price rises by 10 to 90. The gap is now 30, and the next month adds 7.5, giving 97.5. After three months it is about 103."
+      },
+      {
+       "bn": "এক মাস পর তাকিয়ে মন্ত্রী দেখবেন দাম ১০ বেড়েছে, ভাববেন বিপদ কেটে গেছে। অথচ বৃদ্ধির চার ভাগের তিন ভাগ তখনো আসা বাকি। শুধু মাসিক বদলের ওপর নির্ভরণ করলেও একই ভুল হতো, কারণ তাতে দীর্ঘমেয়াদি নিয়মটি ফেলে দেওয়া হয়।",
+       "en": "A minister who looks after one month sees a rise of 10 and thinks the worst has passed. Three quarters of the increase is still on its way. A regression on monthly changes alone would make the same mistake, because it throws away the long-run rule."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতির সারিগুলোতে কি সত্যিই একক মূল আছে? প্রশ্নটি জরুরি, কারণ মন্দা স্থায়ী ক্ষত রেখে যায় কি না, তা এর ওপর নির্ভর করে। অথচ ছোট নমুনায় ১ আর ০.৯৫ সহগের তফাত ধরা যায় না (পৃ. ১০২৮)। কোয়াটকোস্কি ও তাঁর সহলেখকেরা প্রচলিত যাচাইটি উল্টে দেন, স্থিতিকেই শুরুর দাবি ধরেন। তাঁদের যুক্তি, একক মূল এত ঘন ঘন পাওয়ার একটি কারণ প্রচলিত যাচাইয়ের গঠন: তথ্য আপত্তি না করলে তা একক মূলই ধরে নেয়। আর অর্থনীতির বেশির ভাগ সারি আপত্তি করার মতো যথেষ্ট তথ্যবহ নয়।",
+       "en": "Do economic series really have unit roots? The question matters, because it decides whether a recession leaves a permanent scar. Yet no short sample can separate a coefficient of 1 from one of 0.95 (p. 1028). Kwiatkowski and co-authors reversed the usual test and took stability as the starting claim. They argue that unit roots are found so often partly because the usual test assumes them unless the data object, and most economic series are not informative enough to object."
+      },
+      {
+       "bn": "২০০৩ সালে নোবেল কমিটি সহসমন্বয়ের জন্য ক্লাইভ গ্রেঞ্জারকে আর আর্চের জন্য রবার্ট এঙ্গেলকে সম্মান জানায়। তারা সতর্ক করে, অস্থিত তথ্যকে উপেক্ষা করলে ফল পুরোপুরি বিভ্রান্তিকর হতে পারে। গ্রিন যোগ করেন, যেখানে ধারা বাদ দেওয়ার কথা, সেখানে অন্তর নিলে, বা উল্টোটা করলে, সমস্যা মেটে না (পৃ. ১০২৭)।",
+       "en": "The Nobel committee honoured Clive Granger for cointegration and Robert Engle for ARCH in 2003, and warned that ignoring nonstationarity can give wholly misleading results. Greene adds that differencing when one should remove a trend, or the reverse, does not solve the problem (p. 1027)."
+      }
+     ],
+     "src": {
+      "t": "Nobel Prize, 2003 economic sciences, press release",
+      "u": "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ছবিতে দুটি রেখা একসঙ্গে উঠলে কিছুই প্রমাণ হয় না। শুধু মাত্রা নয়, বদলের কথাও জানতে চান।",
+       "en": "Two lines rising together on a chart prove nothing. Ask about changes, not only levels."
+      },
+      {
+       "bn": "নীতির পুরো বিলম্বের সময় পার হলে তবেই বিচার করুন, আর সেই সময় কত, তা আগেই বলুন।",
+       "en": "Judge a policy after its full delay has passed, and say in advance how long that is."
+      },
+      {
+       "bn": "পূর্বাভাসের সঙ্গে পরিসর দিন, আর ঝোড়ো সময়ে তা চওড়া করুন।",
+       "en": "Report the range around a forecast, and widen it in stormy periods."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ ব্যাংকের ২০২৬ সালের সেপ্টেম্বরের মুদ্রানীতি বিবৃতি অনুযায়ী, ২০২৬ সালের আগস্টে পয়েন্ট-টু-পয়েন্ট মূল্যস্ফীতি ৮.২৬ শতাংশ, জুনে যা ছিল ৯.১৬ শতাংশ। নীতি সুদহার ছিল ৯.৫০ শতাংশ।",
+       "en": "Bangladesh Bank's policy statement of September 2026 reports point-to-point inflation of 8.26 per cent in August 2026, down from 9.16 per cent in June. The policy rate stood at 9.50 per cent."
+      },
+      {
+       "bn": "দুই মাসের তথ্য দিয়ে বলা যায় না যে নীতি সুদহারই মূল্যস্ফীতি কমিয়েছে। আমার মতে, সৎ যাচাইয়ের জন্য লাগবে লম্বা মাসিক সারি, ফসলের মৌসুম ও বিনিময় হারের হিসাব, আর এমন মডেল যা দীর্ঘমেয়াদি সম্পর্ককে মাসিক ওঠানামা থেকে আলাদা করে। মূল্যসূচকের ভিত্তি বছর বদলকেও সম্ভাব্য বাঁক হিসেবে চিহ্নিত করা উচিত।",
+       "en": "Two months cannot show that the policy rate brought inflation down. In my view the honest test needs a long monthly series, allowance for harvests and the exchange rate, and a model that separates the long-run link from the monthly noise. The change of base year in the price index should be marked as a possible break."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Royal Swedish Academy of Sciences (2003), press release and popular information on the prize to Robert Engle and Clive Granger, NobelPrize.org.",
+       "en": "Royal Swedish Academy of Sciences (2003), press release and popular information on the prize to Robert Engle and Clive Granger, NobelPrize.org."
+      },
+      {
+       "bn": "Kwiatkowski, D., Phillips, P., Schmidt, P. and Shin, Y. (1992), 'Testing the null hypothesis of stationarity against the alternative of a unit root', Journal of Econometrics 54, 159–178 (abstract of the working paper version read).",
+       "en": "Kwiatkowski, D., Phillips, P., Schmidt, P. and Shin, Y. (1992), 'Testing the null hypothesis of stationarity against the alternative of a unit root', Journal of Econometrics 54, 159–178 (abstract of the working paper version read)."
+      },
+      {
+       "bn": "Bangladesh Bank (2026), Quarterly Monetary Policy Statement, October–December 2026.",
+       "en": "Bangladesh Bank (2026), Quarterly Monetary Policy Statement, October–December 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "একক মূল",
+      "en": "unit root"
+     },
+     "meaning": {
+      "bn": "সারির এমন বৈশিষ্ট্য, যাতে আঘাত কখনো মিলিয়ে যায় না।",
+      "en": "A property of a series in which shocks never fade."
+     }
+    },
+    {
+     "term": {
+      "bn": "মেকি নির্ভরণ",
+      "en": "spurious regression"
+     },
+     "meaning": {
+      "bn": "সম্পর্কহীন সারির মধ্যে জোরালো মনে হওয়া সম্পর্ক।",
+      "en": "A strong-looking link between series that have nothing to do with each other."
+     }
+    },
+    {
+     "term": {
+      "bn": "সহসমন্বয়",
+      "en": "cointegration"
+     },
+     "meaning": {
+      "bn": "যে দীর্ঘমেয়াদি বাঁধন দুটি অস্থিত সারিকে একসঙ্গে রাখে।",
+      "en": "A long-run tie that keeps two wandering series together."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্বসহসম্পর্ক",
+      "en": "autocorrelation"
+     },
+     "meaning": {
+      "bn": "কোনো সারির সঙ্গে তার নিজের অতীতের সম্পর্ক।",
+      "en": "A link between a series and its own past."
+     }
+    }
+   ],
+   "related": [
+    "x-ts",
+    "x-forecast",
+    "x-bdmon",
+    "x-monetary"
+   ],
+   "source": "Greene, William H. (2018) Econometric Analysis, 8th edition, New York: Pearson, Chapters 20, 21, pp. 981–1053. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/econometric-analysis/P200000005909/9780134461366"
+  }
+ ]
+}

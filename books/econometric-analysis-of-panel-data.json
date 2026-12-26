@@ -1,0 +1,2625 @@
+{
+ "slug": "econometric-analysis-of-panel-data",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "প্যানেল উপাত্তের অর্থমিতিক বিশ্লেষণ",
+  "en": "Econometric Analysis of Panel Data"
+ },
+ "authors": "Badi H. Baltagi",
+ "year": 2021,
+ "edition": "6th edition",
+ "publisher": "Springer, Cham",
+ "isbn": "978-3-030-53952-8",
+ "doi": "https://doi.org/10.1007/978-3-030-53953-5",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "বাদি বালতাজির এই পাঠ্যবই শেখায়, একই মানুষ, প্রতিষ্ঠান বা দেশকে সময় ধরে অনুসরণ করা উপাত্ত থেকে কীভাবে শেখা যায়। শুরু সবচেয়ে সরল প্যানেল মডেল দিয়ে, যেখানে প্রতিটি এককের নিজস্ব স্থায়ী প্রভাব আছে। তারপর একে একে যোগ হয় জটিলতা: সময় প্রভাব, যাচাই, পরস্পর যুক্ত ত্রুটি, সমীকরণগুচ্ছ, গতিশীলতা ও অনুপস্থিত উপাত্ত। শেষের অধ্যায়গুলোতে আছে হ্যাঁ বা না ধরনের ফল, ভেসে চলা দীর্ঘ সারির প্যানেল এবং প্রতিবেশীকে প্রভাবিত করা অঞ্চল। প্রতিটি পদ্ধতি আসল উপাত্তে পরখ করা হয়েছে। প্যানেল কী পারে না, লেখক তা-ও খোলাখুলি বলেন। বইটি কারিগরি ধাঁচের, আর এখন এর ষষ্ঠ সংস্করণ চলছে।",
+   "en": "Badi Baltagi's textbook explains how to learn from data that follow the same people, firms or countries over time. It starts with the simplest panel model, in which each unit has its own lasting effect, and then adds complications one at a time: time effects, tests, correlated errors, systems of equations, dynamics and missing observations. Later chapters cover yes-or-no outcomes, long panels whose series drift, and places that influence their neighbours. Each method is tried on real data, and the author is frank about what panels cannot do. This is a technical book, now in its sixth edition."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "অর্থনীতির স্নাতকোত্তর শিক্ষার্থী এবং যেসব কর্মকর্তা ও গবেষক মূল্যায়ন করেন বা করান, বইটি তাঁদের জন্য। লেখক ধরে নেন, পাঠক গাণিতিক পরিসংখ্যান, ম্যাট্রিক্স বীজগণিত ও অর্থমিতির প্রথম কোর্স জানেন। সেই প্রস্তুতি না থাকলে এই বিষয়ভিত্তিক পাতাগুলো দিয়ে শুরু করুন। এখানে ধারণাগুলো সহজ কথায় ও ছোট সংখ্যায় বোঝানো আছে। প্যানেল গবেষণা হাতে এলে কী জিজ্ঞেস করতে হবে, তা-ও এখানে বলা আছে।",
+  "en": "It suits graduate students in economics, and officers and researchers who run or commission evaluations. The author expects readers to know mathematical statistics, matrix algebra and a first course in econometrics. If you do not have that background, begin with these topic pages. They explain the ideas in words and with small numbers, and they show what to ask when a panel study lands on your desk."
+ },
+ "summary": [
+  {
+   "bn": "বইটি দাঁড়িয়ে আছে একটি ধারণার ওপর: একই একককে বারবার দেখলে তার স্থায়ী বৈশিষ্ট্যকে পরিবর্তনশীল অংশ থেকে আলাদা করা যায়। প্রথম অধ্যায় বলে লাভের কথা, যেমন লুকানো পার্থক্যের নিয়ন্ত্রণ ও গতির ছবি। আবার বলে সীমার কথাও, যেমন মানুষের ঝরে পড়া ও ভুল উত্তর। দ্বিতীয় ও তৃতীয় অধ্যায়ে প্রথমে এককের, পরে সময়ের স্থির ও দৈব প্রভাব গড়ে তোলা হয়। পার্থক্যের পার্থক্য পদ্ধতিও এখানে আসে।",
+   "en": "The book is built on one idea: when the same unit is observed many times, its lasting features can be separated from what changes. Chapter 1 sets out the gains, such as control over hidden differences and a view of movement, and the limits, such as people dropping out and answers given with error. Chapters 2 and 3 develop fixed and random effects for units and then for time, and introduce difference-in-differences."
+  },
+  {
+   "bn": "চতুর্থ অধ্যায় যাচাই নিয়ে: এককগুলো কি একই সমীকরণ মানে, প্রভাব কি আছে, আর ব্যাখ্যামূলক চলকের সঙ্গে তার কি যোগ আছে? পঞ্চম অধ্যায়ে আসে এমন ত্রুটি, যার মাত্রা বদলায় বা যা এক বছর থেকে আরেক বছরে গড়ায়। এতে ফলকে আসলের চেয়ে বেশি নিশ্চিত মনে হতে পারে। ষষ্ঠ ও সপ্তম অধ্যায় একসঙ্গে কয়েকটি সমীকরণ ও দ্বিমুখী কার্যকারণ সামলায়, আর স্থির ও দৈব প্রভাবের মাঝামাঝি একটি পথ দেখায়।",
+   "en": "Chapter 4 turns to tests: may the units share one equation, are there effects, and are they linked to the explanatory variables? Chapter 5 deals with errors that vary in size or carry over from year to year, which can make results look more certain than they are. Chapters 6 and 7 handle several equations at once and causes that run both ways, and show a middle road between fixed and random effects."
+  },
+  {
+   "bn": "অষ্টম অধ্যায়ের প্রশ্ন, অতীত কীভাবে বর্তমানকে গড়ে। সময়কাল কম হলে সাধারণ প্যানেল পদ্ধতি এখানে পক্ষপাতদুষ্ট। তাই অধ্যায়টি বহুল ব্যবহৃত সহায়ক চলকভিত্তিক পদ্ধতি তুলে ধরে, দুর্বলতাসহ। নবম অধ্যায় ফাঁকওয়ালা প্যানেল নিয়ে। দশম অধ্যায়ে আছে বিশেষ কিছু বিষয়: পরিমাপের ভুল, ঘূর্ণায়মান নমুনা, পুনরাবৃত্ত জরিপ থেকে গড়া সমবয়সী দল, একেক এককের একেক রকম সাড়া এবং গণনাভিত্তিক ফল।",
+   "en": "Chapter 8 asks how the past shapes the present. Ordinary panel methods are biased here when the number of periods is small, so the chapter presents the instrument-based methods now in wide use, along with their weaknesses. Chapter 9 covers panels with gaps. Chapter 10 collects special topics: measurement error, rotating samples, cohorts built from repeated surveys, units that respond differently, and counts."
+  },
+  {
+   "bn": "একাদশ অধ্যায় হ্যাঁ বা না ধরনের ফল এবং নিজে থেকে বাছাই হয়ে যাওয়া নমুনা নিয়ে। দ্বাদশ অধ্যায় দেখে দেশগুলোর দীর্ঘ প্যানেল, যেখানে সারি ভেসে চলে আর দেশগুলো একসঙ্গে নড়ে। ত্রয়োদশ অধ্যায় যোগ করে স্থান, যাতে এক জায়গার পরিবর্তন প্রতিবেশীর কাছে পৌঁছায়। যেমন এক রাজ্যে কর বাড়লে মানুষ পাশের রাজ্যে গিয়ে কেনাকাটা করতে পারে।",
+   "en": "Chapter 11 studies yes-or-no outcomes and samples that select themselves. Chapter 12 looks at long panels of countries, where series wander and where countries move together. Chapter 13 adds space, so that a change in one place can reach its neighbours. A tax rise in one state, for example, may send shoppers to the next."
+  },
+  {
+   "bn": "পুরো বই জুড়ে একটি বার্তা আছে। কোনো একক পদ্ধতি সেরা নয়। প্রতিটিরই শর্ত আছে, আর শর্ত না মিললে ফলও ভুল হতে পারে। সতর্ক বিশ্লেষক কয়েকটি পদ্ধতি চালান, উত্তর কোথায় আলাদা তা জানান এবং কারণ ব্যাখ্যা করেন। নীতির পাঠকের জন্য শিক্ষাও একই রকম: গবেষণাটি কী ধরে নিয়েছে, আর সেই অনুমান ভুল হলে ফলের কী হতো, তা জিজ্ঞেস করুন। বইয়ের যেকোনো একটি সূত্রের চেয়ে এই অভ্যাসের দাম বেশি।",
+   "en": "One message runs through all of it. No single method is best. Each has its conditions, and a result can be wrong when they fail. A careful analyst tries several, reports how the answers differ, and explains why. For a policy reader the matching lesson is to ask what a study assumes, and what would happen to its result if that assumption failed. That habit is worth more than any single formula in the book."
+  }
+ ],
+ "summarySource": {
+  "bn": "মুখবন্ধ ও ১৩টি অধ্যায় (পৃ. ১–৪২৪) অবলম্বনে লেখা। বইটির সর্বস্বত্ব সংরক্ষিত (© ২০২১ Springer Nature Switzerland AG), তাই বইয়ের নিজস্ব উদাহরণ, সারণি ও চিত্র এখানে দেওয়া হয়নি।",
+  "en": "Based on the preface and all 13 chapters (pp. 1–424). The book is under full copyright (© 2021 Springer Nature Switzerland AG), so its own worked examples, tables and figures are not reproduced."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "ভূমিকা",
+    "en": "Introduction"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 1,
+   "page": "why-panel-data"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "একমুখী ত্রুটি-উপাদান মডেল",
+    "en": "The One-Way Error Component Regression Model"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 15,
+   "page": "fixed-and-random-effects"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "দ্বিমুখী ত্রুটি-উপাদান মডেল",
+    "en": "The Two-Way Error Component Regression Model"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 47,
+   "page": "two-way-effects-and-difference-in-differences"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "প্যানেল উপাত্তে অনুমান যাচাই",
+    "en": "Test of Hypotheses with Panel Data"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 75,
+   "page": "testing-and-choosing-a-panel-model"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "অসম ভেদ ও কালিক সহসম্পর্ক",
+    "en": "Heteroskedasticity and Serial Correlation in the Error Component Model"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 109,
+   "page": "heteroskedasticity-serial-correlation-and-standard-errors"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "আপাত-সম্পর্কহীন সমীকরণগুচ্ছ",
+    "en": "Seemingly Unrelated Regressions with Error Components"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 149,
+   "page": "endogeneity-and-systems-of-equations"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "যুগপৎ সমীকরণ",
+    "en": "Simultaneous Equations with Error Components"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 157,
+   "page": "endogeneity-and-systems-of-equations"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "গতিশীল প্যানেল মডেল",
+    "en": "Dynamic Panel Data Models"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 187,
+   "page": "dynamic-panels-and-gmm"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "অসম প্যানেল মডেল",
+    "en": "Unbalanced Panel Data Models"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 229,
+   "page": "incomplete-panels-attrition-and-selection"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "বিশেষ বিষয়",
+    "en": "Special Topics"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 259,
+   "page": "measurement-error-rotating-and-pseudo-panels"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "সীমিত নির্ভরশীল চলক ও প্যানেল",
+    "en": "Limited Dependent Variables and Panel Data"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 291,
+   "page": "yes-no-outcomes-and-counts"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "অস্থিত প্যানেল",
+    "en": "Nonstationary Panels"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 337,
+   "page": "nonstationary-panels"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "স্থানিক প্যানেল মডেল",
+    "en": "Spatial Panel Data Models"
+   },
+   "authors": "Badi H. Baltagi",
+   "startPage": 391,
+   "page": "spatial-panels"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "why-panel-data",
+   "type": "topic",
+   "title": {
+    "bn": "প্যানেল উপাত্ত কেন: একই এককদের সময় ধরে অনুসরণ",
+    "en": "Why panel data: following the same units over time"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "1–14",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্যানেল উপাত্ত (panel data) একই পরিবার, প্রতিষ্ঠান, জেলা বা দেশকে কয়েকটি সময় ধরে অনুসরণ করে। একবারের জরিপ যেন একটি স্থিরচিত্র, আর প্যানেল অনেকটা চলচ্চিত্রের মতো।",
+       "en": "Panel data (also called longitudinal data) follow the same households, firms, districts or countries over several periods. A single survey is a photograph. A panel is closer to a film."
+      },
+      {
+       "bn": "বইটি দুই ধরনের প্যানেল আলাদা করে। মাইক্রো-প্যানেলে একক অনেক, কিন্তু সময়কাল কম। ম্যাক্রো-প্যানেলে একক তুলনায় কম, যেমন ৭ থেকে ১০০ বা ২০০টি দেশ, আর তাদের দেখা হয় ২০ থেকে ৬০ বছর ধরে (পৃ. ১)। পার্থক্যটি জরুরি, কারণ যে পরিসংখ্যান তত্ত্ব এক ধরনে খাটে, অন্যটিতে তা বিভ্রান্ত করতে পারে।",
+       "en": "The book separates two kinds. Micro-panels have many units and few periods. Macro-panels have fewer units, often 7 to 100 or 200 countries, watched for 20 to 60 years (p. 1). The difference matters, because the statistical theory that suits one kind can mislead with the other."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সবচেয়ে বড় লাভ হলো লুকানো পার্থক্যের নিয়ন্ত্রণ। একক থেকে এককে এমন অনেক তফাত থাকে যা কোনো জরিপে ধরা পড়ে না: মাটি, ব্যবস্থাপনা, পারিবারিক পটভূমি, স্থানীয় সংস্কৃতি। এমন কোনো বৈশিষ্ট্যের সঙ্গে আলোচ্য নীতির যোগ থাকলে একবারের তুলনায় দুটির প্রভাব মিশে যায়। একই একককে দুবার দেখলে যে বৈশিষ্ট্য বদলায় না, তা তুলনা থেকে বাদ পড়ে (পৃ. ৬–৭)।",
+       "en": "The main gain is control over hidden differences. Units differ in ways no survey records: soil, management, family background, local culture. If such a trait is linked to the policy being studied, a one-time comparison mixes the two effects. When we see the same unit twice, a trait that does not change drops out of the comparison (pp. 6–7)."
+      },
+      {
+       "bn": "প্যানেল গতিও দেখায়। ধরা যাক, দুটি জরিপেই দেখা গেল অর্ধেক নারী কাজ করছেন। এর মানে হতে পারে, একই অর্ধেক সব সময় কাজ করেন। আবার হতে পারে, সবাই অর্ধেক সময় কাজ করেন। একই মানুষের কাছে বারবার গেলেই কেবল এই দুই গল্প আলাদা করা যায় (পৃ. ৮)। দারিদ্র্যের বেলায়ও তাই: এটি কি সাময়িক ধাক্কা, নাকি স্থায়ী ফাঁদ?",
+       "en": "Panels also show movement. Two surveys may both find half of women at work. That could mean that the same half always works, or that everyone works half the time. Only repeated visits to the same people can tell these stories apart (p. 8). The same holds for poverty: is it a passing shock or a lasting trap?"
+      },
+      {
+       "bn": "অনেক একক একত্র করলে শেখার মতো বৈচিত্র্যও বাড়ে। একটিমাত্র জাতীয় সারিতে আয় ও দাম প্রায়ই একসঙ্গে বাড়ে, তাই কার প্রভাব কতটা, আলাদা করা যায় না। জেলা ও বছর ধরে দেখলে দুটির পথ আলাদা হয়, আর প্রতিটি প্রভাব আরও স্পষ্ট করে মাপা যায়। লুকানো পার্থক্যের নিয়ন্ত্রণের পর বইয়ের তালিকায় এটি আরেকটি বড় লাভ। তবে এই লাভ পেতে হলে সব একক ও সব বছরে একই জিনিস একইভাবে মাপা চাই (পৃ. ৬–৮)।",
+       "en": "Pooling many units also gives more variation to learn from. In a single national series, income and prices often rise together, so their effects cannot be told apart. Across districts and years they part company, and each effect can be measured more sharply. This is the second gain the book lists, after control for hidden differences (pp. 6–8)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। খামার ক-এর জমি ভালো, খামার খ-এর জমি খারাপ। প্রথম বছরে ক প্রতি একরে ৪ বস্তা সার দিয়ে ৬.০ টন ফসল পায়। খ দেয় ১ বস্তা, পায় ২.৭ টন। দুই খামারের তুলনায় ৩ বস্তা বাড়তি সারের সঙ্গে ৩.৩ টন বাড়তি ফসল, অর্থাৎ বস্তাপ্রতি ১.১ টন।",
+       "en": "This example is invented. Farm A has good land and Farm B has poor land. In year one, A uses 4 bags of fertiliser per acre and harvests 6.0 tonnes. B uses 1 bag and harvests 2.7 tonnes. Comparing the farms, 3 extra bags go with 3.3 extra tonnes, or 1.1 tonnes per bag."
+      },
+      {
+       "bn": "দ্বিতীয় বছরে দুই খামারই এক বস্তা করে সার বাড়াল। এবার ক পেল ৬.৩ টন, খ পেল ৩.০ টন। এক বস্তায় প্রতিটি খামারের লাভ ০.৩ টন। এক বছরের তুলনা তিন গুণের বেশি বড় উত্তর দিয়েছিল, কারণ ভালো জমির কৃতিত্ব সে সারকে দিয়ে ফেলেছিল।",
+       "en": "In year two each farm adds one bag. A now harvests 6.3 tonnes and B harvests 3.0. Each farm gained 0.3 tonnes from one bag. The one-year comparison gave an answer more than three times too large, because it credited fertiliser with what good land had done."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "প্যানেলের ওপর কতটা ভরসা করা যায়? লেখকের সতর্কবাণী হলো, প্যানেল উপাত্ত সর্বরোগের ওষুধ নয়; কালীন সারি বা একবারের জরিপ যেসব সমস্যা সামলাতে পারে না, তার সবই প্যানেল মিটিয়ে দেবে এমন নয় (পৃ. ১১)। তিনটি দুর্বলতা বারবার ফিরে আসে।",
+       "en": "How far can panels be trusted? The author warns that \"Panel data is not a panacea and will not solve all the problems that a time-series or a cross-section study could not handle\" (p. 11). Three weaknesses recur."
+      },
+      {
+       "bn": "প্রথমত, মানুষ ঝরে পড়ে। দীর্ঘদিন ধরে চলা একটি মার্কিন প্যানেল ১৯৮৯ সালের মধ্যে মূল নমুনার ৫১ শতাংশ হারিয়েছিল (পৃ. ১০)। ওই প্যানেল নিয়ে একটি বিস্তারিত গবেষণায় দেখা যায়, যাঁরা ঝরে গেছেন তাঁরা তুলনায় দরিদ্র ও কম স্থিতিশীল। তবু নমুনাটি গুরুতরভাবে প্রতিনিধিত্ব হারিয়েছে, এমন জোরালো প্রমাণ মেলেনি (Fitzgerald, Gottschalk and Moffitt 1998)।",
+       "en": "First, people leave. A long-running American panel had lost 51 percent of its original sample by 1989 (p. 10). A close study of that panel found that leavers were poorer and less settled, yet it found no strong evidence that the sample had become seriously unrepresentative (Fitzgerald, Gottschalk and Moffitt 1998)."
+      },
+      {
+       "bn": "দ্বিতীয়ত, উত্তরে ভুল থাকে, আর পরিবর্তন মাপতে গেলে সেই ভুলের গুরুত্ব বেড়ে যায়। তৃতীয়ত, এককগুলো একসঙ্গে নড়তে পারে। একই বিশ্বসংকটে পড়া দেশগুলো স্বাধীন সাক্ষী নয় (পৃ. ৯–১২)।",
+       "en": "Second, answers contain errors, and errors grow in importance when we study changes. Third, units may move together. Countries hit by one world crisis are not independent witnesses (pp. 9–12)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রথম দফা শেষ হওয়ার আগেই দ্বিতীয় দফার পরিকল্পনা করুন। নাম, ফোন নম্বর ও মানচিত্র এখন রাখতে খরচ সামান্য, পরে আর পাওয়া যায় না।",
+       "en": "Plan a second round before the first one ends. Names, phone numbers and maps cost little now and cannot be recovered later."
+      },
+      {
+       "bn": "কোনো প্রতিবেদন এক সময়ে দুই দলের তুলনা করলে জিজ্ঞেস করুন, কোন স্থায়ী তফাত ফারাকটি ব্যাখ্যা করতে পারে।",
+       "en": "When a report compares two groups at one date, ask what fixed difference might explain the gap."
+      },
+      {
+       "bn": "সাময়িক ও স্থায়ী দারিদ্র্য আলাদা করতে প্যানেল কাজে লাগান, কারণ দুটির জন্য দরকার আলাদা কর্মসূচি।",
+       "en": "Use panels to separate passing poverty from lasting poverty, since the two need different programmes."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। বাংলাদেশে এর একটি ভালো দৃষ্টান্ত আগেই আছে। আন্তর্জাতিক খাদ্যনীতি গবেষণা প্রতিষ্ঠানের Bangladesh Integrated Household Survey ২০১১/১২ সালে ৬,৫০০টি গ্রামীণ পরিবারে যায় এবং ২০১৫ সালে একই পরিবারগুলোর কাছে ফেরে। বছরে ঝরে পড়ার হার ছিল ১.২৬ শতাংশ।",
+       "en": "Own comment. Bangladesh already has a strong example. The Bangladesh Integrated Household Survey, run by the International Food Policy Research Institute, visited 6,500 rural households in 2011/12 and returned to the same households in 2015. Losses were 1.26 percent a year."
+      },
+      {
+       "bn": "খাদ্য নিরাপত্তা বা কৃষি সহায়তা নিয়ে কাজ করা কর্মকর্তা নতুন জরিপে টাকা খরচের আগে এই উপাত্ত দিয়ে শুরু করতে পারেন। এগুলো বিনা মূল্যে নামানো যায়।",
+       "en": "An officer studying food security or farm support could start from these files before paying for a new survey. The data are free to download."
+      }
+     ],
+     "src": {
+      "t": "IFPRI Bangladesh, BIHS Round 2 dataset (2016)",
+      "u": "https://bangladesh.ifpri.info/2016/12/bihs-2nd-round-dataset-now-available/"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Fitzgerald, J., Gottschalk, P. and Moffitt, R. (1998) An Analysis of Sample Attrition in Panel Data: The Michigan Panel Study of Income Dynamics, Journal of Human Resources 33(2), 251–299 (abstract)",
+       "en": "Fitzgerald, J., Gottschalk, P. and Moffitt, R. (1998) An Analysis of Sample Attrition in Panel Data: The Michigan Panel Study of Income Dynamics, Journal of Human Resources 33(2), 251–299 (abstract)"
+      },
+      {
+       "bn": "International Food Policy Research Institute (2016) BIHS Round 2 Dataset Now Available, IFPRI Bangladesh",
+       "en": "International Food Policy Research Institute (2016) BIHS Round 2 Dataset Now Available, IFPRI Bangladesh"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্যানেল উপাত্ত",
+      "en": "Panel data"
+     },
+     "meaning": {
+      "bn": "একই এককদের কয়েকটি সময়ের উপাত্ত",
+      "en": "Data on the same units in several periods"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রস্থচ্ছেদ উপাত্ত",
+      "en": "Cross-section"
+     },
+     "meaning": {
+      "bn": "এক সময়ে অনেক এককের উপাত্ত",
+      "en": "Data on many units at one date"
+     }
+    },
+    {
+     "term": {
+      "bn": "ভিন্নতা",
+      "en": "Heterogeneity"
+     },
+     "meaning": {
+      "bn": "এককদের মধ্যকার তফাত, যা প্রায়ই অদেখা থাকে",
+      "en": "Differences between units, often unseen"
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝরে পড়া",
+      "en": "Attrition"
+     },
+     "meaning": {
+      "bn": "সময়ের সঙ্গে প্যানেল থেকে একক হারানো",
+      "en": "Loss of units from a panel over time"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-cross",
+    "x-stats",
+    "x-bdpov"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 1, pp. 1–14. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "fixed-and-random-effects",
+   "type": "topic",
+   "title": {
+    "bn": "স্থির প্রভাব ও দৈব প্রভাব",
+    "en": "Fixed effects and random effects"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "15–45",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্যানেলের প্রতিটি এককের নিজস্ব একটি শুরুর স্তর থাকে। কোনো ব্যাংক বরাবরই ভালো চলে, কোনো গ্রামের রাস্তা বরাবরই ভালো। একমুখী ত্রুটি-উপাদান মডেল (one-way error component model) এই স্থায়ী অংশকে আলাদা নাম দেয়, একক প্রভাব (individual effect), এবং বছরওয়ারি সাধারণ ওঠানামা থেকে তাকে আলাদা করে (পৃ. ১৫)।",
+       "en": "Each unit in a panel has its own starting level. One bank is always better run, one village always has better roads. The one-way error component model gives this lasting part its own name, the individual effect, and separates it from the ordinary year-to-year noise (p. 15)."
+      },
+      {
+       "bn": "এই প্রভাবকে দুভাবে দেখা যায়। স্থির প্রভাব (fixed effects) প্রতিটি একককে নিজস্ব ধ্রুবক দেয় এবং শুধু দেখে সময়ের সঙ্গে এককের ভেতরে কী ঘটছে। দৈব প্রভাব (random effects) একক অংশগুলোকে বড় একটি জনগোষ্ঠী থেকে দৈবভাবে আসা বলে ধরে নেয় এবং অনুমান করে, ব্যাখ্যামূলক চলকের সঙ্গে এদের সম্পর্ক নেই।",
+       "en": "There are two ways to treat it. Fixed effects gives every unit its own constant and asks only what happens inside a unit over time. Random effects treats the unit parts as draws from a wider population and assumes that they are unrelated to the explanatory variables."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "স্থির প্রভাব পদ্ধতি প্রতিটি এককের উপাত্ত থেকে তার নিজের গড় বাদ দেয়। ফলে যা কিছু অপরিবর্তিত, তা মুছে যায়। লুকানো স্থায়ী বৈশিষ্ট্যের বিপদ থেকে এতে রক্ষা মেলে। দাম হলো, যে চলক বদলায় না, যেমন সমুদ্র থেকে দূরত্ব, তার প্রভাব মোটেই মাপা যায় না, আর প্রায় প্রতিটি এককের পেছনে একটি করে স্বাধীনতার মাত্রা (degree of freedom) খরচ হয় (পৃ. ১৬–১৮)।",
+       "en": "Fixed effects subtracts each unit's own average from its data, so anything constant disappears. This is safe against hidden fixed traits. The price is that the effect of an unchanging variable, such as distance to the sea, cannot be estimated at all, and one degree of freedom is spent on nearly every unit (pp. 16–18)."
+      },
+      {
+       "bn": "দৈব প্রভাব গড়ের কেবল একটি ভগ্নাংশ বাদ দেয়। ভগ্নাংশটির নাম থিটা। এক থেকে ওঠানামার বিচ্যুতি ও সম্মিলিত বিচ্যুতির অনুপাত বাদ দিলে থিটা পাওয়া যায়। একক প্রভাব না থাকলে থিটা শূন্য, তখন আমরা সাধারণ ন্যূনতম বর্গে (ordinary least squares) ফিরে যাই। একক প্রভাব যত বাড়ে, বা যত বেশি সময়ের উপাত্ত আসে, থিটা তত একের দিকে যায় এবং ফল স্থির প্রভাবের কাছাকাছি হয় (পৃ. ২৪–২৭)।",
+       "en": "Random effects subtracts only a fraction of the average. The fraction, called theta, equals one minus the ratio of the noise deviation to the combined deviation. With no unit effect it is zero and we are back to ordinary least squares. As the unit effect grows, or as more periods arrive, it moves towards one and the result approaches fixed effects (pp. 24–27)."
+      },
+      {
+       "bn": "দৈব প্রভাবকে একটি ভারযুক্ত গড় হিসেবেও পড়া যায়। এর এক অংশ প্রতিটি একককে সময়ের সঙ্গে নিজের সঙ্গেই তুলনা করে। অন্য অংশ তুলনা করে বিভিন্ন এককের গড়গুলোকে। দ্বিতীয় অংশ কতটা ভার পাবে, তা ঠিক করে থিটা। থিটা একের কাছে গেলে প্রায় পুরো ভার চলে যায় প্রথম অংশে (পৃ. ২৬–২৭)।",
+       "en": "Random effects can also be read as a weighted average. One part compares each unit with itself over time. The other compares the averages of different units. Theta decides how much weight the second part receives (pp. 26–27)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। অনেকগুলো ইউনিয়নে ৪ বছর ধরে শিশুদের টিকাদান দেখা হলো। ধরা যাক, ইউনিয়নের স্থায়ী অংশের ভেদাঙ্ক (variance) ৩ এবং বছরওয়ারি ওঠানামার ভেদাঙ্ক ৪। সম্মিলিত ভেদাঙ্ক ৪ × ৩ + ৪ = ১৬, যার বর্গমূল ৪। ওঠানামার ভেদাঙ্কের বর্গমূল ২। কাজেই থিটা ১ − ২/৪ = ০.৫।",
+       "en": "This example is invented. Child immunisation is tracked in many unions for 4 years. Suppose the variance of the lasting union part is 3 and the variance of the yearly noise is 4. The combined variance is 4 × 3 + 4 = 16, whose root is 4. The root of the noise variance is 2. So theta is 1 − 2/4 = 0.5."
+      },
+      {
+       "bn": "একটি ইউনিয়নের গড় টিকাদান ৮০, আর এ বছরের মান ৮৬। সাধারণ ন্যূনতম বর্গ ব্যবহার করে ৮৬। স্থির প্রভাব ব্যবহার করে ৮৬ − ৮০ = ৬। দৈব প্রভাব ব্যবহার করে ৮৬ − ০.৫ × ৮০ = ৪৬। ৪ বছরের বদলে ২০ বছরের উপাত্ত থাকলে থিটা হতো ০.৭৫, আর দৈব প্রভাব স্থির প্রভাবের অনেক কাছে চলে যেত।",
+       "en": "Take a union whose average coverage is 80 and whose coverage this year is 86. Ordinary least squares uses 86. Fixed effects uses 86 − 80 = 6. Random effects uses 86 − 0.5 × 80 = 46. With 20 years instead of 4, theta would be 0.75 and random effects would lean much closer to fixed effects."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "অনেক সময় দুটিকে প্রতিদ্বন্দ্বী হিসেবে শেখানো হয়। বইটি দেখায়, দুটিই চরম অবস্থানে দাঁড়িয়ে। দৈব প্রভাব ধরে নেয় কোনো ব্যাখ্যামূলক চলকেরই একক প্রভাবের সঙ্গে যোগ নেই, আর স্থির প্রভাব সব কটির যোগ থাকতে দেয়। লেখক একে বলেন সব অথবা কিছুই নয় ধরনের বাছাই। প্রচলিত ফলগুলো তুলনা করার পরও গবেষকের প্রতি তাঁর পরামর্শ, এখানেই থামবেন না (পৃ. ২৮)।",
+       "en": "The choice is often taught as a contest. The book shows that the two rest on extreme views: random effects assumes that no explanatory variable is tied to the unit effect, and fixed effects allows all of them to be. The author calls this an all or nothing choice and, once the usual outputs have been compared, tells the applied researcher: \"Do not stop here.\" (p. 28)."
+      },
+      {
+       "bn": "মুন্ডলাক (১৯৭৮) আগেই মাঝামাঝি পথের পক্ষে যুক্তি দিয়েছিলেন। ব্যাখ্যামূলক চলকের এককভিত্তিক গড় মডেলে যোগ করলে দুই পদ্ধতির ফারাক চোখে দেখা যায়, যাচাইও করা যায়। কোন ফলটি ছাপা হলো তার চেয়ে দুই ফল কতটা আলাদা, সেটাই অনেক সময় বেশি জানায়।",
+       "en": "Mundlak (1978) had already argued for the middle ground. Put the unit averages of the explanatory variables into the model, and the gap between the two methods can be seen and tested. Between the two, how the results differ is often more informative than which one is reported."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কর্মসূচিটি কি আগে থেকেই আলাদা এমন জায়গায় গেছে? উত্তর হ্যাঁ হলে স্থির প্রভাব বেছে নিন।",
+       "en": "Ask whether the programme went to places that already differed. If so, prefer fixed effects."
+      },
+      {
+       "bn": "যা কখনো বদলায় না, যেমন অবস্থান বা লিঙ্গ, তার প্রভাব স্থির প্রভাব পদ্ধতি থেকে আশা করবেন না।",
+       "en": "Do not expect fixed effects to tell you about things that never change, such as location or gender."
+      },
+      {
+       "bn": "পরামর্শকদের বলুন দুই ফল পাশাপাশি দেখাতে এবং বড় ফারাক থাকলে তার ব্যাখ্যা দিতে।",
+       "en": "Ask consultants to report both results side by side and explain any large gap."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। ক্ষুদ্রঋণ এর স্বাভাবিক দৃষ্টান্ত। ঋণগ্রহীতা নিজেই যোগ দেওয়ার সিদ্ধান্ত নেন, ঋণদাতাও গ্রাম বেছে নেন। তাই ঋণগ্রহীতার সঙ্গে অন্যদের সরল তুলনা দুর্বল প্রমাণ।",
+       "en": "Own comment. Microcredit is a natural case. Borrowers choose to join, and lenders choose villages, so a simple comparison of borrowers with others is weak evidence."
+      },
+      {
+       "bn": "খন্দকার ও সামাদের একটি বিশ্বব্যাংক গবেষণায় ২০ বছরের বেশি সময়ের পারিবারিক প্যানেল ব্যবহার করা হয়েছে। তাতে বলা হয়, কর্মসূচিগুলো দরিদ্রদের কল্যাণ বাড়িয়ে চলেছে এবং পুরুষের চেয়ে নারী ঋণগ্রহীতার লাভ বেশি। একই পরিবারকে অনুসরণ করা হয়েছে বলেই এমন দাবি যাচাই করা সম্ভব।",
+       "en": "A World Bank study by Khandker and Samad used a household panel spanning over 20 years. It reports that the programmes continued to raise the welfare of the poor, with larger gains for women borrowers than for men. Following the same households is what makes such a claim testable."
+      }
+     ],
+     "src": {
+      "t": "World Bank, Policy Research Working Paper 6821 (2014)",
+      "u": "https://econpapers.repec.org/RePEc:wbk:wbrwps:6821"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Mundlak, Y. (1978) On the Pooling of Time Series and Cross Section Data, Econometrica 46(1), 69–85 (as discussed in the book)",
+       "en": "Mundlak, Y. (1978) On the Pooling of Time Series and Cross Section Data, Econometrica 46(1), 69–85 (as discussed in the book)"
+      },
+      {
+       "bn": "Khandker, S. and Samad, H. (2014) Dynamic Effects of Microcredit in Bangladesh, World Bank Policy Research Working Paper 6821 (abstract)",
+       "en": "Khandker, S. and Samad, H. (2014) Dynamic Effects of Microcredit in Bangladesh, World Bank Policy Research Working Paper 6821 (abstract)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "একক প্রভাব",
+      "en": "Individual effect"
+     },
+     "meaning": {
+      "bn": "একটি এককের নিজস্ব স্থায়ী অংশ",
+      "en": "The lasting part that is special to one unit"
+     }
+    },
+    {
+     "term": {
+      "bn": "অভ্যন্তরীণ নিরূপক",
+      "en": "Within estimator"
+     },
+     "meaning": {
+      "bn": "কেবল এককের ভেতরের পরিবর্তন ব্যবহার করে",
+      "en": "Uses only changes inside each unit"
+     }
+    },
+    {
+     "term": {
+      "bn": "দৈব প্রভাব",
+      "en": "Random effects"
+     },
+     "meaning": {
+      "bn": "একক প্রভাবকে দৈবভাবে পাওয়া মান ধরে",
+      "en": "Treats unit effects as chance draws"
+     }
+    },
+    {
+     "term": {
+      "bn": "থিটা",
+      "en": "Theta"
+     },
+     "meaning": {
+      "bn": "এককের গড়ের যতটুকু বাদ দেওয়া হয়",
+      "en": "Share of the unit average that is removed"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-ols",
+    "x-endog",
+    "x-financial"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 2, pp. 15–45. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "two-way-effects-and-difference-in-differences",
+   "type": "topic",
+   "title": {
+    "bn": "দ্বিমুখী প্রভাব ও পার্থক্যের পার্থক্য",
+    "en": "Two-way effects and difference-in-differences"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "15–74",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "একক যেমন আলাদা, বছরও তেমনি আলাদা। বন্যা, তেলের দামে লাফ বা নতুন আইন সবাইকে একসঙ্গে নাড়া দিতে পারে। তাই দ্বিমুখী ত্রুটি-উপাদান মডেল (two-way error component model) একক প্রভাবের সঙ্গে একটি সময় প্রভাবও (time effect) যোগ করে (পৃ. ৪৭)।",
+       "en": "Units differ, and so do years. A flood, an oil price jump or a new law can move everyone at once. The two-way error component model therefore adds a time effect to the unit effect (p. 47)."
+      },
+      {
+       "bn": "এর সবচেয়ে পরিচিত ব্যবহার পার্থক্যের পার্থক্য (difference-in-differences)। যেসব জায়গায় নীতি চালু হয়েছে সেখানকার পরিবর্তনের সঙ্গে তুলনা করুন যেখানে হয়নি সেখানকার পরিবর্তন। প্রথম বিয়োগে স্থায়ী বৈশিষ্ট্য বাদ যায়। দ্বিতীয় বিয়োগে বাদ যায় সবার ভাগের ধাক্কা (পৃ. ২০–২১)।",
+       "en": "The best-known use is difference-in-differences. Compare the change in places that received a policy with the change in places that did not. The first difference removes fixed traits. The second removes the shared shock (pp. 20–21)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "দ্বিমুখী পদ্ধতিতে প্রতিটি মান থেকে এককের গড় ও বছরের গড় বাদ দেওয়া হয়, তারপর সার্বিক গড় যোগ করা হয় (পৃ. ৪৮)। যা থাকে, তা এমন ওঠানামা যার ব্যাখ্যা জায়গা বা বছর কোনোটিই দিতে পারে না। সময় প্রভাব গুরুত্বপূর্ণ হলে তা বাদ দিলে একমুখী পদ্ধতির উত্তর পক্ষপাতদুষ্ট হয় (পৃ. ৪৯)।",
+       "en": "The two-way within method subtracts from each value the unit average and the year average, then adds back the overall average (p. 48). What is left is movement that neither the place nor the year can explain. Leaving out time effects that matter biases the one-way answer (p. 49)."
+      },
+      {
+       "bn": "মূল শর্ত হলো সমান্তরাল গতিপথ (parallel paths): নীতিটি না থাকলে দুই দল একইভাবে চলত। এটি প্রমাণ করা যায় না। তবে নীতির আগের কয়েক বছর দুই দল একসঙ্গে চলেছে, তা দেখাতে পারলে শর্তটি বেশি বিশ্বাসযোগ্য হয়। কোনো একক দলের সঙ্গে ভালো মিল না পাওয়া গেলে কয়েকটি জায়গার ভারযুক্ত মিশ্রণ, যাকে কৃত্রিম তুলনা দল (synthetic control) বলে, বেশি কাজে দিতে পারে (পৃ. ২২)।",
+       "en": "The key condition is parallel paths: without the policy, both groups would have moved alike. It cannot be proved. It can be made more believable by showing that the groups moved together for several years before the policy. When no single group is a good match, a weighted mix of places, called a synthetic control, may serve better (p. 22)."
+      },
+      {
+       "bn": "আরেকটি তুলনা যোগ করলে সুরক্ষা বাড়ে। উপবৃত্তি কেবল মেয়েদের জন্য হলে, একই উপজেলার ছেলেরা দেখায় সেখানে আর কী কী বদলাচ্ছিল। তাদের পরিবর্তনও বাদ দিলে পাওয়া যায় তিন স্তরের পার্থক্য (triple difference)। কেবল প্রবীণদের জন্য নেওয়া একটি স্বাস্থ্যনীতির উদাহরণ দিয়ে বইটি এটি বুঝিয়েছে (পৃ. ২৩)।",
+       "en": "A second comparison can add protection. If a stipend is only for girls, boys in the same upazilas show what else was changing there. Subtracting their change as well gives a triple difference, which the book illustrates with a health policy aimed only at the elderly (p. 23)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। কিছু উপজেলায় উপবৃত্তি চালু হলো। সেখানে ভর্তির হার ৬০ থেকে বেড়ে ৭২ শতাংশ হলো। উপবৃত্তি ছাড়া কাছাকাছি ধরনের উপজেলায় হার ৬৪ থেকে বেড়ে হলো ৬৯ শতাংশ।",
+       "en": "This example is invented. A stipend starts in some upazilas. Enrolment there rises from 60 to 72 percent. In similar upazilas without the stipend it rises from 64 to 69 percent."
+      },
+      {
+       "bn": "আগে ও পরের তুলনা দাবি করে ১২ বিন্দু। শুধু পরের তুলনা দাবি করে ৭২ − ৬৯ = ৩ বিন্দু। পার্থক্যের পার্থক্য দেয় ১২ − ৫ = ৭ বিন্দু।",
+       "en": "A before-and-after view claims 12 points. An after-only view claims 72 − 69 = 3 points. Difference-in-differences gives 12 − 5 = 7 points."
+      },
+      {
+       "bn": "এবার আরও এক ধাপ পেছনে তাকান। ধরা যাক, তখন হার ছিল ৫৭ ও ৬১। অর্থাৎ উপবৃত্তির আগে দুই দলই ৩ বিন্দু করে বেড়েছে, যা তুলনাটিকে সমর্থন করে। উপবৃত্তির দল যদি আগে থেকেই ৮ বিন্দু করে বাড়ত, তাহলে ওই ৭ বিন্দু তেমন কিছুই প্রমাণ করত না।",
+       "en": "Now look one period earlier. Suppose the figures were 57 and 61. Both groups had then risen by 3 points before the stipend, which supports the comparison. Had the stipend group been rising by 8 points already, the 7 points would prove little."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "প্রকাশিত ভুলের সীমা কি সৎ? বারট্রান্ড, দুফলো ও মুল্লাইনাথন (২০০২) এমন কিছু আইন বানালেন যা কখনো ছিল না, তারপর প্রায় ২০ বছরের আসল উপাত্তে সেগুলো পরখ করলেন। প্রচলিত পদ্ধতি এসব ভুয়া আইনের ৪৫ শতাংশ পর্যন্ত ক্ষেত্রে \"তাৎপর্যপূর্ণ\" প্রভাব খুঁজে পেল, অথচ পাওয়ার কথা ৫ শতাংশে। কারণ, একই জায়গার ফল বছর থেকে বছরে পরস্পরের সঙ্গে বাঁধা থাকে। বইটিও একই সতর্কতা জানায় (পৃ. ২১)।",
+       "en": "Are the reported margins of error honest? Bertrand, Duflo and Mullainathan invented laws that never existed and tested them on real data covering about 20 years (2002). The usual method found a \"significant\" effect for up to 45 percent of these fake laws, when 5 percent would be expected. The cause is that outcomes in one place are linked from year to year. The book passes on the same warning (p. 21)."
+      },
+      {
+       "bn": "নতুনতর একটি বিতর্ক সেই নীতি নিয়ে, যা একেক জায়গায় একেক সময়ে শুরু হয়। গুডম্যান-বেকন (২০২১) দেখান, তখন দ্বিমুখী ফলটি আসলে সম্ভাব্য সব দুই-দলের তুলনার ভারযুক্ত গড়। এর কোনো কোনোটিতে তুলনার দল হিসেবে থাকে এমন জায়গা, যেখানে নীতি আগেই চালু হয়েছে। প্রভাব সময়ের সঙ্গে বাড়লে এমন তুলনা ভুল পথে নিতে পারে।",
+       "en": "A newer debate concerns policies that start at different dates. Goodman-Bacon (2021) shows that the two-way estimate is then a weighted average of all possible two-group comparisons. Some of them use places already treated as the comparison group. If the effect grows over time, such comparisons can mislead."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কর্মসূচি শুরুর আগের কয়েকটি সময়ের উপাত্ত সংগ্রহ করুন। আগের মাত্র একটি দফা সাধারণত যথেষ্ট নয়।",
+       "en": "Collect data for several periods before a programme begins. One earlier round is rarely enough."
+      },
+      {
+       "bn": "কর্মসূচি ধাপে ধাপে চালু করতে হলে ক্রম ও কারণ লিখে রাখুন। পরে মূল্যায়নকারীদের তা দরকার হবে।",
+       "en": "If a programme must be phased in, write down the order and the reasons. Later evaluators will need them."
+      },
+      {
+       "bn": "সংখ্যা যত বড়ই হোক, কেবল আগে ও পরের তুলনার দাবিকে সন্দেহ করুন।",
+       "en": "Be doubtful of a simple before-and-after claim, however large the number."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। যমুনা সেতু নিয়ে ঠিক এই পদ্ধতিতে গবেষণা হয়েছে। ব্ল্যাঙ্কেসপুর, এমরান, শিল্পী ও শু ঢাকার সঙ্গে নতুন যুক্ত হওয়া এলাকার তুলনা করেন সেই এলাকার সঙ্গে, যা তখনও পদ্মা সেতুর অপেক্ষায় ছিল।",
+       "en": "Own comment. The Jamuna Bridge has been studied in this way. Blankespoor, Emran, Shilpi and Xu compared the area newly joined to Dhaka with the area that was then still waiting for the Padma Bridge."
+      },
+      {
+       "bn": "দীর্ঘ মেয়াদে তাঁরা যুক্ত এলাকায় বেশি জনঘনত্ব ও কৃষি ফলন দেখেন। তবে শিল্পকারখানায় শ্রমিকের অংশ সেখানে কমেছে, আর রাজধানীকেন্দ্রিক এলাকায় বেড়েছে। সেতু কেবল কাজ তৈরি করেনি, কাজের জায়গাও বদলেছে। একটিমাত্র জাতীয় গড় তা আড়াল করত।",
+       "en": "In the long run they find higher population density and farm yields in the connected area, while the share of workers in manufacturing fell there and rose around the capital. A bridge moved jobs as well as creating them, which a single national average would hide."
+      }
+     ],
+     "src": {
+      "t": "World Bank, Policy Research Working Paper 8508 (2018)",
+      "u": "https://econpapers.repec.org/RePEc:wbk:wbrwps:8508"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Bertrand, M., Duflo, E. and Mullainathan, S. (2002) How Much Should We Trust Differences-in-Differences Estimates?, NBER Working Paper 8841",
+       "en": "Bertrand, M., Duflo, E. and Mullainathan, S. (2002) How Much Should We Trust Differences-in-Differences Estimates?, NBER Working Paper 8841"
+      },
+      {
+       "bn": "Goodman-Bacon, A. (2021) Difference-in-Differences with Variation in Treatment Timing, Journal of Econometrics (read as NBER Working Paper 25018)",
+       "en": "Goodman-Bacon, A. (2021) Difference-in-Differences with Variation in Treatment Timing, Journal of Econometrics (read as NBER Working Paper 25018)"
+      },
+      {
+       "bn": "Blankespoor, B., Emran, M. S., Shilpi, F. and Xu, L. (2018) Bridge to Bigpush or Backwash?, World Bank Policy Research Working Paper 8508 (abstract)",
+       "en": "Blankespoor, B., Emran, M. S., Shilpi, F. and Xu, L. (2018) Bridge to Bigpush or Backwash?, World Bank Policy Research Working Paper 8508 (abstract)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সময় প্রভাব",
+      "en": "Time effect"
+     },
+     "meaning": {
+      "bn": "এক সময়ে সব এককের ওপর পড়া অভিন্ন ধাক্কা",
+      "en": "A shock shared by all units in one period"
+     }
+    },
+    {
+     "term": {
+      "bn": "সমান্তরাল গতিপথ",
+      "en": "Parallel paths"
+     },
+     "meaning": {
+      "bn": "নীতি না থাকলে দুই দল একইভাবে বদলাত",
+      "en": "Both groups would have changed alike without the policy"
+     }
+    },
+    {
+     "term": {
+      "bn": "কৃত্রিম তুলনা দল",
+      "en": "Synthetic control"
+     },
+     "meaning": {
+      "bn": "তুলনার জন্য কয়েকটি এককের ভারযুক্ত মিশ্রণ",
+      "en": "A weighted mix of units used for comparison"
+     }
+    },
+    {
+     "term": {
+      "bn": "ভুয়া নীতি পরীক্ষা",
+      "en": "Placebo test"
+     },
+     "meaning": {
+      "bn": "যেখানে প্রভাব থাকার কথা নয়, সেখানে প্রভাব খোঁজা",
+      "en": "Testing for an effect where none can exist"
+     }
+    }
+   ],
+   "related": [
+    "t-did",
+    "x-panel",
+    "x-impact",
+    "x-transport"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapters 2, 3, pp. 15–74. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "testing-and-choosing-a-panel-model",
+   "type": "topic",
+   "title": {
+    "bn": "প্যানেল মডেল যাচাই ও বাছাই",
+    "en": "Testing and choosing a panel model"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "75–108",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কোনো প্যানেল ফল প্রকাশের আগে তিনটি প্রশ্ন আসে। সব একক কি একই সমীকরণ মানতে পারে? একক বা সময় প্রভাব কি আছে? থাকলে সেগুলো স্থির ধরা হবে, নাকি দৈব? বইয়ের ৪ নম্বর অধ্যায় প্রতিটির জন্য একটি করে পরীক্ষা দেয়।",
+       "en": "Three questions come before any panel result is reported. Can all units share one equation? Are there unit or time effects? If there are, should they be treated as fixed or random? Chapter 4 of the book gives a test for each."
+      },
+      {
+       "bn": "প্রথমটি একত্রীকরণযোগ্যতার (poolability) পরীক্ষা। দ্বিতীয়টি প্রায়ই করা হয় ব্রয়েশ–পাগান পরীক্ষা (Breusch–Pagan test) দিয়ে। তৃতীয়টি হাউসম্যান পরীক্ষা (Hausman test), যার ব্যবহার সবচেয়ে বেশি।",
+       "en": "The first is a test of poolability. The second is often done with the Breusch–Pagan test. The third is the Hausman test, the most widely used of all."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "একত্রীকরণ পরীক্ষায় প্রথমে সবার জন্য একটি সমীকরণ বসানো হয়, তারপর প্রতিটি এককের জন্য আলাদা। দেখা হয়, আলাদা সমীকরণে মিল কি নিছক কাকতালের চেয়ে বেশি ভালো। প্রচলিত রূপটির নাম চাও পরীক্ষা (Chow test)। একক প্রভাব থাকলে এটি ভুল ফল দেয়, তাই সংশোধন লাগে (পৃ. ৭৭–৭৯)।",
+       "en": "The poolability test fits one equation for all, then a separate one for each unit, and asks whether the separate fits are better by more than luck. The usual version, the Chow test, goes wrong when unit effects are present and needs an adjustment (pp. 77–79)."
+      },
+      {
+       "bn": "হাউসম্যান পরীক্ষা একই প্রশ্নের দুটি উত্তর মেলায়। ব্যাখ্যামূলক চলকের সঙ্গে একক প্রভাবের যোগ না থাকলে স্থির ও দৈব প্রভাব কাছাকাছি উত্তর দেওয়ার কথা, আর দৈব প্রভাব হবে বেশি নিখুঁত। যোগ থাকলে কেবল স্থির প্রভাব নির্ভরযোগ্য থাকে, তাই দুই উত্তর দূরে সরে যায়। পরীক্ষাটি ফারাকের বর্গকে দুই ভেদাঙ্কের বিয়োগফল দিয়ে ভাগ করে (পৃ. ৮৯–৯১)।",
+       "en": "The Hausman test compares two answers to one question. If the unit effects are unrelated to the explanatory variables, fixed and random effects should give similar answers, and random effects will be the more precise. If they are related, only fixed effects stays reliable, so the two drift apart. The test divides the squared gap by the difference of the two variances (pp. 89–91)."
+      },
+      {
+       "bn": "ব্রয়েশ–পাগান পরীক্ষায় লাগে কেবল সাধারণ ন্যূনতম বর্গের ত্রুটিগুলো। প্রশ্ন হলো, একই এককের ত্রুটিগুলো কি দৈবক্রমে যতটা হওয়ার কথা তার চেয়ে বেশি একরকম (পৃ. ৮১–৮২)? সময় প্রভাবও থাকলে শুধু একক প্রভাবের পরীক্ষা ভুল পথে নিতে পারে। তাই মডেলে দুটিরই জায়গা রাখা নিরাপদ। বাড়তি একটি প্রভাব রাখলে ক্ষতি সামান্য, দরকারি প্রভাব বাদ দিলে ক্ষতি অনেক বেশি (পৃ. ৮৬–৮৭)।",
+       "en": "The Breusch–Pagan test needs only the ordinary least squares errors. It asks whether errors of the same unit resemble each other more than chance allows (pp. 81–82). When time effects also exist, testing for unit effects alone can mislead, so it is safer to allow for both (pp. 86–87)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। বিদ্যালয়ে ব্যয় নিয়ে এক গবেষণায় স্থির প্রভাবে ফল ০.৩০ (প্রমিত ত্রুটি বা standard error ০.০৫), দৈব প্রভাবে ০.৪২ (প্রমিত ত্রুটি ০.০৩)। ফারাক ০.১২, এর বর্গ ০.০১৪৪। দুই ভেদাঙ্ক ০.০০২৫ ও ০.০০০৯, বিয়োগফল ০.০০১৬। পরীক্ষার মান ০.০১৪৪ / ০.০০১৬ = ৯।",
+       "en": "This example is invented. A study of school spending finds an effect of 0.30 with fixed effects (standard error 0.05) and 0.42 with random effects (standard error 0.03). The gap is 0.12 and its square is 0.0144. The variances are 0.0025 and 0.0009, so their difference is 0.0016. The statistic is 0.0144 / 0.0016 = 9."
+      },
+      {
+       "bn": "৫ শতাংশ স্তরে সীমা ৩.৮৪। কাজেই দৈব প্রভাব বাতিল।",
+       "en": "The cut-off at the 5 percent level is 3.84, so random effects is rejected."
+      },
+      {
+       "bn": "এবার ধরা যাক নমুনা ছোট, তাই স্থির প্রভাবের প্রমিত ত্রুটি ০.১০। ফারাক এখনো ০.১২, কিন্তু ভেদাঙ্কের বিয়োগফল ০.০০৯১, আর পরীক্ষার মান মাত্র ১.৫৮। পরীক্ষা আর বাতিল করে না। বাস্তবতা কিছুই বদলায়নি, শুধু উপাত্ত এত দুর্বল হয়েছে যে সমস্যাটি ধরা পড়ছে না। পরীক্ষায় উতরে যাওয়া মানেই নিরাপদ নয়।",
+       "en": "Now let the sample be smaller, so that the fixed effects error is 0.10. The gap is still 0.12, but the variance difference is 0.0091 and the statistic is only 1.58. The test no longer rejects. Nothing about the world changed. The data simply became too weak to show the problem. A pass is not proof of safety."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ভুল শর্ত কি সব সময় ফেলে দিতে হবে? বইটি একটি বাস্তববাদী মত তুলে ধরে: ভেদাঙ্ক কমানোর বিনিময়ে কিছু পক্ষপাত মানতে রাজি থাকলে, শর্তটি সত্য না হলেও শর্তযুক্ত নিরূপকই পছন্দ হতে পারে (পৃ. ৭৯)। সবার জন্য একটি সমীকরণ সামান্য ভুল হয়েও অনেকগুলো আলাদা সমীকরণের চেয়ে অনেক স্থির হতে পারে।",
+       "en": "Should a false restriction always be thrown out? The book reports a practical view: \"if one is willing to accept some bias in trade for a reduction in variance, then even if the restriction is not true one might still prefer the restricted estimator.\" (p. 79). One shared equation may be slightly wrong yet far steadier than many separate ones."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক অভ্যাস নিয়ে। অনেক গবেষণাপত্র হাউসম্যান পরীক্ষা চালিয়ে যে মডেল টেকে সেটিই ছেপে দেয়। বইটির আপত্তি দুটি। দৈব প্রভাব বাতিল হলেই স্থির প্রভাবের পেছনের শর্তগুলো সত্য প্রমাণ হয় না (পৃ. ৯৩)। আর প্রথম পরীক্ষা দিয়ে মডেল বাছলে পরের পরীক্ষাগুলোর ভুলের হার বিকৃত হয় (পৃ. ৯৪)।",
+       "en": "A second dispute is about habit. Many papers run the Hausman test and simply report whichever model it selects. The book objects on two grounds. Rejecting random effects does not show that the restrictions behind fixed effects hold (p. 93). And choosing a model by a first test distorts the error rate of the tests that follow (p. 94)."
+      },
+      {
+       "bn": "হাউসম্যানের ১৯৭৮ সালের প্রবন্ধের শিরোনামই (Specification Tests in Econometrics) মনে করিয়ে দেয়, পরীক্ষাটি জানতে চায় মডেলের গঠনে ভুল আছে কি না। পরীক্ষায় না টিকলে মডেলটি নতুন করে ভাবা দরকার, শুধু এক কলাম ছেড়ে আরেক কলামে যাওয়া নয়।",
+       "en": "The title of Hausman's 1978 article, Specification Tests in Econometrics, is a useful reminder. The test asks whether a model is wrongly specified. A failure is a reason to think again about the model, and not only to switch columns."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিবেদনে কোন কোন পরীক্ষা চালানো হয়েছে তা লিখতে বলুন, মূল ফলের বিপক্ষে গেছে এমনগুলোও।",
+       "en": "Require reports to state which tests were run, including those that did not support the main result."
+      },
+      {
+       "bn": "বাতিল না হওয়াকে পড়ুন \"প্রমাণ যথেষ্ট নয়\" হিসেবে, কখনো \"সমান প্রমাণিত\" হিসেবে নয়।",
+       "en": "Read a failure to reject as \"not enough evidence\", never as \"proved equal\"."
+      },
+      {
+       "bn": "একটি জাতীয় নিয়ম সবার ওপর চাপানোর আগে যাচাই করুন, সব অঞ্চল বা গোষ্ঠী একইভাবে সাড়া দেয় কি না।",
+       "en": "Before applying one national rule, test whether regions or groups respond in the same way."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। একত্রীকরণ কেন যাচাই করতে হয়, ব্যাংক খাত তা দেখায়। বাংলাদেশ ব্যাংকের হিসাবে ২০২৬ সালের জুনে খেলাপি ঋণের হার রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংকে ৪৩.২ শতাংশ, বেসরকারি বাণিজ্যিক ব্যাংকে ৩১.৬ শতাংশ এবং বিদেশি ব্যাংকে ৬.৫ শতাংশ।",
+       "en": "Own comment. Banking shows why pooling needs a test. Bangladesh Bank reports that in June 2026 non-performing loans were 43.2 percent of loans at state-owned commercial banks, 31.6 percent at private commercial banks and 6.5 percent at foreign banks."
+      },
+      {
+       "bn": "এত দূরত্বের গোষ্ঠীগুলো সুদের হার বদলালে একইভাবে সাড়া না-ও দিতে পারে। শুধু স্তরের তফাত হলে একক প্রভাব দিয়ে সামলানো যায়। সাড়ার তফাত তাতে সামলায় না, আর সেটি ধরার জায়গা একত্রীকরণ পরীক্ষা।",
+       "en": "Groups that far apart may not react alike to an interest rate change. Different levels alone can be handled by unit effects. Different responses cannot, and the poolability test is the place to look."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Banking Sector Update, June 2026",
+      "u": "https://www.bb.org.bd/pub/quaterly/bsupdate/banking%20sector%20update%20june%202026.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Hausman, J. A. (1978) Specification Tests in Econometrics, Econometrica 46(6), 1251–1271 (as discussed in the book)",
+       "en": "Hausman, J. A. (1978) Specification Tests in Econometrics, Econometrica 46(6), 1251–1271 (as discussed in the book)"
+      },
+      {
+       "bn": "Bangladesh Bank (2026) Banking Sector Update, June 2026",
+       "en": "Bangladesh Bank (2026) Banking Sector Update, June 2026"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "একত্রীকরণযোগ্যতা",
+      "en": "Poolability"
+     },
+     "meaning": {
+      "bn": "সব একক একই সমীকরণ মানতে পারে কি না",
+      "en": "Whether all units can share one equation"
+     }
+    },
+    {
+     "term": {
+      "bn": "হাউসম্যান পরীক্ষা",
+      "en": "Hausman test"
+     },
+     "meaning": {
+      "bn": "স্থির ও দৈব প্রভাবের উত্তর মেলায়",
+      "en": "Compares fixed and random effects answers"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রমিত ত্রুটি",
+      "en": "Standard error"
+     },
+     "meaning": {
+      "bn": "ফলে দৈব ভুলের সাধারণ মাত্রা",
+      "en": "The usual size of chance error in an estimate"
+     }
+    },
+    {
+     "term": {
+      "bn": "পূর্বপরীক্ষা পক্ষপাত",
+      "en": "Pretest bias"
+     },
+     "meaning": {
+      "bn": "প্রথম পরীক্ষা দিয়ে মডেল বাছার ফলে বিকৃতি",
+      "en": "Distortion from choosing a model by a first test"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-stats",
+    "x-ols",
+    "x-banking"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 4, pp. 75–108. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "heteroskedasticity-serial-correlation-and-standard-errors",
+   "type": "topic",
+   "title": {
+    "bn": "অসম ত্রুটি, পরস্পর যুক্ত বছর ও সৎ প্রমিত ত্রুটি",
+    "en": "Uneven errors, linked years and honest standard errors"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "109–147",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্যানেলের ফলের সঙ্গে একটি ভুলের সীমা দেওয়া থাকে। ত্রুটিগুলো যেমন ধরা হয়েছে তেমন আচরণ করলেই কেবল সীমাটি ঠিক। ৫ নম্বর অধ্যায় দুটি সাধারণ ব্যর্থতা নিয়ে।",
+       "en": "A panel estimate comes with a margin of error. That margin is right only if the errors behave as assumed. Chapter 5 studies two common failures."
+      },
+      {
+       "bn": "প্রথমটি অসম ভেদ (heteroskedasticity): একেক এককের ত্রুটির মাত্রা একেক রকম, যেমন বড় প্রতিষ্ঠানে ওঠানামা ছোট প্রতিষ্ঠানের চেয়ে বেশি। দ্বিতীয়টি কালিক সহসম্পর্ক (serial correlation): এ বছরের ত্রুটি পরের বছরেও গড়ায়। অসম ত্রুটি উপেক্ষা করলে নিরূপিত ফল গড়ে ঠিকই থাকে, তবে তথ্যের অপচয় হয় এবং প্রমিত ত্রুটি ভুল হয় (পৃ. ১০৯)।",
+       "en": "The first is heteroskedasticity: the size of the error differs between units, as when large firms swing more than small ones. The second is serial correlation: an error this year carries over to the next. Ignoring uneven errors leaves the estimate itself sound on average, but it wastes information and makes the standard errors wrong (p. 109)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মূল মডেল স্থায়ী প্রভাবের মাধ্যমে একই এককের বছরগুলোকে আগেই যুক্ত করে। কিন্তু দুই বছরের ব্যবধান এক হোক বা দশ, যোগের জোর সেখানে সমান। বিনিয়োগ বা ভোগের মতো ক্ষেত্রে, যেখানে ধাক্কা ধীরে মিলিয়ে যায়, তা বিশ্বাস করা কঠিন (পৃ. ১১৫)। প্রচলিত সমাধান হলো, প্রতি বছরের ত্রুটিতে আগের বছরের ত্রুটির একটি অংশ থেকে যেতে দেওয়া। এই ধরনটির নাম AR(1)।",
+       "en": "The basic model already links the years of one unit through its lasting effect. But it makes the link equally strong whether two years are one apart or ten apart. That is hard to believe for investment or consumption, where a shock fades slowly (p. 115). A common repair lets each year's error keep a fraction of last year's error, a pattern called AR(1)."
+      },
+      {
+       "bn": "একক প্রভাব ও কালিক সহসম্পর্ককে একটির বদলে অন্যটি বলে ভুল হতে পারে, কারণ দুটিই একই এককের বছরগুলোকে একরকম দেখায়। তাই দুটি একসঙ্গে যাচাই করা উচিত। নিজের পরীক্ষাগুলোর পর বইটির জোরালো সিদ্ধান্ত, কালিক সহসম্পর্ক যাচাই করার সময় একক প্রভাব উপেক্ষা করা ঠিক নয় (পৃ. ১৩৪)।",
+       "en": "Unit effects and serial correlation can be mistaken for each other, since both make a unit's years look alike. So they should be tested together. After its own tests the book concludes: \"These results strongly indicate that one should not ignore the individual effects when testing for serial correlation.\" (p. 134)."
+      },
+      {
+       "bn": "আরও সহজ একটি পথ আছে। ফলটি যেমন আছে তেমনই রেখে কেবল ভুলের সীমা সংশোধন করা, গুচ্ছভিত্তিক প্রমিত ত্রুটি (clustered standard error) দিয়ে। এতে উপাত্তের প্রতিটি সারিকে নয়, প্রতিটি একককে একটি স্বাধীন প্রমাণ ধরা হয়।",
+       "en": "There is also a simpler route. Keep the ordinary estimate and correct only the margin of error, using a clustered standard error. It treats each unit, and not each row of data, as one independent piece of evidence."
+      },
+      {
+       "bn": "এর কোনোটিই মূল প্রশ্নকে বদলায় না। বদলায় উত্তর নিয়ে আমরা কতটা নিশ্চিত হতে পারি, সেই হিসাব। সিদ্ধান্ত নেওয়ার সময় ফলের আকারের মতোই এই নিশ্চয়তার মাত্রাও সমান গুরুত্ব দিয়ে দেখা দরকার।",
+       "en": "None of this changes the question being asked. It changes how sure we may be of the answer."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি গবেষণায় ৪০টি ইউনিয়নের ১০ বছরের উপাত্ত, মোট ৪০০ সারি। প্রশ্ন, নারীদের হাট থাকলে নারীর আয় বাড়ে কি না। হাট হয় সব বছর আছে, নয় কোনো বছরই নেই। ফল ২.০, সাধারণ প্রমিত ত্রুটি ০.৮। অনুপাত ২.৫, দেখতে বেশ বিশ্বাসযোগ্য।",
+       "en": "This example is invented. A study covers 40 unions for 10 years, giving 400 rows. It asks whether having a women's market raises female earnings, and a market either exists in all years or in none. The estimate is 2.0 with an ordinary standard error of 0.8. The ratio is 2.5, which looks convincing."
+      },
+      {
+       "bn": "কিন্তু একই ইউনিয়নের ত্রুটিগুলোর সহসম্পর্ক ০.৫। যে জিনিস ইউনিয়নের ভেতরে কখনো বদলায় না, তার ক্ষেত্রে ভেদাঙ্ককে গুণ করতে হয় ১ + (১০ − ১) × ০.৫ = ৫.৫ দিয়ে। প্রমিত ত্রুটি বাড়ে এর বর্গমূলের হারে, প্রায় ২.৩৫ গুণ, হয় ১.৮৮। অনুপাত নেমে আসে প্রায় ১.০৭-এ। ৪০০ সারির দাম আসলে মাত্র প্রায় ৭৩টি স্বাধীন সারির সমান।",
+       "en": "But errors within a union have a correlation of 0.5. For something that never changes inside the union, the variance must be multiplied by 1 + (10 − 1) × 0.5 = 5.5. The standard error grows by the root of that, about 2.35, and becomes 1.88. The ratio falls to about 1.07. The 400 rows are worth only about 73 independent ones."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ত্রুটির ধরন মডেলে ধরা ভালো, নাকি শুধু সীমা সংশোধন করা? মডেল ঠিক হলে ফল বেশি নিখুঁত, ভুল হলে ক্ষতিকর। পিটারসেন (২০০৯) অর্থায়নের প্যানেলে ব্যবহৃত পদ্ধতিগুলো মিলিয়ে দেখান, নির্ভরতার বিশেষ কিছু ধরনেই কেবল তারা একমত হয়। তাই বিশ্লেষককে জিজ্ঞেস করতে হয়, যোগ কি একই প্রতিষ্ঠানের ভেতরে, একই বছরের ভেতরে, নাকি দুটিতেই?",
+       "en": "Should one model the error pattern or only correct the margin? A model is more precise when it is right and harmful when it is wrong. Petersen (2009) compares the methods used in finance panels and shows that they agree only under particular patterns of dependence. An analyst must therefore ask whether the links run within firms, within years, or both."
+      },
+      {
+       "bn": "গুচ্ছভিত্তিক সংশোধনের জন্য যথেষ্ট গুচ্ছও লাগে। ক্যামেরন ও মিলার (২০১৫) বোঝান, গুচ্ছ কম হলে সংশোধিত পরীক্ষাও বেশি বেশি \"তাৎপর্যপূর্ণ\" বলে। তাঁরা যোগ করেন, \"কম\" কথাটির বাঁধা অর্থ নেই; পরিস্থিতিভেদে তা ২০-এর নিচে থেকে ৫০-এর নিচে পর্যন্ত হতে পারে।",
+       "en": "Clustering also needs enough clusters. Cameron and Miller (2015) explain that with few clusters even the corrected test rejects too often. They add that \"few\" has no fixed meaning and may range from less than 20 to less than 50."
+      },
+      {
+       "bn": "শেষ বিতর্ক পরামিতির সংখ্যা নিয়ে। একক অনেক আর বছর কম হলে এককদের মধ্যে বিস্তারিত যোগের মডেল উপাত্ত ফুরিয়ে ফেলে। বইটির হিসাবে ৫০টি এককের জন্য লাগে ১,৩২৫টি বাড়তি পরামিতি, যেখানে স্থির প্রভাবে লাগে ৫০টি আর দৈব প্রভাবে দুটি ভেদাঙ্ক (পৃ. ১৩৬–১৩৭)।",
+       "en": "A last debate is about parameters. When units are many and years few, a rich pattern of links between units uses up the data. For 50 units the book counts 1,325 extra parameters, against 50 fixed effects or two random effects variances (pp. 136–137)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "গবেষণায় স্বাধীন একক কতগুলো, তা জিজ্ঞেস করুন। সারির সংখ্যা বিভ্রান্ত করতে পারে।",
+       "en": "Ask how many independent units a study has. The number of rows can mislead."
+      },
+      {
+       "bn": "নীতি ইউনিয়ন বা জেলা স্তরে নেওয়া হলে ভুলের সীমাও সেই স্তরে গুচ্ছ করে হিসাব করা উচিত।",
+       "en": "When a policy is set at union or district level, margins of error should be clustered at that level."
+      },
+      {
+       "bn": "একই এককের কাছে বারবার যাওয়ার চেয়ে নতুন একক যোগ করলে সাধারণত বেশি প্রমাণ মেলে।",
+       "en": "More units usually add more evidence than more visits to the same units."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। এ দেশের জাতীয় জরিপে আগে এলাকা বাছা হয়, পরে পরিবার। Bangladesh Integrated Household Survey-এর ২০১৮–২০১৯ সালের তৃতীয় দফায় আছে ৩২৫টি প্রাথমিক নমুনা এলাকার ৫,৬০৪টি পরিবার, প্রতি এলাকায় প্রায় ১৭টি।",
+       "en": "Own comment. National surveys here pick areas first and households second. The third round of the Bangladesh Integrated Household Survey, for 2018–2019, covers 5,604 households in 325 primary sampling units, about 17 in each."
+      },
+      {
+       "bn": "প্রতিবেশীরা একই আবহাওয়া, বাজার ও কর্মকর্তা ভাগ করে নেয়। গ্রাম পর্যায়ের সেবা নিয়ে প্রশ্ন হলে প্রমাণের সৎ সংখ্যা ৫,৬০৪-এর চেয়ে ৩২৫-এর কাছাকাছি।",
+       "en": "Neighbours share weather, markets and officials. For a question about village-level services, the honest count of evidence is closer to 325 than to 5,604."
+      }
+     ],
+     "src": {
+      "t": "IFPRI, BIHS 2018–2019 dataset record (FAO AGRIS)",
+      "u": "https://agris.fao.org/search/en/records/6878f00f0868163a2f756059"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Cameron, A. C. and Miller, D. L. (2015) A Practitioner's Guide to Cluster-Robust Inference, Journal of Human Resources 50(2), 317–372",
+       "en": "Cameron, A. C. and Miller, D. L. (2015) A Practitioner's Guide to Cluster-Robust Inference, Journal of Human Resources 50(2), 317–372"
+      },
+      {
+       "bn": "Petersen, M. A. (2009) Estimating Standard Errors in Finance Panel Data Sets: Comparing Approaches, Review of Financial Studies 22, 435–480 (abstract)",
+       "en": "Petersen, M. A. (2009) Estimating Standard Errors in Finance Panel Data Sets: Comparing Approaches, Review of Financial Studies 22, 435–480 (abstract)"
+      },
+      {
+       "bn": "International Food Policy Research Institute (2020) Bangladesh Integrated Household Survey 2018–2019, Harvard Dataverse",
+       "en": "International Food Policy Research Institute (2020) Bangladesh Integrated Household Survey 2018–2019, Harvard Dataverse"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অসম ভেদ",
+      "en": "Heteroskedasticity"
+     },
+     "meaning": {
+      "bn": "একক থেকে এককে ত্রুটির মাত্রার তফাত",
+      "en": "Errors that differ in size between units"
+     }
+    },
+    {
+     "term": {
+      "bn": "কালিক সহসম্পর্ক",
+      "en": "Serial correlation"
+     },
+     "meaning": {
+      "bn": "এক সময়ের ত্রুটি পরের সময়ে গড়ানো",
+      "en": "Errors that carry over from one period to the next"
+     }
+    },
+    {
+     "term": {
+      "bn": "গুচ্ছভিত্তিক প্রমিত ত্রুটি",
+      "en": "Clustered standard error"
+     },
+     "meaning": {
+      "bn": "দলের ভেতরের যোগ ধরে হিসাব করা ভুলের সীমা",
+      "en": "A margin of error that allows links inside groups"
+     }
+    },
+    {
+     "term": {
+      "bn": "AR(1)",
+      "en": "AR(1)"
+     },
+     "meaning": {
+      "bn": "প্রতিটি ত্রুটিতে আগেরটির একটি অংশ থাকে",
+      "en": "Each error keeps a fraction of the last one"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-ols",
+    "x-ts",
+    "x-stats"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 5, pp. 109–147. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "endogeneity-and-systems-of-equations",
+   "type": "topic",
+   "title": {
+    "bn": "কার্যকারণ যখন দ্বিমুখী: সহায়ক চলক ও সমীকরণগুচ্ছ",
+    "en": "When causes run both ways: instruments and systems of equations"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "149–186",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "স্থির প্রভাব সেই লুকানো বৈশিষ্ট্য সরায়, যা বদলায় না। কিন্তু কারণ নিজেই যখন ফলের প্রতি সাড়া দেয়, তখন এতে কাজ হয় না। যেখানে অপরাধ বাড়ছে সেখানে বেশি পুলিশ পাঠানো হয়। যেখানে প্রবৃদ্ধি কমছে সেখানে বেশি সহায়তা যায়। একে বলে অন্তর্জাততা (endogeneity)। পরিমাপের ভুল বা বাদ পড়া কারণ থেকেও এটি আসতে পারে (পৃ. ১৫৭)।",
+       "en": "Fixed effects removes hidden traits that never change. It does not help when the cause itself responds to the outcome. More police are sent where crime is rising. More aid goes where growth is falling. This is endogeneity, and it can also come from errors in measurement or from factors left out (p. 157)."
+      },
+      {
+       "bn": "৬ ও ৭ নম্বর অধ্যায় প্যানেল পদ্ধতিকে পরস্পর যুক্ত কয়েকটি সমীকরণের সমস্যায় নিয়ে যায়। কিছু সমীকরণ যুক্ত কেবল ত্রুটির মাধ্যমে। কিছু যুক্ত এই কারণে যে, একটির ফল অন্যটিকে খাওয়ায়।",
+       "en": "Chapters 6 and 7 bring panel methods to problems with several linked equations. Some are linked only through their errors. Others are linked because each outcome feeds the other."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আগে সহজ অবস্থাটি দেখি। কয়েকটি উপকরণের চাহিদা সমীকরণে সরাসরি যোগ নেই, তবু একটিতে ধাক্কা লাগলে প্রায়ই অন্যগুলোতেও লাগে। আপাত-সম্পর্কহীন সমীকরণগুচ্ছ (seemingly unrelated regressions) হিসেবে একসঙ্গে হিসাব করলে ওই যৌথ ওঠানামা কাজে লাগিয়ে ফল বেশি নিখুঁত হয় (পৃ. ১৪৯)।",
+       "en": "Take the milder case first. Demand equations for several inputs have no direct link, yet a shock to one often hits the others. Estimating them together, as seemingly unrelated regressions, uses that shared movement to gain precision (p. 149)."
+      },
+      {
+       "bn": "দ্বিমুখী কার্যকারণে লাগে সহায়ক চলক (instrument): এমন কিছু, যা কারণটিকে নাড়ায়, কিন্তু ফলের কাছে পৌঁছানোর অন্য কোনো পথ তার নেই। দুই ধাপের ন্যূনতম বর্গ (two-stage least squares) কারণের কেবল সেই ওঠানামাটুকু রাখে, যা সহায়ক চলক ব্যাখ্যা করে। প্যানেলে এটি এককের ভেতরের পরিবর্তনে, এককদের গড়ে, কিংবা দুটির ভারযুক্ত মিশ্রণে করা যায় (পৃ. ১৫৮–১৫৯)।",
+       "en": "For two-way causes we need an instrument: something that moves the cause but has no other path to the outcome. Two-stage least squares keeps only the movement in the cause that the instrument explains. In a panel this can be done on changes within units, on averages between units, or on a weighted mix of both (pp. 158–159)."
+      },
+      {
+       "bn": "হাউসম্যান ও টেইলর (১৯৮১) স্থির ও দৈব প্রভাবের মাঝামাঝি একটি পথ দেন। কোন চলকের একক প্রভাবের সঙ্গে যোগ থাকতে পারে আর কোনটির নেই, বিশ্লেষক তা বলে দেন। নিরাপদ চলকগুলোর মধ্যে যেগুলো সময়ের সঙ্গে বদলায়, সেগুলোই তখন সহায়ক চলকের কাজ করে। এতে শিক্ষার মতো অপরিবর্তিত বৈশিষ্ট্যের প্রভাবও আবার মাপা যায়, যদি নিরাপদ চলক যথেষ্ট থাকে (পৃ. ১৭১–১৭২)।",
+       "en": "Hausman and Taylor (1981) offered a middle road between fixed and random effects. The analyst says which variables may be linked to the unit effect and which are not. Variables of the safe kind that change over time then serve as instruments. This brings back the effect of fixed traits such as schooling, provided that there are enough safe variables (pp. 171–172)."
+      },
+      {
+       "bn": "পদ্ধতিটির ভেতরেই একটি যাচাইয়ের ব্যবস্থা আছে। প্রয়োজনের চেয়ে বেশি নিরাপদ চলকের নাম দেওয়া হলে পরীক্ষা করে দেখা যায়, সেগুলো পরস্পরের সঙ্গে মেলে কি না (পৃ. ১৭২)।",
+       "en": "The method has a built-in check. If more safe variables are named than are needed, a test can show whether they fit together (p. 172)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। যেসব উপজেলায় ফলন কমছে, মন্ত্রণালয় সেখানে বাড়তি কৃষি সম্প্রসারণ কর্মকর্তা পাঠায়। উপজেলার ভেতরের হিসাবে প্রতি বাড়তি কর্মকর্তার সঙ্গে ফলন ০.১ টন কম। অসাবধানে পড়লে মনে হবে, কর্মকর্তারা চাষের ক্ষতি করছেন।",
+       "en": "This example is invented. The ministry posts extra extension officers to upazilas where yields are falling. Within upazilas, each extra officer goes with a yield 0.1 tonnes lower. Read carelessly, officers harm farming."
+      },
+      {
+       "bn": "এবার ফলনের সঙ্গে সম্পর্কহীন কারণে একটি প্রশিক্ষণ কলেজ খুলল। কাছের উপজেলাগুলো গড়ে ২ জন কর্মকর্তা বেশি পেল, আর তাদের ফলন অন্য জায়গার চেয়ে ০.৬ টন বেশি বাড়ল। সহায়ক চলকের হিসাবে ফল কর্মকর্তাপ্রতি ০.৬ / ২ = ০.৩ টন। চিহ্ন উল্টে গেল।",
+       "en": "Now a training college opens, for reasons unrelated to yields. Nearby upazilas gain 2 officers on average, and their yields rise by 0.6 tonnes more than elsewhere. The instrument estimate is 0.6 / 2 = 0.3 tonnes per officer. The sign has flipped."
+      },
+      {
+       "bn": "এটি কতটা নিরাপদ? ফলনে ০.১ টনের দৈব ওঠানামা উত্তর বদলাবে ০.১ / ২ = ০.০৫। কলেজটি যদি মাত্র ০.২ জন কর্মকর্তা বাড়াত, একই আকস্মিক ওঠানামা উত্তর বদলাত ০.১ / ০.২ = ০.৫। দুর্বল সহায়ক চলকের বিপদ এখানেই।",
+       "en": "How safe is it? A chance yield movement of 0.1 tonnes would shift the answer by 0.1 / 2 = 0.05. Had the college added only 0.2 officers, the same accident would shift it by 0.1 / 0.2 = 0.5. That is the danger of a weak instrument."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "পদ্ধতি বদলালে নীতির বার্তা কি বদলায়? ৯০টি কাউন্টির অপরাধ নিয়ে বইটির বিশ্লেষণ বলে, বদলাতে পারে। সাধারণ স্থির প্রভাবে গ্রেপ্তার ও সাজার সম্ভাবনা বাড়লে অপরাধ স্পষ্টতই কমে। কিন্তু পুলিশের সংখ্যা ও গ্রেপ্তারকে অপরাধের প্রতি সাড়া ধরে নিলে, এককের ভেতরের সহায়ক চলকে প্রভাবগুলো এত অনিশ্চিত হয় যে কিছু বলা যায় না (পৃ. ১৬১–১৬৩)।",
+       "en": "Does the choice of method change the policy message? The book's crime study of 90 counties suggests that it can. Under plain fixed effects, the chance of arrest and of conviction clearly lowers crime. Once police numbers and arrests are treated as responding to crime, within-unit instruments leave those effects too imprecise to call (pp. 161–163)."
+      },
+      {
+       "bn": "সহায়ক চলকের সমালোচকেরা বলেন, \"অন্য কোনো পথ নেই\" শর্তটি প্রায় কখনোই প্রমাণ করা যায় না। প্রয়োজনের চেয়ে বেশি সহায়ক চলক থাকলে পরীক্ষায় তাদের মধ্যকার বিরোধ ধরা পড়তে পারে। তবে তারা একমত হলেই সব কটি বৈধ, এমন প্রমাণ হয় না।",
+       "en": "Critics of instruments answer that the condition of \"no other path\" can rarely be proved. Where more instruments exist than are needed, a test can show conflict among them. Agreement, however, is not proof that all are valid."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোনো সম্পর্ককে ব্যর্থতা হিসেবে পড়ার আগে জিজ্ঞেস করুন, সাহায্য কি সবচেয়ে সমস্যাগ্রস্ত জায়গাতেই পাঠানো হয়েছিল?",
+       "en": "Before reading a correlation as failure, ask whether help was sent to where trouble was greatest."
+      },
+      {
+       "bn": "কর্মী ও অর্থ বরাদ্দের নিয়ম লিখে রাখুন। পরিষ্কার নিয়ম থেকেই প্রায়ই সেরা সহায়ক চলক মেলে।",
+       "en": "Record the rules used to allocate staff and money. A clear rule is often the best source of an instrument."
+      },
+      {
+       "bn": "প্রথম ধাপের ফল দেখতে চান। সহায়ক চলক কারণটিকে প্রায় না নাড়ালে গবেষণাটি সরিয়ে রাখুন।",
+       "en": "Ask for the first-stage result. If the instrument hardly moves the cause, set the study aside."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। সরকারের ২০২২ সালের দারিদ্র্য মানচিত্রে বলা হয়েছে, এমন বিস্তারিত মানচিত্র সম্পদ বরাদ্দে এবং সবচেয়ে প্রয়োজনের জায়গায় উদ্যোগ কেন্দ্রীভূত করতে সাহায্য করে। নীতি হিসেবে এটি ভালো, তবে মূল্যায়ন এতে কঠিন হয়।",
+       "en": "Own comment. The government's Poverty Map of 2022 says that such detailed maps help to allocate resources and concentrate efforts where they are most needed. That is good policy, and it makes evaluation harder."
+      },
+      {
+       "bn": "দরিদ্র উপজেলা বেশি পেলে পরের তুলনায় দেখা যাবে, বেশি ব্যয়ের পাশেই বেশি দারিদ্র্য। মূল্যায়নে তাই বরাদ্দের নিয়মটি হিসাবে নিতে হবে। যে দারিদ্র্যের কারণে কর্মসূচি সেখানে গেছে, তার দায় কর্মসূচির ওপর চাপানো চলে না।",
+       "en": "If poor upazilas receive more, a later comparison will show more spending beside more poverty. An evaluation should build in the allocation rule, and not blame the programme for the poverty that attracted it."
+      }
+     ],
+     "src": {
+      "t": "BBS, World Bank and WFP, Poverty Map of Bangladesh 2022",
+      "u": "https://reliefweb.int/report/bangladesh/poverty-map-bangladesh-2022-small-area-estimation-district-and-upazila-results-december-2024"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Hausman, J. A. and Taylor, W. E. (1981) Panel Data and Unobservable Individual Effects, Econometrica 49(6), 1377–1398 (as discussed in the book)",
+       "en": "Hausman, J. A. and Taylor, W. E. (1981) Panel Data and Unobservable Individual Effects, Econometrica 49(6), 1377–1398 (as discussed in the book)"
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024) Poverty Map of Bangladesh 2022 (introduction)",
+       "en": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024) Poverty Map of Bangladesh 2022 (introduction)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অন্তর্জাততা",
+      "en": "Endogeneity"
+     },
+     "meaning": {
+      "bn": "কারণটি ত্রুটির সঙ্গে যুক্ত বা ফলের প্রতি সাড়া দেয়",
+      "en": "The cause is linked to the error or responds to the outcome"
+     }
+    },
+    {
+     "term": {
+      "bn": "সহায়ক চলক",
+      "en": "Instrument"
+     },
+     "meaning": {
+      "bn": "কারণকে নাড়ায়, ফলে পৌঁছানোর অন্য পথ নেই",
+      "en": "Moves the cause and has no other path to the outcome"
+     }
+    },
+    {
+     "term": {
+      "bn": "দুই ধাপের ন্যূনতম বর্গ",
+      "en": "Two-stage least squares"
+     },
+     "meaning": {
+      "bn": "কারণের কেবল সহায়ক চলকে ব্যাখ্যাত অংশ ব্যবহার করে",
+      "en": "Uses only the part of the cause explained by instruments"
+     }
+    },
+    {
+     "term": {
+      "bn": "দুর্বল সহায়ক চলক",
+      "en": "Weak instrument"
+     },
+     "meaning": {
+      "bn": "যা কারণটিকে প্রায় নাড়ায় না",
+      "en": "One that hardly moves the cause"
+     }
+    }
+   ],
+   "related": [
+    "x-endog",
+    "x-iv",
+    "x-systems",
+    "x-panel"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapters 6, 7, pp. 149–186. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "dynamic-panels-and-gmm",
+   "type": "topic",
+   "title": {
+    "bn": "গতিশীল প্যানেল: অতীত যখন বর্তমানকে গড়ে",
+    "en": "Dynamic panels: when the past shapes the present"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "187–228",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অনেক ফলই নিজের অতীতের ওপর নির্ভর করে। ধূমপায়ী ধূমপান চালিয়ে যান, দরিদ্র পরিবার প্রায়ই দরিদ্র থাকে, প্রতিষ্ঠানের কর্মীসংখ্যা ধীরে বদলায়। গতিশীল প্যানেল মডেল (dynamic panel model) গত বছরের ফলকেও ব্যাখ্যামূলক চলকের তালিকায় রাখে।",
+       "en": "Many outcomes depend on their own past. Smokers go on smoking, poor households tend to stay poor, and a firm's staff changes slowly. A dynamic panel model puts last year's outcome among the explanatory variables."
+      },
+      {
+       "bn": "তখন টিকে থাকার উৎস দুটি। একটি অতীতের ওপর সত্যিকারের নির্ভরতা। অন্যটি এককের স্থায়ী প্রভাব (পৃ. ১৮৭)। দুটির জন্য নীতিও আলাদা। গত বছরের দারিদ্র্য নিজেই যদি এ বছরের দারিদ্র্যের কারণ হয়, তবে একটি ভালো ধাক্কার ফল টিকতে পারে। কোনো স্থায়ী প্রতিবন্ধকতা যদি পরিবারকে দরিদ্র রাখে, ধাক্কার ফল মিলিয়ে যাবে।",
+       "en": "Persistence then has two sources. One is true dependence on the past. The other is the lasting unit effect (p. 187). They call for different policies. If last year's poverty itself causes this year's, one good push may last. If a fixed handicap keeps the family poor, the push will fade."
+      },
+      {
+       "bn": "তখন নীতির প্রথম বছরের প্রভাব কেবল শুরু। প্রতি বছর তার পরিবর্তনের একটি অংশ পরের বছরকে দিয়ে যায়, আর এভাবে জমতে জমতে মোট প্রভাব বাড়ে। শুধু প্রথম বছর দেখে রায় দিলে নীতির আসল জোর ধরা পড়ে না।",
+       "en": "The first year's effect of a policy is then only the beginning. Each year passes part of its change to the next."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সাধারণ ন্যূনতম বর্গ এখানে ব্যর্থ, কারণ গত বছরের ফলের ভেতরে একক প্রভাব আগে থেকেই আছে। সময়কাল কম হলে স্থির প্রভাবও ব্যর্থ। এককের গড় বাদ দিলে ভবিষ্যতের ধাক্কা বিলম্বিত চলকে মিশে যায়, আর সময়কাল বাড়লেই কেবল পক্ষপাত কমে (পৃ. ১৮৮)। নিকেল (১৯৮১) এই পক্ষপাতের হিসাব বের করেন।",
+       "en": "Ordinary least squares fails, because last year's outcome already contains the unit effect. Fixed effects also fails when periods are few. Subtracting the unit average mixes future shocks into the lagged variable, and the bias shrinks only as the number of periods grows (p. 188). Nickell (1981) worked out this bias."
+      },
+      {
+       "bn": "সমাধান দুই ধাপে। প্রথমে পরিবর্তন নেওয়া, এতে একক প্রভাব সরে যায়। তারপর গত বছরের পরিবর্তনের সহায়ক চলক হিসেবে ফলের আরও পুরোনো মান ব্যবহার করা। অ্যান্ডারসন ও শিয়াও এমন একটি মান নিয়েছিলেন। আরেলানো ও বন্ড নেন যত মান পাওয়া যায় সব, যে পদ্ধতির নাম জিএমএম (GMM) (পৃ. ১৮৮–১৯১)। বছরওয়ারি ধাক্কাগুলো নিজেরা সময়ের সঙ্গে যুক্ত না হলেই কেবল এটি কাজ করে। তাই দ্বিতীয় ক্রমের সহসম্পর্কের পরীক্ষা অপরিহার্য (পৃ. ১৯২)।",
+       "en": "The remedy has two steps. First, take changes, which removes the unit effect. Second, use older values of the outcome as instruments for last year's change. Anderson and Hsiao used one such value. Arellano and Bond used all that are available, in a method called GMM (pp. 188–191). It works only if the yearly shocks are not themselves linked over time, so a test for second-order correlation is essential (p. 192)."
+      },
+      {
+       "bn": "ফল খুব ধীরে বদলালে পুরোনো মান নতুন পরিবর্তন সম্পর্কে তেমন কিছু বলে না, সহায়ক চলক দুর্বল হয়ে পড়ে। সিস্টেম জিএমএম (system GMM) স্তরের সমীকরণও যোগ করে। এতে উপকার হয়, তবে দাম হিসেবে শুরুর অবস্থা নিয়ে একটি বাড়তি অনুমান মানতে হয় (পৃ. ২০১–২০২)।",
+       "en": "When the outcome moves very slowly, old values say little about new changes and the instruments become weak. System GMM adds equations in levels, which helps, at the price of an extra assumption about the starting point (pp. 201–202)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। তামাকের দাম ১ শতাংশ বাড়লে এ বছর বিক্রি কমে ০.৩০ শতাংশ। গত বছরের অভ্যাসের ০.৬ অংশ এ বছরে গড়ায়। তাহলে প্রভাব প্রথম বছরে ০.৩০, দ্বিতীয় বছরে ০.৩০ + ০.৬ × ০.৩০ = ০.৪৮, তৃতীয় বছরে ০.৫৮৮। দীর্ঘ মেয়াদে তা পৌঁছায় ০.৩০ / (১ − ০.৬) = ০.৭৫-এ।",
+       "en": "This example is invented. A tobacco tax lowers sales this year by 0.30 percent for each 1 percent rise in price. A share of 0.6 of last year's habit carries over. Then the effect is 0.30 in year one, 0.30 + 0.6 × 0.30 = 0.48 in year two and 0.588 in year three. In the long run it reaches 0.30 / (1 − 0.6) = 0.75."
+      },
+      {
+       "bn": "এবার মাত্র ৬টি সময়ের উপাত্তে স্থির প্রভাব দিয়ে ওই অংশ মাপা হোক। এই নোটের জন্য ২,০০,০০০ একক নিয়ে কম্পিউটারে অনুকরণ চালিয়ে পাওয়া গেছে প্রায় ০.৩০, যেখানে আসল মান ০.৬। তখন দীর্ঘমেয়াদি প্রভাব লেখা হতো ০.৩০ / (১ − ০.৩০), প্রায় ০.৪৩। করের জোর আসলের অর্ধেকের সামান্য বেশি মনে হতো।",
+       "en": "Now estimate the carry-over by fixed effects with only 6 periods. A computer simulation made for this note, with 200,000 units, returned about 0.30 instead of 0.6. The long-run effect would then be reported as 0.30 / (1 − 0.30), about 0.43. The tax would look little more than half as powerful as it is."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "কতগুলো সহায়ক চলক হলে বাড়াবাড়ি? ১০টি সময়ের উপাত্তেই তালিকা কয়েক শতে যেতে পারে। বইয়ে উদ্ধৃত একটি গবেষণায় শর্তের সংখ্যা ৯ থেকে ২১২ হলে ফল ০.৫১৯ থেকে নেমে ০.০৯৩ হয় (পৃ. ১৯৪)। বেশি সহায়ক চলক সেই পরীক্ষাকেও অন্ধ করে দেয়, যার কাজ এগুলো যাচাই করা।",
+       "en": "How many instruments are too many? With 10 periods the list can run into the hundreds. In one study cited in the book, the estimate moved from 0.519 to 0.093 as the conditions rose from 9 to 212 (p. 194). Too many instruments also blind the test meant to check them."
+      },
+      {
+       "bn": "রুডম্যান (২০০৯) সফটওয়্যারটির বহুল ব্যবহৃত নির্দেশিকা লিখেছেন। তিনি মনে করিয়ে দেন, এসব পদ্ধতি তৈরি হয়েছে অনেক একক ও কম সময়ের জন্য। অথচ প্রায়ই এগুলো চালানো হয় অল্প কয়েকটি দেশের প্যানেলে, যেখানে তত্ত্ব তেমন ভরসা দেয় না। বড় নমুনার তত্ত্ব দিয়ে পদ্ধতিগুলোর মান ঠিক করা নিয়ে বইটিও একই রকম সংশয় উদ্ধৃত করে (পৃ. ২১৭)।",
+       "en": "Roodman (2009) wrote a widely used guide to the software and stresses that these estimators were designed for many units and few periods. They are often applied to country panels with few units, where the theory gives little comfort. The book quotes a similar doubt about relying on large-sample theory to rank these estimators (p. 217)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কর বা ভর্তুকি বিচার করুন প্রথম বছরের পাশাপাশি দীর্ঘমেয়াদি প্রভাব দিয়েও।",
+       "en": "Judge a tax or subsidy by its long-run effect as well as its first year."
+      },
+      {
+       "bn": "সহায়ক চলক ও এককের সংখ্যা জানতে চান। সহায়ক চলক এককের চেয়ে বেশি হলে সাবধান হোন।",
+       "en": "Ask for the number of instruments and units. If instruments outnumber units, be careful."
+      },
+      {
+       "bn": "ভালো ফল সাধারণত স্থির প্রভাব ও সাধারণ ন্যূনতম বর্গের ফলের মাঝামাঝি থাকার কথা।",
+       "en": "Expect a good estimate to lie between the fixed effects and ordinary least squares results."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। ক্ষুদ্রঋণ নিয়ে ২০ বছরের বেশি সময়ের পারিবারিক উপাত্তে গতিশীল প্যানেল মডেল দিয়ে গবেষণা হয়েছে। লেখকদের প্রশ্ন ছিল, ঋণের প্রভাব কি মিলিয়ে যায়, আর গ্রামগুলো কি ঋণে ভরে গেছে?",
+       "en": "Own comment. Microcredit has been studied with a dynamic panel model on household data covering more than 20 years. The authors asked whether the effect of credit fades and whether villages become saturated."
+      },
+      {
+       "bn": "তাঁরা জানান, দরিদ্রদের লাভ অব্যাহত। তবে গ্রামে ঋণ বেশি হলে তার সুফল কমে, এমন লক্ষণও আছে, বিশেষ করে পুরুষদের বেলায়। নিয়ন্ত্রক সংস্থার এই ফলের দুই অর্ধেকই জানা দরকার।",
+       "en": "They report continued gains for the poor, along with signs that heavy borrowing in a village lowers the return, mainly for men. A regulator would want both halves of that finding."
+      }
+     ],
+     "src": {
+      "t": "World Bank, Policy Research Working Paper 6821 (2014)",
+      "u": "https://econpapers.repec.org/RePEc:wbk:wbrwps:6821"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Nickell, S. (1981) Biases in Dynamic Models with Fixed Effects, Econometrica 49(6), 1417–1426 (as discussed in the book)",
+       "en": "Nickell, S. (1981) Biases in Dynamic Models with Fixed Effects, Econometrica 49(6), 1417–1426 (as discussed in the book)"
+      },
+      {
+       "bn": "Roodman, D. (2009) How to Do xtabond2: An Introduction to Difference and System GMM in Stata, Stata Journal 9(1), 86–136 (abstract)",
+       "en": "Roodman, D. (2009) How to Do xtabond2: An Introduction to Difference and System GMM in Stata, Stata Journal 9(1), 86–136 (abstract)"
+      },
+      {
+       "bn": "Khandker, S. and Samad, H. (2014) Dynamic Effects of Microcredit in Bangladesh, World Bank Policy Research Working Paper 6821 (abstract)",
+       "en": "Khandker, S. and Samad, H. (2014) Dynamic Effects of Microcredit in Bangladesh, World Bank Policy Research Working Paper 6821 (abstract)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "বিলম্বিত নির্ভরশীল চলক",
+      "en": "Lagged dependent variable"
+     },
+     "meaning": {
+      "bn": "ব্যাখ্যা হিসেবে ব্যবহৃত আগের সময়ের ফল",
+      "en": "Last period's outcome used as an explanation"
+     }
+    },
+    {
+     "term": {
+      "bn": "নিকেল পক্ষপাত",
+      "en": "Nickell bias"
+     },
+     "meaning": {
+      "bn": "সময় কম হলে স্থির প্রভাবের ভুল",
+      "en": "Error of fixed effects when periods are few"
+     }
+    },
+    {
+     "term": {
+      "bn": "জিএমএম",
+      "en": "GMM"
+     },
+     "meaning": {
+      "bn": "একসঙ্গে অনেক শর্ত মিলিয়ে ফল বের করা",
+      "en": "Estimates by matching many conditions at once"
+     }
+    },
+    {
+     "term": {
+      "bn": "দীর্ঘমেয়াদি প্রভাব",
+      "en": "Long-run effect"
+     },
+     "meaning": {
+      "bn": "সব জের শেষে মোট প্রভাব",
+      "en": "Total effect after all carry-over"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-ts",
+    "x-iv",
+    "t-solow"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 8, pp. 187–228. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "incomplete-panels-attrition-and-selection",
+   "type": "topic",
+   "title": {
+    "bn": "অসম্পূর্ণ প্যানেল: ফাঁক, ঝরে পড়া ও বাছাই",
+    "en": "Incomplete panels: gaps, attrition and selection"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "229–257, 309–321",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "পাঠ্যবইয়ের প্যানেল সম্পূর্ণ: প্রতিটি একক প্রতি বছর আছে। বাস্তবে তা কমই হয়। প্রতিষ্ঠান বন্ধ হয়, পরিবার অন্যত্র যায়, নতুন একক যোগ হয়। এমন প্যানেলকে অসম (unbalanced) বা অসম্পূর্ণ প্যানেল বলে। প্রায়োগিক কাজে একেই স্বাভাবিক অবস্থা ধরে বইটি (পৃ. ২২৯)।",
+       "en": "Textbook panels are complete: every unit appears in every year. Real ones seldom are. Firms close, families move, and new units join. Such a panel is called unbalanced, or incomplete, and the book treats it as the normal case in applied work (p. 229)."
+      },
+      {
+       "bn": "কতটা ফাঁক আছে তার চেয়ে বড় কথা, ফাঁক কেন হলো। একক দৈবক্রমে হারালে শুধু নিখুঁততা কমে। কিন্তু যে ফল নিয়ে গবেষণা, তার কারণেই যদি একক হারায়, বাকি নমুনা একপেশে গল্প বলে (পৃ. ৩০৯–৩১০)।",
+       "en": "The number of gaps matters less than their reason. If units vanish by chance, the loss costs only precision. If they vanish because of the very outcome we study, the remaining sample tells a slanted story (pp. 309–310)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "নিরীহ ফাঁকের বেলায় ২ নম্বর অধ্যায়ের পদ্ধতি সামান্য বদলালেই চলে। দৈব প্রভাব প্রতিটি এককের গড়ের আলাদা ভগ্নাংশ বাদ দেয়, এককটিকে কতবার দেখা গেছে তার ভিত্তিতে (পৃ. ২৩০–২৩২)।",
+       "en": "For harmless gaps, the methods of Chapter 2 need only small changes. Random effects removes a different fraction of the average for each unit, depending on how many times it was seen (pp. 230–232)."
+      },
+      {
+       "bn": "একটি অভ্যাস স্পষ্টভাবে নিরুৎসাহিত করা হয়েছে। পরিপাটি সম্পূর্ণ সারণি পেতে কেউ কেউ ফাঁকওয়ালা সব একক ফেলে দেন। বইয়ে উল্লেখিত অনুকরণ পরীক্ষায় দেখা যায়, এতে নিখুঁততার বিপুল ক্ষতি হয়, তাই কাজটি সুপারিশ করা হয় না (পৃ. ২৩৬)।",
+       "en": "One habit is firmly discouraged. Some analysts drop every unit with a gap in order to get a neat, balanced table. Simulations reported in the book found that this \"leads in both cases to an enormous loss in efficiency and is not recommended\" (p. 236)."
+      },
+      {
+       "bn": "ক্ষতিকর ফাঁকের বেলায় আগে সহজ যাচাই। প্রতিটি একক কত দফায় ছিল তার সংখ্যা, অথবা সব দফায় থাকা এককের একটি চিহ্ন মডেলে যোগ করুন। এগুলোর প্রভাব দেখা গেলে বুঝবেন, ঝরে পড়ার সঙ্গে ফলের যোগ আছে (পৃ. ৩১৪)। সমাধানের মধ্যে আছে থেকে যাওয়াদের ভার দেওয়া, নতুন নমুনা যোগ করা এবং ছেড়ে যাওয়ার সিদ্ধান্তকেই মডেলে আনা।",
+       "en": "For harmful gaps, simple checks come first. Add to the model a count of how many waves each unit appeared in, or a marker for units present throughout. If these matter, leaving is linked to the outcome (p. 314). Repairs include weighting the stayers, adding a fresh sample, and modelling the decision to leave."
+      },
+      {
+       "bn": "জরিপ শুরুর আগেও বাছাই ঘটতে পারে। মজুরি দেখা যায় কেবল যাঁরা কাজ করেন তাঁদের বেলায়। যাঁরা ঘরে আছেন, তাঁরা হয়তো কম মজুরির প্রস্তাব পেয়েছিলেন। এটি উপেক্ষা করলে মজুরির গবেষণা কেবল কর্মরত মানুষের কথা বলে, সবার কথা নয়। টিকে থাকা প্রতিষ্ঠান বা অনুমোদিত ঋণের ক্ষেত্রেও একই কথা। প্রতিবার জিজ্ঞেস করুন, কারা অনুপস্থিত এবং কেন। উত্তর না পাওয়া গেলে প্রতিবেদনে সেই সীমাবদ্ধতা স্পষ্ট করে লেখা উচিত, যাতে পাঠক ফলকে সবার ওপর প্রয়োগ না করেন।",
+       "en": "Selection can also happen before the survey begins. Wages are seen only for people who work, and those who stay at home may have been offered less. A study of wages that ignores this describes workers, and not everyone. The same thought applies to firms that survive and to loans that were approved. In each case, ask who is missing and why."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি প্যানেল শুরু ১,০০০ পরিবার নিয়ে, তার ৩০০টি দরিদ্র। দ্বিতীয় দফায় ৬০টি দরিদ্র ও ৩৫টি অ-দরিদ্র পরিবারকে পাওয়া গেল না। কারও অবস্থাই বদলায়নি।",
+       "en": "This example is invented. A panel begins with 1,000 households, of which 300 are poor. By the second round 60 poor and 35 non-poor households cannot be found. Nobody's condition has changed."
+      },
+      {
+       "bn": "যাদের পাওয়া গেল, তাদের ৯০৫টির মধ্যে ২৪০টি দরিদ্র, অর্থাৎ ২৬.৫ শতাংশ। তাড়াহুড়োর প্রতিবেদন ঘোষণা করত, দারিদ্র্য ৩০ শতাংশ থেকে ৩.৫ বিন্দু কমেছে। আসলে এমন কিছুই ঘটেনি।",
+       "en": "Among those found, 240 of 905 are poor, which is 26.5 percent. A hurried report would announce that poverty fell from 30 percent by 3.5 points. Nothing of the kind happened."
+      },
+      {
+       "bn": "ভার দিলে এটি ঠিক হয়। দরিদ্রদের পাওয়া গেছে ০.৮০ হারে, তাই প্রত্যেকের ভার ১ / ০.৮০ = ১.২৫। অন্যদের পাওয়া গেছে ০.৯৫ হারে, তাই ভার ১ / ০.৯৫। ভারযুক্ত মোট দাঁড়ায় ৩০০ ও ৭০০, হার আবার ৩০ শতাংশ। কিন্তু ধরা যাক, হারানো পরিবারগুলো সর্বস্বান্ত হয়েই চলে গেছে। প্রথম দফার তথ্যে তৈরি ভার তা জানতে পারত না।",
+       "en": "Weighting repairs this. The poor were found at a rate of 0.80, so each counts as 1 / 0.80 = 1.25. The others were found at 0.95, so each counts as 1 / 0.95. The weighted totals are 300 and 700, and the rate is 30 percent again. But suppose the lost families had left because they were ruined. Weights based on the first round could not know that."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ঝরে পড়া কি সব সময় বিপর্যয়? প্রমাণ মিশ্র, তবে প্রায়ই আশঙ্কার চেয়ে শান্ত। অল্ডারম্যান ও সহলেখকেরা বলিভিয়া, কেনিয়া ও দক্ষিণ আফ্রিকার জরিপ পরীক্ষা করেন। ঝরে পড়া ও থেকে যাওয়াদের অনেক গড়ে তফাত ছিল। তবু পারিবারিক পটভূমির নিরূপিত প্রভাব ঝরে পড়ার কারণে বেশির ভাগ ক্ষেত্রে বদলায়নি।",
+       "en": "Is attrition usually a disaster? Evidence is mixed but often calmer than expected. Alderman and co-authors studied surveys in Bolivia, Kenya and South Africa. Leavers and stayers differed in many averages. Yet the estimated effects of family background were mostly not changed by the loss."
+      },
+      {
+       "bn": "অর্থাৎ দারিদ্র্যের হারের মতো গড় নষ্ট হলেও সম্পর্ক টিকে থাকতে পারে। বইটি আরও জানায়, আনুষ্ঠানিক বাছাই সংশোধনও বিনা মূল্যের ওষুধ নয়। এটি যাচাই করা যায় না এমন এক অনুমানের জায়গায় আরেকটি একই রকম অনুমান বসায় (পৃ. ৩১৪)।",
+       "en": "So averages, such as a poverty rate, may be damaged while relationships survive. The author also notes that a formal selection correction is no free cure. It replaces one assumption that cannot be tested with another (p. 314)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিটি প্যানেল প্রতিবেদনে থাকা উচিত কত একক হারিয়েছে এবং তারা কারা।",
+       "en": "Every panel report should show how many units were lost, and who they were."
+      },
+      {
+       "bn": "যারা অন্যত্র গেছে তাদের খুঁজতে টাকা খরচ করুন। নীতির জন্য প্রায়ই সবচেয়ে জরুরি হলো স্থানান্তরিত পরিবারগুলোকেই দেখা।",
+       "en": "Spend money on finding movers. Families who migrate are often the ones a policy most needs to see."
+      },
+      {
+       "bn": "সারণি পরিপাটি করতে অসম্পূর্ণ উপাত্ত ফেলে দেবেন না।",
+       "en": "Do not discard incomplete records to make a table look tidy."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। নদীভাঙন, মৌসুমি কাজ ও শহরমুখী স্থানান্তরের কারণে এ দেশে পরিবার অনুসরণ করা কঠিন। তবু Bangladesh Integrated Household Survey প্রথম দুই দফার মধ্যে বছরে মাত্র ১.২৬ শতাংশ পরিবার হারিয়েছে। আয়োজকদের মতে এটি অত্যন্ত কম।",
+       "en": "Own comment. River erosion, seasonal work and city migration make tracking hard here. Even so, the Bangladesh Integrated Household Survey lost just 1.26 percent of households a year between its first two rounds, which its managers call exceptionally low."
+      },
+      {
+       "bn": "এতে প্রমাণ হয়, ভালোভাবে অনুসরণ করা সম্ভব। তবু স্থানান্তর নিয়ে গবেষণা করলে হারানো পরিবারগুলো কারা, তা দেখা দরকার। কারণ যারা অন্যত্র যায়, গবেষণার বিষয় তারাই, আবার হারানোর সম্ভাবনাও তাদেরই বেশি।",
+       "en": "It proves that good tracking is possible. Still, a user studying migration should check who the missing families were, because movers are the subject and also the likely losses."
+      }
+     ],
+     "src": {
+      "t": "IFPRI Bangladesh, BIHS Round 2 dataset (2016)",
+      "u": "https://bangladesh.ifpri.info/2016/12/bihs-2nd-round-dataset-now-available/"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Alderman, H., Behrman, J. R., Kohler, H.-P., Maluccio, J. A. and Watkins, S. C. (2000) Attrition in Longitudinal Household Survey Data: Some Tests for Three Developing-Country Samples, IFPRI FCND Discussion Paper 96 (abstract)",
+       "en": "Alderman, H., Behrman, J. R., Kohler, H.-P., Maluccio, J. A. and Watkins, S. C. (2000) Attrition in Longitudinal Household Survey Data: Some Tests for Three Developing-Country Samples, IFPRI FCND Discussion Paper 96 (abstract)"
+      },
+      {
+       "bn": "International Food Policy Research Institute (2016) BIHS Round 2 Dataset Now Available, IFPRI Bangladesh",
+       "en": "International Food Policy Research Institute (2016) BIHS Round 2 Dataset Now Available, IFPRI Bangladesh"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অসম প্যানেল",
+      "en": "Unbalanced panel"
+     },
+     "meaning": {
+      "bn": "যে প্যানেলে কিছু একক কিছু সময়ে নেই",
+      "en": "A panel in which some units miss some periods"
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝরে পড়ার পক্ষপাত",
+      "en": "Attrition bias"
+     },
+     "meaning": {
+      "bn": "ঝরে পড়া ও থাকা এককের তফাত থেকে আসা ভুল",
+      "en": "Error because leavers differ from stayers"
+     }
+    },
+    {
+     "term": {
+      "bn": "নতুন যোগ করা নমুনা",
+      "en": "Refreshment sample"
+     },
+     "meaning": {
+      "bn": "হারানো এককের জায়গায় যোগ করা নতুন একক",
+      "en": "New units added to replace those lost"
+     }
+    },
+    {
+     "term": {
+      "bn": "বিপরীত ভার",
+      "en": "Inverse weighting"
+     },
+     "meaning": {
+      "bn": "যাদের মতো অন্যরা চলে গেছে, তাদের বেশি ভার দেওয়া",
+      "en": "Counting stayers more when others like them left"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-stats",
+    "x-bdpov",
+    "x-impact"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapters 9, 11, pp. 229–257, 309–321. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "measurement-error-rotating-and-pseudo-panels",
+   "type": "topic",
+   "title": {
+    "bn": "পরিমাপের ভুল, ঘূর্ণায়মান নমুনা ও ছদ্ম-প্যানেল",
+    "en": "Measurement error, rotating samples and pseudo-panels"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "259–274",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "জরিপ ব্যবহারকারীরা রোজ যেসব সমস্যায় পড়েন, ১০ নম্বর অধ্যায় সেগুলো এক জায়গায় আনে। উত্তরে ভুল থাকে। বারবার সাক্ষাৎকারে পরিবার ক্লান্ত হয়। অনেক সময় সত্যিকারের প্যানেলই থাকে না, থাকে কেবল কয়েক বছর পরপর নতুন নমুনা। আবার একই পরিবর্তনে সব একক একইভাবে সাড়া না-ও দিতে পারে।",
+       "en": "Chapter 10 gathers problems that survey users meet every day. Answers contain mistakes. Families tire of being interviewed. Often no true panel exists, only a new sample every few years. And units may not all respond alike to the same change."
+      },
+      {
+       "bn": "প্রতিটির জন্য অধ্যায়টি একটি কাজের সমাধান দেয়। সঙ্গে সতর্ক করে, এক সমস্যায় ভালো পদ্ধতি আরেক সমস্যাকে বাড়িয়ে দিতে পারে।",
+       "en": "The chapter offers a workable answer to each, and warns that a method good for one of these problems may worsen another."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "পরিমাপের ভুল (measurement error)। স্থির প্রভাব পদ্ধতি চলকের স্থায়ী অংশ ফেলে দিয়ে পরিবর্তনটুকু রাখে। আসল মান কম নড়লে, আর উত্তর এলোমেলোভাবে বদলালে, নথিভুক্ত পরিবর্তনের বেশির ভাগই গোলমাল। তখন নিরূপিত প্রভাব শূন্যের দিকে সরে যায়, প্রায়ই একবারের জরিপের চেয়েও বেশি। দীর্ঘ ব্যবধানে পার্থক্য নিলে উপকার হয়, কারণ আসল পরিবর্তন জমতে থাকে, ভুল জমে না (পৃ. ২৫৯–২৬২)।",
+       "en": "Measurement error. Fixed effects throws away the steady part of a variable and keeps the changes. If the true value moves little while answers vary at random, most of the recorded change is noise. The estimated effect is then pulled towards zero, often more than in a plain cross-section. Taking differences over a longer gap helps, because true change builds up while the error does not (pp. 259–262)."
+      },
+      {
+       "bn": "ঘূর্ণায়মান প্যানেল (rotating panel)। প্রতি দফায় পরিবারের একটি নির্দিষ্ট অংশ বদলে ফেলা হয়। এতে চাপ ভাগ হয়, নমুনা তাজা থাকে, আবার থেকে যাওয়া পরিবারগুলো সময়ের পরিবর্তনও দেখায় (পৃ. ২৬৩)। পরিচিত একটি অসুবিধা হলো, পরের সাক্ষাতে মানুষ প্রথমবারের চেয়ে অন্যরকম উত্তর দিতে পারে।",
+       "en": "Rotating panels. A fixed share of households is replaced in each round. This spreads the burden and keeps the sample fresh, while the households that stay still show change over time (p. 263). A known snag is that people may answer differently on a later visit than on the first."
+      },
+      {
+       "bn": "ছদ্ম-প্যানেল (pseudo-panel)। ডিটন (১৯৮৫) প্রস্তাব করেন, মানুষের বদলে দলকে অনুসরণ করা হোক। যেমন ১৯৪৫ থেকে ১৯৫০ সালে জন্ম নেওয়া সবাই। প্রতিটি জরিপে ওই দলের নতুন নমুনা সময়ের সঙ্গে তার গড় আয় দেখায়, আর দল ঝরে পড়ে না (পৃ. ২৬৫)। দলগুলোকে হতে হবে বড়, ভেতরে একই রকম এবং পরস্পর থেকে আলাদা (পৃ. ২৬৬)।",
+       "en": "Pseudo-panels. Deaton (1985) proposed following groups instead of people. Take everyone born in 1945 to 1950. A new sample of that group in each survey gives its average income over time, and a group does not drop out (p. 265). Cells must be large, similar inside and different from each other (p. 266)."
+      },
+      {
+       "bn": "এই হাতিয়ারগুলো আলাদা আলাদা সমস্যার সমাধান। তাই প্রথম কাজ হলো সমস্যাটি চিনে নেওয়া। উত্তরে গোলমাল, ক্লান্ত পরিবার এবং প্যানেলের অভাব, প্রতিটির ওষুধ আলাদা। ভুল ওষুধ দিলে অসুখ সারে না, বরং বাড়তে পারে।",
+       "en": "These tools solve different problems, so the first step is to name the problem. Noise in the answers, tired families and missing panels each need their own remedy."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। ধরা যাক, সপ্তাহে এক ঘণ্টা বেশি পড়লে পরীক্ষার নম্বর বাড়ে ০.৫। শিক্ষার্থীদের আসল পড়ার সময়ের ভেদাঙ্ক ১০০। জানানো সময়ে যোগ হয় এলোমেলো ভুল, যার ভেদাঙ্ক ১০।",
+       "en": "This example is invented. Suppose each extra hour of weekly study raises a test score by 0.5 points. True hours vary between pupils with variance 100. Reported hours add a random error with variance 10."
+      },
+      {
+       "bn": "একবারের জরিপে ফল ০.৫ × ১০০ / ১১০, প্রায় ০.৪৫। সত্যের কাছাকাছি। এবার এক বছর ব্যবধানের দুটি জরিপ নিন। আসল সময় কম বদলেছে, ভেদাঙ্ক ২০, আর দুই দফার ভুল মিলে হয় ২০। ফল দাঁড়ায় ০.৫ × ২০ / ৪০ = ০.২৫, সত্যের অর্ধেক।",
+       "en": "In one survey the estimate is 0.5 × 100 / 110, about 0.45. That is close. Now use two surveys one year apart. True hours changed little, with variance 20, while the two errors add up to 20. The estimate becomes 0.5 × 20 / 40 = 0.25, half of the truth."
+      },
+      {
+       "bn": "পাঁচ বছর অপেক্ষা করলে আসল পরিবর্তনের ভেদাঙ্ক হয় ৬০, ফল উঠে যায় ০.৫ × ৬০ / ৮০-তে, প্রায় ০.৩৮। প্যানেল একটি পক্ষপাত সরিয়ে আরেকটি বাড়িয়ে দিয়েছে।",
+       "en": "Wait five years, so that true change has variance 60, and the estimate climbs to 0.5 × 60 / 80, about 0.38. The panel removed one bias and enlarged another."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সত্যিকারের প্যানেল কি সব সময় পুনরাবৃত্ত জরিপের চেয়ে ভালো? ডিটনের ধারণা বলে, তা নয়। পুনরাবৃত্ত জরিপ সস্তা, আগে থেকেই আছে, মানুষও হারায় না। ডাং, লানজু, লুতো ও ম্যাকেঞ্জির পরের একটি পদ্ধতি আরও এগিয়ে যায়। দুটি আলাদা জরিপ থেকে তা সীমা বেঁধে দেয়, কত পরিবার দারিদ্র্যে ঢুকেছে বা বেরিয়েছে। ভিয়েতনাম ও ইন্দোনেশিয়ার আসল প্যানেলের সঙ্গে মিলিয়ে ফল উৎসাহজনক পাওয়া গেছে। সীমা নির্দিষ্ট সংখ্যার চেয়ে কম জানায়, তবে তা সৎ।",
+       "en": "Is a true panel always better than repeated surveys? Deaton's idea suggests that it is not. Repeated surveys are cheap, already exist and do not lose people. A later method by Dang, Lanjouw, Luoto and McKenzie goes further and uses two separate surveys to put bounds on how many families moved into or out of poverty. Tested against real panels in Vietnam and Indonesia, the results were encouraging. Bounds are less than an exact figure, but they are honest."
+      },
+      {
+       "bn": "আরেকটি বিতর্ক, যেসব একক আলাদাভাবে সাড়া দেয় তাদের একত্র করা ঠিক কি না। সবার ওপর এক ঢাল চাপালে অতীতের জের বাড়িয়ে দেখানো হতে পারে (পৃ. ২৬৯–২৭০)। তবু পূর্বাভাসে প্রায়ই সরল, একত্রিত সমীকরণই জেতে। বইটি এর কৃতিত্ব দেয় সরলতা ও মিতব্যয়িতাকে (পৃ. ২৭২–২৭৪)।",
+       "en": "Another debate asks whether to pool units that respond differently. Forcing one slope on all can overstate how strongly the past persists (pp. 269–270). Yet for forecasting, the simple pooled equation often wins, which the book credits to simplicity and parsimony (pp. 272–274)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্যানেলে প্রভাব ছোট এলে নীতিকে দুর্বল বলার আগে জিজ্ঞেস করুন, কারণটি কত ভালোভাবে মাপা হয়েছিল।",
+       "en": "When a panel finds a small effect, ask how well the cause was measured before calling the policy weak."
+      },
+      {
+       "bn": "সাক্ষাৎকারের কিছু পরেই কয়েকটি প্রশ্ন আবার করুন। এতে ভুলের মাত্রা জানা যায়।",
+       "en": "Repeat a few questions soon after the interview. This shows how large the errors are."
+      },
+      {
+       "bn": "এক জরিপ থেকে আরেক জরিপে প্রশ্ন একই রাখুন, যাতে দলগুলোকে কয়েক দশক ধরে অনুসরণ করা যায়।",
+       "en": "Keep questions the same from survey to survey, so that groups can be followed for decades."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। দুই ধরনের নকশাই এ দেশে আছে। বাংলাদেশ পরিসংখ্যান ব্যুরো ২০১৫–১৬ সালের ত্রৈমাসিক শ্রমশক্তি জরিপে ঘূর্ণায়মান প্যানেল কাঠামো আনে। এতে নমুনার একটি অংশের কাছে বারবার যাওয়া হয়, ফলে এক কাজ থেকে আরেক কাজে যাওয়া নিয়ে গবেষণা করা যায়।",
+       "en": "Own comment. Both designs exist here. The Bangladesh Bureau of Statistics gave its Quarterly Labour Force Survey of 2015–16 a rotational panel structure, so that a subsample is visited repeatedly and movement between jobs can be studied."
+      },
+      {
+       "bn": "খানা আয় ও ব্যয় জরিপ বারবার নতুন নমুনা নেয়, যা জন্মসালভিত্তিক দলের জন্য উপযোগী। জন্মসাল ও বিভাগ ধরে গড় নিলে দেখা যেতে পারে, তরুণ প্রজন্ম মা-বাবার চেয়ে আগে দারিদ্র্য কাটাচ্ছে কি না।",
+       "en": "The Household Income and Expenditure Survey takes repeated samples, which suits birth-year groups. Averages by birth year and division could show whether younger generations are escaping poverty sooner than their parents did."
+      }
+     ],
+     "src": {
+      "t": "BBS, Quarterly Labour Force Survey 2015–16 (2017)",
+      "u": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/6e407af5653349d0958ef1087b056f94.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Deaton, A. (1985) Panel Data from Time Series of Cross-Sections, Journal of Econometrics 30, 109–126 (as discussed in the book)",
+       "en": "Deaton, A. (1985) Panel Data from Time Series of Cross-Sections, Journal of Econometrics 30, 109–126 (as discussed in the book)"
+      },
+      {
+       "bn": "Dang, H.-A., Lanjouw, P., Luoto, J. and McKenzie, D. (2014) Using Repeated Cross-Sections to Explore Movements into and out of Poverty, Journal of Development Economics 107, 112–128 (abstract)",
+       "en": "Dang, H.-A., Lanjouw, P., Luoto, J. and McKenzie, D. (2014) Using Repeated Cross-Sections to Explore Movements into and out of Poverty, Journal of Development Economics 107, 112–128 (abstract)"
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics (2017) Quarterly Labour Force Survey 2015–16",
+       "en": "Bangladesh Bureau of Statistics (2017) Quarterly Labour Force Survey 2015–16"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "পরিমাপের ভুল",
+      "en": "Measurement error"
+     },
+     "meaning": {
+      "bn": "নথিভুক্ত ও আসল মানের তফাত",
+      "en": "Gap between the recorded and the true value"
+     }
+    },
+    {
+     "term": {
+      "bn": "ঘূর্ণায়মান প্যানেল",
+      "en": "Rotating panel"
+     },
+     "meaning": {
+      "bn": "প্রতি দফায় নমুনার একটি অংশ বদলানো হয়",
+      "en": "Part of the sample is replaced in each round"
+     }
+    },
+    {
+     "term": {
+      "bn": "ছদ্ম-প্যানেল",
+      "en": "Pseudo-panel"
+     },
+     "meaning": {
+      "bn": "পুনরাবৃত্ত জরিপে দলকে অনুসরণ করে",
+      "en": "Follows groups through repeated surveys"
+     }
+    },
+    {
+     "term": {
+      "bn": "সমবয়সী দল",
+      "en": "Cohort"
+     },
+     "meaning": {
+      "bn": "একই সময়ে জন্ম নেওয়া মানুষ",
+      "en": "People who share a birth period"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-stats",
+    "x-labour",
+    "x-bdpov"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 10, pp. 259–274. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "yes-no-outcomes-and-counts",
+   "type": "topic",
+   "title": {
+    "bn": "প্যানেলে হ্যাঁ-না ফল ও গণনা",
+    "en": "Yes-or-no outcomes and counts in panels"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "276–286, 291–335",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অনেক নীতির ফল পরিমাণে মাপা যায় না। একজন নারী কাজ করেন বা করেন না। শিশু টিকা পেয়েছে বা পায়নি। ক্লিনিকে মৃত্যুর সংখ্যা ০, ১ বা ৭। সরলরেখার মডেল এসবে ভালো খাটে না। সম্ভাবনার রৈখিক মডেল এমনকি ০-এর নিচে বা ১-এর ওপরেও মান দিতে পারে (পৃ. ২৯১)।",
+       "en": "Many policy outcomes are not amounts. A woman works or does not. A child is vaccinated or is not. A clinic records 0, 1 or 7 deaths. Straight-line models fit these poorly. A linear model of a probability can even predict values below 0 or above 1 (p. 291)."
+      },
+      {
+       "bn": "প্রচলিত হাতিয়ার হলো হ্যাঁ-না ফলের জন্য লজিট (logit) ও প্রবিট (probit), আর গণনার জন্য পোয়াসোঁ মডেল (Poisson model)। প্যানেলে এদের একটি বিশেষ সমস্যা আছে: সরল বিয়োগ করে একক প্রভাব আর সরানো যায় না।",
+       "en": "The usual tools are logit and probit for yes-or-no outcomes and the Poisson model for counts. In a panel they meet a special difficulty: the unit effect can no longer be removed by simple subtraction."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ধরা যাক, প্রত্যেক মানুষকে আলাদা ধ্রুবক দেওয়া হলো। সময় কম হলে প্রতিটি ধ্রুবকের হিসাব খারাপ হয়, আর এসব মডেলে সেই ভুল আমাদের কাঙ্ক্ষিত প্রভাবেও ছড়ায়। একে বলে আনুষঙ্গিক পরামিতি সমস্যা (incidental parameters problem)। ১,০০০ একক নিয়ে অনুকরণে ২টি সময়ের উপাত্তে লজিটের ফল ছিল সত্যের প্রায় দ্বিগুণ, আর ১০টি সময়েও ১৬ শতাংশ বেশি (পৃ. ২৯২)।",
+       "en": "Suppose we give each person a separate constant. With few periods each constant is badly estimated, and in these models the error spreads to the effect we care about. This is the incidental parameters problem. In simulations with 1,000 units, the logit estimate was about twice the truth with 2 periods, and still 16 percent too large with 10 (p. 292)."
+      },
+      {
+       "bn": "লজিটের জন্য চেম্বারলেইন (১৯৮০) একটি পথ বের করেন। কেবল সেই মানুষদের মধ্যে তুলনা করুন, যাঁদের \"হ্যাঁ\" উত্তরের সংখ্যা সমান। তখন ধ্রুবকগুলো কাটাকাটি হয়ে যায়। যাঁদের অবস্থা কখনো বদলায় না, তাঁরা কিছুই জানান না। তাই ফল পুরোপুরি দাঁড়িয়ে থাকে বদলে যাওয়া মানুষদের ওপর (পৃ. ২৯৩–২৯৪)। পোয়াসোঁ মডেলেও একই রকম ধাপ আছে, আর যেসব এককের সব মান শূন্য, তারা বাদ পড়ে (পৃ. ২৭৬–২৭৭)। প্রবিটের জন্য এমন কৌশল জানা নেই, তাই সাধারণত দৈব প্রভাব নেওয়া হয় (পৃ. ২৯৫–২৯৬)।",
+       "en": "Chamberlain (1980) found a way out for the logit. Compare only people with the same number of \"yes\" answers. The constants then cancel. People who never change tell us nothing, so the estimate rests entirely on switchers (pp. 293–294). The Poisson model allows a similar step, and units with only zeros drop out (pp. 276–277). For the probit no such trick is known, and the usual choice is random effects (pp. 295–296)."
+      },
+      {
+       "bn": "গণনার ক্ষেত্রে আরও একটি বিষয় খেয়াল রাখতে হয়। পোয়াসোঁ মডেল যতটা আশা করে তার চেয়ে শূন্য অনেক বেশি হলে, শূন্যগুলোর জন্য আলাদা মডেল লাগে (পৃ. ২৭৯–২৮১)।",
+       "en": "Counts bring one more habit to watch. When zeros are far more common than the Poisson model expects, a different model for the zeros is needed (pp. 279–281)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। দুই সাক্ষাতের মাঝখানে একটি পুষ্টি কর্মসূচি ২০০ জন মায়ের কাছে পৌঁছাল। প্রতিবার লেখা হলো, শিশুর সব টিকা দেওয়া হয়েছে কি না। ১৪০ জনের উত্তর দুবারই এক। ৪৫ জনের ক্ষেত্রে না থেকে হ্যাঁ, ১৫ জনের ক্ষেত্রে হ্যাঁ থেকে না।",
+       "en": "This example is invented. A nutrition programme reaches 200 mothers between two visits. We record whether each child is fully vaccinated. For 140 the answer is the same both times. For 45 it goes from no to yes, and for 15 from yes to no."
+      },
+      {
+       "bn": "শর্তাধীন লজিট (conditional logit) ব্যবহার করে কেবল বদলে যাওয়া ৬০ জনকে। সুযোগের অনুপাত (odds ratio) ৪৫ / ১৫ = ৩। অর্থাৎ কর্মসূচির সঙ্গে সব টিকা পাওয়ার সুযোগ তিন গুণ।",
+       "en": "The conditional logit uses only the 60 who changed. The odds ratio is 45 / 15 = 3. The programme goes with three times the odds of full vaccination."
+      },
+      {
+       "bn": "এর বদলে প্রত্যেক মাকে আলাদা ধ্রুবক দিলে, দুটি সময়ের উপাত্তে নিরূপিত সহগ দ্বিগুণ হয়। সহগটি সুযোগের অনুপাতের লগারিদম। তাই তা ১.১০ থেকে হয় ২.২০, আর অনুপাত ছাপা হয় ৯। একই উপাত্ত, ভুল হাতিয়ার, দাবি তিন গুণ বড়।",
+       "en": "Give each mother her own constant instead, and with two periods the estimated coefficient doubles. The coefficient is the logarithm of the odds ratio, so it goes from 1.10 to 2.20, and the reported ratio becomes 9. Same data, wrong tool, and a claim three times too large."
+      },
+      {
+       "bn": "একটি ফাঁক খেয়াল করুন। কর্মসূচি পায়নি এমন কোনো দল না থাকায়, এই বৃদ্ধির কিছুটা কেবল সময়ের কারণেও হতে পারে।",
+       "en": "Note one gap. Without a group that missed the programme, some of the rise may be due to time alone."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "আজ বেকার থাকলে কি কাল বেকার থাকার সম্ভাবনা বাড়ে? নিয়োগকর্তা কাজের বিরতিকে সন্দেহের চোখে দেখলে বাড়তে পারে। আবার এমনও হতে পারে, কিছু মানুষের পক্ষে কাজ পাওয়া বরাবরই কঠিন, তাই এমন মনে হয়। প্রথমটি প্রকৃত অবস্থা-নির্ভরতা (true state dependence), দ্বিতীয়টি আপাত (পৃ. ৩০৩)। মানুষে মানুষে তফাত উপেক্ষা করলে প্রথমটি বাড়িয়ে দেখা হয় (পৃ. ৩০৪)। নীতির দিক থেকে এর গুরুত্ব অনেক, কারণ নির্ভরতা প্রকৃত হলেই কেবল একবারের সহায়তায় স্থায়ী লাভের আশা থাকে।",
+       "en": "Does being unemployed today make unemployment tomorrow more likely? It may, if employers distrust gaps. Or it may only seem so, because some people always find work harder to get. The first is true state dependence and the second is spurious (p. 303). Ignoring differences between people overstates the first (p. 304). The policy stakes are high, since only true dependence promises lasting gains from one spell of help."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক খরচ নিয়ে। বদলে যাওয়া মানুষের ওপর নির্ভর করলে নমুনার বেশির ভাগ বাদ পড়ে। বইয়ের ধূমপান গবেষণায় একই মায়ের সন্তানদের তুলনা করে পুরো নমুনায় ওজন কমার হিসাব আসে ১৪৪ গ্রাম। সন্তানদের মধ্যে কেবল বেশি নির্ভরযোগ্য মিলগুলো রাখলে তা নেমে আসে ৬৭ গ্রামে (পৃ. ২৮৬)। মডেল বাছাইয়ের মতোই যত্ন করে উপাত্ত গোছানোও গুরুত্বপূর্ণ।",
+       "en": "A second debate is about cost. Relying on switchers discards most of the sample. In the book's smoking study, comparing births to the same mother gave a loss of 144 grams in the full sample. Keeping only the more reliable matches between births cut it to 67 grams (p. 286). Careful data work can matter as much as the choice of model."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "নমুনার কত অংশের অবস্থা বদলেছে, জিজ্ঞেস করুন। অল্প হলে ফলও অল্প কয়েকজন মানুষের ওপর দাঁড়িয়ে।",
+       "en": "Ask what share of the sample changed status. If few did, the result rests on few people."
+      },
+      {
+       "bn": "ফল জানান সম্ভাবনার পরিবর্তন হিসেবে, যা কর্মকর্তা ও সাধারণ মানুষ বুঝতে পারেন।",
+       "en": "Report results as changes in probability, which officers and the public can understand."
+      },
+      {
+       "bn": "সুযোগের অনুপাত ৩ মানে \"সম্ভাবনা তিন গুণ\" নয়। দুটি আলাদা জিনিস।",
+       "en": "Do not read an odds ratio of 3 as \"three times as likely\". The two are different."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। ২০২২ সালের বাংলাদেশ জনমিতি ও স্বাস্থ্য জরিপে ৩০,০৭৮ জন বিবাহিত বা একসময় বিবাহিত নারীর সাক্ষাৎকার নেওয়া হয়। হ্যাঁ-না ধরনের স্বাস্থ্য তথ্যের এটি একটি প্রধান উৎস। তবে প্রতিবার নতুন নমুনা নেওয়া হয় বলে একই নারীর আগের ও পরের অবস্থা এতে দেখা যায় না।",
+       "en": "Own comment. The Bangladesh Demographic and Health Survey of 2022 interviewed 30,078 ever-married women and is a leading source of yes-or-no health facts. But it draws a new sample each time, so it cannot show the same woman before and after a change."
+      },
+      {
+       "bn": "গোপনীয়তা রক্ষা করে ক্লিনিক ও টিকার নিবন্ধন খাতা সময় ধরে মেলানো গেলে সেই ফাঁক পূরণ হতে পারে, বদলে যাওয়া মানুষদের নিয়ে গবেষণাও সম্ভব হয়।",
+       "en": "Clinic and immunisation registers, matched over time with privacy protected, could fill that gap and let switchers be studied."
+      }
+     ],
+     "src": {
+      "t": "NIPORT and ICF, BDHS 2022 Key Indicators Report",
+      "u": "https://dhsprogram.com/pubs/pdf/PR148/PR148.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Chamberlain, G. (1980) Analysis of Covariance with Qualitative Data, Review of Economic Studies 47(1), 225–238 (as discussed in the book)",
+       "en": "Chamberlain, G. (1980) Analysis of Covariance with Qualitative Data, Review of Economic Studies 47(1), 225–238 (as discussed in the book)"
+      },
+      {
+       "bn": "National Institute of Population Research and Training and ICF (2023) Bangladesh Demographic and Health Survey 2022: Key Indicators Report",
+       "en": "National Institute of Population Research and Training and ICF (2023) Bangladesh Demographic and Health Survey 2022: Key Indicators Report"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "শর্তাধীন লজিট",
+      "en": "Conditional logit"
+     },
+     "meaning": {
+      "bn": "কেবল বদলে যাওয়াদের নিয়ে করা লজিট",
+      "en": "A logit that uses only those who changed"
+     }
+    },
+    {
+     "term": {
+      "bn": "আনুষঙ্গিক পরামিতি",
+      "en": "Incidental parameters"
+     },
+     "meaning": {
+      "bn": "এককের ধ্রুবক, যার ভুল মূল ফল নষ্ট করে",
+      "en": "Unit constants whose errors spoil the main result"
+     }
+    },
+    {
+     "term": {
+      "bn": "সুযোগের অনুপাত",
+      "en": "Odds ratio"
+     },
+     "meaning": {
+      "bn": "সুযোগ কত গুণ বদলায়",
+      "en": "How many times the odds change"
+     }
+    },
+    {
+     "term": {
+      "bn": "অবস্থা-নির্ভরতা",
+      "en": "State dependence"
+     },
+     "meaning": {
+      "bn": "আজ কোনো অবস্থায় থাকলে কালও থাকার সম্ভাবনা বাড়ে",
+      "en": "Being in a state today makes it likelier tomorrow"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-stats",
+    "x-health",
+    "x-labour"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapters 10, 11, pp. 276–286, 291–335. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "nonstationary-panels",
+   "type": "topic",
+   "title": {
+    "bn": "দেশভিত্তিক দীর্ঘ প্যানেল: ভেসে চলা সারি ও অভিন্ন ধাক্কা",
+    "en": "Long country panels: drifting series and shared shocks"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "337–389",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "দেশের প্যানেল কয়েক দশক জুড়ে হলে নতুন একটি প্রশ্ন আসে। জাতীয় আয়, দাম ও বিনিময় হার প্রায়ই ভেসে চলে। ধাক্কা মিলিয়ে যায় না, পরের পুরো পথটিই সরিয়ে দেয়। এমন সারিকে বলে অস্থিত (nonstationary), আর বলা হয় এতে একক মূল (unit root) আছে।",
+       "en": "When a panel of countries covers many decades, a new issue appears. National income, prices and exchange rates often drift. A shock does not fade; it moves the whole later path. Such a series is nonstationary and is said to have a unit root."
+      },
+      {
+       "bn": "সম্পর্ক না থাকলেও দুটি ভেসে চলা সারিকে সম্পর্কিত মনে হতে পারে। একটি দেশের উপাত্তে এই ভুয়া সম্পর্ক (spurious regression) অর্থহীন উত্তর দেয়। বইটি বোঝায়, প্যানেল এখানে একটু সদয়: অনেক দেশের ওপর গড় নিলে দীর্ঘমেয়াদি গড় সম্পর্ক তবু ধরা পড়তে পারে (পৃ. ৩৩৮, ৩৫৪–৩৫৬)।",
+       "en": "Two drifting series can appear related when they are not. In a single country this spurious regression gives a meaningless answer. The book explains that a panel is kinder: averaging over many countries can still reveal a long-run average relation (pp. 338, 354–356)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "একটি দেশে একক মূল যাচাই করা কঠিন, কারণ ছোট সারিতে ধীরে মিলানো আর একেবারে না মিলানো একই রকম দেখায়। প্যানেল পরীক্ষা সব প্রমাণ একত্র করে। লেভিন, লিন ও চু ধরে নেন, সব দেশের ফিরে আসার গতি এক (পৃ. ৩৪২)। ইম, পেসারান ও শিন দেশভিত্তিক আলাদা পরীক্ষার গড় নেন, গতিও আলাদা হতে দেন (পৃ. ৩৪৪)। ফিশার ধরনের পরীক্ষা প্রতিটি দেশের সম্ভাবনা-মান (p-value) একসঙ্গে মেলায় (পৃ. ৩৪৬–৩৪৭)।",
+       "en": "Testing one country for a unit root is hard, because a slow fade and no fade look alike in a short series. Panel tests pool the evidence. Levin, Lin and Chu assume that all countries share one speed of return (p. 342). Im, Pesaran and Shin average separate country tests and let the speeds differ (p. 344). Fisher-type tests combine the probability values from each country (pp. 346–347)."
+      },
+      {
+       "bn": "প্রথম দিকের এসব পরীক্ষা দেশগুলোকে পরস্পর স্বাধীন ধরে। বাস্তবে তা নয়, একটি তেলের ধাক্কা সবার গায়ে লাগে। পেসারান (২০০৭) প্রতিটি দেশের সমীকরণে সব দেশের গড় যোগ করে এর সমাধান দেন, যাতে যৌথ ওঠানামা সরে যায় (পৃ. ৩৫৩)।",
+       "en": "These first tests treat countries as independent. They are not, since one oil shock reaches all. Pesaran (2007) repaired this by adding the average of all countries to each country's equation, so that the shared movement is taken out (p. 353)."
+      },
+      {
+       "bn": "ভেসে চলা সারিগুলো দীর্ঘ মেয়াদে সত্যিই একসঙ্গে চললে তাদের বলে সহ-সমন্বিত (cointegrated)। বিশেষ নিরূপক দিয়ে তখন স্থায়ী যোগটি মাপা যায় (পৃ. ৩৬৪–৩৬৭)।",
+       "en": "When drifting series do move together in the long run, they are cointegrated, and special estimators measure the lasting link (pp. 364–367)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। একটি ধাক্কায় দাম ১০ একক বাড়ল। প্রতি বছর ধাক্কার দশ ভাগের নয় ভাগ টিকলে পাঁচ বছর পর থাকে ৫.৯ একক, দশ বছর পর ৩.৫। পুরোটাই টিকলে ১০ একক চিরকাল থেকে যায়। ছোট সময়ের উপাত্তে দুই অবস্থা সহজেই গুলিয়ে যায়।",
+       "en": "This example is invented. A shock lifts prices by 10 units. If nine-tenths of a shock survives each year, 5.9 units remain after five years and 3.5 after ten. If all of it survives, 10 units remain for ever. With a short record, the two cases are easily confused."
+      },
+      {
+       "bn": "এবার ১০টি দেশ পরীক্ষা করুন, আর ধরা যাক প্রতিটির সম্ভাবনা-মান ০.২০। কোনো দেশই একা একক মূল বাতিল করে না। ফিশারের যোগফল হলো লগারিদমগুলোর যোগফলের ঋণাত্মক ২ গুণ, অর্থাৎ ৩২.২। ২০ স্বাধীনতার মাত্রায় সীমা ৩১.৪। দশটি মিলে বাতিল করে।",
+       "en": "Now test 10 countries, and let each return a probability value of 0.20. No country alone rejects the unit root. Fisher's sum is minus 2 times the sum of the logarithms, which is 32.2. The cut-off with 20 degrees of freedom is 31.4. Together the ten do reject."
+      },
+      {
+       "bn": "কিন্তু ধরা যাক, দশটিই চলেছে এক বিশ্বদামের টানে। তাহলে আমাদের হাতে আছে একটিই প্রমাণ, দশবার নকল করা, আর তার সম্ভাবনা-মান এখনো ০.২০। একই সাক্ষীকে দশবার গোনায় রায়টি জোরালো দেখিয়েছিল।",
+       "en": "But suppose all ten were moved by one world price. Then we hold one piece of evidence copied ten times, and its probability value is still 0.20. The strong verdict came from counting the same witness ten times."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বাতিল হওয়া মানে কি প্রতিটি দেশ স্থিতিশীল? না। মানে, অন্তত কয়েকটি স্থিতিশীল। দীর্ঘ সময়ের উপাত্তে কয়েকটি স্থিতিশীল দেশই পুরো প্যানেলকে স্থিতিশীল দেখাতে পারে (পৃ. ৩৪৯–৩৫০)।",
+       "en": "Does rejection mean that every country is stable? No. It means that at least some are. With a long record, a few stable countries can make the whole panel look stable (pp. 349–350)."
+      },
+      {
+       "bn": "বিনিময় হারের গবেষণা বিপদটি দেখায়। ১৮টি ধনী দেশের পরীক্ষায় ফল উল্টে গেছে ভিত্তি মুদ্রা বদলালে, আবার দেশগুলোর পারস্পরিক যোগ হিসাবে নিলে। তাই বইটি প্যানেল পদ্ধতির যান্ত্রিক ব্যবহারের বিরুদ্ধে সতর্ক করে (পৃ. ৩৬৮–৩৬৯)।",
+       "en": "Exchange rates show the danger. In tests on 18 rich countries, results flipped with the choice of base currency and with the allowance made for links between countries. The book therefore warns against the \"automatic\" use of panel methods (pp. 368–369)."
+      },
+      {
+       "bn": "পরস্পর নির্ভরশীল প্যানেল কীভাবে সবচেয়ে ভালো যাচাই করা যায়, সে বিষয়ে লেখকের স্বীকারোক্তি, এখনো কোনো ঐকমত্য হয়নি (পৃ. ৩৮১)।",
+       "en": "On how best to test dependent panels, the author admits: \"There seems to be no consensus yet\" (p. 381)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "দুটি বাড়তে থাকা সারির সম্পর্কে ভরসা করার আগে দেখুন, দুটিই কেবল নিজের ঝোঁকে বাড়ছে কি না।",
+       "en": "Before trusting a link between two growing series, ask whether both simply trend upwards."
+      },
+      {
+       "bn": "দেশভিত্তিক গবেষণায় সবার ওপর একসঙ্গে পড়া ধাক্কা হিসাবে নেওয়া হয়েছে কি না, জিজ্ঞেস করুন।",
+       "en": "Ask whether a country study allowed for shocks that hit everyone at once."
+      },
+      {
+       "bn": "প্যানেলের গড় কোনো একটি দেশের পূর্বাভাস নয়।",
+       "en": "A panel average is not a forecast for one country."
+      },
+      {
+       "bn": "কোনো গবেষণা প্যানেল থেকে জোরালো ফল জানালে জিজ্ঞেস করুন, কতগুলো দেশে আলাদাভাবেও তা দেখা যায়। দলের তিন-চারটি দেশের জোরে পাওয়া ফল নীতির জন্য অনেক দুর্বল পথনির্দেশক। এমন ফল দেখে নিজের দেশের জন্য সিদ্ধান্ত নেওয়ার আগে নিজের উপাত্তে আলাদা করে মিলিয়ে নেওয়া ভালো। উপাত্ত যথেষ্ট না হলে সেটিও প্রতিবেদনে লিখুন, যাতে সিদ্ধান্ত গ্রহণকারী অনিশ্চয়তার মাত্রা জানতে পারেন।",
+       "en": "When a study reports a strong panel result, ask how many of the countries show it on their own. A result carried by three or four members of the group is a much weaker guide to policy."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। আমাদের নিজস্ব উপাত্ত প্রায়ই ছোট বা অনিয়মিত। খানা আয় ও ব্যয় জরিপ শুরু ১৯৭৩ সালে, ২০২২ সালে হয়েছে ১৭তম দফা। অনিয়মিত ব্যবধানের সতেরোটি বিন্দু দিয়ে সারি ভেসে চলছে কি না, তার মীমাংসা হয় না।",
+       "en": "Own comment. Our own records are often short or uneven. The Household Income and Expenditure Survey had held its 17th round by 2022, after starting in 1973. Seventeen points with irregular gaps cannot settle whether a series drifts."
+      },
+      {
+       "bn": "এ কারণেই বাংলাদেশকে এত ঘন ঘন দেশভিত্তিক প্যানেলের ভেতরে দেখা যায়। এমন গবেষণা সাধারণ ধারাটি জানাতে পারে। তবে স্থানীয় কর্মকর্তার জিজ্ঞেস করা উচিত, বাংলাদেশকে বাদ দিলে, বা কেবল একই ধরনের অর্থনীতি রাখলে ফল টেকে কি না।",
+       "en": "That is why Bangladesh so often appears inside country panels. Such studies can suggest what is usual, but local staff should ask whether the result still holds when Bangladesh is left out, or when only similar economies are kept."
+      }
+     ],
+     "src": {
+      "t": "BBS, World Bank and WFP, Poverty Map of Bangladesh 2022",
+      "u": "https://reliefweb.int/report/bangladesh/poverty-map-bangladesh-2022-small-area-estimation-district-and-upazila-results-december-2024"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Im, K. S., Pesaran, M. H. and Shin, Y. (2003) Testing for Unit Roots in Heterogeneous Panels, Journal of Econometrics 115(1), 53–74 (abstract)",
+       "en": "Im, K. S., Pesaran, M. H. and Shin, Y. (2003) Testing for Unit Roots in Heterogeneous Panels, Journal of Econometrics 115(1), 53–74 (abstract)"
+      },
+      {
+       "bn": "Pesaran, M. H. (2007) A Simple Panel Unit Root Test in the Presence of Cross-Section Dependence, Journal of Applied Econometrics 22(2), 265–312 (abstract)",
+       "en": "Pesaran, M. H. (2007) A Simple Panel Unit Root Test in the Presence of Cross-Section Dependence, Journal of Applied Econometrics 22(2), 265–312 (abstract)"
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024) Poverty Map of Bangladesh 2022 (introduction)",
+       "en": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024) Poverty Map of Bangladesh 2022 (introduction)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "একক মূল",
+      "en": "Unit root"
+     },
+     "meaning": {
+      "bn": "ধাক্কার প্রভাব কখনো মিলায় না",
+      "en": "A shock's effect never fades"
+     }
+    },
+    {
+     "term": {
+      "bn": "ভুয়া সম্পর্ক",
+      "en": "Spurious regression"
+     },
+     "meaning": {
+      "bn": "দুটি ভেসে চলা সারির মিথ্যা যোগ",
+      "en": "A false link between two drifting series"
+     }
+    },
+    {
+     "term": {
+      "bn": "সহ-সমন্বয়",
+      "en": "Cointegration"
+     },
+     "meaning": {
+      "bn": "দীর্ঘ মেয়াদে একসঙ্গে থাকা ভেসে চলা সারি",
+      "en": "Drifting series that keep together in the long run"
+     }
+    },
+    {
+     "term": {
+      "bn": "আন্তঃএকক নির্ভরতা",
+      "en": "Cross-section dependence"
+     },
+     "meaning": {
+      "bn": "একই ধাক্কায় এককগুলোর একসঙ্গে নড়া",
+      "en": "Units are moved by the same shocks"
+     }
+    }
+   ],
+   "related": [
+    "x-panel",
+    "x-ts",
+    "x-fxrate",
+    "x-crises"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 12, pp. 337–389. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  },
+  {
+   "slug": "spatial-panels",
+   "type": "topic",
+   "title": {
+    "bn": "স্থানিক প্যানেল: প্রতিবেশী যখন গুরুত্বপূর্ণ",
+    "en": "Spatial panels: when neighbours matter"
+   },
+   "authors": "Badi H. Baltagi",
+   "bookPages": "391–424",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কোনো জায়গা বিচ্ছিন্ন দ্বীপ নয়। এক জেলায় পুলিশ বাড়ালে অপরাধ পাশের জেলায় সরে যেতে পারে। কর বাড়লে ক্রেতা সীমানা পেরিয়ে কেনাকাটা করতে পারেন। স্থানিক প্যানেল মডেল (spatial panel model) প্রতিটি জায়গায় প্রতিবেশীর প্রভাব ধরে, আবার তার নিজস্ব স্থায়ী প্রভাবও রাখে (পৃ. ৩৯১)।",
+       "en": "Places are not islands. More police in one district may push crime into the next. A tax rise can send shoppers across a border. Spatial panel models allow each place to be affected by its neighbours while still allowing for its own lasting effect (p. 391)."
+      },
+      {
+       "bn": "প্রতিবেশী কারা, তা বলা হয় একটি ভার-ম্যাট্রিক্স (weights matrix) দিয়ে। এটি আগে থেকে ঠিক করা একটি সারণি, যা জানায় কে কার কাছে। কোনো জায়গা নিজের প্রতিবেশী নয়, তাই কর্ণের ঘরগুলো শূন্য (পৃ. ৩৯২)।",
+       "en": "Neighbours are described by a weights matrix, a table fixed in advance that says who counts as near whom. A place is never its own neighbour, so the diagonal is zero (p. 392)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রধান রূপ দুটি। স্থানিক ত্রুটি মডেলে (spatial error model) ধাক্কা প্রতিবেশীদের মধ্যে ভাগ হয়, কিন্তু ফল নিজে ছড়ায় না। এটি উপেক্ষা করলে ফল গড়ে ঠিক থাকে, তবে যোগ সামান্য হলেও ভুলের সীমা মারাত্মক ভুল হতে পারে (পৃ. ৩৯৪)।",
+       "en": "There are two main forms. In the spatial error model, shocks are shared with neighbours, but the outcome itself does not spread. Ignoring this leaves the estimate fair on average, while the margins of error can be badly wrong even when the links are modest (p. 394)."
+      },
+      {
+       "bn": "স্থানিক বিলম্ব মডেলে (spatial lag model) এক জায়গার ফল পাশের জায়গার ফলের ওপর নির্ভর করে। তখন প্রতিটি জায়গা প্রতিবেশীকে প্রভাবিত করে, প্রতিবেশীও পাল্টা প্রভাব ফেলে। তাই প্রতিবেশীর ফল ত্রুটির সঙ্গে জড়িয়ে যায়, আর সাধারণ পদ্ধতি পক্ষপাতদুষ্ট হয়। একটি সমাধান হলো প্রতিবেশী ও তাদের প্রতিবেশীদের বৈশিষ্ট্যকে সহায়ক চলক হিসেবে ব্যবহার করা (পৃ. ৪০১)।",
+       "en": "In the spatial lag model, the outcome in one place depends on the outcome next door. Now each place affects its neighbour, which affects it back. The neighbours' outcome is therefore tied to the error, and ordinary methods are biased. One answer uses the neighbours' characteristics, and those of their neighbours, as instruments (p. 401)."
+      },
+      {
+       "bn": "স্থান আদৌ গুরুত্বপূর্ণ কি না, তা জানা যায় কীভাবে? প্রতিটি বৈশিষ্ট্যের জন্য আলাদা পরীক্ষা আছে: স্থানিক যোগ, জায়গার স্থায়ী প্রভাব এবং সময় ধরে টিকে থাকা ত্রুটি। বইটি সতর্ক করে, অন্যগুলো উপেক্ষা করে একটিমাত্র যাচাই করলে সিদ্ধান্ত ভুল হতে পারে (পৃ. ৩৯৩)। তাই সম্ভব হলে সবগুলো একসঙ্গে যাচাই করা ভালো।",
+       "en": "How do we know whether space matters at all? Tests exist for each feature: spatial links, lasting place effects and errors that persist over time. The book warns that checking one while ignoring the others can mislead (p. 393). It is better to test them together where possible."
+      },
+      {
+       "bn": "প্রভাব ছড়ায় বলে একটি সহগ যথেষ্ট নয়। ফলকে ভাগ করতে হয় দুই অংশে: নিজের জায়গায় প্রত্যক্ষ প্রভাব এবং অন্যদের ওপর পরোক্ষ প্রভাব (পৃ. ৪০৫–৪০৬)।",
+       "en": "Because effects travel, one coefficient is not enough. Results should be split into a direct effect on the place itself and an indirect effect on others (pp. 405–406)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "উদাহরণটি কাল্পনিক। তিনটি জেলা সারি দিয়ে আছে: ক, খ ও গ। খ-এর সীমানা অন্য দুটির সঙ্গেই। সড়কে এক একক ব্যয় ছড়ানোর আগে স্থানীয় আয় বাড়ায় ২, আর প্রতিটি জেলা প্রতিবেশীদের গড় আয়বৃদ্ধির ০.৪ অংশ নিজে পায়।",
+       "en": "This example is invented. Three districts lie in a row: A, B and C. B borders both others. A unit of road spending raises local income by 2 before any spreading, and each district takes on 0.4 of its neighbours' average income gain."
+      },
+      {
+       "bn": "ক-তে এক একক ব্যয় করুন। সব দেওয়া-নেওয়া শেষে আয় বাড়ে ক-তে ২.১৯, খ-তে ০.৪৮ এবং গ-তে ০.১৯, মোট ২.৮৬। ক-এর সঙ্গে সীমানা না থাকলেও গ লাভ পায়।",
+       "en": "Spend one unit in A. After all the rounds of give and take, income rises by 2.19 in A, 0.48 in B and 0.19 in C, a total of 2.86. C gains although it does not touch A."
+      },
+      {
+       "bn": "একই ব্যয় খ-তে করলে খ পায় ২.৩৮, আর ক ও গ পায় ০.৯৫ করে, মোট ৪.২৯। সবচেয়ে ভালোভাবে যুক্ত জায়গায় গেলে একই টাকা দেড় গুণ কাজ করে। প্রতিবেশীকে উপেক্ষা করা গবেষণা এই ছড়িয়ে পড়া লাভ যেমন ধরতে পারত না, খ-কে বাছার কারণও দেখাতে পারত না।",
+       "en": "Spend it in B instead, and B gains 2.38 while A and C gain 0.95 each, a total of 4.29. The same money does half as much again when it goes to the best-connected place. A study that ignored neighbours would have missed both the spillover and the reason to choose B."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "মানচিত্র ঠিক করে কে? ভার ঠিক করেন বিশ্লেষক নিজে, সীমানা, দূরত্ব বা বাণিজ্য ধরে। সারণি বদলালে উত্তরও বদলাতে পারে। এই মডেলগুলো নিয়ে লেখা বইয়ে এলহর্স্ট (২০১৪) শুধু হিসাবের পদ্ধতি নয়, ফলের ব্যাখ্যা কীভাবে করতে হয় তাতেও অনেক মনোযোগ দেন।",
+       "en": "Who decides the map? The weights are chosen by the analyst, by border, distance or trade. A different table may give a different answer. Elhorst (2014), in a book on these models, gives much attention to how results should be interpreted and not only to how they are computed."
+      },
+      {
+       "bn": "কেউ কেউ মানচিত্র বাছতেই চান না। ড্রিসকল ও ক্রেই (১৯৯৮) এমন প্রমিত ত্রুটি দেন, যা জায়গাগুলোর মধ্যে প্রায় যেকোনো ধরনের যোগ থাকলেও খাটে, যদি সময়কাল দীর্ঘ হয়। এতে ভুলের সীমা রক্ষা পায়, তবে প্রভাব কীভাবে ছড়ায় তা জানা যায় না।",
+       "en": "Some prefer not to choose a map at all. Driscoll and Kraay (1998) offer standard errors that stay valid under very general links between places, provided that the record is long. This protects the margin of error but says nothing about how spillovers travel."
+      },
+      {
+       "bn": "পূর্বাভাসে স্থান যোগ করার পরিশ্রম কি সার্থক? ৪৬টি অঙ্গরাজ্যের সিগারেট বিক্রির পূর্বাভাসে স্থানিক যোগ ও রাজ্য প্রভাব দুটিই আছে এমন মডেল সবচেয়ে ভালো করেছে। তবে বড় লাভ এসেছে রাজ্য প্রভাব থেকে, স্থান থেকে এসেছে তুলনায় কম (পৃ. ৪০৮–৪০৯)।",
+       "en": "Is space worth the trouble in forecasting? For cigarette sales in 46 states, models with spatial links and state effects predicted best. State effects brought the bigger gain and space a smaller one (pp. 408–409)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "স্থানীয় প্রকল্পের মূল্যায়ন তার সীমানার বাইরেও করুন। লাভ ও ক্ষতি দুটিই সীমানা পেরোয়।",
+       "en": "Evaluate a local project beyond its own boundary. Gains and harms both cross it."
+      },
+      {
+       "bn": "প্রতিবেশীকে তুলনার দল করলে সাবধান, কারণ প্রভাব তাদের ওপরও পড়ে থাকতে পারে।",
+       "en": "Be careful when neighbours serve as the comparison group, because they may have been affected too."
+      },
+      {
+       "bn": "প্রতিবেশীর একাধিক মানচিত্রে ফল কী দাঁড়ায়, দেখতে চান।",
+       "en": "Ask for results under more than one map of neighbours."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নিজস্ব মন্তব্য। ২০২২ সালের সরকারি দারিদ্র্য মানচিত্র বলছে, জাতীয় দারিদ্র্যের হার ২০০০ সালের ৪৮.৯ শতাংশ থেকে ২০২২ সালে নেমেছে ১৮.৭ শতাংশে। তবে এলাকাভেদে বড় বৈষম্য রয়ে গেছে। এতে জেলা ও উপজেলাভিত্তিক হিসাব আছে।",
+       "en": "Own comment. The official Poverty Map of 2022 reports that national poverty fell from 48.9 percent in 2000 to 18.7 percent in 2022, and adds that marked disparities persist between areas. It gives estimates for districts and upazilas."
+      },
+      {
+       "bn": "মানচিত্রটির আগের সংস্করণও আছে। সময় ধরে সাজালে সেগুলো থেকে একটি স্থানিক প্যানেল হতে পারে। তাতে দেখা যেত, উন্নতি এক উপজেলা থেকে পাশেরটিতে ছড়ায় কি না। দুটি সতর্কতা দরকার: সীমানা বদলায়, আর সংখ্যাগুলো মডেলের হিসাব, যার ভুলও প্রতিবেশীদের মধ্যে যুক্ত থাকতে পারে।",
+       "en": "Earlier rounds of the map exist too. Lined up over time, they could form a spatial panel and show whether progress spreads from one upazila to the next. Two cautions apply: boundaries change, and the figures are model estimates, whose errors may themselves be linked across neighbours."
+      }
+     ],
+     "src": {
+      "t": "BBS, World Bank and WFP, Poverty Map of Bangladesh 2022",
+      "u": "https://reliefweb.int/report/bangladesh/poverty-map-bangladesh-2022-small-area-estimation-district-and-upazila-results-december-2024"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Elhorst, J. P. (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels, Springer (publisher's description)",
+       "en": "Elhorst, J. P. (2014) Spatial Econometrics: From Cross-Sectional Data to Spatial Panels, Springer (publisher's description)"
+      },
+      {
+       "bn": "Driscoll, J. C. and Kraay, A. C. (1998) Consistent Covariance Matrix Estimation with Spatially Dependent Panel Data, Review of Economics and Statistics 80(4), 549–560 (abstract)",
+       "en": "Driscoll, J. C. and Kraay, A. C. (1998) Consistent Covariance Matrix Estimation with Spatially Dependent Panel Data, Review of Economics and Statistics 80(4), 549–560 (abstract)"
+      },
+      {
+       "bn": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024) Poverty Map of Bangladesh 2022 (introduction)",
+       "en": "Bangladesh Bureau of Statistics, World Bank and World Food Programme (2024) Poverty Map of Bangladesh 2022 (introduction)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ভার-ম্যাট্রিক্স",
+      "en": "Weights matrix"
+     },
+     "meaning": {
+      "bn": "কে কার কাছে, তা জানানো সারণি",
+      "en": "A table that says who is near whom"
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থানিক বিলম্ব",
+      "en": "Spatial lag"
+     },
+     "meaning": {
+      "bn": "কোনো জায়গার প্রতিবেশীদের গড় ফল",
+      "en": "The average outcome of a place's neighbours"
+     }
+    },
+    {
+     "term": {
+      "bn": "ছড়িয়ে পড়া প্রভাব",
+      "en": "Spillover"
+     },
+     "meaning": {
+      "bn": "লক্ষ্যের বাইরের জায়গায় পড়া প্রভাব",
+      "en": "An effect on places other than the target"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রত্যক্ষ প্রভাব",
+      "en": "Direct effect"
+     },
+     "meaning": {
+      "bn": "নিজের জায়গায় পড়া প্রভাব",
+      "en": "The effect on the place itself"
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-panel",
+    "x-urban",
+    "x-bdpov"
+   ],
+   "source": "Baltagi, Badi H. (2021) Econometric Analysis of Panel Data, 6th edition, Springer Texts in Business and Economics, Cham: Springer, Chapter 13, pp. 391–424. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-3-030-53953-5"
+  }
+ ]
+}

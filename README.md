@@ -30,13 +30,13 @@ copy index.html ..\index.html   (Windows)   or   cp index.html ../index.html
 ## Run it on your computer
 
 1. Download the repository: on GitHub press **Code → Download ZIP** and unzip it, or run
-   `git clone https://github.com/imranruhul/econ-finance-hub.git`
+   `git clone https://github.com/imranruhul/ecofinhub.git`
 2. Double-click `index.html` to open it in your browser.
 
 Optional local server (any computer with Python):
 
 ```
-cd econ-finance-hub
+cd ecofinhub
 python -m http.server 8000
 ```
 
@@ -50,7 +50,7 @@ GitHub Pages is free for **public** repositories. This repository was created **
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to *Deploy from a branch*, **Branch** to `main`, folder `/ (root)`, and press **Save**.
 4. After a minute or two the site is live at:
-   `https://imranruhul.github.io/econ-finance-hub/`
+   `https://imranruhul.github.io/ecofinhub/`
 
 Every time you push a change to `main`, the live site updates automatically.
 
@@ -111,3 +111,8 @@ The in-page **Guide** section has the content schema, the recommended stack for 
 - iPhone: "Choose a field" button on home opens a full list; a "☰ Fields" button in the header (and in the top corner after scrolling) reopens it on any page.
 - Applied with `src/tabsfix.py` on top of the v6 page.
 - iPhone (v7.1): the same single swipeable tab row on Home and every page; after scrolling down it hides and the "☰ Fields" corner button brings it back (`src/tabsfix2.py`).
+
+## Book covers (Dec 26)
+- The Books list shows each book's cover small; each book page shows it full size with its source under it.
+- Cover files are in `images/books/<slug>.jpg`; `books.json` gives each book a `cover` entry (`f` file, `w`/`h` size, `src` and `u` for the source). `cover: null` shows a plain placeholder with the title's initials.
+- Sources: Open Library Covers (looked up by ISBN) for nine books; the LSE Press book page for *The London Consensus*. No cover was found for *Behavioural Economics* (Bleichrodt).
