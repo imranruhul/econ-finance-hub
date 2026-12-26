@@ -1,0 +1,2784 @@
+{
+ "slug": "welfare-economics-and-social-choice-theory",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "কল্যাণ অর্থনীতি ও সামাজিক পছন্দ তত্ত্ব",
+  "en": "Welfare Economics and Social Choice Theory"
+ },
+ "authors": "Allan M. Feldman and Roberto Serrano",
+ "year": 2006,
+ "edition": "2nd edition",
+ "publisher": "Springer, New York",
+ "isbn": "978-0-387-29367-7",
+ "doi": "https://doi.org/10.1007/0-387-29368-X",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "একটি অর্থনৈতিক ব্যবস্থা বা ভোটের নিয়ম সমাজের জন্য ভালো কি না, তা বুঝব কীভাবে? নানা রূপে এই একটি প্রশ্নই করে বইটি। অ্যালান ফেল্ডম্যান ও রবার্তো সেরানো শুরু করেন ব্যক্তির পছন্দ দিয়ে, তারপর ধাপে ধাপে ওপরে ওঠেন। প্রথম অর্ধেকে আছে বিনিময়, বাজার, উৎপাদন, অনিশ্চয়তা, বাহ্যিক প্রভাব ও গণদ্রব্য। সেখানে দেখা যায়, বাজার কখন অপচয় এড়ায় আর কখন ব্যর্থ হয়। দ্বিতীয় অর্ধেক বিচারের: ক্ষতিপূরণের পরীক্ষা, ন্যায্যতা, জীবন-মৃত্যুর সিদ্ধান্ত, সংখ্যাগরিষ্ঠের ভোট, অ্যারোর উপপাদ্য, আর এমন নিয়ম গড়া যাতে সহজে ফাঁকি দেওয়া যায় না।",
+   "en": "This book asks one question in many forms: how can we tell whether an economic arrangement or a voting rule is good for society? Allan Feldman and Roberto Serrano begin with individual preferences and build upwards. The first half covers exchange, markets, production, uncertainty, side effects and public goods. It shows when markets waste nothing and when they fail. The second half turns to judgement: compensation tests, fairness, decisions about life and death, majority voting, Arrow's theorem and the design of rules that people cannot easily cheat."
+  },
+  {
+   "bn": "দ্বিতীয় সংস্করণে যোগ হয়েছে শক্তি, অনিশ্চয়তা, জীবন-মৃত্যুর সিদ্ধান্ত ও বাস্তবায়নের দুটি রূপ নিয়ে অধ্যায়। বইটির জন্ম ব্রাউন বিশ্ববিদ্যালয়ের স্নাতক পর্যায়ের একটি কোর্স থেকে। এই নোট বইয়ের অধ্যায়ের ক্রম মেনে চলে, তবে ভাষা নিজস্ব ও উদাহরণ নতুন।",
+   "en": "The second edition adds chapters on power, uncertainty, life-and-death choices and two forms of implementation. The authors grew the book out of an undergraduate course at Brown University. These notes follow the book's order of chapters and use their own words and new examples."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "মধ্যম স্তরের ব্যষ্টিক অর্থনীতি পড়া শিক্ষার্থী, প্রকল্প মূল্যায়ন কিংবা কর, নিলাম ও কমিটির নিয়ম তৈরির সঙ্গে যুক্ত কর্মকর্তা, আর ভোট দিয়ে কী সম্ভব ও কী নয় তা জানতে চাওয়া প্রশিক্ষণার্থী। বইয়ে সরল বীজগণিত ও চিত্র আছে, ক্যালকুলাস অপরিহার্য নয়।",
+  "en": "Economics students who have finished intermediate microeconomics, officials who appraise projects or design taxes, auctions and committees, and trainees who want to know what voting can and cannot do. The book uses simple algebra and diagrams, and calculus is not essential."
+ },
+ "summary": [
+  {
+   "bn": "আলোচনা শুরু হয় মানুষের নিজের পছন্দক্রম দিয়ে। সেই ক্রম সুশৃঙ্খল হলে বিনিময়ের একটি স্বাভাবিক থামার জায়গা থাকে, যেখানে আর কারও ক্ষতি না করে কারও লাভ হয় না। এটাই প্যারেটো কাম্যতা, বইয়ের মূল পরীক্ষা। পরীক্ষাটি দুর্বল: অপচয়কে বাদ দেয়, কিন্তু কার হাতে কত তা নিয়ে কিছু বলে না।",
+   "en": "The argument opens with people's own rankings of what they want. If those rankings are orderly, exchange has a natural stopping point, where nobody can gain unless somebody else loses. This is Pareto optimality, the book's basic test. It is a weak test: it rejects waste and says nothing about who has how much."
+  },
+  {
+   "bn": "চারটি শর্ত মিললে প্রতিযোগিতামূলক বাজার এই পরীক্ষায় পাস করে: অনেক ক্রেতা-বিক্রেতা, সবার জানা তথ্য, অন্যের ওপর পার্শ্বপ্রভাব না থাকা এবং গণদ্রব্য না থাকা। আবার ক্রয়ক্ষমতা আগে ঠিকমতো ভাগ করে নিলে যেকোনো দক্ষ ফলে বাজারের পথেই পৌঁছানো যায়। লেখকেরা এখানে সতর্কও করেন। জোর যার মুলুক তার, এমন অর্থনীতিও পরীক্ষাটিতে পাস করতে পারে। তাই শুধু দক্ষতা দিয়ে কোনো ব্যবস্থাকে ন্যায্য বলা যায় না।",
+   "en": "Competitive markets pass that test when four conditions hold: many buyers and sellers, shared information, no side effects on others and no public goods. Any efficient outcome can also be reached through markets, if purchasing power is first shared out suitably. The authors add a warning of their own. Even an economy ruled by force can pass the test, so efficiency alone cannot show that an arrangement is just."
+  },
+  {
+   "bn": "শর্ত ভাঙলে সারানোর উপায়ও আছে। কর ও ভর্তুকি পার্শ্বপ্রভাব ঠিক করতে পারে। গণদ্রব্যের খরচ মেটানোর কয়েকটি করব্যবস্থা আছে, যদিও কোনোটিই সত্য উত্তর, সঠিক পরিমাণ আর মেলানো বাজেট একসঙ্গে দেয় না। লুকানো তথ্যের সমস্যা সারানো আরও কঠিন, কারণ তা বিমার বাজার পুরোপুরি বন্ধ করে দিতে পারে। যিনি বিমা কিনছেন তাঁর ঝুঁকি কতটা, বিক্রেতা তা না জানলে দাম ঠিক করাই কঠিন হয়ে পড়ে।",
+   "en": "When the conditions fail, repairs exist. Taxes and subsidies can correct side effects. Several tax schemes can pay for public goods, although none gives honest answers, the right amount and a balanced budget together. Hidden information is harder to repair, because it can close insurance markets altogether. A seller who cannot tell how risky a buyer is will struggle to set a price."
+  },
+  {
+   "bn": "মাঝের অধ্যায়গুলো খোঁজে, একাধিক দক্ষ ফলের মধ্যে কোনটি বাছা যায়। ক্ষতিপূরণের পরীক্ষা নিজের উল্টো কথা বলতে পারে। ঈর্ষাহীন বণ্টন আর সবচেয়ে পিছিয়ে থাকা মানুষের প্রতি রলসের নজর, দুটিই ন্যায়ের একেকটি দিক ধরে। নিরাপত্তার ওপর টাকার মূল্য বসানো এড়ানো যায় না, আবার তা কখনো সম্পূর্ণও হয় না।",
+   "en": "The middle chapters look for ways to choose among efficient outcomes. Compensation tests can contradict themselves. Fairness as the absence of envy and Rawls's care for the worst-off each capture part of justice. Putting money values on safety is unavoidable and always incomplete."
+  },
+  {
+   "bn": "তাহলে ভোট দিয়েই কি মীমাংসা হয়? মতগুলো এক মাপকাঠিতে সাজানো গেলে সংখ্যাগরিষ্ঠের নিয়ম ভালো চলে। না হলে ভোট ঘুরপাক খায়, আর ক্ষমতা পান ভোটের ক্রম যিনি ঠিক করেন। অ্যারোর উপপাদ্য দেখায়, পছন্দক্রম মেলানোর প্রতিটি উপায়ই যুক্তিসংগত কিছু ছেড়ে দেয়। গিবার্ড–স্যাটার্থওয়েট উপপাদ্য যোগ করে, প্রায় সব ভোটের নিয়মেই কৌশল খাটানো যায়।",
+   "en": "Could voting settle the matter instead? Majority rule works well when opinions line up along one scale. Otherwise it can go in circles, and whoever orders the votes gains power. Arrow's theorem shows that every way of combining rankings gives up something reasonable. The Gibbard–Satterthwaite theorem adds that nearly every voting rule can be gamed."
+  },
+  {
+   "bn": "শেষটা তুলনামূলক আশার। সব অবস্থায় নিখুঁত সততার দাবি থেকে একটু সরে এলে এমন প্রক্রিয়া গড়া যায়, যাতে নিজের স্বার্থ দেখা মানুষও ভালো ফলে পৌঁছায়। লেখকদের বার্তা: বাজার রাখুন, কোথায় তা ব্যর্থ হয় জানুন, আর চোখ খোলা রেখে নিয়ম বাছুন।",
+   "en": "The ending is more hopeful. If rule makers accept a softer standard than perfect honesty in every case, they can design mechanisms that lead self-interested people to good outcomes. The authors' message is to keep markets, know where they fail, and choose rules with open eyes."
+  }
+ ],
+ "summarySource": {
+  "bn": "ভূমিকা, সব অধ্যায় ও উপসংহার (পৃ. ১–৩৬৯) অবলম্বনে লেখা। বইটির সর্বস্বত্ব সংরক্ষিত (© ২০০৬ Springer Science+Business Media, Inc.), তাই বইয়ের নিজস্ব উদাহরণ, সারণি ও চিত্র এখানে দেওয়া হয়নি।",
+  "en": "Based on the introduction, all chapters and the epilogue (pp. 1–369). The book is under full copyright (© 2006 Springer Science+Business Media, Inc.), so its own examples, tables and figures are not reproduced."
+ },
+ "chapters": [
+  {
+   "title": {
+    "bn": "ভূমিকা",
+    "en": "Introduction"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 1
+  },
+  {
+   "n": 1,
+   "title": {
+    "bn": "পছন্দ ও উপযোগ",
+    "en": "Preferences and Utility"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 11,
+   "page": "preferences-utility-and-social-preference"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "পণ্য বিনিময়",
+    "en": "Barter Exchange"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 33,
+   "page": "exchange-the-core-and-pareto-optimality"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "বাজার বিনিময়ের কল্যাণগত বৈশিষ্ট্য",
+    "en": "Welfare Properties of Market Exchange"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 51,
+   "page": "markets-and-the-two-welfare-theorems"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "\"জঙ্গল\" বিনিময়ের কল্যাণগত বৈশিষ্ট্য",
+    "en": "Welfare Properties of \"Jungle\" Exchange"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 79,
+   "page": "exchange-the-core-and-pareto-optimality"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "উৎপাদনসহ অর্থনীতি",
+    "en": "Economies with Production"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 93,
+   "page": "markets-and-the-two-welfare-theorems"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "বিনিময়ে অনিশ্চয়তা",
+    "en": "Uncertainty in Exchange"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 119,
+   "page": "uncertainty-and-hidden-information"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "বাহ্যিক প্রভাব",
+    "en": "Externalities"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 143,
+   "page": "externalities-taxes-and-bargaining"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "গণদ্রব্য",
+    "en": "Public Goods"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 161,
+   "page": "public-goods-and-how-to-pay-for-them"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "ক্ষতিপূরণের মানদণ্ড",
+    "en": "Compensation Criteria"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 195,
+   "page": "compensation-tests-and-cost-benefit-analysis"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "ন্যায্যতা ও রলসের মানদণ্ড",
+    "en": "Fairness and the Rawls Criterion"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 217,
+   "page": "fairness-envy-and-the-rawls-criterion"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "জীবন-মৃত্যুর সিদ্ধান্ত",
+    "en": "Life and Death Choices"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 229,
+   "page": "life-and-death-choices"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "সংখ্যাগরিষ্ঠের ভোট",
+    "en": "Majority Voting"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 253,
+   "page": "majority-voting"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "অ্যারোর অসম্ভবতা উপপাদ্য",
+    "en": "Arrow's Impossibility Theorem"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 275,
+   "page": "arrows-impossibility-theorem"
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "প্রধান-কৌশলে বাস্তবায়ন",
+    "en": "Dominant-Strategy Implementation"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 299,
+   "page": "strategic-voting-and-mechanism-design"
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "ন্যাশ বাস্তবায়ন",
+    "en": "Nash Implementation"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 321,
+   "page": "strategic-voting-and-mechanism-design"
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "বেইজীয় বাস্তবায়ন",
+    "en": "Bayesian Implementation"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 345,
+   "page": "strategic-voting-and-mechanism-design"
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "উপসংহার",
+    "en": "Epilogue"
+   },
+   "authors": "Feldman, Serrano",
+   "startPage": 363
+  }
+ ],
+ "pages": [
+  {
+   "slug": "preferences-utility-and-social-preference",
+   "type": "topic",
+   "title": {
+    "bn": "পছন্দ, উপযোগ এবং সমাজের পছন্দ",
+    "en": "Preferences, utility and what society prefers"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "11–31",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কল্যাণ অর্থনীতির (welfare economics) প্রশ্ন হলো, কোনো নীতিতে মানুষ আগের চেয়ে ভালো থাকে কি না। এর জন্য একটি শুরুর জায়গা লাগে। বইটি শুরু করে প্রত্যেক মানুষের নিজের পছন্দক্রম (preference ranking) দিয়ে। কোনো নারী যদি চওড়া রাস্তার চেয়ে ক্লিনিক বেশি চান, তবে সেই পছন্দই ধরা হবে, কর্মকর্তা তাঁর জন্য যা-ই ভালো মনে করুন।",
+       "en": "Welfare economics asks whether a policy leaves people better off. That question needs a starting point, and the book's starting point is each person's own ranking of the options. If a woman would rather have a clinic than a wider road, that ranking counts, whatever an official may think is good for her."
+      },
+      {
+       "bn": "পছন্দক্রম কাজে লাগে তখনই, যখন তাতে শৃঙ্খলা থাকে। দুটি নিয়মই এখানে প্রধান। সম্পূর্ণতা (completeness) মানে, যেকোনো দুটি বিকল্পের তুলনা করা যায়। সংগতিপূর্ণ ক্রম (transitivity) মানে, কেউ ক-কে খ-এর ওপরে আর খ-কে গ-এর ওপরে রাখলে ক-কে গ-এরও ওপরে রাখবেন। দুটি নিয়মই মানা হলে সীমিত তালিকা থেকে সব সময় একটি সেরা বিকল্প পাওয়া যায়। বইটি দেখায়, এর জন্য আরও দুর্বল একটি নিয়মই যথেষ্ট: পছন্দ যেন কখনো চক্রাকারে না ঘোরে (পৃ. ১১–১৭)।",
+       "en": "A ranking is useful only if it is orderly. Two rules do most of the work. Completeness means that the person can compare any two options. Transitivity means that someone who puts A above B, and B above C, also puts A above C. When both hold, a best choice can always be found in a finite list. The book shows that a weaker rule is enough for that: the ranking must never run in a circle (pp. 11–17)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "উপযোগ (utility) হলো পছন্দক্রমকে সংখ্যায় লেখার একটি উপায়। যে বিকল্প বেশি পছন্দের, তার সংখ্যা বড়। সংখ্যাটি এর বেশি কিছু বলে না। একে বলে ক্রমবাচক উপযোগ (ordinal utility)। ৫-এর জায়গায় ১০ মানে দ্বিগুণ সুখী নয়, আর একজনের সংখ্যার সঙ্গে আরেকজনের সংখ্যা যোগও করা যায় না।",
+       "en": "Utility is a way of writing a ranking in numbers. The preferred option gets the higher number, and that is all the number says. This is ordinal utility. A score of 10 against 5 does not mean \"twice as happy\", and one person's score cannot be added to another's."
+      },
+      {
+       "bn": "ঝুঁকির বেলায় আরও কিছু লাগে। কেউ অনিশ্চিত ফলগুলোকে সংগতভাবে সাজাতে পারলে তাঁর সিদ্ধান্ত প্রত্যাশিত উপযোগ (expected utility) দিয়ে বোঝানো যায়: প্রতিটি ফলের উপযোগকে তার সম্ভাবনা দিয়ে গুণ করে যোগ করা। তখন সংখ্যার ব্যবধানেরও অর্থ থাকে, যদিও শূন্যবিন্দু ও একক ইচ্ছেমতো ঠিক করা যায় (পৃ. ১৯–২৪)।",
+       "en": "Risk needs more structure. If a person ranks lotteries in a consistent way, their choices can be described by expected utility: weight the utility of each result by its probability, then add. The size of the gaps between numbers now has meaning, though the zero point and the unit remain free (pp. 19–24)."
+      },
+      {
+       "bn": "সমাজের পছন্দক্রম গড়তে হয় মানুষের এই আলাদা আলাদা ক্রম থেকে। সংখ্যাগরিষ্ঠের ভোট একটি পদ্ধতি। কিন্তু প্রত্যেক ভোটার পুরোপুরি সংগত হলেও ভোটের ফল এলোমেলো হতে পারে (পৃ. ২৪–২৮)।",
+       "en": "Society's ranking has to be built from these individual rankings. Majority voting is one method, and it can fail the test of order even when every voter is perfectly consistent (pp. 24–28)."
+      },
+      {
+       "bn": "বইটিতে জাতিসংঘ নিরাপত্তা পরিষদের পুরোনো ভেটো ব্যবস্থার একটি উদাহরণ আছে। সেই নিয়মে ভোটের ফল কখনো চক্রে ঘোরে না, কিন্তু নিয়মটির পরের সংস্করণে ঘুরতে পারে (পৃ. ২৬–২৮)। অর্থাৎ ভোটের নিয়মে সামান্য বদলও বড় পার্থক্য গড়ে দিতে পারে।",
+       "en": "One rule in the book, close to the old veto system of the United Nations Security Council, never runs in a circle, while a later version of that rule can (pp. 26–28). Small changes in a voting rule can therefore matter a great deal."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "এখানকার সব সংখ্যা কাল্পনিক। রহিমা সবজি চাষ করেন। স্বাভাবিক বছরে একটি জমি থেকে তাঁর আয় ১০,০০০ টাকা, শিলাবৃষ্টি হলে ৩,৬০০ টাকা। দুটিরই সম্ভাবনা অর্ধেক। ধরা যাক, তাঁর উপযোগ আয়ের বর্গমূলের সমান।",
+       "en": "All figures here are invented. Rahima grows vegetables. In a normal year she earns Tk 10,000 from one plot; if hail comes she earns Tk 3,600. Each case has a probability of one half. Suppose her utility is the square root of income."
+      },
+      {
+       "bn": "গড় আয় ৬,৮০০ টাকা। প্রত্যাশিত উপযোগ হলো ১০০-এর অর্ধেক আর ৬০-এর অর্ধেকের যোগফল, অর্থাৎ ৮০। নিশ্চিত ৬,৪০০ টাকা আয়ও ৮০ দেয়। তাই নিশ্চয়তা পেলে তিনি গড়ের চেয়ে ৪০০ টাকা কম নিতেও রাজি। শিলাবৃষ্টিতে তাঁর গড় ক্ষতি ৩,২০০ টাকা, আর পুরো বিমার দাম তাঁর কাছে সর্বোচ্চ ৩,৬০০ টাকা। বিমাকারী এই দুই অঙ্কের মাঝামাঝি যেকোনো দাম নিলে গড় দাবি মেটাতে পারবে, রহিমাও ভালো থাকবেন।",
+       "en": "Average income is Tk 6,800. Expected utility is half of 100 plus half of 60, which is 80. A certain income of Tk 6,400 also gives 80. So she would accept Tk 400 less than the average in return for certainty. Her average loss from hail is Tk 3,200, and full cover is worth up to Tk 3,600 to her. An insurer that charges anything between those two sums can cover its average claims and still leave her better off."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "মানুষ কি সত্যিই এত সংগত? খুব ছোট পার্থক্য একটি একটি করে চোখে পড়ে না, কিন্তু যোগ হলে বড় হয়ে যায়। তখন ক্রমের শৃঙ্খলা ভাঙে। দর্শনের আলোচনায় আরও অনেক সংশয় আছে। সেখানে এ-ও বলা হয়, মানুষ যা চায় আর তার প্রকৃত কল্যাণ আলাদা হতে পারে, যেমন যখন তার কাছে সঠিক তথ্য থাকে না।",
+       "en": "Are people really consistent? Tiny differences can go unnoticed one by one and add up to a large one, which breaks transitivity. The philosophical literature adds many other doubts, and also warns that a preference and a person's real welfare can differ, for example when people are badly informed."
+      },
+      {
+       "bn": "মানুষে মানুষে উপযোগের তুলনা করা কি উচিত? বইটি বেশির ভাগ জায়গায় তা এড়িয়ে যায়। সামাজিক পছন্দ (social choice) নিয়ে পরের লেখকদের একাংশ বলেন, দারিদ্র্য বা ন্যায্যতা নিয়ে কথা বলতে গেলে কিছু তুলনা লাগবেই।",
+       "en": "Should utilities be compared between people? The book mostly avoids it. Later writers on social choice argue that some comparison is needed if we want to speak about poverty or fairness at all."
+      }
+     ],
+     "src": {
+      "t": "Stanford Encyclopedia of Philosophy, 'Preferences'",
+      "u": "https://plato.stanford.edu/entries/preferences/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "মানুষকে বাস্তব বিকল্পগুলো ক্রম অনুযায়ী সাজাতে বলুন। ক্রম ছাড়া শুধু পছন্দের তালিকা পরিকল্পনাকারীকে সামান্যই জানায়।",
+       "en": "Ask people to rank real options. A list of approved items with no order tells a planner little."
+      },
+      {
+       "bn": "ভিন্ন ভিন্ন মানুষের সন্তুষ্টির নম্বর টাকার মতো করে যোগ করবেন না।",
+       "en": "Do not add up satisfaction scores from different people as if they were taka."
+      },
+      {
+       "bn": "শুধু গড় নয়, ফলের ওঠানামাও দেখুন। কারণ ঝুঁকি এড়াতে মানুষ দাম দিতে রাজি।",
+       "en": "Look at the spread of results as well as the average, because people pay to avoid risk."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "স্কুলে ভর্তি ক্রম সাজানো পছন্দের একটি চালু উদাহরণ। ২০২৬ সালের অক্টোবরে প্রকাশিত খবর অনুযায়ী, ২০২৭ শিক্ষাবর্ষের নীতিতে একটি পরিবার পছন্দের ক্রমে সর্বোচ্চ পাঁচটি স্কুলের নাম দিতে পারে। তালিকাটি ক্রমবাচক: প্রথম স্কুলটি দ্বিতীয়টির চেয়ে বেশি পছন্দের, এটুকু বোঝা যায়, কতটা বেশি তা নয়।",
+       "en": "School admission is a working case of ranked choice. Under the policy for the 2027 school year, reported in October 2026, a family can list up to five schools in order of preference. The list is ordinal: it shows that the first school is wanted more than the second, and not how much more."
+      },
+      {
+       "bn": "আমার মতে, লটারির পরেও এই তালিকাগুলো কাজে লাগানো যায়। কোন স্কুলকে কত পরিবার প্রথমে রেখেছে, মন্ত্রণালয় তা প্রকাশ করলে বোঝা যাবে কোথায় ভালো আসনের অভাব। অভিভাবকেরা কী চান, এটি তার সস্তা অথচ কাজের প্রমাণ।",
+       "en": "In my view, these lists could be used after the lottery too. If the ministry published how many families named each school first, it would show where good places are short. That is cheap evidence on what parents want."
+      }
+     ],
+     "src": {
+      "t": "BSS, school admission policy, 14 October 2026",
+      "u": "https://www.bssnews.net/news-flash/434682"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Hansson, S. O. and Grüne-Yanoff, T., 'Preferences', Stanford Encyclopedia of Philosophy (first published 2006, revised 2022).",
+       "en": "Hansson, S. O. and Grüne-Yanoff, T., 'Preferences', Stanford Encyclopedia of Philosophy (first published 2006, revised 2022)."
+      },
+      {
+       "bn": "List, C., 'Social Choice Theory', Stanford Encyclopedia of Philosophy (first published 2013, revised 2022).",
+       "en": "List, C., 'Social Choice Theory', Stanford Encyclopedia of Philosophy (first published 2013, revised 2022)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সংগতিপূর্ণ ক্রম",
+      "en": "transitivity"
+     },
+     "meaning": {
+      "bn": "ক যদি খ-এর ওপরে আর খ যদি গ-এর ওপরে থাকে, তবে ক গ-এরও ওপরে।",
+      "en": "If A ranks above B and B above C, then A ranks above C."
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্রমবাচক উপযোগ",
+      "en": "ordinal utility"
+     },
+     "meaning": {
+      "bn": "যে সংখ্যা শুধু ক্রম দেখায়, পরিমাণ নয়।",
+      "en": "Numbers that show order only, not size."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রত্যাশিত উপযোগ",
+      "en": "expected utility"
+     },
+     "meaning": {
+      "bn": "সম্ভাবনা দিয়ে গুণ করা উপযোগের যোগফল।",
+      "en": "The average of utilities, weighted by probability."
+     }
+    },
+    {
+     "term": {
+      "bn": "সামাজিক পছন্দ",
+      "en": "social preference"
+     },
+     "meaning": {
+      "bn": "সদস্যদের আলাদা ক্রম থেকে গড়া পুরো গোষ্ঠীর পছন্দক্রম।",
+      "en": "A ranking of options for the whole group, built from the members' rankings."
+     }
+    }
+   ],
+   "related": [
+    "x-welfare",
+    "x-posnorm",
+    "x-exper",
+    "t-ppf"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 1, pp. 11–31. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "exchange-the-core-and-pareto-optimality",
+   "type": "topic",
+   "title": {
+    "bn": "বিনিময়, কোর এবং প্যারেটো কাম্যতা",
+    "en": "Exchange, the core and Pareto optimality"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "33–49, 79–92",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ধরা যাক, টাকা নেই, দামও নেই। মানুষের হাতে কিছু জিনিস আছে, তারা অদলবদল করতে পারে। এতে তারা কত দূর এগোতে পারে, আর কোথায় গিয়ে থামে? এই সরল পরিস্থিতি থেকেই বইটি দুটি ধারণা দাঁড় করায়, যা পরের সব আলোচনায় ফিরে আসে।",
+       "en": "Suppose there is no money and no price. People own things and may swap them. How far can swapping take them, and where does it stop? The book uses this bare setting to define two ideas that run through everything later."
+      },
+      {
+       "bn": "প্রথমটি প্যারেটো কাম্যতা (Pareto optimality)। কোনো বণ্টনকে তখনই প্যারেটো কাম্য বলা হয়, যখন কাউকে খারাপ অবস্থায় না ফেলে আর কারও অবস্থা ভালো করা যায় না। দ্বিতীয়টি কোর (core)। কোনো বণ্টন কোরে থাকে তখন, যখন ছোট বা বড় কোনো দলই আলাদা হয়ে শুধু নিজেদের আনা জিনিস অদলবদল করে আরও ভালো থাকতে পারে না (পৃ. ৩৩–৩৯)।",
+       "en": "The first is Pareto optimality. A division of goods is Pareto optimal when nobody can be made better off without making somebody else worse off. The second is the core. A division is in the core when no group of people, large or small, could do better by leaving and trading only among themselves with what they brought (pp. 33–39)."
+      },
+      {
+       "bn": "কোরের প্রতিটি বণ্টনই প্যারেটো কাম্য, কিন্তু উল্টোটা সত্য নয়। কোনো বণ্টন প্যারেটো কাম্য কি না, তা নির্ভর করে শুধু মোট জিনিসের ওপর। সেটি কোরে আছে কি না, তা নির্ভর করে শুরুতে কার কী ছিল তার ওপর (পৃ. ৩৯)।",
+       "en": "Every core division is Pareto optimal, but the reverse is false. Whether a division is Pareto optimal depends only on the total goods. Whether it is in the core depends on who owned what at the start (p. 39)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "দুজন মানুষ জিনিসগুলোকে ভিন্ন হারে মূল্য দিলে অদলবদলে দুজনেরই লাভ। একটি জিনিসের জন্য আরেকটি কতটা ছাড়তে কেউ রাজি, সেই হারকে বলে প্রান্তিক প্রতিস্থাপন হার (marginal rate of substitution)। হারগুলো সমান না হওয়া পর্যন্ত বিনিময় চলতে পারে।",
+       "en": "Two people gain from a swap whenever they value goods at different rates. The rate at which a person would give up one good for another is the marginal rate of substitution. Trade can continue until these rates are equal."
+      },
+      {
+       "bn": "ব্যবসায়ীর সংখ্যা বাড়লে ছোট দলগুলোর আপত্তি তোলার সুযোগও বাড়ে। তাই কোর ছোট হতে হতে দামব্যবস্থার ফলের কাছাকাছি চলে আসে। কিন্তু ভিড়ের মধ্যে আলাপ করে কোরের বণ্টন খুঁজে পাওয়া অসম্ভব। মাত্র ৫০ জন মানুষের মধ্যেই ১,১২৫ লাখ কোটির বেশি দল সম্ভব (পৃ. ৪৫–৪৬)। দাম থাকলে এত দর-কষাকষি লাগে না।",
+       "en": "As the number of traders grows, small groups gain more ways to object, so the core shrinks towards the outcomes that a price system would produce. But finding a core division by talking is hopeless in a crowd. With only 50 people there are more than 1,125 trillion possible groups (pp. 45–46). Prices save all that bargaining."
+      },
+      {
+       "bn": "এরপর চতুর্থ অধ্যায় মালিকানার অধিকারই তুলে নেয়। পিচ্চিওনে ও রুবিনস্টাইনের কাছ থেকে নেওয়া \"জঙ্গল\" বিনিময়ে শক্তিশালী মানুষ দুর্বলের জিনিস কেড়ে নেয়। অবাক করা কথা হলো, এই ফলও প্যারেটো কাম্য, যদিও সাধারণত তা কোরের বাইরে (পৃ. ৭৯–৯০)।",
+       "en": "Chapter 4 then removes property rights. In \"jungle\" exchange, taken from Piccione and Rubinstein, the stronger person simply takes what the weaker one holds. The surprise is that this outcome is also Pareto optimal, although it is usually outside the core (pp. 79–90)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "তিন কর্মচারীর প্রত্যেকের নামে একটি করে সরকারি ফ্ল্যাট আছে। অনিকার P, বাবুলের Q, চিত্রার R। অনিকার পছন্দের ক্রম Q, R, P। বাবুলের ক্রম P, Q, R। চিত্রার ক্রমও P, Q, R। সেরাটি আগে।",
+       "en": "Three clerks each hold one government flat. Anika has flat P, Babul has Q and Chitra has R. Anika ranks them Q, R, P. Babul ranks them P, Q, R. Chitra ranks them P, Q, R. Best comes first."
+      },
+      {
+       "bn": "স্বেচ্ছায় বিনিময় হলে অনিকা ও বাবুল অদলবদল করবেন। দুজনই প্রথম পছন্দ পাবেন, চিত্রা থাকবেন R-এ। কোনো দলের আপত্তিই টেকে না, তাই এটি কোরে আছে।",
+       "en": "With voluntary exchange, Anika and Babul swap. Each gets their first choice and Chitra stays in R. No group can object with success, so this is in the core."
+      },
+      {
+       "bn": "এবার প্রভাব ঠিক করুক। সবচেয়ে প্রভাবশালী চিত্রা, তারপর বাবুল, তারপর অনিকা। চিত্রা P নেবেন, বাবুল Q রাখবেন, অনিকার ভাগে পড়বে R। কারও ক্ষতি না করে আর কারও লাভ সম্ভব নয়, তাই এটিও প্যারেটো কাম্য। অথচ অনিকা ও বাবুল দুজনেই নিজেদের অদলবদল বেশি চাইতেন। দক্ষতার একই সিল ন্যায্য বিনিময় আর জবরদখল, দুটির গায়েই পড়ে।",
+       "en": "Now let influence decide, with Chitra strongest, then Babul, then Anika. Chitra takes P, Babul keeps Q and Anika is left with R. Nobody can gain without hurting another, so this too is Pareto optimal. Yet Anika and Babul would both prefer their swap. The same efficiency label covers a fair exchange and a grab."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "জবরদখলও যদি পরীক্ষায় পাস করে, তবে দক্ষতার দাম কতটুকু? সমর্থকেরা বলেন, এটি শুধু ন্যূনতম শর্ত। ন্যায়ের প্রায় যেকোনো ধারণাতেই অপচয় খারাপ। সমালোচকেরা বলেন, নীতিনির্ধারকেরা অনেক সময় এই ন্যূনতম শর্তকেই লক্ষ্য বানিয়ে ফেলেন।",
+       "en": "Is efficiency worth much if theft can pass the test? Defenders reply that it is only a minimum: a wasteful outcome is bad under almost any view of justice. Critics reply that officials often treat the minimum as the goal."
+      },
+      {
+       "bn": "যেখানে টাকার ব্যবহার চলে না, সেখানেও অদলবদল গুছিয়ে করা যায়। স্কুলের আসন বা কিডনি বণ্টনের পদ্ধতির পেছনে আছে এই একই যুক্তি। এ কাজের জন্য আলভিন রথ ও লয়েড শ্যাপলি ২০১২ সালে নোবেল পুরস্কার পান।",
+       "en": "Where money is ruled out, swapping can still be organised. The same house-swapping logic lies behind methods for assigning school places and kidneys, work recognised by the 2012 Nobel Prize to Alvin Roth and Lloyd Shapley."
+      }
+     ],
+     "src": {
+      "t": "Nobel Prize, 2012 economic sciences, popular information",
+      "u": "https://www.nobelprize.org/prizes/economic-sciences/2012/popular-information/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোনো ফলকে দক্ষ বলে প্রশংসা করার আগে জানুন, শুরুতে কার হাতে কী ছিল আর কীভাবে এল।",
+       "en": "Before praising an outcome as efficient, ask how people came to own what they started with."
+      },
+      {
+       "bn": "মালিকানার অধিকার স্পষ্ট ও কার্যকর হলে মোট একই থাকলেও লাভ কার হবে, তা বদলে যায়।",
+       "en": "Clear and enforced property rights change who gains, even when the total stays the same."
+      },
+      {
+       "bn": "সরকারি পদ, বাসা বা লাইসেন্স বণ্টনে নির্দিষ্ট নিয়মে খোলাখুলি অদলবদলের সুযোগ রাখুন।",
+       "en": "Where public posts, flats or licences are shared out, let holders swap openly under set rules."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "ভালো স্কুলে আসন কম, আর কে তা পাবে সেটি টাকায় ঠিক হওয়ার কথা নয়। ২০২৭ শিক্ষাবর্ষের সরকারি ভর্তি নীতিতে প্রথম শ্রেণির জন্য ডিজিটাল লটারি রাখা হয়েছে। ঢাকা মহানগরের স্কুলে ৪০ শতাংশ আসন নির্ধারিত আশপাশের এলাকার শিশুদের জন্য।",
+       "en": "Good school places are scarce, and money is not supposed to settle who gets them. The government admission policy for the 2027 school year keeps a digital lottery for class one, and sets aside 40% of seats in Dhaka metropolitan schools for children from the catchment area."
+      },
+      {
+       "bn": "আমার মতে, লটারি আসলে জঙ্গলের নিয়মের বিরুদ্ধে একটি সুরক্ষা। প্রভাব খাটিয়ে ক্রম ঠিক করার পথ এতে বন্ধ হয়। তবে দ্বিতীয় একটি ধাপ নেই। লটারির পর দুটি পরিবার আসন বদলালে যদি দুজনেরই লাভ হয়, তবে তদারকির মধ্যে একটি বিনিময় পর্ব রাখা যায়। তাতে তদবিরের দরজাও খুলবে না।",
+       "en": "In my view, a lottery is best read as a protection against the jungle: it stops influence from setting the order. What it lacks is a second step. If two families would both gain by swapping places after the draw, a supervised exchange round could let them do so without reopening the door to pressure."
+      }
+     ],
+     "src": {
+      "t": "BSS, school admission policy, 14 October 2026",
+      "u": "https://www.bssnews.net/news-flash/434682"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Piccione, M. and Rubinstein, A. (2007) 'Equilibrium in the jungle', The Economic Journal, 117(522), pp. 883–896.",
+       "en": "Piccione, M. and Rubinstein, A. (2007) 'Equilibrium in the jungle', The Economic Journal, 117(522), pp. 883–896."
+      },
+      {
+       "bn": "The Nobel Prize (2012) Prize in Economic Sciences: popular information on Alvin Roth and Lloyd Shapley, nobelprize.org.",
+       "en": "The Nobel Prize (2012) Prize in Economic Sciences: popular information on Alvin Roth and Lloyd Shapley, nobelprize.org."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্যারেটো কাম্যতা",
+      "en": "Pareto optimality"
+     },
+     "meaning": {
+      "bn": "কারও ক্ষতি না করে আর কারও লাভ করা যায় না।",
+      "en": "No one can gain without someone else losing."
+     }
+    },
+    {
+     "term": {
+      "bn": "কোর",
+      "en": "core"
+     },
+     "meaning": {
+      "bn": "যেসব ফলকে কোনো দল আলাদা হয়ে আরও ভালো করতে পারে না।",
+      "en": "Outcomes that no group could improve on by trading alone."
+     }
+    },
+    {
+     "term": {
+      "bn": "শুরুর সম্পদ",
+      "en": "endowment"
+     },
+     "meaning": {
+      "bn": "বিনিময়ের আগে একজনের হাতে যা থাকে।",
+      "en": "What a person owns before any trade."
+     }
+    },
+    {
+     "term": {
+      "bn": "জঙ্গল ভারসাম্য",
+      "en": "jungle equilibrium"
+     },
+     "meaning": {
+      "bn": "সম্মতি নয়, শক্তি যখন ঠিক করে কে কী পাবে, তখনকার স্থির ফল।",
+      "en": "A stable outcome when power, and not consent, decides who holds what."
+     }
+    }
+   ],
+   "related": [
+    "t-ca",
+    "t-ppf",
+    "x-welfare",
+    "t-schools"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapters 2, 4, pp. 33–49, 79–92. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "markets-and-the-two-welfare-theorems",
+   "type": "topic",
+   "title": {
+    "bn": "বাজার, উৎপাদন ও কল্যাণের দুই উপপাদ্য",
+    "en": "Markets, production and the two welfare theorems"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "51–77, 93–117",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "যে বাজারে কেউ দায়িত্বে নেই, সেখান থেকে কি ভালো ফল আসতে পারে? বইটির উত্তর দুই ভাগে। এগুলোকে বলা হয় কল্যাণ অর্থনীতির মৌলিক উপপাদ্য (fundamental theorems of welfare economics)।",
+       "en": "Can a market with no one in charge give a sensible result? The book's answer comes in two parts, known as the fundamental theorems of welfare economics."
+      },
+      {
+       "bn": "প্রথম উপপাদ্য বলে, প্রতিযোগিতামূলক ভারসাম্য (competitive equilibrium) প্যারেটো কাম্য। মানুষ যদি নিজের ভোগ নিয়েই ভাবে, সব সময় আরও চায়, আর দামকে নিজের নিয়ন্ত্রণের বাইরে ধরে নেয়, তবে জোগান ও চাহিদা মিলে যাওয়ার পর কারও ক্ষতি না করে আর কারও উপকার করা যায় না (পৃ. ৬২)।",
+       "en": "The First Theorem says that a competitive equilibrium is Pareto optimal. If people care about their own consumption, always want more, and take prices as given, then once supply equals demand no change can help one person without hurting another (p. 62)."
+      },
+      {
+       "bn": "দ্বিতীয় উপপাদ্য উল্টো দিক থেকে আসে। যেকোনো প্যারেটো কাম্য বণ্টনে বাজারের মাধ্যমেই পৌঁছানো যায়, যদি আগে নগদ হস্তান্তর করে ক্রয়ক্ষমতা ঠিকভাবে ভাগ করে নেওয়া হয়। এর জন্য বাড়তি একটি শর্ত লাগে: রুচি ও উৎপাদনে হঠাৎ লাফ থাকা চলবে না। এই গুণের নাম উত্তলতা (convexity) (পৃ. ৬৬–৬৮)।",
+       "en": "The Second Theorem runs the other way. Any Pareto optimal division can be reached through markets, provided that purchasing power is first shared out in the right way with cash transfers. It needs a further condition: tastes and production must not have awkward jumps, a property called convexity (pp. 66–68)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "দাম দুটি কাজ করে। ক্রেতাকে জানায় জিনিসটি কতটা দুষ্প্রাপ্য, আর বিক্রেতাকে জানায় ক্রেতা এর জন্য কী ছাড়তে রাজি। সবাই একই দামের মুখোমুখি হলে শেষ পর্যন্ত সবাই জিনিসগুলোকে একই হারে মূল্য দেয়। তাই লাভজনক আর কোনো অদলবদল বাকি থাকে না।",
+       "en": "A price does two jobs. It tells buyers how scarce a good is, and it tells sellers what buyers will give up for it. When everyone faces the same prices, all end up valuing goods at the same rate, so no useful swap is left."
+      },
+      {
+       "bn": "উৎপাদনও একই কাঠামোয় বসে। চলতি দামে যে পরিকল্পনায় সবচেয়ে বেশি মুনাফা, প্রতিষ্ঠান সেটিই বেছে নেয়। প্রতিটি প্রতিষ্ঠান আলাদাভাবে দক্ষ হলেই হয় না, তাদের পরস্পরের সঙ্গে মিলতেও হয়। সবার জন্য একই দাম সেই মিল ঘটায় (পৃ. ৯৯–১০৩)।",
+       "en": "Production fits the same frame. Each firm picks the plan that earns most at the going prices. It is not enough for each firm to be efficient by itself; firms must also fit together, and common prices bring that about (pp. 99–103)."
+      },
+      {
+       "bn": "নীতিগতভাবে একজন পরিকল্পনাকারীও একই দাম ঘোষণা করে রাষ্ট্রীয় প্রতিষ্ঠানকে তা মানতে বলতে পারেন। এভাবেই বইটি কেন্দ্রীয় পরিকল্পনার সঙ্গে বাজারভিত্তিক সমাজতন্ত্রের তুলনা করে। সমস্যা তথ্য আর প্রণোদনায়। পরিকল্পনাকারীকে মানুষের রুচি ও উৎপাদনের কৌশল জানতে হবে, অথচ মানুষের তা জানানোর কারণ সামান্যই (পৃ. ১০৫–১০৬)।",
+       "en": "A planner could in principle announce the same prices and tell state firms to follow them. The book uses this to compare central planning with market socialism. The difficulty lies in information and incentives: the planner must know tastes and techniques that people have little reason to reveal (pp. 105–106)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। সালমার আছে ৮ কেজি চাল, ডাল নেই। কামালের আছে ৪ কেজি ডাল, চাল নেই। প্রত্যেকের তৃপ্তি হলো চাল আর ডালের গুণফল, তাই শুরুতে দুজনেরই শূন্য।",
+       "en": "The figures are invented. Salma has 8 kg of rice and no lentils. Kamal has 4 kg of lentils and no rice. Each one's satisfaction is rice multiplied by lentils, so both start at zero."
+      },
+      {
+       "bn": "ধরা যাক, ১ কেজি ডালের দাম ২ কেজি চাল। তাহলে প্রত্যেকের জিনিসের মূল্য ৮ কেজি চালের সমান, আর প্রত্যেকে অর্ধেক করে দুই জিনিসে খরচ করে। দুজনই পায় ৪ কেজি চাল ও ২ কেজি ডাল, তৃপ্তির মান ৮। কোনো মজুত বাকি থাকে না, অর্থাৎ এই দামে বাজার মিলে যায়।",
+       "en": "Let 1 kg of lentils cost 2 kg of rice. Each then has goods worth 8 kg of rice and spends half on each item. Both end with 4 kg of rice and 2 kg of lentils, and a satisfaction score of 8. All stocks are used, so the price clears the market."
+      },
+      {
+       "bn": "এবার নতুন করে শুরু করি। সালমার কাছে ৬ কেজি চাল ও ৩ কেজি ডাল, কামালের কাছে ২ কেজি ও ১ কেজি। তৃপ্তির মান ১৮ আর ২। কোনো অদলবদলেই দুজনের একসঙ্গে লাভ হয় না। ফলটি দক্ষ, কিন্তু ভীষণ অসম। সালমার কাছ থেকে কামালকে ৪ কেজি চালের সমান মূল্য হস্তান্তর করে একই দামে বাজার চলতে দিলে দুজনই আবার ৪ কেজি ও ২ কেজিতে পৌঁছায়। এটাই দ্বিতীয় উপপাদ্যের কাজ।",
+       "en": "Now start again with Salma holding 6 kg of rice and 3 kg of lentils, and Kamal 2 kg and 1 kg. The scores are 18 and 2, and no swap can help both. The result is efficient and very unequal. A transfer worth 4 kg of rice from Salma to Kamal, followed by free trade at the same price, brings both back to 4 kg and 2 kg. That is the Second Theorem at work."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "প্রথম উপপাদ্য কি বাস্তব বাজারের প্রশংসা? শুধু শর্তগুলো মিললে। অন্যের ওপর পার্শ্বপ্রভাব, গণদ্রব্য বা লুকানো তথ্য থাকলে এটি খাটে না। পরের পাতাগুলোতে সেসব আলোচনা আছে।",
+       "en": "Is the first theorem praise for real markets? Only where its conditions hold. It fails with side effects on others, with public goods and with hidden information, which later pages take up."
+      },
+      {
+       "bn": "সরকার কি সত্যিই কোনো ক্ষতি ছাড়া হস্তান্তর করতে পারে? আয়ের ওপর কর মানুষের কাজের পরিমাণ বদলে দেয়। আচরণ না বদলে হস্তান্তর করতে হলে প্রত্যেকের সম্পর্কে এমন তথ্য লাগে, যা কোনো কর অফিসের কাছে নেই (পৃ. ৬৯–৭০)।",
+       "en": "Can governments really make harmless transfers? Taxes on income change how much people work. A transfer that changes no behaviour would need facts about each person that no tax office has (pp. 69–70)."
+      },
+      {
+       "bn": "সাধারণ ভারসাম্য ও কল্যাণতত্ত্বে কাজের জন্য জন হিকস ও কেনেথ অ্যারো ১৯৭২ সালে নোবেল পুরস্কার পান।",
+       "en": "Work on general equilibrium and welfare theory was honoured in the 1972 Nobel Prize to John Hicks and Kenneth Arrow."
+      }
+     ],
+     "src": {
+      "t": "Nobel Prize, 1972 economic sciences, press release",
+      "u": "https://www.nobelprize.org/prizes/economic-sciences/1972/press-release/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "দুটি প্রশ্ন আলাদা রাখুন। উৎপাদন চলুক দামের সংকেতে, আর বৈষম্য সামলান প্রধানত হস্তান্তরের মাধ্যমে।",
+       "en": "Separate the two questions. Let prices guide production, and handle inequality mainly through transfers."
+      },
+      {
+       "bn": "আদেশ দিয়ে দাম বেঁধে দিলে লাইন, ঘাটতি আর বাড়তি লেনদেন আছে কি না দেখুন। লুকানো খরচ সেখানেই।",
+       "en": "When a price is fixed by order, check for queues, shortages and side payments, since these carry the hidden cost."
+      },
+      {
+       "bn": "বাজারের ওপর ভরসা করার আগে দেখুন, ক্রেতা-বিক্রেতা এত আছে কি না যে কেউ একা দাম ঠিক করতে পারে না।",
+       "en": "Before relying on a market, test whether there are enough buyers and sellers for no one to control the price."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সরকারি কেনাকাটায় এর স্পষ্ট উদাহরণ আছে। ২০২৫ সালের ডিসেম্বরে সরকারি ক্রয় কর্তৃপক্ষ জানায়, উন্মুক্ত পদ্ধতিতে দেশীয় পূর্তকাজের দরপত্রে ১০ শতাংশের মূল্যসীমা নতুন বিধিতে তুলে দেওয়া হয়েছে। সেই সীমার কারণে দরপত্রে একই দাম পড়ার প্রবণতা দেখা যেত।",
+       "en": "Public buying gives a clear case. In December 2025 the procurement authority explained that new rules had removed the 10% price band on bids for national works under the open method. Under that band, bids had bunched at identical prices."
+      },
+      {
+       "bn": "আমার বিবেচনায়, ওই সীমা দামের তথ্য বহনের ক্ষমতা নষ্ট করেছিল। সব প্রস্তাব এক হলে বোঝা যায় না, কে কম খরচে কাজ করতে পারে। দাম মুক্ত করলে লাভ হবে তখনই, যখন যথেষ্ট প্রতিষ্ঠান প্রতিযোগিতা করবে আর মান যাচাই হবে। কারণ খুব কম দর অনেক সময় ফাঁকা প্রতিশ্রুতি।",
+       "en": "In my reading, the band had stopped price from carrying information: when every offer is the same, it cannot show who can build at lower cost. Freeing the price helps only if enough firms compete and if quality is checked, because a very low bid may simply be a bad promise."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Public Procurement Authority, 3 December 2025",
+      "u": "https://bppa.gov.bd/media-communication/news-1526.html"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Nobel Prize (1972) Prize in Economic Sciences: press release on John Hicks and Kenneth Arrow, nobelprize.org.",
+       "en": "The Nobel Prize (1972) Prize in Economic Sciences: press release on John Hicks and Kenneth Arrow, nobelprize.org."
+      },
+      {
+       "bn": "Fleurbaey, M., 'Economics and Economic Justice', Stanford Encyclopedia of Philosophy (first published 2004, revised 2026).",
+       "en": "Fleurbaey, M., 'Economics and Economic Justice', Stanford Encyclopedia of Philosophy (first published 2004, revised 2026)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রতিযোগিতামূলক ভারসাম্য",
+      "en": "competitive equilibrium"
+     },
+     "meaning": {
+      "bn": "যে দামে সবার পরিকল্পনা মিলে যায় এবং বাজারে ঘাটতি বা উদ্বৃত্ত থাকে না।",
+      "en": "Prices at which everyone's plans fit together and markets clear."
+     }
+    },
+    {
+     "term": {
+      "bn": "এককালীন হস্তান্তর",
+      "en": "lump-sum transfer"
+     },
+     "meaning": {
+      "bn": "যে অর্থ দেওয়া বা নেওয়া মানুষের আচরণের ওপর নির্ভর করে না।",
+      "en": "A payment that does not depend on what the person does."
+     }
+    },
+    {
+     "term": {
+      "bn": "উত্তলতা",
+      "en": "convexity"
+     },
+     "meaning": {
+      "bn": "একটি শর্ত, যেখানে মিশ্রণ চরম অবস্থার চেয়ে খারাপ নয়।",
+      "en": "A smoothness condition: mixtures are at least as good as extremes."
+     }
+    },
+    {
+     "term": {
+      "bn": "দামগ্রহীতা",
+      "en": "price taker"
+     },
+     "meaning": {
+      "bn": "এত ছোট ক্রেতা বা বিক্রেতা, যে একা দাম বদলাতে পারে না।",
+      "en": "A buyer or seller too small to change the price."
+     }
+    }
+   ],
+   "related": [
+    "x-systems",
+    "t-el",
+    "x-mstruct",
+    "x-welfare"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapters 3, 5, pp. 51–77, 93–117. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "uncertainty-and-hidden-information",
+   "type": "topic",
+   "title": {
+    "bn": "অনিশ্চয়তা, বিমা ও লুকানো তথ্য",
+    "en": "Uncertainty, insurance and hidden information"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "119–142",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "বেশির ভাগ সিদ্ধান্ত নিতে হয় ফল জানার আগে। কৃষক বোনেন বন্যার মৌসুমের আগে, ব্যাংক ঋণ দেয় কে শোধ করবেন তা না জেনেই। ষষ্ঠ অধ্যায়ের প্রশ্ন, ভবিষ্যৎ অজানা হলে বাজার নিয়ে আশার কথাগুলো টেকে কি না।",
+       "en": "Most decisions are made before the facts are known. A farmer plants before the flood season, and a bank lends before it sees who repays. Chapter 6 asks whether the good news about markets survives when the future is unknown."
+      },
+      {
+       "bn": "উত্তর নির্ভর করে কে কী জানে তার ওপর। সবাই সমানভাবে অন্ধকারে থাকলে আশা টিকে থাকে। কিন্তু কেউ যদি এমন কিছু জানে যা অন্যরা জানে না, তবে তার অনেকটাই হারিয়ে যায় (পৃ. ১১৯–১২৭)।",
+       "en": "The answer depends on who knows what. If everyone is equally in the dark, the good news survives. If some people know things that others do not, much of it is lost (pp. 119–127)."
+      },
+      {
+       "bn": "এখানে মূল কৌশল হলো অবস্থানির্ভর পণ্য (state-contingent good)। বন্যা হলে যে চাল পাওয়া যাবে আর বন্যা না হলে যে চাল পাওয়া যাবে, দুটিকে আলাদা পণ্য ধরা হয়। এমন প্রতিটি প্রতিশ্রুতি কেনাবেচা করা গেলে বাজারকে বলা হয় পূর্ণাঙ্গ (complete markets)। তখন কল্যাণের দুই উপপাদ্যই আগের মতো খাটে (পৃ. ১২২–১২৭)।",
+       "en": "The key device is the state-contingent good. Rice delivered if there is a flood is treated as a different good from rice delivered if there is none. When every such promise can be bought and sold, markets are called complete, and both welfare theorems hold as before (pp. 122–127)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বিমা আয়কে ভালো সময় থেকে খারাপ সময়ে সরিয়ে নেয়। যাদের ভাগ্য বিপরীত দিকে চলে, তারা একে অন্যকে টাকা দেওয়ার প্রতিশ্রুতি দিলে দুজনেরই নিরাপত্তা বাড়ে।",
+       "en": "Insurance works by moving income from good times to bad. Two people whose luck runs in opposite directions can both become safer by promising to pay each other."
+      },
+      {
+       "bn": "দক্ষতার বিচার এখন সময়ের ওপর নির্ভর করে। কেউ কিছু জানার আগে, প্রত্যেকে নিজের গোপন তথ্য জানার পরে, কিংবা সব জানা হয়ে যাওয়ার পরে তা বিচার করা যায়। কোনো ব্যবস্থা এক পরীক্ষায় পাস করে অন্যটিতে ফেল করতে পারে (পৃ. ১২৪–১২৫)।",
+       "en": "Efficiency now depends on timing. It can be judged before anyone knows anything, after each person has learned a private fact, or after everything is known. An arrangement can pass one test and fail another (pp. 124–125)."
+      },
+      {
+       "bn": "দাম গোপন কথাও ফাঁস করতে পারে। যে জানে, তার কেনায় দাম বাড়লে অন্যরা তা দেখে শিখে নেয়। বইটি দেখায়, এতে বিমাই নষ্ট হতে পারে। কার ভাগ্য খারাপ তা দাম থেকে জানা হয়ে গেলে কেউ আর তাকে বিমা দেবে না (পৃ. ১৩২–১৩৮)।",
+       "en": "Prices may also leak secrets. If an informed trader's buying pushes a price up, others learn from it. The book shows that this can destroy insurance: once the price reveals who has bad luck, nobody will cover them (pp. 132–138)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সব সংখ্যা কাল্পনিক, হাজার টাকায়। হাওরের এক কৃষক শুকনো বছরে আয় করেন ১০০, বন্যার বছরে ২০। উঁচু জমির এক কৃষক শুকনো বছরে পান ৪০, বন্যার বছরে ১২০। দুই রকম বছরের সম্ভাবনা সমান, আর দুজনের মোট আয় সব সময় ১৪০।",
+       "en": "All figures are invented, in thousand taka. A haor farmer earns 100 in a dry year and 20 in a flood year. An upland farmer earns 40 in a dry year and 120 in a flood year. Both years are equally likely, and together they always earn 140."
+      },
+      {
+       "bn": "তাঁরা চুক্তি করলেন: শুকনো বছরে হাওরের কৃষক দেবেন ৪০, বন্যা হলে পাবেন ৪০। এখন তাঁর আয় প্রতিবছর ৬০, উঁচু জমির কৃষকের ৮০। গড় আয় বদলায়নি, কিন্তু ঝুঁকি পুরোটাই চলে গেছে।",
+       "en": "They sign a contract: the haor farmer pays 40 in a dry year and receives 40 in a flood. He now has 60 every year, and the upland farmer has 80 every year. Average incomes are unchanged and all the risk is gone."
+      },
+      {
+       "bn": "লুকানো তথ্য এমন লেনদেন থামিয়ে দিতে পারে। একটি বাজারে পুরোনো সেচপাম্পের অর্ধেক ভালো: মালিকের কাছে দাম ৮০, ক্রেতার কাছে ১০০। বাকি অর্ধেক ত্রুটিপূর্ণ: মালিকের কাছে ৩০, ক্রেতার কাছে ৪০। ক্রেতা পার্থক্য ধরতে না পারলে বড়জোর গড় দাম ৭০ দেবেন। তখন ভালো পাম্পের মালিক আর বেচবেন না। শুধু খারাপ পাম্পই বিক্রি হবে, আর প্রতিটি ভালো পাম্পে ২০-এর লাভ হাতছাড়া হবে।",
+       "en": "Hidden facts can stop such deals. Half of the used pumps in a market are sound: the owner values one at 80 and a buyer at 100. The other half are faulty: 30 to the owner, 40 to a buyer. A buyer who cannot tell them apart will pay at most the average, 70. Owners of sound pumps then refuse to sell. Only faulty pumps trade, and a gain of 20 on every sound pump is lost."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বিমার বাজার ব্যর্থ হলে রাষ্ট্র কি এগিয়ে আসবে? এক পক্ষ বলে, লুকানো তথ্যের কারণেই বেসরকারি বিমা মেলে না। অন্য পক্ষের জবাব, গোপন তথ্য সরকারি কর্মকর্তারাও জানেন না।",
+       "en": "Should the state step in when insurance markets fail? One side points to hidden information as the reason private cover is missing. The other answers that officials do not know the hidden facts either."
+      },
+      {
+       "bn": "তথ্য যত খোলা, তত ভালো? আগাম সতর্কতা প্রাণ বাঁচায়। কিন্তু কার ঝুঁকি কতটা, তা জানা হয়ে গেলে সেই ঝুঁকি আর ভাগ করা যায় না। স্বাস্থ্যবিমায়ও একই চিন্তা আছে।",
+       "en": "Is more openness always better? Early warning saves lives, yet once a risk is known for each person it can no longer be shared. Health insurance raises the same worry."
+      },
+      {
+       "bn": "অসম তথ্যের বাজার নিয়ে কাজের জন্য জর্জ অ্যাকারলফ, মাইকেল স্পেন্স ও জোসেফ স্টিগলিটজ ২০০১ সালে নোবেল পুরস্কার পান।",
+       "en": "The 2001 Nobel Prize went to George Akerlof, Michael Spence and Joseph Stiglitz for work on markets with unequal information."
+      }
+     ],
+     "src": {
+      "t": "Nobel Prize, 2001 economic sciences, popular information",
+      "u": "https://www.nobelprize.org/prizes/economic-sciences/2001/popular-information/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ক্ষতিপূরণ এমন কিছুর সঙ্গে বাঁধুন যা দুই পক্ষই দেখতে পায়, যেমন বৃষ্টি বা পানির উচ্চতা।",
+       "en": "Tie payouts to something both sides can see, such as rainfall or water level."
+      },
+      {
+       "bn": "মৌসুম শুরুর আগেই বিমা বিক্রি করুন, যখন কারও হাতে অন্যের চেয়ে ভালো খবর নেই।",
+       "en": "Sell cover before the season starts and before anyone has better news than others."
+      },
+      {
+       "bn": "ঝুঁকি ভাগ করুন এক অঞ্চলের সঙ্গে আরেক অঞ্চলের, কারণ একই বন্যা সব প্রতিবেশীকে একসঙ্গে আঘাত করে।",
+       "en": "Share risk across regions, since one flood strikes all neighbours at once."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে এ ধরনের বিমা পরীক্ষা করে দেখা হয়েছে। জাপানের ২০ লাখ ডলারের অনুদানে এশীয় উন্নয়ন ব্যাংকের একটি পাইলট প্রকল্প শুরু হয় ২০১৩ সালে। তাতে ফসলের ক্ষতিপূরণ বাঁধা ছিল আবহাওয়া সূচকের সঙ্গে। রাজশাহীতে প্রায় ৫,৩০০ কৃষক অংশ নেন।",
+       "en": "Bangladesh has tried insurance of this kind. An Asian Development Bank pilot, financed by a Japanese grant of $2 million and begun in 2013, linked crop payouts to a weather index. In Rajshahi nearly 5,300 farmers took part."
+      },
+      {
+       "bn": "আমার মতে, লুকানো তথ্যের সমস্যার ভালো উত্তর হলো সূচক। কারণ কৃষক বৃষ্টি বদলাতে পারেন না, আর মাঠে পরিদর্শকও পাঠাতে হয় না। তবে আরেকটি ফাঁক থাকে: আবহাওয়া কেন্দ্রের হিসাবে মৌসুম স্বাভাবিক, অথচ কৃষকের ফসল নষ্ট। সরকারি কর্মসূচি বড় করার আগে এমনটা কতবার ঘটে, তা যাচাই করা উচিত।",
+       "en": "In my view, an index answers the hidden-information problem well, because no farmer can change the rain and no inspector must visit the field. It leaves another gap: a farmer may lose the crop while the weather station records a normal season. A public scheme should test how often that happens before it expands."
+      }
+     ],
+     "src": {
+      "t": "Asian Development Bank, weather index-based crop insurance pilot",
+      "u": "https://www.adb.org/multimedia/jfpr-2022/stories/pilot-project-on-weather-index-based-crop-insurance/"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Nobel Prize (2001) Prize in Economic Sciences: popular information on Akerlof, Spence and Stiglitz, nobelprize.org.",
+       "en": "The Nobel Prize (2001) Prize in Economic Sciences: popular information on Akerlof, Spence and Stiglitz, nobelprize.org."
+      },
+      {
+       "bn": "The Nobel Prize (1972) Prize in Economic Sciences: press release on John Hicks and Kenneth Arrow, nobelprize.org.",
+       "en": "The Nobel Prize (1972) Prize in Economic Sciences: press release on John Hicks and Kenneth Arrow, nobelprize.org."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অবস্থানির্ভর পণ্য",
+      "en": "state-contingent good"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট ঘটনা ঘটলেই যে পণ্য পাওয়া যায়।",
+      "en": "A good delivered only if a named event happens."
+     }
+    },
+    {
+     "term": {
+      "bn": "পূর্ণাঙ্গ বাজার",
+      "en": "complete markets"
+     },
+     "meaning": {
+      "bn": "সম্ভাব্য প্রতিটি অবস্থায় প্রতিটি পণ্যের বাজার আছে।",
+      "en": "A market exists for every good in every possible event."
+     }
+    },
+    {
+     "term": {
+      "bn": "অসম তথ্য",
+      "en": "asymmetric information"
+     },
+     "meaning": {
+      "bn": "লেনদেনের এক পক্ষ যা জানে, অন্য পক্ষ তা জানে না।",
+      "en": "One side of a deal knows something the other does not."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রতিকূল নির্বাচন",
+      "en": "adverse selection"
+     },
+     "meaning": {
+      "bn": "খারাপ ঝুঁকি বা পণ্যের চাপে ভালোগুলো বাজার ছেড়ে চলে যায়।",
+      "en": "Bad risks or goods drive good ones out of a market."
+     }
+    }
+   ],
+   "related": [
+    "x-resource",
+    "x-agri",
+    "x-climate",
+    "x-welfare"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 6, pp. 119–142. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "externalities-taxes-and-bargaining",
+   "type": "topic",
+   "title": {
+    "bn": "বাহ্যিক প্রভাব: কর, ভর্তুকি ও দর-কষাকষি",
+    "en": "Externalities: taxes, subsidies and bargaining"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "143–159",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "একজনের কাজ যখন বাজারের বাইরে দিয়ে সরাসরি আরেকজনের ওপর প্রভাব ফেলে, তাকে বলে বাহ্যিক প্রভাব (externality)। ইটভাটার ধোঁয়া কোনো কেনাবেচা বা চুক্তি ছাড়াই প্রতিবেশীর ফুসফুসে পৌঁছায়। সস্তা প্রতিদ্বন্দ্বীর কারণে যে দোকানির ব্যবসা নষ্ট হয়, তাঁরও ক্ষতি হয়। কিন্তু সেই ক্ষতি আসে দামের মাধ্যমে, তাই এই অর্থে তা বাহ্যিক প্রভাব নয় (পৃ. ১৪৩)।",
+       "en": "An externality is a direct effect of one person's action on another that does not pass through a market. Smoke from a kiln reaches a neighbour's lungs without any sale or contract. A shopkeeper who is ruined by a cheaper rival also suffers, but that loss comes through prices, so it is not an externality in this sense (p. 143)."
+      },
+      {
+       "bn": "বাহ্যিক প্রভাব কল্যাণের দুই উপপাদ্যই ভেঙে দেয়। বাজারে ভারসাম্য এলেও তা আর প্যারেটো কাম্য না-ও হতে পারে, কারণ ভাটার মালিক শুধু নিজের লাভ-খরচ মেলান। আগেভাগে নগদ হস্তান্তর করেও এর সমাধান হয় না, কারণ দামটাই এখানে ভুল (পৃ. ১৪৮–১৫৫)।",
+       "en": "Externalities break both welfare theorems. A market in balance may no longer be Pareto optimal, because the kiln owner compares only private gains and costs. Cash transfers beforehand do not repair this, since the price itself is wrong (pp. 148–155)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "পুরোনো সমাধান হলো দামটাই ঠিক করা। যে অন্যের ক্ষতি করে, সে বাড়তি ক্ষতির সমান কর দেবে। যে অন্যের উপকার করে, সে বাড়তি উপকারের সমান ভর্তুকি পাবে। অর্থনীতিবিদ এ. সি. পিগুর নামে এগুলোকে বলা হয় পিগুভীয় কর ও ভর্তুকি (Pigouvian taxes and subsidies) (পৃ. ১৫২–১৫৬)। এগুলো চালু হলে ব্যক্তির খরচ আর সমাজের খরচ মিলে যায়, বাজারের পক্ষের পুরোনো যুক্তিও আবার খাটে।",
+       "en": "The classic repair is to correct the price. Someone who harms others pays a tax equal to the extra harm; someone who helps others gets a subsidy equal to the extra benefit. These are called Pigouvian taxes and subsidies, after the economist A. C. Pigou (pp. 152–156). Once they are in place, private and social costs agree and the usual argument for markets works again."
+      },
+      {
+       "bn": "দ্বিতীয় সমাধান দর-কষাকষি। রোনাল্ড কোস দেখান, অধিকার যদি স্পষ্ট থাকে আর আলাপে খরচ কম হয়, তবে দুই পক্ষ নিজেরাই চুক্তি করে অপচয় দূর করতে পারে। অধিকার কার, তার ওপর নির্ভর করে কে কাকে টাকা দেবে।",
+       "en": "The second repair is bargaining. Ronald Coase pointed out that if rights are clear and talking is cheap, the two sides can strike a deal that removes the waste. Who holds the right decides who pays whom."
+      },
+      {
+       "bn": "ভালো পার্শ্বপ্রভাবের বেলায়ও একই মনোযোগ দরকার। যে পরিবার সন্তানদের টিকা দেয়, সে পুরো পাড়াকে সুরক্ষা দেয়। মৌচাষি আশপাশের বাগানের উপকার করেন। নিজের হাতে ছেড়ে দিলে মানুষ এসব কাজ দরকারের চেয়ে কম করে, কারণ অন্যের উপকারটা হিসাবে ধরে না। ভর্তুকি দিলে সেই উপকারও তাদের সিদ্ধান্তের মধ্যে চলে আসে।",
+       "en": "Good side effects need the same care. A family that vaccinates its children protects the whole street, and a beekeeper helps nearby orchards. Left alone, people do too little of such things, because they do not count the benefit to others. A subsidy brings that benefit into their decision."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক, হাজার টাকায়। একটি ইটভাটা মৌসুমে সর্বোচ্চ পাঁচ দফা ইট পোড়াতে পারে। পরপর প্রতি দফায় লাভ ৫০, ৪০, ৩০, ২০ ও ১০। প্রতি দফায় আশপাশের বাগান ও স্বাস্থ্যের ক্ষতি ২৫।",
+       "en": "The figures are invented, in thousand taka. A brick kiln can fire up to five batches a season. Its profit on each batch is 50, 40, 30, 20 and 10 in turn. Each batch does 25 of damage to nearby orchards and health."
+      },
+      {
+       "bn": "কেউ কিছু না বললে মালিক পাঁচ দফাই পোড়াবেন। লাভ ১৫০, ক্ষতি ১২৫, সমাজের নিট লাভ ২৫। প্রতি দফায় ২৫ কর বসালে শেষ দুই দফা আর লাভজনক থাকে না। মালিক তিন দফা পোড়াবেন। করের আগে লাভ ১২০, ক্ষতি ৭৫, সমাজের নিট লাভ ৪৫। মালিকের হাতে থাকে ৪৫, রাজকোষ পায় ৭৫। সেই টাকায় বাকি ক্ষতির ক্ষতিপূরণ দেওয়া যায়।",
+       "en": "Left alone, the owner fires all five. Profit is 150, damage is 125, and society gains 25. A tax of 25 a batch makes the last two batches unprofitable. The owner fires three. Profit before tax is 120, damage is 75, and society gains 45. The owner keeps 45 and the treasury receives 75, which can pay for the harm that remains."
+      },
+      {
+       "bn": "দর-কষাকষির বেলায় ধরা যাক, পোড়ানোর অধিকার মালিকের। শেষ দুই দফায় লাভ ৩০, প্রতিবেশীদের ক্ষতি ৫০। এই দুই অঙ্কের মাঝামাঝি টাকা পেলে মালিক থেমে যাবেন। দফার সংখ্যা আবারও তিন, কিন্তু এবার টাকা দেয় ভুক্তভোগীরা।",
+       "en": "With bargaining, suppose the owner has the right to fire. The last two batches earn 30 and cost the neighbours 50. Any payment between those sums persuades the owner to stop. The number of batches is again three, but now the victims pay."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "কর, না দর-কষাকষি? দুই প্রতিবেশীর মধ্যে আলাপ চলে। কিন্তু একই বাতাসে হাজারো মানুষ শ্বাস নিলে তা চলে না। একত্র হওয়া, ক্ষতি প্রমাণ করা আর চুক্তি মানানো, সবকিছুতেই খরচ। ১৯৯১ সালে কোসের নোবেল পুরস্কারের ঘোষণায় ঠিক এই লেনদেন খরচের (transaction costs) ওপরই জোর দেওয়া হয়।",
+       "en": "Tax or bargain? Bargaining suits two neighbours. It fails when thousands breathe the same air, because meeting, proving harm and enforcing a deal all cost money. Coase's 1991 Nobel Prize citation stressed exactly these transaction costs."
+      },
+      {
+       "bn": "সঠিক করের হার কি জানা সম্ভব? নিয়ন্ত্রককে ক্ষতির একটি অঙ্ক ধরতে হয়। আইএমএফের একটি সহজপাঠ বলছে, এই মাপ কঠিন, তাই সরকার করের পাশাপাশি নিয়ম ও সীমাও ব্যবহার করে।",
+       "en": "Can the right tax be known? A regulator must put a figure on harm. An IMF primer notes that such measurement is hard, and that governments often use rules and limits as well as taxes."
+      },
+      {
+       "bn": "বোঝা কার ঘাড়ে পড়বে, সেটি আলাদা প্রশ্ন। দূষণকারী জ্বালানির ওপর কর দক্ষ হতে পারে, তবু তার চাপ গরিব পরিবারের ওপর বেশি পড়তে পারে। তাই আদায় করা টাকার একটি অংশ অনেক সময় তাদের সুরক্ষায় খরচ করা হয়।",
+       "en": "Who bears the burden is a separate question. A tax on dirty fuel may be efficient and still weigh most on poor families, so the money raised is often used to protect them."
+      }
+     ],
+     "src": {
+      "t": "IMF, Finance and Development, 'Externalities: Prices Do Not Capture All Costs'",
+      "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কর বসান ক্ষতির ওপরেই, যেমন ধোঁয়া। ভবনের আকারের মতো দুর্বল বিকল্পের ওপর নয়।",
+       "en": "Charge for the harm itself, such as smoke, and not for a loose stand-in, such as the size of a building."
+      },
+      {
+       "bn": "আগে অধিকার স্পষ্ট করুন। অধিকার ঝাপসা হলে দর-কষাকষিও আটকায়, মামলাও আটকায়।",
+       "en": "Set clear rights first. Unclear rights block both bargaining and court action."
+      },
+      {
+       "bn": "আদায় করা টাকা কোথায় যাবে, তা খোলাখুলি ঠিক করুন। কারণ ক্ষতিগ্রস্তরা নিজে থেকেই সে টাকা পান না।",
+       "en": "Decide openly how the revenue will be used, because the people harmed do not receive it by default."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "ঝুঁকিটা বিশাল। ২০২৪ সালের মার্চে প্রকাশিত বিশ্বব্যাংকের এক গবেষণায় বলা হয়, দূষণ ও সংশ্লিষ্ট পরিবেশগত ঝুঁকিতে বাংলাদেশে বছরে ২,৭২,০০০-এর বেশি মানুষ অকালে মারা যান। ২০১৯ সালে এর ক্ষতি ছিল জিডিপির ১৭.৬ শতাংশের সমান। এসব মৃত্যুর প্রায় ৫৫ শতাংশের কারণ দূষিত বাতাস।",
+       "en": "The stakes are large. A World Bank study released in March 2024 linked pollution and related environmental risks to over 272,000 early deaths a year in Bangladesh, at a cost equal to 17.6% of GDP in 2019. Dirty air caused nearly 55% of those deaths."
+      },
+      {
+       "bn": "২০২৩ সালে চালু হওয়া একাধিক গাড়ির বার্ষিক সারচার্জ দেখায়, এমন মাশুল আদায় সম্ভব। তবে আমার মতে, এটি পিগুভীয় করের দূরসম্পর্কের আত্মীয়মাত্র। এটি বসে দ্বিতীয় গাড়ির মালিকানার ওপর, ভাটা বা পুরোনো বাসের ধোঁয়ার ওপর নয়। মাপা নিঃসরণের সঙ্গে বাঁধা মাশুল লক্ষ্যের আরও কাছে যেত।",
+       "en": "A yearly surcharge on a family's second and later cars, introduced in 2023, shows that a charge is possible. In my view it is only a distant relative of a Pigouvian tax: it falls on owning a second car, and not on the smoke from a kiln or an old bus. A charge tied to measured emissions would come closer."
+      }
+     ],
+     "src": {
+      "t": "World Bank, press release, 28 March 2024",
+      "u": "https://www.worldbank.org/en/news/press-release/2024/03/28/addressing-environmental-pollution-is-critical-for-bangladesh-s-growth-and-development"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Helbling, T., 'Externalities: Prices Do Not Capture All Costs', Finance and Development: Back to Basics, International Monetary Fund.",
+       "en": "Helbling, T., 'Externalities: Prices Do Not Capture All Costs', Finance and Development: Back to Basics, International Monetary Fund."
+      },
+      {
+       "bn": "The Nobel Prize (1991) Prize in Economic Sciences: press release on Ronald Coase, nobelprize.org.",
+       "en": "The Nobel Prize (1991) Prize in Economic Sciences: press release on Ronald Coase, nobelprize.org."
+      },
+      {
+       "bn": "International Energy Agency, policies database: Bangladesh environmental surcharge on multiple cars (Finance Act 2023), iea.org.",
+       "en": "International Energy Agency, policies database: Bangladesh environmental surcharge on multiple cars (Finance Act 2023), iea.org."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "বাহ্যিক প্রভাব",
+      "en": "externality"
+     },
+     "meaning": {
+      "bn": "অন্যের ওপর এমন সরাসরি প্রভাব, যা কোনো দামে ধরা পড়ে না।",
+      "en": "A direct effect on others that no price reflects."
+     }
+    },
+    {
+     "term": {
+      "bn": "পিগুভীয় কর",
+      "en": "Pigouvian tax"
+     },
+     "meaning": {
+      "bn": "কোনো কাজে অন্যের যে বাড়তি ক্ষতি হয়, তার সমান কর।",
+      "en": "A tax equal to the extra harm an action does to others."
+     }
+    },
+    {
+     "term": {
+      "bn": "লেনদেন খরচ",
+      "en": "transaction costs"
+     },
+     "meaning": {
+      "bn": "পক্ষ খোঁজা, চুক্তি করা আর তা মানানোর খরচ।",
+      "en": "The cost of finding partners, agreeing and enforcing a deal."
+     }
+    },
+    {
+     "term": {
+      "bn": "সামাজিক খরচ",
+      "en": "social cost"
+     },
+     "meaning": {
+      "bn": "ব্যক্তিগত খরচ আর অন্যের ক্ষতির যোগফল।",
+      "en": "Private cost plus the harm done to others."
+     }
+    }
+   ],
+   "related": [
+    "t-ext",
+    "x-env",
+    "x-climate",
+    "x-health"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 7, pp. 143–159. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "public-goods-and-how-to-pay-for-them",
+   "type": "topic",
+   "title": {
+    "bn": "গণদ্রব্য এবং তার খরচ মেটানোর উপায়",
+    "en": "Public goods and how to pay for them"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "161–193",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "গণদ্রব্য (public good) সবাই একসঙ্গে ব্যবহার করে। একটি পরিবার রাস্তার বাতি বা বেড়িবাঁধের সুবিধা নিলে প্রতিবেশীর ভাগে কম পড়ে না। বইটি এই একসঙ্গে ব্যবহারকেই গণদ্রব্যের মূল বৈশিষ্ট্য ধরে (পৃ. ১৬১–১৬২)।",
+       "en": "A public good is used by everyone at once. One family's use of a street light or an embankment takes nothing away from its neighbour. The book makes this shared use, which it calls nonexclusive, the defining feature (pp. 161–162)."
+      },
+      {
+       "bn": "কতটা তৈরি করা উচিত? ব্যক্তিগত পণ্যে প্রত্যেক ক্রেতা নিজের সুবিধা দামের সঙ্গে মেলান। গণদ্রব্যে সব ব্যবহারকারীর সুবিধা যোগ করতে হয়। আর এক একক পেতে সবাই মিলে যা দিতে রাজি, তা যখন সেই এককের খরচের সমান, তখনই পরিমাণ ঠিক। এর নাম স্যামুয়েলসন শর্ত (Samuelson condition) (পৃ. ১৬৪–১৬৬)।",
+       "en": "How much should be provided? For a private good, each buyer compares their own benefit with the price. For a public good, the benefits must be added over all users. Provision is right when the sum of what everyone would give for one more unit equals the cost of that unit. This is the Samuelson condition (pp. 164–166)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ব্যক্তির হাতে ছেড়ে দিলে জোগান কম হয়, কারণ প্রত্যেকে আশা করে অন্যরা টাকা দেবে। একে বলে বিনা খরচে সুবিধা নেওয়া (free riding)। তাই কর লাগে। অধ্যায়টি কর ঠিক করার কয়েকটি পথ তুলনা করে (পৃ. ১৬৭–১৮৮)।",
+       "en": "Private buying gives too little, because each person hopes that others will pay. That is free riding. So taxes are needed, and the chapter compares several ways to set them (pp. 167–188)."
+      },
+      {
+       "bn": "লিন্ডাল ভাগ (Lindahl shares): প্রত্যেকে নিজের সুবিধা অনুযায়ী ভাগ দেয়, ফলে পরিমাণ নিয়ে সবাই একমত হয়। ন্যায্য ও দক্ষ, কিন্তু মানুষ নিজের চাহিদা কমিয়ে বলতে চায়।",
+       "en": "Lindahl shares: each person pays a share that matches their own benefit, so all agree on the amount. It is fair and efficient, but it tempts people to understate what they want."
+      },
+      {
+       "bn": "নির্দিষ্ট ভাগ ও ভোট: করের ভাগ আগেই ঠিক থাকে, পরিমাণ ঠিক করে সংখ্যাগরিষ্ঠ। মাঝের ভোটারই সিদ্ধান্ত গড়ে দেন। পদ্ধতিটি সহজ, তবে পরিমাণ সাধারণত দক্ষ হয় না (পৃ. ১৭৪–১৭৬)।",
+       "en": "Fixed shares with a vote: tax shares are set in advance and the majority chooses the amount. The middle voter decides. It is simple, but the amount is usually not the efficient one (pp. 174–176)."
+      },
+      {
+       "bn": "চাহিদা-প্রকাশক কর (demand-revealing tax): প্রত্যেকে নির্দিষ্ট ভাগ দেয়, সঙ্গে নিজের জানানো চাহিদার কারণে অন্যদের যে ক্ষতি হয়, তা-ও। তখন সত্য বলাই সবচেয়ে লাভজনক (পৃ. ১৭৬–১৮৩)।",
+       "en": "Demand-revealing tax: each person pays a set share, plus any loss their stated wish imposes on others. Telling the truth becomes the best policy (pp. 176–183)."
+      },
+      {
+       "bn": "গ্রোভস ও লেডইয়ার্ড আরেকটি ব্যবস্থার প্রস্তাব দেন। অন্যরা যা চেয়েছে, তার সঙ্গে প্রত্যেকে কতটা যোগ বা বাদ দিতে চায়, সেটাই জানায়। সবাই একে অন্যের উত্তর দেখে স্থির একটি অবস্থায় পৌঁছালে বাজেটও মেলে, পরিমাণও ঠিক হয়। তবে বইটি সতর্ক করে, কয়েকজন জোট বাঁধলে ব্যবস্থাটি ভেঙে যেতে পারে (পৃ. ১৮৪–১৮৮)।",
+       "en": "Groves and Ledyard proposed a further scheme, in which each person states how much they would add to or take from what others ask for. It balances the budget and reaches the right amount, provided that people settle into a stable pattern of replies. The book warns that groups acting together could upset it (pp. 184–188)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সব সংখ্যা কাল্পনিক, লাখ টাকায়। তিনটি গ্রাম মিলে বাঁধ দেবে। প্রতি কিলোমিটারে খরচ ৯। প্রথম, দ্বিতীয়, তৃতীয় ও চতুর্থ কিলোমিটারের মূল্য ক গ্রামের কাছে ৬, ৫, ৩, ১; খ গ্রামের কাছে ৫, ৪, ৩, ১; গ গ্রামের কাছে ৩, ২, ১, ০।",
+       "en": "All figures are invented, in lakh taka. Three villages may raise an embankment. Each kilometre costs 9. The first, second, third and fourth kilometres are worth 6, 5, 3, 1 to village A, 5, 4, 3, 1 to village B and 3, 2, 1, 0 to village C."
+      },
+      {
+       "bn": "একা কোনো গ্রামই বাঁধ দেবে না, কারণ কারও কাছেই এক কিলোমিটারের মূল্য ৯ নয়। একসঙ্গে মূল্য দাঁড়ায় ১৪, ১১, ৭ ও ২। প্রথম দুই কিলোমিটারের মূল্য খরচের চেয়ে বেশি, তৃতীয়টির নয়। তাই দুই কিলোমিটারই ঠিক: মূল্য ২৫, খরচ ১৮, লাভ ৭।",
+       "en": "No village would build alone, since none values a kilometre at 9. Together the values are 14, 11, 7 and 2. The first two kilometres are worth more than they cost and the third is not. So they should build two: value 25, cost 18, gain 7."
+      },
+      {
+       "bn": "এবার সত্য বলানোর করটি দেখি। একটি প্রকল্পের খরচ ১৮, ভাগ সমান, প্রত্যেকের ৬। তিন গ্রামের কাছে এর মূল্য ১৪, ৫ ও ১। মোট ২০, খরচের চেয়ে বেশি, তাই প্রকল্প হবে। ক-কে বাদ দিলে অন্য দুই গ্রামের মোট ক্ষতি ৬, তাই ক বাড়তি ৬ দেবে। তারপরও ক-এর লাভ ২। মিথ্যা বলে এর চেয়ে ভালো কিছু পাওয়া যায় না।",
+       "en": "Now test the truth-telling tax on a single project that costs 18, shared equally at 6 each. The villages value it at 14, 5 and 1. The total, 20, exceeds the cost, so it goes ahead. Without A, the others would lose 6 between them, so A pays an extra 6. A still gains 2, and no false report could improve that."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "কোনো পদ্ধতিই সব দিতে পারে না। সত্য উত্তর, সঠিক পরিমাণ আর পুরোপুরি মেলানো বাজেট, তিনটি একসঙ্গে পাওয়া যায় না (পৃ. ১৮৩)। উদাহরণের বাড়তি ৬ সোজাসুজি ফেরত দিলে সত্য বলার কারণও আর থাকে না।",
+       "en": "No scheme does everything. Truthful answers, the right amount and a budget that balances exactly cannot all be had together (p. 183). The extra 6 in the example cannot simply be handed back, or the incentive to be honest disappears."
+      },
+      {
+       "bn": "মানুষ কি আসলেই এত স্বার্থপর? পরীক্ষাগারের গবেষণায় দেখা যায়, মানুষ আদর্শ পরিমাণের চেয়ে কম দেয়, তবে নিছক স্বার্থের হিসাবের চেয়ে বেশি। তাই আস্থা ও স্থানীয় রীতিরও জায়গা আছে।",
+       "en": "Are people really so selfish? In laboratory studies, people give less than the ideal amount but more than pure self-interest predicts. That leaves room for trust and local custom."
+      },
+      {
+       "bn": "বাস্তবের অনেক সেবা কেবল আংশিক গণদ্রব্য। ভিড় না হওয়া পর্যন্ত রাস্তা সবাই অনায়াসে ব্যবহার করে, আবার পার্কের ফটকে টিকিট রাখা যায়। এমন ক্ষেত্রে মাশুল নেওয়া যুক্তিসংগত হতে পারে, যদিও তাতে কিছু মানুষ বাদ পড়ে যায়।",
+       "en": "Many real services are only partly public. A road is shared freely until it is crowded, and a park can charge at the gate. In such cases a fee may be sensible, although it keeps some people out."
+      }
+     ],
+     "src": {
+      "t": "Stanford Encyclopedia of Philosophy, 'Public Goods'",
+      "u": "https://plato.stanford.edu/entries/public-goods/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "খরচের সঙ্গে মেলানোর আগে সব ব্যবহারকারীর সুবিধা যোগ করুন।",
+       "en": "Add up benefits over all users before comparing them with cost."
+      },
+      {
+       "bn": "উত্তরে নিজের বিল বাড়লে মানুষ চাহিদা কমিয়ে বলবে, না বাড়লে বাড়িয়ে বলবে।",
+       "en": "Expect understatement when an answer raises the person's own bill, and overstatement when it does not."
+      },
+      {
+       "bn": "গণদ্রব্য রাষ্ট্রকেই বানাতে হবে এমন নয়, তবে খরচ ভাগ করার ব্যবস্থা লাগবে।",
+       "en": "A public good need not be produced by the state; it needs shared finance."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "পরিষ্কার বাতাস পুরো শহরের জন্য একটি গণদ্রব্য। বিশ্বব্যাংকের ২০২৪ সালের গবেষণা বলছে, কিছু পরিবেশগত ব্যবস্থা নিলে বাংলাদেশে বছরে ১,৩৩,০০০-এর বেশি অকালমৃত্যু ঠেকানো যেতে পারে। কোনো পরিবার যত মূল্যই দিক, একা এই ফল কিনতে পারে না।",
+       "en": "Cleaner air is a public good for a whole city. The World Bank's 2024 study estimated that a set of environmental measures could prevent over 133,000 early deaths a year in Bangladesh. No household can buy that result alone, however much it values it."
+      },
+      {
+       "bn": "আমার মতে, ওপরের উদাহরণ স্থানীয় বাঁধ ও নালার বেলায়ও খাটে। খরচ কে দেবে তা না বলে ইউনিয়ন বা ওয়ার্ডের কাছে চাহিদা জানতে চাইলে লম্বা তালিকা আসবে। প্রতিটি বিকল্পের পাশে করের ভাগ লিখে দিলে উত্তর আরও সৎ হবে।",
+       "en": "In my view, the example above fits local embankments and drains too. Asking a union or ward what it wants without saying who pays will bring long lists. Stating the tax share beside each option would bring more honest answers."
+      }
+     ],
+     "src": {
+      "t": "World Bank, press release, 28 March 2024",
+      "u": "https://www.worldbank.org/en/news/press-release/2024/03/28/addressing-environmental-pollution-is-critical-for-bangladesh-s-growth-and-development"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Reiss, J., 'Public Goods', Stanford Encyclopedia of Philosophy (first published 2021).",
+       "en": "Reiss, J., 'Public Goods', Stanford Encyclopedia of Philosophy (first published 2021)."
+      },
+      {
+       "bn": "The Nobel Prize (2007) Prize in Economic Sciences: popular information on Hurwicz, Maskin and Myerson, nobelprize.org.",
+       "en": "The Nobel Prize (2007) Prize in Economic Sciences: popular information on Hurwicz, Maskin and Myerson, nobelprize.org."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "গণদ্রব্য",
+      "en": "public good"
+     },
+     "meaning": {
+      "bn": "যা অনেকে একসঙ্গে ব্যবহার করলেও ফুরায় না।",
+      "en": "A good that many people use at once without using it up."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিনা খরচে সুবিধা নেওয়া",
+      "en": "free riding"
+     },
+     "meaning": {
+      "bn": "অন্যের টাকায় চলা যৌথ সুবিধা ভোগ করা।",
+      "en": "Enjoying a shared good while leaving others to pay."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্যামুয়েলসন শর্ত",
+      "en": "Samuelson condition"
+     },
+     "meaning": {
+      "bn": "আর এক এককের জন্য সবার মোট ইচ্ছামূল্য তার খরচের সমান।",
+      "en": "Total willingness to pay for one more unit equals its cost."
+     }
+    },
+    {
+     "term": {
+      "bn": "চাহিদা-প্রকাশক কর",
+      "en": "demand-revealing tax"
+     },
+     "meaning": {
+      "bn": "যে করে সত্য বলাই সবচেয়ে লাভজনক।",
+      "en": "A tax that makes honesty the best choice."
+     }
+    }
+   ],
+   "related": [
+    "t-ext",
+    "x-public",
+    "t-fis",
+    "t-adas"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 8, pp. 161–193. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "compensation-tests-and-cost-benefit-analysis",
+   "type": "topic",
+   "title": {
+    "bn": "ক্ষতিপূরণের পরীক্ষা এবং ব্যয়-সুবিধা বিশ্লেষণ",
+    "en": "Compensation tests and cost-benefit analysis"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "195–216",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্রায় প্রতিটি সরকারি প্রকল্পে কেউ লাভবান হন, কেউ ক্ষতিগ্রস্ত। প্যারেটোর নিয়ম শুধু সেই পরিবর্তনই মেনে নেয়, যাতে কারও ক্ষতি নেই। তাই বাস্তবে এর বলার মতো কথা খুব কম। লেখকেরা সোজাসুজি বলেন, এই মানদণ্ড ব্যবহারের সুযোগ কদাচিৎ মেলে (পৃ. ১৯৯)।",
+       "en": "Almost every public project helps some people and hurts others. The Pareto rule approves a change only when nobody loses, so it rarely has anything to say. The authors are blunt: \"The Pareto criterion can rarely be used\" (p. 199)."
+      },
+      {
+       "bn": "অর্থনীতিবিদেরা তাই তুলনামূলক নরম একটি নিয়ম খুঁজলেন। লাভবানেরা যদি ক্ষতিগ্রস্তদের পুরো ক্ষতি পুষিয়ে দিয়েও এগিয়ে থাকতে পারেন, তবে পরিবর্তনটি ক্যালডর পরীক্ষায় (Kaldor test) পাস করে। টাকাটা আসলেই দিতে হবে, এমন নয়। বেশির ভাগ ব্যয়-সুবিধা বিশ্লেষণ (cost-benefit analysis) এই ধারণার ওপর দাঁড়িয়ে: লাভ যোগ করো, ক্ষতি বাদ দাও, ফল ধনাত্মক হলে অনুমোদন দাও (পৃ. ১৯৯–২১০)।",
+       "en": "Economists therefore tried a weaker rule. A change passes the Kaldor test if the winners could pay the losers in full and still come out ahead. The payment need not be made. Most cost-benefit analysis rests on this idea: add the gains, subtract the losses, and approve if the total is positive (pp. 199–210)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "অধ্যায়টিতে তিনটি পরীক্ষা আছে, প্রতিটি আগেরটির দুর্বলতা সারানোর চেষ্টা।",
+       "en": "Three tests appear in the chapter, each meant to repair the one before."
+      },
+      {
+       "bn": "ক্যালডর পরীক্ষা জানতে চায়, লাভবানেরা ক্ষতি পোষাতে পারতেন কি না। এটি নিজেরই উল্টো কথা বলতে পারে। একটি প্রকল্প পাস করল, আবার তৈরি হওয়ার পর সেটি ভেঙে ফেলার প্রস্তাবও পাস করতে পারে। লেখকদের রসিকতা, পরামর্শটা দাঁড়ায় এমন: রাস্তা বানাও, আবার বানিয়োও না (পৃ. ২০১)।",
+       "en": "The Kaldor test asks whether winners could compensate losers. It can contradict itself. A project may pass, and once it is built, undoing it may pass as well. The authors sum up the advice as \"Build the road — but also, don't build it\" (p. 201)."
+      },
+      {
+       "bn": "সিটভস্কি পরীক্ষা (Scitovsky test) পরিবর্তন মানে শুধু তখনই, যখন তা পাস করে কিন্তু উল্টোটা করে না (পৃ. ২০১–২০২)।",
+       "en": "The Scitovsky test accepts a change only if it passes and the reverse does not (pp. 201–202)."
+      },
+      {
+       "bn": "স্যামুয়েলসন পরীক্ষা (Samuelson test) আরও কড়া। আয়ের সম্ভাব্য সব রকম ভাগেই নতুন অবস্থা ভালো হতে হবে। এতে স্ববিরোধ নেই, কিন্তু বাস্তবের বেশির ভাগ প্রশ্নেরই উত্তর মেলে না (পৃ. ২০২–২০৪)।",
+       "en": "The Samuelson test is stricter still. It asks that the new situation be better for every possible sharing of income. It is consistent, but it leaves most real choices undecided (pp. 202–204)."
+      },
+      {
+       "bn": "বাস্তবে লাভ মাপা হয় টাকায়: পরিবর্তনটির জন্য মানুষ কত দিতে রাজি, কিংবা কত পেলে তা ছাড়তে রাজি। দুটি অঙ্ক সাধারণত এক হয় না (পৃ. ২০৬–২১০)। একটি কারণ, প্রথমটি আয়ের সীমায় বাঁধা।",
+       "en": "In practice gains are measured in money: what people would pay for a change, or what they would accept to do without it. The two sums usually differ (pp. 206–210). One reason is that the first is limited by income."
+      },
+      {
+       "bn": "প্রতিটি আয়ের স্তরে বাড়তি এক টাকার মূল্য একই থাকলে এসব সমস্যা মিলিয়ে যায়। তখন টাকার মাপগুলো একমত হয়, পরীক্ষাগুলোও আর নিজের উল্টো কথা বলে না (পৃ. ২১০–২১৩)। ছোট একটি পায়ে চলার সেতুর বেলায় এমন ধরে নেওয়া চলতে পারে। কিন্তু যে প্রকল্প মানুষের পুরো জীবিকা বদলে দেয়, সেখানে তা সন্দেহজনক।",
+       "en": "These problems fade when an extra taka is worth the same to a person at every income level. Then the money measures agree and the tests stop contradicting themselves (pp. 210–213). That assumption may do for a small footbridge. It is doubtful for a project that changes whole livelihoods."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক, লাখ টাকায়। একটি বাইপাস হলে যাত্রীদের বছরে ৩০ মূল্যের সময় বাঁচবে। পুরোনো রাস্তার দোকানগুলোর বছরে ক্ষতি হবে ২০। নিট লাভ ১০, তাই বাইপাসটি ক্যালডর পরীক্ষায় পাস করে।",
+       "en": "The figures are invented, in lakh taka. A bypass would save travellers time worth 30 a year. Shops on the old road would lose 20 a year. The net gain is 10, so the bypass passes the Kaldor test."
+      },
+      {
+       "bn": "যাত্রীরা যদি টোলের মাধ্যমে দোকানিদের সত্যিই ২৫ দেন, তবে যাত্রীদের লাভ ৫, দোকানিদেরও লাভ ৫। তখন সবাই আগের চেয়ে ভালো থাকেন, প্যারেটোর নিয়মও সায় দেয়।",
+       "en": "If travellers actually paid the shops 25 through a toll, travellers would gain 5 and shops would gain 5. Everyone would then be better off, and the Pareto rule would approve too."
+      },
+      {
+       "bn": "কিছু না দিলে ক্ষতিটা দোকানিদের ঘাড়েই থাকে। ধরা যাক, তাঁরা দরিদ্র এবং তাঁদের কাছে এক টাকার গুরুত্ব দ্বিগুণ। তখন ক্ষতি দাঁড়ায় ৪০, ফল ঋণাত্মক ১০। গুরুত্ব ১.৫ ধরলে ফল ঠিক শূন্য। সিদ্ধান্ত নির্ভর করছে এই গুরুত্বের ওপর, তাই তা খোলাখুলি বলা উচিত।",
+       "en": "If nothing is paid, the shops carry the loss. Suppose the shopkeepers are poor and a taka counts double for them. The loss becomes 40 and the balance is minus 10. With a weight of 1.5 the result is exactly zero. The decision rests on that weight, so it should be stated openly."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ক্ষতিপূরণ দেওয়া সম্ভব, এটুকুই কি যথেষ্ট? সমর্থকেরা বলেন, অনেক প্রকল্প মিলিয়ে লাভ-ক্ষতি সমান হয়ে আসে, বাকিটা কর দিয়ে ঠিক করা যায়। সমালোচকদের জবাব, একই গরিব মানুষ বারবার ক্ষতিগ্রস্ত হতে পারেন।",
+       "en": "Is possible compensation enough? Supporters say that over many projects gains and losses even out, and that taxes can correct what remains. Critics answer that the same poor groups may lose again and again."
+      },
+      {
+       "bn": "আয় অনুযায়ী গুরুত্ব দেওয়া কি উচিত? ওইসিডির এক পর্যালোচনা বলছে, প্রচলিত বিশ্লেষণে ন্যায্যতার প্রশ্ন সাধারণত বাদ পড়ে, আর গুরুত্ব বসিয়ে তা আনা যায়। কত গুরুত্ব, সেটি রাজনৈতিক বিচার।",
+       "en": "Should results be weighted by income? An OECD review notes that standard analysis usually leaves fairness out, and that weights can be used to bring it in. Choosing the weight is a political judgement."
+      },
+      {
+       "bn": "তৃতীয় বিতর্ক, টাকা দিয়ে আদৌ কী মাপা যায়। নদীর ধারের দৃশ্য বা গ্রামের কবরস্থানের কোনো বাজারদর নেই। এর জন্য একটি অঙ্ক বসিয়ে দিলে তা বাস্তবের চেয়ে বেশি নিশ্চিত মনে হতে পারে।",
+       "en": "A third dispute concerns what money can measure at all. A riverside view or a village graveyard has no market price, and a figure invented for it may look more certain than it is."
+      }
+     ],
+     "src": {
+      "t": "OECD (2018), Cost-Benefit Analysis and the Environment, chapter 11",
+      "u": "https://www.oecd.org/en/publications/cost-benefit-analysis-and-the-environment_9789264085169-en/full-report/component-17.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "নিট ফলের পাশে কারা লাভবান আর কারা ক্ষতিগ্রস্ত, তার তালিকা দিন।",
+       "en": "List winners and losers by name beside the net total."
+      },
+      {
+       "bn": "ক্ষতিগ্রস্তদের চেনা গেলে তাঁদের টাকা দেওয়ার পরিকল্পনা করুন এবং তা প্রকল্পের খরচে ধরুন।",
+       "en": "When losers can be identified, plan to pay them and cost that into the project."
+      },
+      {
+       "bn": "আয়ের গুরুত্ব বদলালে ফল কীভাবে বদলায়, তা দেখান।",
+       "en": "Show how the result changes when the income weight changes."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে এই প্রশ্ন সবচেয়ে বড় হয়ে ওঠে জমি নিয়ে। স্থাবর সম্পত্তি অধিগ্রহণ ও হুকুমদখল আইন, ২০১৭-তে ক্ষতিপূরণ ঠিক করার সময় কী কী বিবেচনা করতে হবে, সে বিষয়ে একটি ধারা আছে। ক্যালডর পরীক্ষা শুধু জানতে চায়, টাকা দেওয়া সম্ভব কি না। আইনটি চায় সত্যিকারের পরিশোধ।",
+       "en": "Land is where this matters most in Bangladesh. The Acquisition and Requisition of Immovable Property Act 2017 has a section on what must be considered when compensation is set. The law therefore asks for payment that is real, and goes beyond the Kaldor test, which asks only whether payment would be possible."
+      },
+      {
+       "bn": "আমার মতে, প্রকল্পের নথিতে জমির মালিক ছাড়িয়ে আরও দূর পর্যন্ত ক্ষতির হিসাব থাকা উচিত। বর্গাচাষি, চায়ের দোকানি বা নতুন সেতুর কারণে যাত্রী হারানো মাঝির হয়তো অধিগ্রহণ হওয়ার মতো কিছুই নেই। এমন ক্ষতিগ্রস্তদের ছোট একটি সারণি থাকলে বোঝা যাবে, ভালো মোট ফলের আড়ালে খারাপ কিছু লুকিয়ে আছে কি না।",
+       "en": "In my view, project papers should follow the losses past the landowner. A sharecropper, a tea stall or a boatman who loses trade to a new bridge may own nothing that is acquired. A short table of such losers would show whether a good total hides a bad outcome."
+      }
+     ],
+     "src": {
+      "t": "Laws of Bangladesh, Acquisition and Requisition of Immovable Property Act 2017",
+      "u": "https://bdlaws.minlaw.gov.bd/act-details-1220.html"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "OECD (2018) Cost-Benefit Analysis and the Environment: Further Developments and Policy Use, chapter 11, Paris: OECD Publishing.",
+       "en": "OECD (2018) Cost-Benefit Analysis and the Environment: Further Developments and Policy Use, chapter 11, Paris: OECD Publishing."
+      },
+      {
+       "bn": "Fleurbaey, M., 'Economics and Economic Justice', Stanford Encyclopedia of Philosophy (first published 2004, revised 2026).",
+       "en": "Fleurbaey, M., 'Economics and Economic Justice', Stanford Encyclopedia of Philosophy (first published 2004, revised 2026)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ক্যালডর পরীক্ষা",
+      "en": "Kaldor test"
+     },
+     "meaning": {
+      "bn": "লাভবানেরা ক্ষতি পুরো পুষিয়েও এগিয়ে থাকতে পারতেন।",
+      "en": "Winners could pay losers in full and still gain."
+     }
+    },
+    {
+     "term": {
+      "bn": "পরিশোধের ইচ্ছামূল্য",
+      "en": "willingness to pay"
+     },
+     "meaning": {
+      "bn": "কোনো পরিবর্তনের জন্য একজন সর্বোচ্চ যা দিতে রাজি।",
+      "en": "The most a person would give up for a change."
+     }
+    },
+    {
+     "term": {
+      "bn": "বণ্টনভিত্তিক গুরুত্ব",
+      "en": "distributional weight"
+     },
+     "meaning": {
+      "bn": "যে সংখ্যা কোনো কোনো গোষ্ঠীর এক টাকাকে বেশি গুরুত্ব দেয়।",
+      "en": "A number that makes a taka count more for some groups."
+     }
+    },
+    {
+     "term": {
+      "bn": "ভোক্তার উদ্বৃত্ত",
+      "en": "consumer's surplus"
+     },
+     "meaning": {
+      "bn": "ক্রেতা যা দিতে রাজি ছিলেন আর যা দিলেন, তার ব্যবধান।",
+      "en": "What buyers would have paid, less what they do pay."
+     }
+    }
+   ],
+   "related": [
+    "x-transport",
+    "t-ppf",
+    "x-posnorm",
+    "x-public"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 9, pp. 195–216. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "fairness-envy-and-the-rawls-criterion",
+   "type": "topic",
+   "title": {
+    "bn": "ন্যায্যতা: ঈর্ষাহীন বণ্টন ও রলসের মানদণ্ড",
+    "en": "Fairness: no envy and the Rawls criterion"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "217–227",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ভাগাভাগি নিয়ে দক্ষতা কিছুই বলে না। একজনের হাতে প্রায় সবকিছু থাকলেও তা প্যারেটো কাম্য হতে পারে। সবাইকে হুবহু সমান দেওয়ার দাবি না তুলেও ন্যায্যতার কথা বলার দুটি পথ দেখায় দশম অধ্যায়।",
+       "en": "Efficiency is silent about sharing. A division in which one person has nearly everything can be Pareto optimal. Chapter 10 looks at two ways to speak about fairness without simply demanding equal amounts."
+      },
+      {
+       "bn": "প্রথমটি ঈর্ষার অনুপস্থিতি (no envy)। ধারণাটি ডানকান ফলির সঙ্গে যুক্ত। কেউ যদি নিজের ভাগের বদলে অন্যের ভাগ নিতে না চায়, তবে বণ্টনটি ন্যায্য। কার হাতে কী আছে তাতে অনেক তফাত থাকতে পারে, শুধু কেউ বদলাতে না চাইলেই হলো (পৃ. ২১৭–২১৯)।",
+       "en": "The first is the absence of envy, an idea linked to Duncan Foley. A division is fair if nobody would rather have another person's bundle than their own. People may hold very different things, as long as each is content not to swap (pp. 217–219)."
+      },
+      {
+       "bn": "দ্বিতীয়টি এসেছে জন রলসের কাছ থেকে। ভাবুন, সমাজের নিয়ম বেছে নিতে হচ্ছে অজ্ঞতার পর্দার (veil of ignorance) আড়াল থেকে। আপনি ধনী হবেন না গরিব, সুস্থ না অসুস্থ, কিছুই জানেন না। রলসের যুক্তি, মানুষ তখন সবচেয়ে খারাপ অবস্থার কথা ভেবে সাবধান হবে। তারা এমন নিয়ম বাছবে, যাতে সবচেয়ে পিছিয়ে থাকা মানুষটি সবচেয়ে ভালো থাকে (পৃ. ২২১–২২২)।",
+       "en": "The second comes from John Rawls. Imagine choosing the rules of society behind a veil of ignorance, not knowing whether you will be rich or poor, healthy or ill. Rawls argued that people would then guard against the worst case and pick the rules under which the least well-off do best (pp. 221–222)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ঈর্ষাহীনতা আর দক্ষতা একসঙ্গে থাকতে পারে। সবাইকে একই জিনিস সমান ভাগে দিয়ে শুরু করুন, তারপর একই দামে কেনাবেচা করতে দিন। ফল হবে দক্ষ। ঈর্ষাও থাকবে না, কারণ একজন যা কিনেছে, অন্যজনেরও তা কেনার সামর্থ্য ছিল (পৃ. ২১৯)।",
+       "en": "No envy and efficiency can live together. Give everyone the same starting bundle and let them trade at common prices. The result is efficient. It is also free of envy, because each person could have afforded anything that another person bought (p. 219)."
+      },
+      {
+       "bn": "সম্পর্কটি ভঙ্গুর। ন্যায্য কিন্তু অসমান অবস্থা থেকে কেনাবেচা শুরু হলে স্বেচ্ছার বিনিময়ও নতুন ঈর্ষা জন্ম দিতে পারে (পৃ. ২২০–২২১)।",
+       "en": "The link is fragile. If trade starts from a fair but unequal position, voluntary swaps can create envy that was not there before (pp. 220–221)."
+      },
+      {
+       "bn": "রলসের নিয়ম ফল বিচার করে শুধু সবচেয়ে নিচের মান দেখে। এর জন্য মানুষে মানুষে তুলনা করা যায় এমন মান লাগে। প্রথম অধ্যায় যতটা মেনে নেয়, এ দাবি তার চেয়ে বড়।",
+       "en": "The Rawls rule ranks outcomes by looking only at the lowest score. It needs scores that can be compared across people, which is a stronger demand than Chapter 1 allows."
+      },
+      {
+       "bn": "মেধায় পার্থক্য থাকলে দুটি ধারণাই একই সীমায় ধাক্কা খায়। ফল সমান করতে দক্ষ মানুষের ওপর কর বসালে তাঁরা কাজ কমিয়ে দিতে পারেন। তখন ভাগ করার মতো জিনিসই কমে যায় (পৃ. ২২৬)। তাই ন্যায্যতার নিয়ম ঠিক করার সময় মানুষের কাজের আগ্রহের কথাও ভাবতে হয়।",
+       "en": "Both ideas meet the same limit when talent differs. Taxing skilled people to equalise results may lead them to work less, and then there is less to share (p. 226)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। দুই বোন উত্তরাধিকারে পেলেন ১০ বস্তা চাল আর ১০ বস্তা পেঁয়াজ। মিনার কাছে এক বস্তা চালের মান ২, এক বস্তা পেঁয়াজের ১। রিনার কাছে ঠিক উল্টো।",
+       "en": "The figures are invented. Two sisters inherit 10 sacks of rice and 10 sacks of onions. Mina scores a sack of rice at 2 and a sack of onions at 1. Rina's scores are the reverse."
+      },
+      {
+       "bn": "৫ আর ৫ বস্তা করে সমান ভাগে প্রত্যেকের মান ১৫। বিনিময় করে মিনা সব চাল আর রিনা সব পেঁয়াজ নিলে প্রত্যেকের ২০। কারও ঈর্ষা নেই, কারণ অন্যের ভাগ নিজের কাছে মাত্র ১০। ভাগ সমান নয়, অথচ দুজনেই আগের চেয়ে ভালো আছেন।",
+       "en": "Equal shares of 5 and 5 give each sister 15. If they trade so that Mina has all the rice and Rina all the onions, each scores 20. Neither envies the other, since the other's share would be worth only 10 to her. Unequal shares turn out to be better for both."
+      },
+      {
+       "bn": "এবার তিনটি নীতি তুলনা করি, গরিব, মধ্যবিত্ত ও ধনী গোষ্ঠীর জীবনমানের নম্বর দিয়ে। P নীতিতে ৪০, ৬০, ১০০। Q নীতিতে ৫০, ৫৫, ৭৫। R নীতিতে ৫২, ৫২, ৫৪। যোগফলের নিয়ম বাছবে P, কারণ তার মোট ২০০, অন্য দুটির ১৮০ ও ১৫৮। রলসের নিয়ম বাছবে R। Q-এর তুলনায় এতে মোট ২২ নম্বর ছাড়তে হয়, গরিবতম গোষ্ঠীর মান ২ বাড়ানোর জন্য।",
+       "en": "Now compare three policies by the living-standard scores of a poor, a middle and a rich group. Policy P gives 40, 60, 100. Policy Q gives 50, 55, 75. Policy R gives 52, 52, 54. A rule that adds scores picks P, with 200 against 180 and 158. The Rawls rule picks R. It gives up 22 points in total, compared with Q, to lift the poorest by 2."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "রলসের নিয়ম কি বেশি সাবধানী? শুধু সবচেয়ে পিছিয়ে থাকা মানুষকে দেখলে কী মূল্য দিতে হয়, উদাহরণটি তা দেখায়। সমর্থকদের জবাব, গরিবতমরা নিজের অবস্থান বেছে নেননি, তাই তাঁদের দাবি আগে।",
+       "en": "Is the Rawls rule too cautious? The example shows the cost of attending only to the worst-off. Defenders answer that the poorest did not choose their place, so their claim comes first."
+      },
+      {
+       "bn": "রলস নিজে নীতিটি দিয়েছিলেন সমাজের মূল প্রতিষ্ঠানগুলোর জন্য, সমান স্বাধীনতা ও ন্যায্য সুযোগের পাশাপাশি। একটিমাত্র প্রকল্পে নম্বর দিতে এটি ব্যবহার করলে টেনে লম্বা করা হয়।",
+       "en": "Rawls himself meant his principle for the basic institutions of a society, alongside equal liberties and fair opportunity. Using it to score one project stretches it."
+      },
+      {
+       "bn": "ঈর্ষা কি ঠিক মাপকাঠি? এটি প্রয়োজনকে হিসাবে নেয় না। একজন প্রতিবন্ধী মানুষ কারও ভাগ না চাইলেও তাঁর বেশি দরকার হতে পারে।",
+       "en": "Is envy the right test? It ignores need. A disabled person may envy no one's bundle and still require more."
+      }
+     ],
+     "src": {
+      "t": "Stanford Encyclopedia of Philosophy, 'Original Position'",
+      "u": "https://plato.stanford.edu/entries/original-position/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শেষে সমান পরিমাণের চেয়ে সমান সুযোগ দিয়ে শুরু করে স্বাধীন পছন্দের সুযোগ দেওয়া অনেক সময় বেশি ন্যায্য।",
+       "en": "Equal starting chances followed by free choice is often fairer than equal final amounts."
+      },
+      {
+       "bn": "সবচেয়ে নিচের গোষ্ঠীর কী হলো, গড়ের বাইরে তা আলাদা করে জানান।",
+       "en": "Report what happens to the lowest group separately from the average."
+      },
+      {
+       "bn": "নীতিটি ন্যায্যতার কোন ধারণা মানছে তা বলুন। কারণ ধারণা বদলালে পছন্দের নীতিও বদলায়।",
+       "en": "State which idea of fairness a policy uses, because different ideas pick different policies."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সরকারি জরিপে আয়বৈষম্য বাড়ছে। খানা আয়-ব্যয় জরিপের চূড়ান্ত প্রতিবেদন অনুযায়ী জিনি সূচক ২০১০ সালে ছিল ০.৪৫৮, ২০১৬ সালে ০.৪৮২ আর ২০২২ সালে ০.৪৯৯। ২০২২ সালে গ্রামে তা ছিল ০.৪৪৬, শহরে ০.৫৩৯।",
+       "en": "Income inequality has been rising in official surveys. The Gini index was 0.458 in 2010, 0.482 in 2016 and 0.499 in 2022, according to the final report of the household survey. In 2022 it was 0.446 in rural areas and 0.539 in towns."
+      },
+      {
+       "bn": "আমার মতে, জিনি সূচক যা বলে না, রলসের প্রশ্ন তা যোগ করে: সবচেয়ে গরিব দশ ভাগের এক ভাগ মানুষের প্রকৃত আয় বাড়ল, না কমল? বাজেট বক্তৃতায় প্রতিবছর শুধু এই একটি প্রশ্নের উত্তর থাকলেই ন্যায্যতার বিতর্ক আরও স্পষ্ট হতো।",
+       "en": "In my view, the Rawls question adds something that the Gini index leaves out: did the poorest tenth gain or lose in real terms? A budget speech that answered this one question each year would make the debate on fairness more concrete."
+      }
+     ],
+     "src": {
+      "t": "BSS, household income and expenditure survey 2022, 27 December 2023",
+      "u": "https://www.bssnews.net/news-flash/165275"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Freeman, S., 'Original Position', Stanford Encyclopedia of Philosophy (first published 2008, revised 2023).",
+       "en": "Freeman, S., 'Original Position', Stanford Encyclopedia of Philosophy (first published 2008, revised 2023)."
+      },
+      {
+       "bn": "Fleurbaey, M., 'Economics and Economic Justice', Stanford Encyclopedia of Philosophy (first published 2004, revised 2026).",
+       "en": "Fleurbaey, M., 'Economics and Economic Justice', Stanford Encyclopedia of Philosophy (first published 2004, revised 2026)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ঈর্ষাহীনতা",
+      "en": "no envy"
+     },
+     "meaning": {
+      "bn": "নিজের ভাগের চেয়ে অন্যের ভাগ কারও বেশি পছন্দ নয়।",
+      "en": "No one prefers another person's share to their own."
+     }
+    },
+    {
+     "term": {
+      "bn": "অজ্ঞতার পর্দা",
+      "en": "veil of ignorance"
+     },
+     "meaning": {
+      "bn": "সমাজে নিজের অবস্থান না জেনে নিয়ম বেছে নেওয়া।",
+      "en": "Choosing rules without knowing one's own place in society."
+     }
+    },
+    {
+     "term": {
+      "bn": "সর্বনিম্নের সর্বোচ্চকরণ",
+      "en": "maximin"
+     },
+     "meaning": {
+      "bn": "যে বিকল্পের সবচেয়ে খারাপ ফলটি সবচেয়ে ভালো, সেটি বাছা।",
+      "en": "Choose the option whose worst outcome is best."
+     }
+    },
+    {
+     "term": {
+      "bn": "জিনি সূচক",
+      "en": "Gini index"
+     },
+     "meaning": {
+      "bn": "বৈষম্যের মাপ: ০ মানে সবাই সমান, ১ মানে সব একজনের।",
+      "en": "A measure of inequality from 0 (equal) to 1 (one person has all)."
+     }
+    }
+   ],
+   "related": [
+    "t-gini",
+    "x-welfare",
+    "x-posnorm",
+    "x-gender"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 10, pp. 217–227. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "life-and-death-choices",
+   "type": "topic",
+   "title": {
+    "bn": "জীবন-মৃত্যুর সিদ্ধান্ত ও জনসংখ্যা",
+    "en": "Life-and-death choices and population"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "229–251",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "নিরাপদ রাস্তা, পরিষ্কার পানি, টিকা নিয়ে সরকার সিদ্ধান্ত নেয়, আর প্রতিটি সিদ্ধান্তে বদলে যায় মৃত্যুর সংখ্যা। এ বিষয়ে কোনো অঙ্ক বলতে না চাইলেই সমস্যা মেটে না। অঙ্কটা শুধু বাজেটের ভেতরে লুকিয়ে থাকে।",
+       "en": "Governments decide on safer roads, cleaner water and vaccines, and each choice changes how many people die. Refusing to put any figure on this does not avoid the problem. It only hides the figure inside the budget."
+      },
+      {
+       "bn": "একাদশ অধ্যায় শুরু হয় পুরোনো একটি পদ্ধতি দিয়ে, যাতে মানুষের মূল্য ধরা হয় হারানো আয় দিয়ে। এর নাম মানব পুঁজি পদ্ধতি (human capital approach)। বেঁচে থাকাকে মানুষ নিজে যে মূল্য দেয়, এতে তা বাদ পড়ে। যাঁদের বেতন নেই, তাঁদের মূল্যও দাঁড়ায় সামান্য (পৃ. ২৩০)।",
+       "en": "Chapter 11 begins with an older method that values a person by lost earnings, called the human capital approach. It ignores the worth that people place on being alive, and it treats those without wages as worth little (p. 230)."
+      },
+      {
+       "bn": "নতুন পদ্ধতি জানতে চায়, ঝুঁকি একটু কমাতে মানুষ কত দিতে রাজি। মৃত্যুর সম্ভাবনা সামান্য e পরিমাণ কমাতে কেউ যদি c টাকা দেয়, তবে মূল্য দাঁড়ায় c ভাগ e (পৃ. ২৩১)। একে সাধারণত বলা হয় পরিসংখ্যানগত জীবনের মূল্য (value of a statistical life)। এটি বহু মানুষের ভাগ করে নেওয়া ছোট ঝুঁকির দাম, নির্দিষ্ট কোনো মানুষের দাম নয়।",
+       "en": "The newer method asks what people would pay for a small cut in risk. If someone gives up an amount c to reduce the chance of death by a small amount e, the implied value is c divided by e (p. 231). It is usually called the value of a statistical life. It is a price for small risks shared by many people. It is not the price of a named person."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "পরিশোধের ইচ্ছামূল্য জানা যায় জরিপ থেকে, কিংবা আচরণ দেখে, যেমন বিপজ্জনক কাজে বাড়তি মজুরি। পুরো জনগোষ্ঠীর মোট অঙ্ক এরপর নিরাপত্তা ব্যবস্থার খরচের সঙ্গে মেলানো হয়।",
+       "en": "Willingness to pay is gathered from surveys or from behaviour, such as extra wages for dangerous jobs. The total for a population is compared with the cost of the safety measure."
+      },
+      {
+       "bn": "সময় এখানে ঝামেলা বাধায়। ঘটনার আগে কে মারা যাবেন জানা নেই, প্রত্যেকের ঝুঁকি সামান্য। পরে তাঁদের নাম জানা যায়, তখন কোনো টাকাই যথেষ্ট মনে হয় না। জন ব্রুম দেখান, একই প্রকল্প আগে ভালো, পরে খারাপ মনে হতে পারে (পৃ. ২৩৪–২৩৬)। টাকার বদলে উপযোগ দিয়ে হিসাব করলে এই বিরোধ থাকে না (পৃ. ২৩৬–২৩৮)।",
+       "en": "Timing causes trouble. Before an event the victims are unknown and each person faces a tiny risk. Afterwards they have names, and no sum may seem enough. John Broome showed that a project can look good before and bad after (pp. 234–236). Working with utilities instead of money removes this clash (pp. 236–238)."
+      },
+      {
+       "bn": "কিছু নীতি বদলে দেয় ভবিষ্যতে মোট কত মানুষ জন্মাবে। তখন নিয়মগুলো একমত হয় না। একটি সব মানুষের ভালো থাকা যোগ করে, একটি গড় ধরে, আরেকটি নির্দিষ্ট একটি মানের ওপরে থাকলেই জীবনকে গোনে (পৃ. ২৩৮–২৪৩)।",
+       "en": "Some policies change how many people will ever live. Rules then disagree. One adds up all wellbeing, another takes the average, and a third counts a life only above a set level (pp. 238–243)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সব সংখ্যা কাল্পনিক। একটি জেলায় সড়ক ব্যবহার করেন ১,০০,০০০ মানুষ। ভালো পারাপারের ব্যবস্থা হলে বছরে মৃত্যুর ঝুঁকি ১,০০,০০০-এ ৫ থেকে কমে ১,০০,০০০-এ ৩ হবে, অর্থাৎ বছরে প্রায় ২টি প্রাণ বাঁচবে। জরিপে মানুষ জানালেন, এর জন্য প্রত্যেকে বছরে ৪০০ টাকা দিতে রাজি।",
+       "en": "All figures are invented. A district has 100,000 road users. Better crossings would cut the yearly risk of death from 5 in 100,000 to 3 in 100,000, so about 2 lives a year. In a survey, people would pay Tk 400 a year each for that change."
+      },
+      {
+       "bn": "সবাই মিলে দেবেন বছরে ৪ কোটি টাকা। ২টি প্রাণ দিয়ে ভাগ করলে প্রতিটি মৃত্যু ঠেকানোর মূল্য ২ কোটি টাকা। পারাপারের খরচ বছরে ৩ কোটি টাকা হলে সুবিধা খরচের চেয়ে ১ কোটি টাকা বেশি।",
+       "en": "Together they would pay Tk 4 crore a year. Divided by 2 lives, that is Tk 2 crore for each death avoided. If the crossings cost Tk 3 crore a year, benefits exceed costs by Tk 1 crore."
+      },
+      {
+       "bn": "জনসংখ্যার বেলায় তুলনা করুন এক কোটি মানুষ, প্রত্যেকের ভালো থাকার মান ৮, আর দুই কোটি মানুষ, প্রত্যেকের ৫। দশ লাখের হিসাবে মোট ৮০ ও ১০০, তাই যোগফল বড় দলটিকে বাছে। গড় বাছে ছোট দলটিকে। ৪-এর ওপরের অংশটুকু গুনলে মান দাঁড়ায় ৪০ ও ২০, আবার ছোট দলটিই জেতে।",
+       "en": "For population, compare ten million people with wellbeing of 8 each and twenty million with 5 each. In millions, the totals are 80 and 100, so the sum prefers the larger group. The average prefers the smaller. If only wellbeing above 4 counts, the scores are 40 and 20, and the smaller group wins again."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "গরিব মানুষ কম দিতে পারেন বলে তাঁদের নিরাপত্তার মূল্য কি কম হবে? যান্ত্রিকভাবে ব্যবহার করলে পদ্ধতিটি সেই ফলই দেয়। ৪,০০০-এর বেশি হিসাব নিয়ে ওইসিডির পর্যালোচনায় নিম্ন ও মধ্যম আয়ের দেশে গড় মূল্য প্রায় ১০ লাখ ডলার, ধনী দেশে ৭১ লাখ থেকে ৮৫ লাখ ডলার।",
+       "en": "Should poor people's safety count for less because they can pay less? The method gives that result if used mechanically. An OECD review of over 4,000 estimates put the average near $1 million in low- and middle-income countries, against $7.1 million to $8.5 million in richer ones."
+      },
+      {
+       "bn": "প্রতিটি জীবন কোনোরকমে বাঁচার মতো হলেই কি বেশি মানুষ মানে বেশি ভালো? ডেরেক পারফিট একে বলেছেন বিতৃষ্ণাকর সিদ্ধান্ত (repugnant conclusion)। দার্শনিকেরা নানা জবাব দিয়েছেন, কোনোটিই সর্বসম্মত নয়।",
+       "en": "Is a bigger population always better if each life is just worth living? Derek Parfit called that the repugnant conclusion. Philosophers have offered many replies and none is widely accepted."
+      }
+     ],
+     "src": {
+      "t": "OECD, Mortality Risk Valuation in Policy Assessment, executive summary",
+      "u": "https://www.oecd.org/en/publications/mortality-risk-valuation-in-policy-assessment_76ca89a2-en/full-report/executive-summary_df02096b.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "জাতীয় প্রকল্পে সব নাগরিকের জন্য একই মূল্য ধরুন। নইলে ধনী জেলাগুলো এমনিতেই এগিয়ে থাকবে।",
+       "en": "Use one value for all citizens in national projects, so that rich districts do not win by default."
+      },
+      {
+       "bn": "প্রাণরক্ষা আর টাকার হিসাব একসঙ্গে মেলানোর আগে আলাদা করে দেখান।",
+       "en": "Report lives saved and money separately before joining them."
+      },
+      {
+       "bn": "প্রতিটি মৃত্যু ঠেকানোর খরচ মন্ত্রণালয়ভেদে তুলনা করুন। বড় ফারাক থাকলে একই টাকায় আরও প্রাণ বাঁচানো সম্ভব।",
+       "en": "Compare cost per death avoided across ministries. Large gaps mean that lives could be saved with the same money."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৪ সালের মার্চে বিশ্বব্যাংক জানায়, দূষণ ও সংশ্লিষ্ট পরিবেশগত ঝুঁকিতে বাংলাদেশে বছরে ২,৭২,০০০-এর বেশি মানুষ অকালে মারা যান। পর্যালোচনা করা ব্যবস্থাগুলো নিলে এর মধ্যে ১,৩৩,০০০-এর বেশি মৃত্যু ঠেকানো যেতে পারে।",
+       "en": "The World Bank reported in March 2024 that pollution and related environmental risks cause over 272,000 early deaths a year in Bangladesh, and that measures it reviewed could prevent over 133,000 of them."
+      },
+      {
+       "bn": "আমার মতে, সবার আগে দরকার মৃত্যুঝুঁকি কমানোর একটি প্রকাশিত জাতীয় মূল্য, যা খোলাখুলি ঠিক হবে এবং সব মন্ত্রণালয় ব্যবহার করবে। অঙ্কটি ঠিক কত, তার চেয়ে জরুরি হলো রাস্তা, পানি ও পরিষ্কার বাতাসের বেলায় একই অঙ্ক ব্যবহার করা। বিদেশি অঙ্ক নিলে আয়ের পার্থক্য সাবধানে সমন্বয় করতে হবে, যুক্তিও দেখাতে হবে।",
+       "en": "In my view, the first need is a published national value for a reduction in the risk of death, chosen openly and used by every ministry. The exact figure matters less than using the same one for roads, water and clean air. Foreign figures should be adjusted for income with care, and the reasoning shown."
+      }
+     ],
+     "src": {
+      "t": "World Bank, press release, 28 March 2024",
+      "u": "https://www.worldbank.org/en/news/press-release/2024/03/28/addressing-environmental-pollution-is-critical-for-bangladesh-s-growth-and-development"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "OECD, Mortality Risk Valuation in Policy Assessment, executive summary, Paris: OECD Publishing.",
+       "en": "OECD, Mortality Risk Valuation in Policy Assessment, executive summary, Paris: OECD Publishing."
+      },
+      {
+       "bn": "Arrhenius, G., Ryberg, J. and Tännsjö, T., 'The Repugnant Conclusion', Stanford Encyclopedia of Philosophy (first published 2006, revised 2017).",
+       "en": "Arrhenius, G., Ryberg, J. and Tännsjö, T., 'The Repugnant Conclusion', Stanford Encyclopedia of Philosophy (first published 2006, revised 2017)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "পরিসংখ্যানগত জীবনের মূল্য",
+      "en": "value of a statistical life"
+     },
+     "meaning": {
+      "bn": "একটি সম্ভাব্য মৃত্যু ঠেকাতে একদল মানুষ মিলে যা দিতে রাজি।",
+      "en": "What a group would pay to avoid one expected death."
+     }
+    },
+    {
+     "term": {
+      "bn": "মানব পুঁজি পদ্ধতি",
+      "en": "human capital approach"
+     },
+     "meaning": {
+      "bn": "হারানো আয় দিয়ে জীবনের মূল্য ধরা।",
+      "en": "Valuing a life by the earnings lost."
+     }
+    },
+    {
+     "term": {
+      "bn": "আগে ও পরের বিচার",
+      "en": "ex-ante and ex-post"
+     },
+     "meaning": {
+      "bn": "ফল জানার আগে বিচার, আর জানার পরে বিচার।",
+      "en": "Judging before the outcome is known, and after."
+     }
+    },
+    {
+     "term": {
+      "bn": "সংকট-মান",
+      "en": "critical level"
+     },
+     "meaning": {
+      "bn": "ভালো থাকার যে মানের ওপরে বাড়তি একটি জীবন মোট ফল বাড়ায়।",
+      "en": "Wellbeing above which an added life improves the total."
+     }
+    }
+   ],
+   "related": [
+    "x-health",
+    "x-env",
+    "x-transport",
+    "x-climate"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 11, pp. 229–251. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "majority-voting",
+   "type": "topic",
+   "title": {
+    "bn": "সংখ্যাগরিষ্ঠের ভোট: কখন কাজ করে, কখন ঘুরপাক খায়",
+    "en": "Majority voting: when it works and when it circles"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "253–274",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অনেকের মত থেকে একটি সিদ্ধান্তে পৌঁছানোর চেনা উপায় ভোট। সংখ্যাগরিষ্ঠের ভোটে (majority voting) ক-কে খ-এর চেয়ে বেশি মানুষ পছন্দ করলে ক জেতে। নিয়মটি সব ভোটারকে সমান চোখে দেখে, আর যেকোনো দুটি বিকল্পের মধ্যে সব সময় একটি উত্তর দেয় (পৃ. ২৫৪)।",
+       "en": "Voting is the usual way to turn many opinions into one decision. In majority voting, option A beats option B if more people prefer A. The rule treats voters equally and always gives an answer for any two options (p. 254)."
+      },
+      {
+       "bn": "ঝামেলা শুরু হয় তিনটি বিকল্প থাকলে। দলটি ক-কে খ-এর ওপরে, খ-কে গ-এর ওপরে, আবার গ-কে ক-এর ওপরে রাখতে পারে। মার্কি দ্য কন্দরসে ১৭৮৫ সালে এর বর্ণনা দেন। এমন চক্রে (voting cycle) এমন কোনো বিজয়ী নেই, যে সব প্রতিদ্বন্দ্বীর বিরুদ্ধে টেকে (পৃ. ২৫৫)।",
+       "en": "The trouble starts with three options. The group can prefer A to B, B to C, and still C to A. The Marquis de Condorcet described this in 1785. In such a cycle there is no winner that survives every challenge (p. 255)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মতগুলো এক সারিতে সাজানো গেলে শৃঙ্খলা ফিরে আসে। ধরা যাক, বিকল্পগুলো একটি রেখায় বসে, যেমন বাজেটের আকার। প্রত্যেক ভোটারের একটি প্রিয় বিন্দু আছে, আর তা থেকে যত দূরে যায়, পছন্দ তত কমে। একে বলে একশৃঙ্গ পছন্দ (single-peaked preferences)। ডানকান ব্ল্যাক ১৯৪০-এর দশকে এ নিয়ে কাজ করেন। তখন স্থির একজন বিজয়ী থাকে, আর ভোটারের সংখ্যা বিজোড় হলে দলের পছন্দক্রম পুরোপুরি সুশৃঙ্খল হয় (পৃ. ২৫৬–২৬১)।",
+       "en": "Order returns when opinions line up. If the options lie on one line, such as the size of a budget, and each voter has a favourite point and likes options less as they move away from it, preferences are single-peaked. Duncan Black studied this case in the 1940s. A stable winner then exists, and with an odd number of voters the group's ranking is fully orderly (pp. 256–261)."
+      },
+      {
+       "bn": "জেতে মাঝের ভোটারের প্রিয় বিকল্প, যাঁকে বলা হয় মধ্যমা ভোটার (median voter)। দলগুলো কেন মাঝামাঝি জায়গায় সরে আসে, এ থেকে তার একটি ব্যাখ্যা মেলে (পৃ. ২৬২–২৬৩)।",
+       "en": "The winner is the favourite of the middle voter, called the median voter. This helps to explain why parties drift towards the centre (pp. 262–263)."
+      },
+      {
+       "bn": "একসঙ্গে দুই বা তার বেশি বিষয় এলে এই স্থিরতা আর থাকে না। ম্যাককেলভি প্রমাণ করেন, স্থির বিজয়ী না থাকলে পরপর সংখ্যাগরিষ্ঠের ভোটে যেকোনো জায়গা থেকে যেকোনো জায়গায় যাওয়া যায়। তখন আসল ক্ষমতা থাকে তাঁর হাতে, যিনি ভোটের ক্রম ঠিক করেন (পৃ. ২৬৩–২৭০)।",
+       "en": "With two or more issues at once, the calm disappears. McKelvey proved that if no stable winner exists, a series of majority votes can lead from any starting point to any other. Whoever sets the order of votes then holds real power (pp. 263–270)."
+      },
+      {
+       "bn": "একটি ক্ষেত্রে ঝামেলা সব সময়ই হয়: নির্দিষ্ট একটি অঙ্ক তিনজনের মধ্যে ভাগ করা। যে ভাগই প্রস্তাব করা হোক, দুজন মিলে এমন আরেকটি ভাগে একমত হতে পারেন, যাতে দুজনেরই লাভ বেশি (পৃ. ২৫৫–২৫৬)।",
+       "en": "One more case always causes trouble: dividing a fixed sum among three people. Whatever split is proposed, two of them can agree on another that suits both better (pp. 255–256)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সব তথ্য কাল্পনিক। কমিটির তিন সদস্য রাস্তা, ক্লিনিক ও নালার ক্রম সাজালেন। প্রথমজনের ক্রম রাস্তা, ক্লিনিক, নালা। দ্বিতীয়জনের ক্লিনিক, নালা, রাস্তা। তৃতীয়জনের নালা, রাস্তা, ক্লিনিক।",
+       "en": "All figures are invented. Three committee members rank a road, a clinic and a drain. The first ranks them road, clinic, drain. The second ranks them clinic, drain, road. The third ranks them drain, road, clinic."
+      },
+      {
+       "bn": "রাস্তা ক্লিনিককে হারায় ২–১ ভোটে, ক্লিনিক নালাকে হারায় ২–১ ভোটে, নালা রাস্তাকে হারায় ২–১ ভোটে। সভাপতি আগে রাস্তা ও ক্লিনিকের ভোট নিয়ে বিজয়ীকে নালার সামনে দাঁড় করালে নালা হবে। আগে ক্লিনিক ও নালার ভোট নিলে রাস্তা হবে। মত একই, সিদ্ধান্ত ঠিক করছেন সভাপতি।",
+       "en": "The road beats the clinic by 2 to 1, the clinic beats the drain by 2 to 1, and the drain beats the road by 2 to 1. If the chair puts road against clinic first and the winner against the drain, the drain is built. If clinic meets drain first, the road is built. The opinions are the same and the chair decides."
+      },
+      {
+       "bn": "এবার পাঁচ সদস্য স্কুল মেরামতের বাজেট ঠিক করবেন। তাঁদের প্রিয় অঙ্ক ১০, ২০, ৩০, ৫০ ও ৯০ লাখ টাকা। ৩০ অন্য সব অঙ্ককে হারায়: ৪০-এর বিরুদ্ধে জেতে ৩–২ ভোটে। শেষ সদস্য ৯০-এর বদলে ২০০ চাইলেও ফল ৩০-ই থাকত, যদিও গড় ৪০ থেকে লাফিয়ে ৬২ হতো।",
+       "en": "Now five members choose a school repair budget. Their favourite sums are 10, 20, 30, 50 and 90 lakh taka. The sum of 30 beats any other: against 40 it wins by 3 to 2. If the last member wanted 200 instead of 90, the result would stay at 30, although the average would jump from 40 to 62."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বাস্তবে এমন চক্র কতটা দেখা যায়? লেখকেরা দাশগুপ্ত ও মাসকিনের কাজের কথা বলেন, যেখানে সংখ্যাগরিষ্ঠের নিয়মের ব্যর্থতাকে বিরল বলা হয়েছে। অন্যরা মনে করিয়ে দেন, চক্র ধরার মতো নথি খুব কম সভাই রাখে।",
+       "en": "How common are cycles in real life? The authors cite work by Dasgupta and Maskin that calls the failures of majority rule rare. Others point out that few assemblies keep the records needed to see a cycle."
+      },
+      {
+       "bn": "মাঝের ফলটি কি ভালো? এটি স্থির, কিন্তু কে কতটা জোরালোভাবে চায় তা দেখে না। গণদ্রব্যের দক্ষ পরিমাণের সঙ্গেও তা না মিলতে পারে (পৃ. ২৬২)।",
+       "en": "Is the median outcome good? It is stable, yet it ignores how strongly people feel. It also need not be the efficient amount of a public good (p. 262)."
+      },
+      {
+       "bn": "ভোটপদ্ধতি নিয়ে গবেষণার সিদ্ধান্ত, সব পরিস্থিতিতে সেরা এমন কোনো পদ্ধতি নেই। প্রতিটিই কোনো না কোনো যুক্তিসংগত পরীক্ষায় ফেল করে।",
+       "en": "Studies of voting methods conclude that no single method is best in every situation; each fails some reasonable test."
+      }
+     ],
+     "src": {
+      "t": "Stanford Encyclopedia of Philosophy, 'Voting Methods'",
+      "u": "https://plato.stanford.edu/entries/voting-methods/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "টাকার অঙ্কের মতো স্বাভাবিক মাপকাঠি থাকলে একবারে একটি প্রশ্নেই ভোট নিন।",
+       "en": "Vote on one question at a time when the question has a natural scale, such as an amount of money."
+      },
+      {
+       "bn": "ভোটের ক্রম সভার আগেই প্রকাশ করুন, কারণ ক্রমই ফল ঠিক করে দিতে পারে।",
+       "en": "Publish the order of votes before the meeting, since the order can decide the result."
+      },
+      {
+       "bn": "তিন বা তার বেশি বিকল্প কাছাকাছি হলে প্রতিটি জোড়ার তুলনা করুন এবং ভোটের সংখ্যা লিখে রাখুন।",
+       "en": "When three or more options are close, compare every pair and record the counts."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সংবিধান অনুযায়ী ৩০০ জন সংসদ সদস্য একক এলাকা থেকে সরাসরি ভোটে নির্বাচিত হন। নারীদের জন্য সংরক্ষিত ৫০টি আসন তাঁরা পূরণ করেন সংখ্যানুপাতিক প্রতিনিধিত্ব ও হস্তান্তরযোগ্য ভোটে। ১৯৭২ সালের নির্বাচন আদেশে প্রতিটি আসনে সবচেয়ে বেশি ভোট পাওয়া প্রার্থীকে নির্বাচিত ঘোষণা করা হয়।",
+       "en": "The Constitution provides for 300 members of Parliament elected directly from single constituencies, and 50 seats reserved for women that those members fill by proportional representation with a transferable vote. In each constituency, the 1972 election order declares the candidate with the highest number of votes elected."
+      },
+      {
+       "bn": "সবচেয়ে বেশি মানেই অর্ধেকের বেশি নয়। ধরা যাক, ১০০ ভোট ভাগ হলো ৪০, ৩৫ ও ২৫। শেষ দুজনের সমর্থকেরা প্রথমজনের চেয়ে একে অন্যের প্রার্থীকে বেশি মানতে পারেন। প্রথমজন ৪০ ভোটে জেতেন, অথচ দ্বিতীয়জনের সঙ্গে সরাসরি লড়লে ৬০–৪০ ভোটে হারতেন। আমার মতে, নির্বাচনী সংস্কারের আলোচনায় ভোট গোনার এই সমস্যাকে দলের আচরণের বড় প্রশ্ন থেকে আলাদা রাখা উচিত।",
+       "en": "The highest number need not be a majority. Suppose 100 voters split 40, 35 and 25, and supporters of the last two would each accept the other before the first. The first wins with 40, yet would lose 60 to 40 against the second alone. In my view, any discussion of electoral reform should separate this counting problem from the wider one of how parties behave."
+      }
+     ],
+     "src": {
+      "t": "Laws of Bangladesh, Constitution, Article 65",
+      "u": "https://bdlaws.minlaw.gov.bd/act-367/section-24619.html?lang=en"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Pacuit, E., 'Voting Methods', Stanford Encyclopedia of Philosophy (first published 2011, revised 2019).",
+       "en": "Pacuit, E., 'Voting Methods', Stanford Encyclopedia of Philosophy (first published 2011, revised 2019)."
+      },
+      {
+       "bn": "List, C., 'Social Choice Theory', Stanford Encyclopedia of Philosophy (first published 2013, revised 2022).",
+       "en": "List, C., 'Social Choice Theory', Stanford Encyclopedia of Philosophy (first published 2013, revised 2022)."
+      },
+      {
+       "bn": "Representation of the People Order 1972 (Bangladesh), Article 39, bdlaws.minlaw.gov.bd.",
+       "en": "Representation of the People Order 1972 (Bangladesh), Article 39, bdlaws.minlaw.gov.bd."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ভোটের চক্র",
+      "en": "voting cycle"
+     },
+     "meaning": {
+      "bn": "ক হারায় খ-কে, খ হারায় গ-কে, গ হারায় ক-কে।",
+      "en": "A beats B, B beats C and C beats A."
+     }
+    },
+    {
+     "term": {
+      "bn": "একশৃঙ্গ পছন্দ",
+      "en": "single-peaked preferences"
+     },
+     "meaning": {
+      "bn": "ভোটারের একটি প্রিয় বিন্দু থাকে, দূরে গেলে পছন্দ কমে।",
+      "en": "Each voter has one favourite point and likes options less further away."
+     }
+    },
+    {
+     "term": {
+      "bn": "মধ্যমা ভোটার",
+      "en": "median voter"
+     },
+     "meaning": {
+      "bn": "মাঝের ভোটার, যাঁর দুই পাশে সমান সংখ্যক ভোটার।",
+      "en": "The voter in the middle, with as many on each side."
+     }
+    },
+    {
+     "term": {
+      "bn": "আলোচ্যসূচির ক্ষমতা",
+      "en": "agenda power"
+     },
+     "meaning": {
+      "bn": "ভোটের ক্রম ঠিক করার মাধ্যমে পাওয়া প্রভাব।",
+      "en": "Influence that comes from choosing the order of votes."
+     }
+    }
+   ],
+   "related": [
+    "x-polecon",
+    "x-inst",
+    "t-budcycle",
+    "x-public"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 12, pp. 253–274. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "arrows-impossibility-theorem",
+   "type": "topic",
+   "title": {
+    "bn": "অ্যারোর অসম্ভবতা উপপাদ্য",
+    "en": "Arrow's impossibility theorem"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "275–297",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগরিষ্ঠের ভোট চক্রে ঘুরতে পারে। এর চেয়ে ভালো কোনো নিয়ম কি আছে? ১৯৫০ সালের দিকে কেনেথ অ্যারো একসঙ্গে সম্ভাব্য সব নিয়ম নিয়েই এই প্রশ্ন করেন। তিনি অল্প কয়েকটি সাদামাটা দাবি সাজিয়ে প্রমাণ করেন, কোনো নিয়মই সব কটি মেটাতে পারে না (পৃ. ২৭৫–২৮২)।",
+       "en": "Majority voting can go round in circles. Is there a better rule? Around 1950 Kenneth Arrow asked this about every possible rule at once. He listed a few modest demands and proved that no rule can meet them all (pp. 275–282)."
+      },
+      {
+       "bn": "এর মানে এই নয় যে গণতন্ত্র অর্থহীন। এর মানে, পছন্দক্রম মেলানোর প্রতিটি পদ্ধতিই যুক্তিসংগত কিছু না কিছু ছেড়ে দেয়। তাই পদ্ধতি বাছা মানে কোন দুর্বলতা মেনে নেব, তা বাছা।",
+       "en": "The result does not say that democracy is pointless. It says that every method of combining rankings gives up something reasonable, so the choice of method is a choice of which weakness to accept."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সহজ কথায় দাবিগুলো হলো (পৃ. ২৭৭–২৮০):",
+       "en": "The demands, in plain words, are these (pp. 277–280)."
+      },
+      {
+       "bn": "সুশৃঙ্খল ফল: দলের পছন্দক্রম সম্পূর্ণ হবে, কখনো চক্রে ঘুরবে না।",
+       "en": "An orderly result: the group's ranking is complete and never runs in a circle."
+      },
+      {
+       "bn": "সর্বজনীনতা (universality): মানুষের মত যেমনই হোক, নিয়মটি কাজ করবে।",
+       "en": "Universality: the rule works for whatever opinions people happen to hold."
+      },
+      {
+       "bn": "ঐকমত্যকে সম্মান: সবাই ক-কে খ-এর চেয়ে বেশি চাইলে দলও তা-ই চাইবে।",
+       "en": "Respect for agreement: if everyone prefers A to B, so does the group."
+      },
+      {
+       "bn": "একনায়ক নেই: একজনের ক্রমই সব সময় দলের ক্রম হয়ে যাবে না।",
+       "en": "No dictator: no single person's ranking always becomes the group's."
+      },
+      {
+       "bn": "স্বাধীনতা (independence of irrelevant alternatives): ক ও খ নিয়ে দলের মত নির্ভর করবে শুধু এ দুটিকে মানুষ কীভাবে সাজিয়েছে তার ওপর, তৃতীয় কোনো বিকল্পের ওপর নয়।",
+       "en": "Independence: the group's view of A against B depends only on how people rank those two, and not on a third option."
+      },
+      {
+       "bn": "অন্তত তিনটি বিকল্প থাকলে দাবিগুলো পরস্পরের বিরুদ্ধে যায়। প্রমাণটি দেখায়, এক জোড়া বিকল্পের ওপর কারও ক্ষমতা থাকলে তা ধাপে ধাপে সব জোড়ায় ছড়ায়, শেষে একজনই সব ঠিক করেন।",
+       "en": "With at least three options, these demands clash. The proof shows that power over one pair of options spreads step by step to all pairs, until one person decides everything."
+      },
+      {
+       "bn": "চেনা নিয়মগুলোর প্রতিটিই কোথাও না কোথাও আটকে যায়। সংখ্যাগরিষ্ঠের ভোট প্রথম দাবিটি ভাঙতে পারে। বোর্দা ১৭৮১ সালে যে ধরনের পয়েন্টের নিয়মের কথা বলেছিলেন, তা ভাঙে শেষ দাবিটি (পৃ. ২৭৯–২৮০)। আর সব সময় একজন কর্মকর্তার কথাই মানা হলে অন্য সব দাবি পূরণ হয়, শুধু একনায়ক না থাকার শর্তটি ছাড়া।",
+       "en": "Familiar rules each fail somewhere. Majority voting can break the first demand. Points rules, of the kind Borda proposed in 1781, break the last (pp. 279–280). A rule that always follows one official meets every demand except the ban on dictators."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "ঘটনাটি কাল্পনিক। পাঁচ বোর্ড সদস্য তিনটি প্রশিক্ষণ প্রস্তাব X, Y ও Z-এর ক্রম সাজাবেন। পয়েন্টের নিয়ম: প্রথম হলে ২, দ্বিতীয় হলে ১, তৃতীয় হলে ০।",
+       "en": "The case is invented. Five board members rank three training proposals, X, Y and Z. A points rule gives 2 for first place, 1 for second and 0 for third."
+      },
+      {
+       "bn": "তিন সদস্যের ক্রম X, Y, Z। দুই সদস্যের ক্রম Y, Z, X। পয়েন্ট হলো X-এর ৬, Y-এর ৭, Z-এর ২। জেতে Y।",
+       "en": "Three members rank X, Y, Z. Two members rank Y, Z, X. The points are 6 for X, 7 for Y and 2 for Z, so Y wins."
+      },
+      {
+       "bn": "এরপর শেষ দুজন Z-এর একটি দুর্বল প্রতিবেদন পড়ে তাকে সবার নিচে নামালেন: Y, X, Z। X আর Y নিয়ে তাঁদের মত বদলায়নি, অন্য কারও মতও নয়। অথচ এখন X-এর পয়েন্ট ৮, Y-এর আগের মতোই ৭। জেতে X। Z নিচে নামায় বদলে গেল X আর Y-এর লড়াই। অর্থাৎ পয়েন্টের নিয়ম স্বাধীনতার দাবি ভাঙে।",
+       "en": "Then the last two read a weak report on Z and move it to the bottom: Y, X, Z. Their view of X against Y has not changed, and nor has anyone else's. Yet X now has 8 points and Y still has 7, so X wins. The fall of Z changed the contest between X and Y. The points rule breaks the independence demand."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "কোন দাবিটি ছাড়া উচিত? প্রতিটি পথেরই দাম আছে (পৃ. ২৮৮–২৯১)। অনুমোদিত মতের পরিধি ছোট করলে সংখ্যাগরিষ্ঠের ভোট কাজ করে, তবে শুধু এক রেখায় সাজানো যায় এমন বিষয়ে। কম সুশৃঙ্খল ফল মেনে নিলে ভেটো ক্ষমতাওয়ালা ছোট দল গজায়। স্বাধীনতার দাবি ছাড়লে পয়েন্টের নিয়ম ফেরে, সঙ্গে ফেরে তার ইচ্ছেমতো ঠিক করা গুরুত্ব।",
+       "en": "Which demand should go? Each escape has a price (pp. 288–291). Limit the opinions allowed, and majority voting works, but only for matters that lie on one line. Accept a less orderly result, and a small group with a veto appears. Drop independence, and points rules return, together with their arbitrary weights."
+      },
+      {
+       "bn": "তথ্যই কি কম ছিল? অ্যারো শুধু পছন্দক্রম ব্যবহার করেছেন। অমর্ত্য সেনসহ অনেকে দেখিয়েছেন, কে কতটা ভালো আছেন তা-ও তুলনা করা গেলে যুক্তিসংগত নিয়ম পাওয়া সম্ভব।",
+       "en": "Was the information too thin? Arrow used rankings only. Amartya Sen and others showed that when we can also compare how well off people are, reasonable rules become possible."
+      },
+      {
+       "bn": "শুরুর দিকের কিছু সমালোচক বলেছিলেন, সমাজ কোনো ব্যক্তি নয়, তার সুশৃঙ্খল পছন্দক্রম থাকতেই হবে এমন নয়। লেখকেরা তবু আশাবাদী। তাঁরা নিজেদের আদর্শবাদী বলেন, সবকিছু অস্বীকার করার দলে নন (পৃ. ২৮৯)।",
+       "en": "Some early critics said that a society is not a person and need not have an orderly ranking at all. The authors stay hopeful: \"We wrote this book because we are idealists, not nihilists!\" (p. 289)."
+      }
+     ],
+     "src": {
+      "t": "Stanford Encyclopedia of Philosophy, 'Arrow's Theorem'",
+      "u": "https://plato.stanford.edu/entries/arrows-theorem/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোন নিয়মে কার লাভ তা জানার আগেই সিদ্ধান্তের নিয়ম ঠিক করুন।",
+       "en": "Choose the decision rule before anyone knows which rule favours whom."
+      },
+      {
+       "bn": "নম্বর দেওয়ার পদ্ধতিতে আগে বিকল্পের তালিকা চূড়ান্ত করুন, মাঝপথে যোগ বা বাদ দেবেন না।",
+       "en": "With a scoring system, fix the list of options first and do not add or drop any midway."
+      },
+      {
+       "bn": "দুর্বল একটি বিকল্প বাদ দিলে বিজয়ী বদলায় কি না পরীক্ষা করুন। বদলালে প্রতিবেদনে তা লিখুন।",
+       "en": "Test whether the winner changes when a weak option is removed. If it does, say so in the report."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সংবিধানের ৭০ অনুচ্ছেদে বলা আছে, কোনো সদস্য মনোনয়ন দেওয়া দল থেকে পদত্যাগ করলে বা সংসদে দলের বিপক্ষে ভোট দিলে তাঁর আসন শূন্য হবে। এই অধ্যায়ের চোখে দেখলে, নিয়মটি ফলকে সুশৃঙ্খল করে, কারণ শত শত আলাদা পছন্দক্রমের জায়গা নেয় দলের অবস্থান।",
+       "en": "Article 70 of the Constitution says that a member loses the seat if they resign from the party that nominated them or vote in Parliament against it. Seen through this chapter, the rule makes results orderly, because party lines replace hundreds of separate rankings."
+      },
+      {
+       "bn": "আমার মতে, দামটা দিতে হয় অন্য ঘরে। ভোট যত শক্ত করে বাঁধা থাকে, ফল তত একটি নেতৃত্বের পছন্দক্রমের কাছে চলে যায়। একনায়ক না থাকার দাবি ঠিক এ বিষয়েই সতর্ক করে। সীমারেখা কোথায় টানতে হবে, অ্যারোর উপপাদ্য তা বলতে পারে না। তবে দেখায়, শৃঙ্খলা আর ক্ষমতার ভাগাভাগির মধ্যে ওজন করে সিদ্ধান্ত নিতে হয়।",
+       "en": "In my view, the price is paid under another heading. The more tightly votes are bound, the closer the outcome comes to one leadership's ranking, which is what the no-dictator demand warns about. Arrow's theorem cannot say where to draw the line. It does show that order and shared power must be weighed against each other."
+      }
+     ],
+     "src": {
+      "t": "Laws of Bangladesh, Constitution, Article 70",
+      "u": "https://bdlaws.minlaw.gov.bd/act-print-367/section-print-24624.html"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Morreau, M., 'Arrow's Theorem', Stanford Encyclopedia of Philosophy (first published 2014, revised 2025).",
+       "en": "Morreau, M., 'Arrow's Theorem', Stanford Encyclopedia of Philosophy (first published 2014, revised 2025)."
+      },
+      {
+       "bn": "List, C., 'Social Choice Theory', Stanford Encyclopedia of Philosophy (first published 2013, revised 2022).",
+       "en": "List, C., 'Social Choice Theory', Stanford Encyclopedia of Philosophy (first published 2013, revised 2022)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সামাজিক কল্যাণের নিয়ম",
+      "en": "social welfare rule"
+     },
+     "meaning": {
+      "bn": "সবার পছন্দক্রম থেকে দলের একটি ক্রম বানানোর পদ্ধতি।",
+      "en": "A method that turns everyone's rankings into one group ranking."
+     }
+    },
+    {
+     "term": {
+      "bn": "সর্বজনীনতা",
+      "en": "universality"
+     },
+     "meaning": {
+      "bn": "মতের যেকোনো মিশ্রণেই নিয়মটি কাজ করবে।",
+      "en": "The rule must handle any mix of opinions."
+     }
+    },
+    {
+     "term": {
+      "bn": "অপ্রাসঙ্গিক বিকল্প থেকে স্বাধীনতা",
+      "en": "independence of irrelevant alternatives"
+     },
+     "meaning": {
+      "bn": "তৃতীয় বিকল্প অন্য দুটির ক্রমে প্রভাব ফেলবে না।",
+      "en": "A third option must not affect the ranking of two others."
+     }
+    },
+    {
+     "term": {
+      "bn": "পয়েন্টের নিয়ম",
+      "en": "points rule"
+     },
+     "meaning": {
+      "bn": "ক্রমের প্রতিটি স্থানের জন্য নম্বর যোগ করে ভোট, যেমন বোর্দা প্রস্তাব করেছিলেন।",
+      "en": "Voting by adding scores for each place in the ranking, as Borda proposed."
+     }
+    }
+   ],
+   "related": [
+    "x-polecon",
+    "x-posnorm",
+    "x-inst",
+    "x-welfare"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapter 13, pp. 275–297. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  },
+  {
+   "slug": "strategic-voting-and-mechanism-design",
+   "type": "topic",
+   "title": {
+    "bn": "কৌশলী ভোট ও প্রক্রিয়া নকশা",
+    "en": "Strategic voting and mechanism design"
+   },
+   "authors": "Allan M. Feldman and Roberto Serrano",
+   "bookPages": "299–361",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "এতক্ষণ ধরে নেওয়া হয়েছে, মানুষ যা চায় সেটাই জানায়। অনেক সময় না জানানোর কারণ থাকে। টাকা দিতে হবে ভেবে গ্রামের কেউ রাস্তার দরকার কমিয়ে বলতে পারেন। প্রিয় প্রার্থীর জেতার আশা না থাকলে ভোটার তাঁকে ছেড়ে দিতে পারেন। বইয়ের শেষ অংশের প্রশ্ন, এমন নিয়ম কি বানানো যায়, যাতে সবাই নিজের স্বার্থ দেখলেও সমাজ যা চায় সেই ফলই আসে?",
+       "en": "So far we have assumed that people report what they really want. Often they have reason not to. A villager may play down the need for a road to avoid paying, and a voter may drop a favourite who cannot win. The last part of the book asks whether rules can be designed so that selfish behaviour still leads to the outcome society wants."
+      },
+      {
+       "bn": "এমন নিয়ম নিয়ে পড়াশোনার নাম প্রক্রিয়া নকশা (mechanism design)। নিয়মদাতা খেলাটি ঠিক করেন, খেলোয়াড়েরা ঠিক করেন কীভাবে খেলবেন।",
+       "en": "The study of such rules is called mechanism design. The rule maker chooses the game, and the players choose how to play it."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সবচেয়ে কঠিন দাবি দিয়ে শুরু করি: অন্যরা যা-ই করুক, সত্য বলাই সবার জন্য সবচেয়ে ভালো হবে। এমন নিয়মকে বলে কৌশলরোধী (strategy-proof)। গিবার্ড ও স্যাটার্থওয়েট ১৯৭০-এর দশকে প্রমাণ করেন, তিন বা তার বেশি বিজয়ী সম্ভব হলে আর মতের ওপর কোনো সীমা না থাকলে শুধু একনায়কতন্ত্রই এই পরীক্ষায় পাস করে (পৃ. ২৯৯–৩১২)। তুলনামূলক নরম দুটি দাবি আরও সুযোগ দেয়।",
+       "en": "Start with the hardest demand: honesty should be best for everyone, whatever others do. Such a rule is called strategy-proof. Gibbard and Satterthwaite proved in the 1970s that with three or more possible winners and no limit on opinions, only a dictatorship passes (pp. 299–312). Two softer demands give more room."
+      },
+      {
+       "bn": "মানুষ একে অন্যকে ভালো চেনে। তখন শুধু নিশ্চিত করতে হয়, একা পথ বদলে কারও লাভ নেই। এমন লক্ষ্যের জন্য কী শর্ত লাগে, তা খুঁজে পান এরিক মাসকিন: যে বিকল্প জেতে, মানুষের ক্রমে তা ওপরে উঠলে বা জায়গা ধরে রাখলে জিততেই থাকবে (পৃ. ৩২১–৩৩২)।",
+       "en": "People know each other well. The rule maker need only make sure that no one gains by changing course alone. Eric Maskin found the condition that such goals must meet: an option that wins must go on winning when it rises, or holds its place, in people's rankings (pp. 321–332)."
+      },
+      {
+       "bn": "মানুষের কাছে গোপন তথ্য থাকে। তখন নিয়মটি হতে হবে প্রণোদনা-সংগত (incentive compatible): অন্যরা সত্য বললে নিজেরও সত্য বলাই ভালো। প্রকাশ-নীতি (revelation principle) বলে, কোনো ব্যবস্থা যা অর্জন করতে পারে, উপযুক্ত নিয়মে সরাসরি সত্য জানতে চেয়েও তা অর্জন করা যায় (পৃ. ৩৪৫–৩৫৮)।",
+       "en": "People hold private facts. Then the rule must be incentive compatible: telling the truth is best if others do so as well. The revelation principle says that whatever any scheme can achieve can also be achieved by simply asking for the truth under suitable rules (pp. 345–358)."
+      },
+      {
+       "bn": "নরম দাবি দুটির কোনোটিই সব রোগের ওষুধ নয়। একটি ব্যবস্থায় ভালো স্থির ফলের পাশে খারাপ আরেকটি স্থির ফলও থাকতে পারে। আবার কাগজে যে নিয়ম চলে, তা খেলোয়াড়দের কাছে এমন জ্ঞান দাবি করতে পারে, যা তাঁদের নেই (পৃ. ৩৫৩–৩৫৬)।",
+       "en": "Neither softer demand is a cure for everything. A scheme may have one good stable outcome and a bad one beside it, and a rule that works on paper may ask players for more knowledge than they have (pp. 353–356)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। পয়েন্টের নিয়মটি ধরি: প্রথম, দ্বিতীয় ও তৃতীয়ের জন্য ২, ১ ও ০। তিন সদস্যের আসল ক্রম X, Y, Z, দুই সদস্যের Y, X, Z। সবাই সত্য বললে X পায় ৮, Y পায় ৭, জেতে X। এবার Y-এর দুই সমর্থক ভান করলেন, X তাঁদের শেষ পছন্দ। X নেমে যায় ৬-এ, Y থাকে ৭-এ, জেতে Y। মিথ্যা বলে লাভ হলো।",
+       "en": "The figures are invented. Take the points rule: 2, 1 and 0 for first, second and third. Three members truly rank X, Y, Z and two truly rank Y, X, Z. Honest votes give X 8 points and Y 7, so X wins. The two Y supporters then pretend that X is their last choice. X falls to 6, Y stays at 7 and Y wins. The false report paid off."
+      },
+      {
+       "bn": "এবার এমন নিয়ম, যাতে সত্য বলাই লাভজনক। একটি পৌরসভা বন্ধ খামের দরে বাজারের একটি দোকান ইজারা দেয়। সর্বোচ্চ দরদাতা জেতেন, কিন্তু দেন দ্বিতীয় সর্বোচ্চ দর। প্রকৃত মূল্য ৯০, ৭০ ও ৬০ হাজার টাকা।",
+       "en": "Now a rule that rewards honesty. A municipality leases a market stall by sealed bids. The highest bidder wins and pays the second-highest bid. The true values are 90, 70 and 60 thousand taka."
+      },
+      {
+       "bn": "সবাই সত্য দর দিলে প্রথম ব্যবসায়ী জেতেন, দেন ৭০, লাভ ২০। তিনি ৬৫ দর দিলে দোকানটি হারাতেন। ১০০ দিলেও কিছু বদলাত না। দ্বিতীয় ব্যবসায়ী জিততে ৯৫ দর দিলে দাম দাঁড়ায় ৯০, তাঁর ক্ষতি ২০। সত্য লুকিয়ে কারও লাভ নেই, আর দোকানটি যায় তাঁর কাছে, যিনি একে সবচেয়ে বেশি মূল্য দেন।",
+       "en": "With honest bids the first trader wins, pays 70 and gains 20. Bidding 65 would lose the stall. Bidding 100 would change nothing. If the second trader bids 95 to win, the price is 90 and they lose 20. Nobody gains by hiding the truth, and the stall goes to the person who values it most."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "তত্ত্ব যেমন বলে, মানুষ কি সত্যিই তেমন খেলে? প্রমাণের প্রক্রিয়াগুলো জটিল হতে পারে, কোনো কোনোটিতে খারাপ ফলও স্থির হয়ে বসে। বাস্তবের নকশাকারেরা এমন নিয়ম চান, যা অফিসের একজন কর্মচারীও বুঝিয়ে বলতে পারেন।",
+       "en": "Do people really play as the theory says? The mechanisms in the proofs can be complicated, and some have bad outcomes that are also stable. Practical designers prefer rules that a clerk can explain."
+      },
+      {
+       "bn": "দরদাতারা আগেভাগে আঁতাতও করতে পারেন। তখন দ্বিতীয় দরের নিলামে জিনিস বিক্রি হয়ে যেতে পারে নামমাত্র দামে।",
+       "en": "Bidders may also plan together. A second-price auction with friends in the room can sell for very little."
+      },
+      {
+       "bn": "এই ক্ষেত্রে কাজের জন্য লিওনিদ হারউইচ, এরিক মাসকিন ও রজার মায়ারসন ২০০৭ সালে নোবেল পুরস্কার পান। পুরস্কারের সারসংক্ষেপ বলছে, ব্যক্তিগত পণ্যে নিলাম ভালো চলে, গণদ্রব্যের জন্য অন্য ব্যবস্থা লাগে।",
+       "en": "Leonid Hurwicz, Eric Maskin and Roger Myerson received the 2007 Nobel Prize for this field. The prize summary notes that auctions suit private goods, while public goods call for other arrangements."
+      }
+     ],
+     "src": {
+      "t": "Nobel Prize, 2007 economic sciences, popular information",
+      "u": "https://www.nobelprize.org/prizes/economic-sciences/2007/popular-information/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিটি ফরম ও জরিপের বেলায় ভাবুন: মিথ্যা উত্তরে কার লাভ?",
+       "en": "Ask of every form and survey: who gains by giving a false answer?"
+      },
+      {
+       "bn": "যে নিয়মে সত্য বললে ক্ষতি নেই, তা বেছে নিন। সঙ্গে রাখুন পরে যাচাইয়ের ব্যবস্থা।",
+       "en": "Prefer rules in which honesty costs nothing, and back them with checks after the event."
+      },
+      {
+       "bn": "ন্যূনতম দাম ঠিক করুন, আর দরদাতাদের জোটের দিকে নজর রাখুন।",
+       "en": "Set a reserve price and watch for bidding rings."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বেতার তরঙ্গ নিলামে নকশার ব্যবহার দেখা যায়। ২০২২ সালের ৩১ মার্চের নিলামে চার মোবাইল অপারেটর প্রস্তাবিত ২২০ মেগাহার্টজের মধ্যে ১৯০ মেগাহার্টজ কেনে ১৫ বছরের জন্য, মোট ১০,৬৪৬ কোটি টাকায়।",
+       "en": "Radio spectrum shows design in action. At the auction of 31 March 2022, four mobile operators bought 190 MHz of the 220 MHz on offer for 15 years, for Tk 106.46 billion."
+      },
+      {
+       "bn": "আমার মতে, দরদাতা মাত্র চারজন, নকশার আসল সমস্যা এটাই। এত কম হলে দর দেওয়ার পদ্ধতির চেয়ে ন্যূনতম দাম বেশি গুরুত্বপূর্ণ। হাটবাজার, ফেরিঘাট ও জলমহালের ইজারায়ও কথাটি খাটে। দরদাতাদের নাম ও আগের দামের তালিকা প্রকাশ করলে একসঙ্গে ওঠানামা করা দর কর্মকর্তাদের চোখে পড়বে।",
+       "en": "In my view, having only four bidders is the main design problem: with so few, the reserve price matters more than the bidding format. The same thought applies to leases of markets, ferry ghats and water bodies. An open list of bidders and past prices would help officials to spot bids that move together."
+      }
+     ],
+     "src": {
+      "t": "BSS, spectrum auction, 31 March 2022",
+      "u": "https://www.bssnews.net/news/53578"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Nobel Prize (2007) Prize in Economic Sciences: popular information on Hurwicz, Maskin and Myerson, nobelprize.org.",
+       "en": "The Nobel Prize (2007) Prize in Economic Sciences: popular information on Hurwicz, Maskin and Myerson, nobelprize.org."
+      },
+      {
+       "bn": "Pacuit, E., 'Voting Methods', Stanford Encyclopedia of Philosophy (first published 2011, revised 2019).",
+       "en": "Pacuit, E., 'Voting Methods', Stanford Encyclopedia of Philosophy (first published 2011, revised 2019)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "কৌশলরোধী",
+      "en": "strategy-proof"
+     },
+     "meaning": {
+      "bn": "অন্যরা যা-ই করুক, সত্য বলাই প্রত্যেকের জন্য ভালো।",
+      "en": "Honesty is best for each person whatever others do."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রক্রিয়া নকশা",
+      "en": "mechanism design"
+     },
+     "meaning": {
+      "bn": "এমন নিয়ম গড়া, যাতে নিজের স্বার্থ দেখেও মানুষ নির্ধারিত লক্ষ্যে পৌঁছায়।",
+      "en": "Building rules so that self-interest leads to a chosen goal."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রণোদনা-সংগত",
+      "en": "incentive compatible"
+     },
+     "meaning": {
+      "bn": "অন্যরা সত্য বললে নিজেরও সত্য বলা সবচেয়ে ভালো।",
+      "en": "Truth is the best reply when others are truthful."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রকাশ-নীতি",
+      "en": "revelation principle"
+     },
+     "meaning": {
+      "bn": "যে ফল অর্জন করা যায়, সরাসরি সত্য জানতে চেয়েও তা পাওয়া যায়।",
+      "en": "Any achievable result can be reached by asking directly for the truth."
+     }
+    }
+   ],
+   "related": [
+    "x-digital",
+    "x-inst",
+    "t-pfm",
+    "x-mstruct"
+   ],
+   "source": "Feldman, Allan M. and Serrano, Roberto (2006) Welfare Economics and Social Choice Theory, 2nd edition, New York: Springer, Chapters 14, 15, 16, pp. 299–361. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/0-387-29368-X"
+  }
+ ]
+}

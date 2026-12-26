@@ -1,0 +1,2746 @@
+{
+ "slug": "macroeconomics-in-emerging-markets",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "উদীয়মান বাজারের সামষ্টিক অর্থনীতি",
+  "en": "Macroeconomics in Emerging Markets"
+ },
+ "authors": "Peter J. Montiel",
+ "year": 2011,
+ "edition": "Second edition",
+ "publisher": "Cambridge University Press",
+ "isbn": "978-0-521-73304-5",
+ "doi": "https://doi.org/10.1017/CBO9780511977497",
+ "licence": null,
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "কিছু দেশ তেজি ভাব থেকে সংকটে আছড়ে পড়ে, আবার কিছু দেশ স্থিরভাবে এগোয়। কেন? পিটার মন্তিয়েলের পাঠ্যবই আধুনিক সামষ্টিক অর্থনীতির হাতিয়ার দিয়ে এর উত্তর দেয়। হাতিয়ারগুলো তিনি নতুন করে সাজিয়েছেন ছোট ও উন্মুক্ত অর্থনীতির জন্য, যাদের প্রতিষ্ঠান এখনো গড়ে উঠছে। বইটিতে সাত ভাগে ২৯টি অধ্যায়। শুরুর ভাগগুলোতে আছে জাতীয় হিসাব এবং স্বল্প ও মধ্য মেয়াদের একটি মডেল। এরপর আসে সরকারি ঋণ, মূল্যস্ফীতি, কেন্দ্রীয় ব্যাংক ও বিনিময় হার।",
+   "en": "Why do some countries lurch from boom to crisis while others grow steadily? Peter Montiel's textbook answers with the tools of modern macroeconomics, rebuilt for economies that are small, open and still developing their institutions. It has 29 chapters in seven parts. The first parts set out the national accounts and a model of the short and medium run. The next cover public debt, inflation, central banks and exchange rates."
+  },
+  {
+   "bn": "শেষ ভাগগুলোতে আছে ব্যাংক, পুঁজির প্রবাহ ও সংকট, ১৯৯৪ সালের মেক্সিকো থেকে মহামন্দা পর্যন্ত। লেখা শেষ হয় ২০১০ সালে। তাই আমাদের বারোটি বিষয়ভিত্তিক পাতায় আছে নিজস্ব উদাহরণ, সঙ্গে নতুন গবেষণা ও বাংলাদেশের সাম্প্রতিক তথ্য যোগ করা হয়েছে।",
+   "en": "The last parts turn to banks, capital flows and crises, from Mexico in 1994 to the Great Recession. The book was finished in 2010, so our twelve topic pages use their own examples and add newer research and recent figures for Bangladesh."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "সামষ্টিক অর্থনীতির প্রথম কোর্স শেষ করা শিক্ষার্থী, অর্থ মন্ত্রণালয়, পরিকল্পনা সংস্থা ও কেন্দ্রীয় ব্যাংকের কর্মকর্তা, আর উন্নয়নশীল অর্থনীতি নিয়ে কাজ করা বিশ্লেষক। মূল বইয়ে সমীকরণ ও চিত্র আছে। আমাদের পাতাগুলো একই বিষয় বোঝায় কথায় আর সহজ হিসাবে। তাই যে পাতা ভালো লাগে, সেখান থেকেই শুরু করতে পারেন।",
+  "en": "Students who have finished a first course in macroeconomics, officials in finance ministries, planning bodies and central banks, and analysts who follow developing economies. The full book uses equations and diagrams. Our pages explain the same subjects in words and simple arithmetic, so you can start with any page that interests you."
+ },
+ "summary": [
+  {
+   "bn": "মন্তিয়েল শুরু করেন সহজ একটি কথা দিয়ে। স্থিতিশীলতা একা প্রবৃদ্ধি আনে না, কিন্তু অস্থিতিশীলতা তা ধ্বংস করতে পারে। বাজেট ভেঙে পড়বে, মুদ্রার দর ভুল বা ব্যাংক দুর্বল, এমন ভয় থাকলে বিনিয়োগকারীরা হাত গুটিয়ে নেন। বইয়ের বেশির ভাগ জুড়ে আছে এই তিন বিপদ, আর ভালো প্রতিষ্ঠান কীভাবে সেগুলো দূরে রাখে।",
+   "en": "Montiel starts from a simple claim. Stability does not create growth by itself, but instability can destroy it. Investors hold back when they fear that the budget will collapse, the currency is badly priced or the banks are weak. Most of the book is about these three dangers and how good institutions keep them away."
+  },
+  {
+   "bn": "প্রথম বিপদ এমন সরকার, যে শোধ করতে পারে না। ভবিষ্যতের উদ্বৃত্ত আর টাকা ছাপানোর সামান্য আয় মিলিয়ে দেনা মিটলে রাষ্ট্র আর্থিকভাবে সুস্থ। না মিটলে সে খেলাপি হবে, টাকা ছাপাবে, বা দুটিই করবে। তাই উচ্চ মূল্যস্ফীতি মূলত বাজেটের গল্প। ভালো বছরে সঞ্চয়ের সুযোগ দেয় এমন বিধি, খোলা হিসাব আর স্বাধীন কেন্দ্রীয় ব্যাংক ঝুঁকি কমায়, যদি কেউ তা মানতে বাধ্য করে।",
+   "en": "The first danger is a government that cannot pay. A state is solvent when its future surpluses, with a modest income from issuing money, cover its debts. If they do not, it will default, print money or both. High inflation is therefore mostly a budget story. Rules that let a budget save in good years, open accounts and an independent central bank reduce the risk, provided someone enforces them."
+  },
+  {
+   "bn": "দ্বিতীয় বিপদ ভুল বিনিময় হার। মুদ্রার দর বেশি দিন বেশি থাকলে রপ্তানি খাতে চাকরি যায়, হঠাৎ পতনও ডেকে আনে। সব দেশের জন্য এক ব্যবস্থা নেই। পুঁজির চলাচল অবাধ হলে দেশ একই সঙ্গে দর ধরে রাখতে আর নিজের সুদ ঠিক করতে পারে না। অনেক উদীয়মান অর্থনীতি পুরো ভাসমান ও শক্ত স্থির হারের মাঝামাঝি চলে। তা সামলাতে রিজার্ভ আর ধৈর্য দুটিই লাগে।",
+   "en": "The second danger is a wrong exchange rate. A currency that stays too strong costs jobs in exports and invites a sudden fall. No regime suits all countries. A country with free capital movement cannot hold its rate and also set its own interest rates. Many emerging economies live between a clean float and a hard peg, and need both reserves and patience to manage it."
+  },
+  {
+   "bn": "তৃতীয় বিপদ ভঙ্গুর অর্থব্যবস্থা। সরকারগুলো বহুদিন ব্যাংককে সস্তা টাকার লুকানো উৎস হিসেবে ব্যবহার করেছে। ব্যাংককে মুক্ত করা ঠিক ছিল, কিন্তু তদারকি ছাড়া মুক্ত করায় একের পর এক ব্যাংক ডুবেছে। ক্রম মেনে চলা জরুরি: আগে অর্থনীতি ও ব্যাংক মেরামত, সবশেষে বিদেশি পুঁজির জন্য দরজা খোলা।",
+   "en": "The third danger is a fragile financial system. Governments long used banks as a hidden source of cheap money. Freeing them was right, but freeing them without supervision led to waves of bank failures. Order matters: repair the economy and the banks first, open to foreign capital last."
+  },
+  {
+   "bn": "এই দুর্বলতাগুলো একসঙ্গে হলে ঋণ, ব্যাংক ও মুদ্রার সংকট একে অন্যকে বাড়ায়। শেষ অধ্যায়গুলো ১৯৯০-এর দশকের সঙ্গে ২০০৮ সালের তুলনা করে। যারা ঋণ কমিয়েছিল, ব্যাংক পরিষ্কার করেছিল, রিজার্ভ গড়েছিল আর বিনিময় হার নমনীয় করেছিল, তারা মহামন্দায় সাড়া দিতে পেরেছে। যারা করেনি, মন্দার মাঝেই তাদের খরচ কষতে হয়েছে। ব্যবহারিক শিক্ষা একটিই: প্রস্তুতি নিন শান্ত সময়ে।",
+   "en": "When these weaknesses meet, crises in debt, banking and the currency feed each other. The final chapters compare the 1990s with 2008. Countries that had cut debt, cleaned up banks, built reserves and loosened their exchange rates could respond to the Great Recession. Those that had not were forced to tighten in the middle of a slump. The practical message is to prepare in calm years."
+  },
+  {
+   "bn": "কী জানা নেই, তা নিয়েও মন্তিয়েল সৎ। মুদ্রা সংকটের সময় কড়া মুদ্রানীতি কতটা সাহায্য করে, মাঝামাঝি বিনিময় ব্যবস্থা টেকে কি না, পুঁজি নিয়ন্ত্রণ কতটা কাজের, এসব নিয়ে অর্থনীতিবিদেরা এখনো একমত নন। যেসব বিষয়ে বেশির ভাগই একমত, সেগুলো থেকে তিনি এই খোলা প্রশ্নগুলো আলাদা রাখেন। প্রমাণ পুরো হওয়ার আগেই যাঁদের সিদ্ধান্ত নিতে হয়, বইটি তাই তাঁদের জন্য ভালো পথনির্দেশক।",
+   "en": "Montiel is also honest about what is not known. Economists still disagree about how much tight money helps during a currency crisis, whether middle exchange rate regimes can last and how useful controls on capital are. He separates these open questions from the points on which most agree, and that makes the book a good guide for people who must decide before the evidence is complete."
+  }
+ ],
+ "summarySource": {
+  "bn": "বইয়ের ২৯টি অধ্যায় পুরো পড়ে লেখা।",
+  "en": "Based on all 29 chapters of the book, which were read in full."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "ভূমিকা ও সারসংক্ষেপ",
+    "en": "Introduction and Overview"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 3,
+   "page": "emerging-economies-and-accounts"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "ধারণা ও সংজ্ঞা: সামষ্টিক অর্থনীতির হিসাব",
+    "en": "Concepts and Definitions: The Macroeconomic Accounts"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 21,
+   "page": "emerging-economies-and-accounts"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "স্বল্পমেয়াদি সামষ্টিক অর্থনীতি ও দীর্ঘমেয়াদি প্রবৃদ্ধি",
+    "en": "Short-Run Macroeconomics and Long-Run Growth"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 45,
+   "page": "emerging-economies-and-accounts"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "সামগ্রিক উৎপাদন অপেক্ষক, শ্রমবাজার ও সামগ্রিক জোগান",
+    "en": "The Aggregate Production Function, the Labor Market, and Aggregate Supply"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 77,
+   "page": "open-economy-model-and-shocks"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "সামগ্রিক চাহিদা ও পণ্যবাজারের ভারসাম্য",
+    "en": "Aggregate Demand and Goods-Market Equilibrium"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 98,
+   "page": "open-economy-model-and-shocks"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "আর্থিক বাজার",
+    "en": "Financial Markets"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 118,
+   "page": "open-economy-model-and-shocks"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "স্বল্পমেয়াদি সামষ্টিক ভারসাম্য",
+    "en": "Short-Run Macroeconomic Equilibrium"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 152,
+   "page": "open-economy-model-and-shocks"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "মধ্যমেয়াদি সামষ্টিক ভারসাম্য",
+    "en": "Medium-Run Macroeconomic Equilibrium"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 180,
+   "page": "open-economy-model-and-shocks"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "সরকারি খাতের আন্তঃকালীন বাজেট সীমা",
+    "en": "The Intertemporal Budget Constraint of the Public Sector"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 217,
+   "page": "fiscal-solvency-and-sovereign-risk"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "সার্বভৌম ঝুঁকির বাড়তি সুদ",
+    "en": "Sovereign Risk Premia"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 242,
+   "page": "fiscal-solvency-and-sovereign-risk"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "রাজস্ব প্রতিষ্ঠান",
+    "en": "Fiscal Institutions"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 261,
+   "page": "fiscal-institutions-and-state-enterprises"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "বেসরকারীকরণ",
+    "en": "Privatization"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 284,
+   "page": "fiscal-institutions-and-state-enterprises"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "উচ্চ মূল্যস্ফীতি ও তা স্থিতিশীল করা",
+    "en": "High Inflation and Inflation Stabilization"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 296,
+   "page": "high-inflation-and-stabilisation"
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "মুদ্রা প্রতিষ্ঠান",
+    "en": "Monetary Institutions"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 329,
+   "page": "central-banks-and-inflation-targeting"
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "মূল্যস্ফীতির লক্ষ্যমাত্রা নির্ধারণ",
+    "en": "Inflation Targeting"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 346,
+   "page": "central-banks-and-inflation-targeting"
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "ভারসাম্যপূর্ণ প্রকৃত বিনিময় হার",
+    "en": "Equilibrium Real Exchange Rates"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 369,
+   "page": "equilibrium-real-exchange-rate"
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "ভাসমান বিনিময় হারে মূল মডেল",
+    "en": "The Benchmark Model with Floating Exchange Rates"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 393,
+   "page": "open-economy-model-and-shocks"
+  },
+  {
+   "n": 18,
+   "title": {
+    "bn": "বিনিময় হার ব্যবস্থা",
+    "en": "Exchange Rate Regimes"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 421,
+   "page": "exchange-rate-regimes"
+  },
+  {
+   "n": 19,
+   "title": {
+    "bn": "সরকার-নির্ধারিত হার পরিচালনা",
+    "en": "Managing an Officially Determined Rate"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 448,
+   "page": "exchange-rate-regimes"
+  },
+  {
+   "n": 20,
+   "title": {
+    "bn": "অর্থব্যবস্থা, কল্যাণ ও প্রবৃদ্ধি",
+    "en": "Finance, Welfare, and Growth"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 469,
+   "page": "finance-repression-and-reform"
+  },
+  {
+   "n": 21,
+   "title": {
+    "bn": "আর্থিক দমন",
+    "en": "Financial Repression"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 497,
+   "page": "finance-repression-and-reform"
+  },
+  {
+   "n": 22,
+   "title": {
+    "bn": "আর্থিক সংস্কার",
+    "en": "Financial Reform"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 525,
+   "page": "finance-repression-and-reform"
+  },
+  {
+   "n": 23,
+   "title": {
+    "bn": "ব্যাংকসহ মূল মডেল",
+    "en": "The Benchmark Model with Banks"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 558,
+   "page": "finance-repression-and-reform"
+  },
+  {
+   "n": 24,
+   "title": {
+    "bn": "পুঁজিপ্রবাহ সামলানো",
+    "en": "Coping with Capital Inflows"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 577,
+   "page": "coping-with-capital-inflows"
+  },
+  {
+   "n": 25,
+   "title": {
+    "bn": "সরকারি ঋণসংকট",
+    "en": "Sovereign Debt Crises"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 611,
+   "page": "debt-banking-and-currency-crises"
+  },
+  {
+   "n": 26,
+   "title": {
+    "bn": "ব্যাংকিং সংকট",
+    "en": "Banking Crises"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 633,
+   "page": "debt-banking-and-currency-crises"
+  },
+  {
+   "n": 27,
+   "title": {
+    "bn": "মুদ্রা সংকট ও সংকটের পারস্পরিক প্রভাব",
+    "en": "Currency Crises and Crisis Interactions"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 649,
+   "page": "debt-banking-and-currency-crises"
+  },
+  {
+   "n": 28,
+   "title": {
+    "bn": "১৯৯০ ও ২০০০-এর দশকের উদীয়মান বাজার সংকটের শিক্ষা",
+    "en": "Lessons from the Emerging-Market Crises of the 1990s and 2000s"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 680,
+   "page": "lessons-from-crises"
+  },
+  {
+   "n": 29,
+   "title": {
+    "bn": "মহামন্দার শিক্ষা",
+    "en": "Lessons from the Great Recession"
+   },
+   "authors": "Peter J. Montiel",
+   "startPage": 705,
+   "page": "lessons-from-crises"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "emerging-economies-and-accounts",
+   "type": "topic",
+   "title": {
+    "bn": "উদীয়মান অর্থনীতি কেন আলাদা, আর তাদের হিসাব কীভাবে পড়বেন",
+    "en": "Why emerging economies are different, and how to read their accounts"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "3–72, 152–175",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "যেসব দেশের সরকারকে তেজি ভাব, মন্দা আর মূল্যস্ফীতি সামলাতে হয়, তার বেশির ভাগই ধনী নয়। মন্তিয়েল যখন লেখেন, তখন আইএমএফের সদস্য দেশ ও অঞ্চল ছিল ১৯২টি (পৃ. ৩)। তিনি এদের ভাগ করেছেন ৩০টি উন্নত, ২৮টি উদীয়মান ও ১৩৪টি উন্নয়নশীল অর্থনীতিতে (পৃ. ৫)। যুক্তরাষ্ট্র বা ইউরোপকে সামনে রেখে লেখা পাঠ্যবইয়ে এসব সরকারের অনেক সমস্যাই জায়গা পায় না।",
+       "en": "Most countries whose governments must manage booms, slumps and inflation are not rich. When Montiel wrote, the IMF had 192 member countries and territories (p. 3). He sorts them into 30 advanced, 28 emerging and 134 developing economies (p. 5). Textbooks built around the United States or Europe leave out much of what these governments face."
+      },
+      {
+       "bn": "সামষ্টিক অর্থনীতির হাতিয়ার সবখানে এক। আলাদা হলো পরিবেশ: ছোট ও উন্মুক্ত অর্থনীতি, হাতে গোনা কয়েকটি রপ্তানি পণ্য, ব্যাংকনির্ভর অর্থব্যবস্থা, দুর্বল কর আদায়, আর এমন কেন্দ্রীয় ব্যাংক, যাকে প্রায়ই অর্থ মন্ত্রণালয়ের কথা শুনতে হয়। এই পাতায় আছে সেই পার্থক্যগুলো, আর যে হিসাব দিয়ে তা সংখ্যায় ধরা যায়।",
+       "en": "The tools of macroeconomics are the same everywhere. What differs is the setting: small open economies, a narrow range of exports, finance dominated by banks, weak tax collection and a central bank that often answers to the treasury. This page explains those differences and the accounts that let us see them in numbers."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "উন্মুক্ত অর্থনীতিতে বাইরের অভিঘাত (shock) সহজে ঢোকে। ২০০০–০৬ সময়ে পূর্ব এশিয়ায় বাণিজ্য ছিল জিডিপির ৭৬.০ শতাংশ, ওইসিডি দেশগুলোতে ৪৩.৭ শতাংশ (পৃ. ৯)। তাই রপ্তানির দাম কমলে বা বিশ্বে সুদ বাড়লে তার আঁচ দ্রুত পরিবারে পৌঁছায়।",
+       "en": "Openness brings shocks from outside. Trade was 76.0 per cent of GDP in East Asia in 2000–06, against 43.7 per cent in the OECD (p. 9). A fall in export prices or a rise in world interest rates therefore reaches households quickly."
+      },
+      {
+       "bn": "একটি অভেদ (identity) পুরো হিসাবকে এক সুতায় বাঁধে। চলতি হিসাব (current account) সমান বেসরকারি সঞ্চয় বাদ বিনিয়োগ, যোগ কর বাদ সরকারি ব্যয় (পৃ. ৩৯–৪১)। আয়ের চেয়ে বেশি খরচ করলে দেশকে বিদেশ থেকে ধার নিতে, সম্পদ বেচতে বা রিজার্ভ ভাঙতে হয়।",
+       "en": "One identity ties the accounts together. The current account equals private saving minus investment, plus taxes minus government spending (pp. 39–41). A country that spends more than its income must borrow abroad, sell assets or use reserves."
+      },
+      {
+       "bn": "ওঠানামা অনেক বেশি। ১৯৮১ থেকে ২০০৬ সালের মধ্যে মূল্যস্ফীতির আদর্শ বিচ্যুতি (standard deviation) উন্নত দেশে ছিল ২.৩৮, আর উদীয়মান ও উন্নয়নশীল দেশে ৩৪.৪১ (পৃ. ১৭২)।",
+       "en": "Volatility is larger. Between 1981 and 2006 the standard deviation of inflation was 2.38 in advanced economies and 34.41 in emerging and developing ones (p. 172)."
+      },
+      {
+       "bn": "অস্থিতিশীলতা প্রবৃদ্ধি কমায়। বাজেট ভেঙে পড়া, মুদ্রার ভুল দর বা ব্যাংক ধসের ভয় থাকলে প্রতিষ্ঠান এমন বিনিয়োগ পিছিয়ে দেয়, যা একবার করলে আর ফেরানো যায় না (পৃ. ৫৩–৫৫)।",
+       "en": "Instability slows growth. Firms delay investment they cannot reverse when they fear a budget collapse, a misaligned currency or failing banks (pp. 53–55)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "ধরা যাক, বেসরকারি সঞ্চয় ২৪০, বেসরকারি বিনিয়োগ ২৩০, কর ৯০ আর সরকারি ব্যয় ১২০। চলতি হিসাব দাঁড়ায় (২৪০ − ২৩০) + (৯০ − ১২০) = −২০। বিদেশি বিনিয়োগ ও ঋণ থেকে ১৪ এলে কেন্দ্রীয় ব্যাংকের রিজার্ভ কমবে ৬।",
+       "en": "Suppose private saving is 240, private investment 230, taxes 90 and government spending 120. The current account is (240 − 230) + (90 − 120) = −20. If foreign investment and loans bring in 14, the central bank's reserves fall by 6."
+      },
+      {
+       "bn": "এবার কর বেড়ে হলো ১০০। মনে হতে পারে, ঘাটতি অর্ধেক কমে ১০ হবে। কিন্তু কর দিতে গিয়ে পরিবার সঞ্চয় কমাতে পারে। বেসরকারি সঞ্চয় ৪ কমলে চলতি হিসাব হবে (২৩৬ − ২৩০) + (১০০ − ১২০) = −১৪। অভেদ সব সময় মেলে। কিন্তু মানুষ কী করবে, তা এটি বলে না। সেটি জানতে মডেল লাগে।",
+       "en": "Now taxes rise to 100. It is tempting to say that the deficit halves to 10. But families may save less to pay the tax. If private saving falls by 4, the current account is (236 − 230) + (100 − 120) = −14. The identity always adds up. It does not tell us how people react, and for that we need a model."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "ওঠানামা কি নিজেই দেশকে পিছিয়ে দেয়, নাকি এটি দুর্বল প্রতিষ্ঠানের লক্ষণমাত্র? লোয়াইজা, রঁসিয়ের, সেরভেন ও ভেনচুরা দেখান, ওঠানামা আর কম উন্নয়ন পাশাপাশি চলে, আর মানুষের কল্যাণে এর সত্যিকারের ক্ষতি আছে। তাঁদের পরামর্শ: সরকারি ব্যয়ে সংযম, কম মূল্যস্ফীতি, নমনীয় বিনিময় হার, আর এমন বাজেট, যা মন্দায় বাড়ে ও তেজি সময়ে কমে।",
+       "en": "Does volatility itself hold countries back, or is it only a sign of weak institutions? Loayza, Rancière, Servén and Ventura find that volatility and low development go together and that volatility has a real cost in welfare. They advise restraint in public spending, low inflation, flexible exchange rates, and budgets that lean against the cycle."
+      },
+      {
+       "bn": "নীতির জন্য প্রশ্নটি জরুরি। ওঠানামা শুধু লক্ষণ হলে প্রতিষ্ঠান ঠিক করে অপেক্ষা করলেই চলে। কিন্তু এটি নিজেই ক্ষতি করলে ওঠানামা কমানোও উন্নয়নের কাজ।",
+       "en": "The question matters for policy. If volatility is only a symptom, countries should fix institutions and wait. If it does harm by itself, then smoothing the cycle is part of development."
+      }
+     ],
+     "src": {
+      "t": "Loayza, Rancière, Servén and Ventura (2007), Macroeconomic Volatility and Welfare in Developing Countries, World Bank Economic Review",
+      "u": "https://openknowledge.worldbank.org/entities/publication/cbd36c66-1bb6-5b5f-b451-415434796a81"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "প্রবৃদ্ধির পরিসংখ্যান নিয়ে মন্তিয়েল সতর্ক। তাঁর উদ্ধৃত একটি গবেষণা বলছে, মূল্যস্ফীতি ৮ শতাংশ পার হলে ছবি বদলায়: এর ওপরে মূল্যস্ফীতি দ্বিগুণ হলে প্রবৃদ্ধি প্রায় ১.৭ শতাংশ বিন্দু কমে (পৃ. ৭০)। আবার তিনি এ-ও বলেন, কম মূল্যস্ফীতি প্রবৃদ্ধির জন্য অপরিহার্য নয়, যথেষ্টও নয়। অনেক দেশ একসঙ্গে তুলনা করে কারণ আর ফল আলাদা করা যায় না।",
+       "en": "Montiel is careful about growth regressions. One study he cites finds a break at 8 per cent inflation: above that level, doubling inflation lowers growth by about 1.7 percentage points (p. 70). Yet he also says low inflation is neither necessary nor sufficient for growth, and that comparing many countries at once cannot settle cause and effect."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সব হিসাব একসঙ্গে পড়ুন। চলতি হিসাবের ঘাটতি আসতে পারে বেশি বিনিয়োগ, কম সঞ্চয় বা ঢিলেঢালা বাজেট থেকে। একেকটির সমাধান একেক রকম।",
+       "en": "Read all the accounts together. A current account deficit may come from strong investment, weak saving or a loose budget, and each needs a different answer."
+      },
+      {
+       "bn": "স্থিতিশীলতা মাপুন টিকে থাকার ক্ষমতা দিয়ে। টেকসই নয় এমন ঋণে কেনা একটি শান্ত বছর স্থিতিশীলতা নয়।",
+       "en": "Judge stability by what can last. A quiet year financed by unsustainable borrowing is not stability."
+      },
+      {
+       "bn": "শুধু স্থিতিশীলতায় প্রবৃদ্ধি আসবে, এমন আশা করবেন না। এটি একটি বাধা সরায়। এরপরও লাগে শিক্ষা, বিদ্যুৎ, আদালত ও প্রতিযোগিতা।",
+       "en": "Do not expect stability alone to create growth. It removes an obstacle; schools, power, courts and competition still have to follow."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশের নিজের সংখ্যাতেই এই অভেদ দেখা যায়। আইএমএফের হিসাবে ২০২৪–২৫ অর্থবছরে (FY25) মোট জাতীয় সঞ্চয় ও মোট বিনিয়োগ দুটিই ছিল জিডিপির ২৮.২ শতাংশ, তাই চলতি হিসাব ছিল ০.০ শতাংশ। শূন্য ভারসাম্য দেখতে ভালো লাগে। তবে আমার মতে বেশি কথা বলে বাজেটের দিকের সংখ্যাটি: কর আদায় জিডিপির ৬.৯ শতাংশ। এতে অভিঘাত এলে সরকারের হাতে খরচের সুযোগ থাকে সামান্য।",
+       "en": "The identity is easy to see in Bangladesh's own figures. The IMF puts gross national savings and total investment at the same 28.2 per cent of GDP in the 2024–25 fiscal year (FY25), so the current account was 0.0 per cent. A balance of zero can look healthy. In my reading the more telling number is on the budget side: tax revenue of 6.9 per cent of GDP, which leaves the government little to spend when a shock arrives."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "IMF Press Release 26/029, Bangladesh 2025 Article IV consultation, 30 January 2026",
+      "u": "https://www.imf.org/en/news/articles/2026/01/30/pr-26029-bangladesh-imf-executive-board-concludes-2025-article-iv-consultation"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "চলতি হিসাব",
+      "en": "current account"
+     },
+     "meaning": {
+      "bn": "বাকি বিশ্বের সঙ্গে বাণিজ্য, আয় ও হস্তান্তরের যোগফল।",
+      "en": "Trade, income and transfers with the rest of the world, added together."
+     }
+    },
+    {
+     "term": {
+      "bn": "অভ্যন্তরীণ ব্যয়",
+      "en": "absorption"
+     },
+     "meaning": {
+      "bn": "সরকারি ও বেসরকারি ভোগ ও বিনিয়োগে দেশের মোট খরচ।",
+      "en": "Everything residents spend on consumption and investment, public and private."
+     }
+    },
+    {
+     "term": {
+      "bn": "বাণিজ্য শর্ত",
+      "en": "terms of trade"
+     },
+     "meaning": {
+      "bn": "আমদানির দামের তুলনায় রপ্তানির দাম।",
+      "en": "The price of exports compared with the price of imports."
+     }
+    },
+    {
+     "term": {
+      "bn": "রাজস্বের আধিপত্য",
+      "en": "fiscal dominance"
+     },
+     "meaning": {
+      "bn": "যখন বাজেটের প্রয়োজনই কেন্দ্রীয় ব্যাংকের কাজ ঠিক করে দেয়।",
+      "en": "When the budget's needs decide what the central bank does."
+     }
+    }
+   ],
+   "related": [
+    "t-gdp",
+    "t-ca",
+    "x-dev",
+    "x-bop"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 1–3 and 7, pp. 3–72, 152–175. Other sources: Loayza, Rancière, Servén and Ventura (2007), Macroeconomic Volatility and Welfare in Developing Countries, World Bank Economic Review; IMF Press Release 26/029, Bangladesh 2025 Article IV consultation, 30 January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "open-economy-model-and-shocks",
+   "type": "topic",
+   "title": {
+    "bn": "উন্মুক্ত অর্থনীতিতে অভিঘাত ও নীতি কীভাবে কাজ করে",
+    "en": "How shocks and policies work in an open economy"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "77–212, 393–418",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "সরকার বাজেট বদলাল, কেন্দ্রীয় ব্যাংক সুদ বদলাল, কিংবা বিশ্ব অর্থনীতি মোড় নিল। তখন উৎপাদন, দাম ও বিনিময় হারের কী হয়? মন্তিয়েল ধাপে ধাপে একটি মডেল গড়ে এর উত্তর দেন। তাতে পণ্য, বন্ড, টাকা ও শ্রমের বাজার একসঙ্গে থাকে। মডেলটি এমন অর্থনীতির জন্য, যা ছোট এবং বিশ্ব অর্থবাজারের সঙ্গে আংশিক যুক্ত।",
+       "en": "A government changes its budget, a central bank changes its interest rate, or the world economy turns. What happens to output, prices and the exchange rate? Montiel answers with one model that he builds in stages. It joins goods, bonds, money and labour, and it suits an economy that is small and only partly linked to world finance."
+      },
+      {
+       "bn": "উত্তর নির্ভর করে দুটি বিষয়ের ওপর: বিনিময় হার স্থির নাকি ভাসমান, আর পুঁজি কতটা অবাধে সীমান্ত পেরোয়। একই নীতি এক পরিবেশে জোরালো, আরেক পরিবেশে অকেজো হতে পারে।",
+       "en": "The answer depends on two things: whether the exchange rate is fixed or floating, and how freely capital crosses the border. The same policy can be strong in one setting and useless in another."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "দাম আগে নড়ে, মজুরি পরে। চাহিদা বাড়লে মজুরি বাড়ার আগেই প্রতিষ্ঠান দাম বাড়াতে পারে, তাই কিছুদিন উৎপাদন বাড়ে (পৃ. ৭৭–৯৪)। পরে মজুরি মানিয়ে নেয়, উৎপাদনও স্বাভাবিক জায়গায় ফেরে।",
+       "en": "Prices move, wages follow slowly. When demand rises, firms can raise prices before wages catch up, so output grows for a while (pp. 77–94). Later wages adjust and output returns to normal."
+      },
+      {
+       "bn": "বিনিময় হার স্থির থাকলে ঢিলেঢালা মুদ্রানীতি ফুটো দিয়ে বেরিয়ে যায়। পুঁজি সচল হলে কম সুদ তাকে বিদেশে ঠেলে দেয়, আর কেন্দ্রীয় ব্যাংক রিজার্ভ হারায় (পৃ. ১৫২–১৭৫)। ঋণের প্রসার বেশি দিন চললে শেষ হয় মুদ্রা সংকটে (পৃ. ১৮০–২১২)।",
+       "en": "Under a fixed rate, looser money leaks out. If capital is mobile, lower interest rates send it abroad and the central bank loses reserves (pp. 152–175). Credit growth that goes on too long ends in a currency crisis (pp. 180–212)."
+      },
+      {
+       "bn": "ভাসমান হারে মুদ্রানীতি শক্তিশালী, বাজেট দুর্বল। সহজ মুদ্রানীতি মুদ্রার দর কমিয়ে রপ্তানিতে সাহায্য করে। বাড়তি সরকারি ব্যয় দর বাড়িয়ে রপ্তানিকে চাপে ফেলে (পৃ. ৪০৩–৪০৫)।",
+       "en": "Under a float, money is powerful and the budget is weak. Easier money lowers the exchange rate and helps exports; extra public spending raises it and squeezes them (pp. 403–405)."
+      },
+      {
+       "bn": "বিদেশি সুদের প্রভাব দুই ব্যবস্থায় উল্টো। বিদেশে সুদ বাড়লে স্থির হারের অর্থনীতি ধীর হয়, ভাসমান হারের অর্থনীতি চাঙা হয় (পৃ. ৪০৫–৪০৬)।",
+       "en": "Foreign interest rates work in opposite ways. A rise abroad slows an economy with a fixed rate and stimulates one with a floating rate (pp. 405–406)."
+      },
+      {
+       "bn": "আজকের দর ঠিক করে প্রত্যাশা। পুঁজি অবাধ হলে দেশের সুদ হতে হবে বিদেশি সুদ ও মুদ্রার প্রত্যাশিত দরপতনের যোগফলের সমান। একে বলে উন্মুক্ত সুদসমতা (uncovered interest parity)।",
+       "en": "Expectations set the rate today. With free capital, the domestic interest rate must equal the foreign rate plus the expected loss in the currency's value. This is uncovered interest parity."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "এক ডলারের দাম স্থানীয় মুদ্রায় ১০০। দেশে সুদ ৯ শতাংশ, ডলারে ৫ শতাংশ। বিনিয়োগকারীরা সন্তুষ্ট থাকবেন কেবল তখনই, যখন তাঁরা মনে করেন আগামী বছর ডলারের দাম হবে ১০০ × ১.০৯ ÷ ১.০৫ = ১০৩.৮১।",
+       "en": "One dollar costs 100 units of local currency. The domestic interest rate is 9 per cent and the dollar rate 5 per cent. Investors are content only if they expect the dollar to cost 100 × 1.09 ÷ 1.05 = 103.81 next year."
+      },
+      {
+       "bn": "এবার ডলারের সুদ বেড়ে ৬ শতাংশ হলো, কিন্তু আগামী বছরের ধারণা একই রইল। ভাসমান হলে দর একলাফে হবে ১০৩.৮১ × ১.০৬ ÷ ১.০৯ = ১০০.৯৫। মুদ্রা প্রায় ১ শতাংশ দুর্বল হবে, রপ্তানিকারকের লাভ হবে। আর সরকার ১০০-তেই থাকতে চাইলে নিজের সুদ বাড়িয়ে প্রায় ১০ শতাংশ করতে হবে। তাতে দেশের ঋণগ্রহীতারা ভুগবেন। অভিঘাত একই। কে তা টের পাবে, সেটি ঠিক করে বিনিময় হারের ব্যবস্থা।",
+       "en": "Now the dollar rate rises to 6 per cent while the view of next year stays the same. A floating rate jumps to 103.81 × 1.06 ÷ 1.09 = 100.95, so the currency weakens by about 1 per cent and exporters gain. A government that wants to stay at 100 must instead raise its own interest rate to about 10 per cent, which hurts borrowers at home. The shock is the same. The regime decides who feels it."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "মডেল থেকে আসে নীতির ত্রিমুখী সংকট (policy trilemma): স্থির বিনিময় হার, অবাধ পুঁজি আর নিজস্ব মুদ্রানীতি একসঙ্গে পাওয়া যায় না। অবস্টফেল্ড, শ্যামবাফ ও টেইলর ১৩০ বছরের বেশি সময়ের সুদের তথ্য দিয়ে এটি যাচাই করেছেন। ইতিহাস মোটের ওপর এর পক্ষেই কথা বলে।",
+       "en": "The model implies the policy trilemma: a country cannot have a fixed rate, free capital movement and its own monetary policy all at once. Obstfeld, Shambaugh and Taylor tested this with more than 130 years of interest rates and found that history broadly supports it."
+      }
+     ],
+     "src": {
+      "t": "Obstfeld, Shambaugh and Taylor (2004), The Trilemma in History, NBER Working Paper 10396",
+      "u": "https://www.nber.org/papers/w10396"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "এলেন রে মনে করেন, মডেল যতটা বলে, ভাসমান হার ততটা সুরক্ষা দেয় না। ঋণ, পুঁজির প্রবাহ ও সম্পদের দাম সারা বিশ্বে একসঙ্গে ওঠানামা করে। এর নাম বৈশ্বিক আর্থিক চক্র (global financial cycle)। তাঁর মতে, বিনিময় হার যেমনই হোক, মূলধনি হিসাব সামলানো না গেলে মুদ্রানীতি স্বাধীন হয় না। শুধু হার ভাসিয়ে দিলেই বাঁচা যাবে, এমন ভাবা দেশের জন্য কথাটি জরুরি।",
+       "en": "Hélène Rey argues that a floating rate protects a country less than the model says. Credit, capital flows and asset prices move together across the world in a global financial cycle. In her view monetary policy is independent only when the capital account is also managed, whatever the exchange rate regime. This matters for any country that hopes a float alone will shield it."
+      }
+     ],
+     "src": {
+      "t": "Rey (2015), Dilemma not Trilemma, NBER Working Paper 21162",
+      "u": "https://www.nber.org/papers/w21162"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "নীতি বাছার আগে নিজের বিনিময় ব্যবস্থাটি চিনুন। ভাসমান হারে যে প্রণোদনা কাজ করে, স্থির হারে তা শুধু রিজার্ভ ক্ষয় করতে পারে।",
+       "en": "Name your regime before you choose a policy. A stimulus that works under a float may only drain reserves under a peg."
+      },
+      {
+       "bn": "ঋণের প্রসার আর বিনিময় হারের প্রতিশ্রুতি মিলিয়ে চলুন। দুটি বেশি দিন দুই দিকে টানতে পারে না।",
+       "en": "Match credit growth to the exchange rate promise. The two cannot pull in different directions for long."
+      },
+      {
+       "bn": "অভিঘাত কত দিন থাকবে, জিজ্ঞেস করুন। স্বল্পস্থায়ী হলে ধার করে সামলান, দীর্ঘস্থায়ী হলে মানিয়ে নিন।",
+       "en": "Ask how long a shock will last. Finance a short one and adjust to a lasting one."
+      },
+      {
+       "bn": "বাজেট ও রিজার্ভে কিছু জায়গা রাখুন। বাইরে থেকে অভিঘাত এলে দ্রুত সাড়া দেওয়ার উপায় এ দুটিই।",
+       "en": "Keep some room in the budget and in reserves. Both are the only quick answers when a shock comes from abroad."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ ব্যাংক ২০২৩ সালের জুলাই থেকে সুদভিত্তিক মুদ্রানীতি কাঠামো ব্যবহার করছে। ২০২৬ সালের ৩০ জুলাই নীতি সুদহার ১০ থেকে কমিয়ে ৯.৫০ শতাংশ করা হয়। তাদের নিজেদের বিবৃতিই সতর্ক করেছে, অতিরিক্ত হস্তক্ষেপে টাকার দর স্থির রাখলে অভিঘাত সামলানোর ক্ষমতা কমে, রপ্তানির প্রতিযোগিতাও দুর্বল হয়। আমার কাছে এটি ত্রিমুখী সংকটেরই দেশি রূপ। পুঁজি চলাচলে বিধিনিষেধ কিছুটা জায়গা দেয়। তবে বিনিময় হার যত শক্ত করে ধরা হবে, দেশের ভেতরে নীতি সুদহার তত কম কাজ করবে।",
+       "en": "Bangladesh Bank has used an interest-rate-based framework since July 2023. On 30 July 2026 it cut its policy rate from 10 to 9.50 per cent. Its own statement warns that holding the taka steady through heavy intervention weakens the economy's ability to absorb shocks and hurts export competitiveness. I read this as the trilemma in local terms. Limits on capital movement give some room, but the more firmly the exchange rate is held, the less the policy rate can do at home."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "পুঁজির সচলতা",
+      "en": "capital mobility"
+     },
+     "meaning": {
+      "bn": "মুনাফার খোঁজে টাকা কত সহজে সীমান্ত পেরোতে পারে।",
+      "en": "How easily money can move across the border in search of return."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রকৃত বিনিময় হার",
+      "en": "real exchange rate"
+     },
+     "meaning": {
+      "bn": "দেশ ও বিদেশের দামের হিসাব ধরে সংশোধিত বিনিময় হার।",
+      "en": "The exchange rate adjusted for prices at home and abroad."
+     }
+    },
+    {
+     "term": {
+      "bn": "নির্বীজকরণ",
+      "en": "sterilisation"
+     },
+     "meaning": {
+      "bn": "বিদেশি মুদ্রা কেনায় বাজারে আসা টাকা বন্ড বেচে তুলে নেওয়া।",
+      "en": "Selling bonds to cancel the effect of foreign exchange purchases on money."
+     }
+    },
+    {
+     "term": {
+      "bn": "মাত্রাতিরিক্ত নড়াচড়া",
+      "en": "overshooting"
+     },
+     "meaning": {
+      "bn": "বিনিময় হার শেষে যেখানে থামবে, শুরুতে তার চেয়েও বেশি সরে যাওয়া।",
+      "en": "When the exchange rate first moves further than it finally settles."
+     }
+    }
+   ],
+   "related": [
+    "t-adas",
+    "t-mm",
+    "x-fxrate",
+    "x-intfin"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 4–8 and 17, pp. 77–212, 393–418. Other sources: Obstfeld, Shambaugh and Taylor (2004), The Trilemma in History, NBER Working Paper 10396; Rey (2015), Dilemma not Trilemma, NBER Working Paper 21162; Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "fiscal-solvency-and-sovereign-risk",
+   "type": "topic",
+   "title": {
+    "bn": "সরকার কি দেনা শোধ করতে পারবে? রাজস্ব সামর্থ্য ও সার্বভৌম ঝুঁকি",
+    "en": "Can the government pay? Fiscal solvency and sovereign risk"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "217–259",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "কোনো সরকার এ বছর ঘাটতিতে থেকেও আর্থিকভাবে সুস্থ থাকতে পারে। প্রশ্ন হলো, ভবিষ্যতের উদ্বৃত্ত আর টাকা ছাপানোর আয় মিলিয়ে আগের দেনা শোধ হবে কি না। মানুষ যখন এ নিয়ে সন্দেহ করে, বিপদ আগেভাগেই শুরু হয়। ঋণদাতারা বেশি সুদ চান, আর টাকা ছাপাতে কেন্দ্রীয় ব্যাংকের ওপর চাপ বাড়ে।",
+       "en": "A government can run a deficit this year and still be sound. The question is whether its future surpluses, together with income from issuing money, can cover what it already owes. When people doubt that they can, trouble starts early: lenders ask for higher interest, and the central bank comes under pressure to print."
+      },
+      {
+       "bn": "গল্পের প্রথম অংশকে মন্তিয়েল বলেন সরকারি খাতের আন্তঃকালীন বাজেট সীমা (intertemporal budget constraint), অর্থাৎ বহু বছর মিলিয়ে দেখা বাজেট। দ্বিতীয় অংশ সার্বভৌম ঝুঁকির বাড়তি সুদ (sovereign risk premium)। সরকার শোধ না-ও করতে পারে, এই আশঙ্কায় তাকে যে বাড়তি সুদ গুনতে হয়, সেটিই এই প্রিমিয়াম।",
+       "en": "Montiel calls the first part of this story the intertemporal budget constraint of the public sector, meaning the budget seen over many years. The second part is the sovereign risk premium: the extra interest a government pays because it might not repay."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "কতটা চেষ্টা লাগবে, তা চারটি সংখ্যা ঠিক করে। প্রয়োজনীয় প্রাথমিক উদ্বৃত্ত (primary surplus) বাড়ে ঋণ ও প্রকৃত সুদের সঙ্গে। আর কমে প্রবৃদ্ধি ও টাকা ছাপানোর আয় বা সেইনোরেজের (seignorage) সঙ্গে (পৃ. ২২৯)।",
+       "en": "Four numbers decide the effort needed. The required primary surplus rises with debt and with the real interest rate, and falls with growth and with seignorage, the income from issuing money (p. 229)."
+      },
+      {
+       "bn": "দেরি করলে খরচ বাড়ে। প্রতি বছর অপেক্ষায় ঋণ জমে, তাই শেষের সমন্বয়টি আরও বড় হয়।",
+       "en": "Delay costs more. Every year of waiting adds to debt, so the final adjustment is bigger."
+      },
+      {
+       "bn": "বাজেট ঢিলা রেখে শুধু মুদ্রানীতি কষলে উল্টো ফল হতে পারে। এখন বন্ড বেচে ঘাটতি মেটালে সুদ জমে, পরে আরও বেশি টাকা ছাপাতে হয়। এর নাম অপ্রীতিকর মুদ্রাবাদী পাটিগণিত (unpleasant monetarist arithmetic)।",
+       "en": "Tight money with a loose budget can backfire. If deficits are financed by bonds now, interest piles up and more money must be printed later. This is called unpleasant monetarist arithmetic."
+      },
+      {
+       "bn": "ভয় নিজেই ভয় বাড়ায়। ঋণ রাষ্ট্রের সর্বোচ্চ সামর্থ্যের কাছে গেলে বাড়তি সুদ লাফিয়ে ওঠে, আর তাতে ঋণ আরও দ্রুত বাড়ে (পৃ. ২৪২–২৫৯)।",
+       "en": "Fear can feed itself. As debt nears the most a state can carry, the premium climbs, which raises the debt faster (pp. 242–259)."
+      },
+      {
+       "bn": "টাকা ছাপিয়ে বড় গর্ত ভরা যায় না। সেইনোরেজ থেকে সাধারণত জিডিপির সামান্য অংশই আসে। আরও জোর করলে রাজস্বের চেয়ে মূল্যস্ফীতি দ্রুত বাড়ে, কারণ মানুষ হাতে টাকা কম রাখে।",
+       "en": "Printing money cannot fill a large hole. Seignorage normally brings in only a small share of GDP. Pushing harder raises inflation faster than revenue, because people hold less money."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "ঋণ জিডিপির ৫০ শতাংশ, প্রকৃত সুদ ৬ শতাংশ, প্রবৃদ্ধি ৪ শতাংশ, টাকা ছাপানোর আয় জিডিপির ০.৫ শতাংশ। ঋণের অনুপাত স্থির রাখতে প্রাথমিক উদ্বৃত্ত লাগবে (৬ − ৪)% × ৫০ − ০.৫ = জিডিপির ০.৫ শতাংশ।",
+       "en": "Debt is 50 per cent of GDP, the real interest rate 6 per cent, growth 4 per cent, and seignorage 0.5 per cent of GDP. The primary surplus that keeps debt steady is (6 − 4)% × 50 − 0.5 = 0.5 per cent of GDP."
+      },
+      {
+       "bn": "এরপর আস্থা কমল। সুদ উঠল ৯ শতাংশে, প্রবৃদ্ধি নামল ২ শতাংশে। একই ঋণের জন্য এখন লাগবে (৯ − ২)% × ৫০ − ০.৫ = জিডিপির ৩.০ শতাংশ। সরকার বসে থাকলে আর ঋণ ৬০-এ পৌঁছালে লাগবে ৩.৭। প্রথম হিসাব থেকে দ্বিতীয় হিসাবে সরকার নতুন কোনো খরচ করেনি। বদলেছে শুধু ঋণদাতার মনোভাব আর প্রবৃদ্ধির হার।",
+       "en": "Then confidence slips. The interest rate rises to 9 per cent and growth falls to 2 per cent. The same debt now needs (9 − 2)% × 50 − 0.5 = 3.0 per cent of GDP. If the government waits until debt reaches 60, it needs 3.7. No new spending took place between the first line and the second. Only the view of the lenders and the growth rate changed."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "ঋণের কি কোনো নিরাপদ মাত্রা আছে? গড় দেখে ভুল হতে পারে। মন্তিয়েলের সারণিতে ঋণসংকটের সময় বৈদেশিক ঋণ ছিল গড়ে জিএনপির ৭০.৬ শতাংশ, কিন্তু পরিসর ১২.৫ থেকে ২১৪.৩ (পৃ. ২৩২)। রাইনহার্ট, রোগফ ও সাভাস্তানো একে বলেন ঋণ-অসহিষ্ণুতা (debt intolerance)। কিছু দেশের জন্য বৈদেশিক ঋণের নিরাপদ মাত্রা জিএনপির মাত্র ১৫ শতাংশও হতে পারে। এটি মূলত নির্ভর করে আগের খেলাপি ও মূল্যস্ফীতির ইতিহাসের ওপর।",
+       "en": "Is there a safe level of debt? Averages mislead. In Montiel's table external debt at the time of a credit event averaged 70.6 per cent of GNP, but ranged from 12.5 to 214.3 (p. 232). Reinhart, Rogoff and Savastano call this debt intolerance. For some countries the safe level of external debt may be as low as 15 per cent of GNP, and it depends mostly on their record of default and inflation."
+      }
+     ],
+     "src": {
+      "t": "Reinhart, Rogoff and Savastano (2003), Debt Intolerance, NBER Working Paper 9908",
+      "u": "https://www.nber.org/papers/w9908"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "বাজেটের বাইরে থেকেও ঋণ লাফ দিতে পারে। রাইনহার্ট ও রোগফ দেখান, ব্যাংকিং সংকটের পরের তিন বছরে সরকারি ঋণ গড়ে প্রায় ৮৬ শতাংশ বাড়ে। কর আদায় কমে, খরচ প্রায়ই লাফিয়ে বাড়ে। তাই বোঝা শুধু ব্যাংক বাঁচানোর খরচে থেমে থাকে না। দুর্বল ব্যাংকের কথা বাদ দিয়ে করা ঋণের পূর্বাভাস বেশি আশাবাদী।",
+       "en": "Debt can also jump from outside the budget. Reinhart and Rogoff find that in the three years after a banking crisis government debt rises by about 86 per cent on average. Tax revenue shrinks and spending often jumps, so the burden goes far beyond the cost of the rescue itself. A debt forecast that ignores weak banks is therefore too hopeful."
+      }
+     ],
+     "src": {
+      "t": "Reinhart and Rogoff (2008), Banking Crises: An Equal Opportunity Menace, NBER Working Paper 14587",
+      "u": "https://www.nber.org/papers/w14587"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ঋণদাতারা পরীক্ষা নেওয়ার আগে নিজেই বাজেট যাচাই করুন: সুদ বাড়লে, প্রবৃদ্ধি কমলে বা ব্যাংক বাঁচাতে হলে কী হবে।",
+       "en": "Test the budget against bad news, such as higher interest, slower growth or a bank rescue, before lenders do."
+      },
+      {
+       "bn": "আগে ব্যবস্থা নিন। চাপের মুখে বড় সমন্বয়ের চেয়ে এখন ছোট সমন্বয় সস্তা।",
+       "en": "Act early. A small correction now is cheaper than a large one under pressure."
+      },
+      {
+       "bn": "সুনাম গড়ুন। আস্থা আসে কথা রাখলে, সরকারের হাত বেঁধে রাখে এমন আইন থাকলে, আর সহজে উল্টানো যায় না এমন সংস্কার করলে।",
+       "en": "Build a record. Credibility comes from keeping promises, from laws that tie the government's hands and from reforms that are hard to undo."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬ সালের জানুয়ারিতে বিশ্বব্যাংক ও আইএমএফ বাংলাদেশের ঋণসংকটের ঝুঁকিকে মাঝারি বলেছে। FY25 অর্থাৎ ২০২৪ সালের জুলাই থেকে ২০২৫ সালের জুন পর্যন্ত অর্থবছরে সরকারি ঋণ ছিল জিডিপির ৪১ শতাংশ। ২০২৪ সালের জুনে ঝুঁকি ছিল কম। রপ্তানির তথ্য সংশোধন করে কমানোই এই বদলের মূল কারণ। কর আদায় ছিল জিডিপির ৬.৮ শতাংশ। FY24-এর শেষে অভ্যন্তরীণ ঋণের ২৯.৭ শতাংশ এক বছরের মধ্যে শোধ করার কথা ছিল। আমার মতে তাই দুর্বল জায়গা ঋণের পরিমাণ যতটা, তার চেয়ে বেশি আয়। স্বল্প মেয়াদ আর সরু করভিত্তি নিয়েই ওপরের পাটিগণিত সতর্ক করে।",
+       "en": "The World Bank and IMF rated Bangladesh at moderate risk of debt distress in January 2026. Public debt was 41 per cent of GDP in FY25, the year from July 2024 to June 2025. The rating had been low in June 2024 and changed mainly because export figures were revised down. Tax revenue was 6.8 per cent of GDP, and 29.7 per cent of domestic debt at the end of FY24 fell due within a year. In my view the weak point is therefore income more than the stock of debt. A short maturity and a thin tax base are what the arithmetic above warns about."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "World Bank and IMF, Bangladesh: Joint Debt Sustainability Analysis, January 2026",
+      "u": "https://documents1.worldbank.org/curated/en/099031026152040124/pdf/BOSIB-1ddb40f3-1fc8-4fac-a7e3-3453630474f8.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রাথমিক ভারসাম্য",
+      "en": "primary balance"
+     },
+     "meaning": {
+      "bn": "সুদ পরিশোধ বাদ দিয়ে বাজেটের ভারসাম্য।",
+      "en": "The budget balance before interest payments."
+     }
+    },
+    {
+     "term": {
+      "bn": "টাকা ছাপানোর আয়",
+      "en": "seignorage"
+     },
+     "meaning": {
+      "bn": "টাকা ছেড়ে রাষ্ট্র যা আয় করে।",
+      "en": "What the state gains by issuing money."
+     }
+    },
+    {
+     "term": {
+      "bn": "ঋণ শোধের সামর্থ্য",
+      "en": "solvency"
+     },
+     "meaning": {
+      "bn": "খেলাপি না হয়ে সময়ের সঙ্গে সব দেনা শোধের ক্ষমতা।",
+      "en": "Being able to pay all debts over time without default."
+     }
+    },
+    {
+     "term": {
+      "bn": "সার্বভৌম ঝুঁকির বাড়তি সুদ",
+      "en": "sovereign risk premium"
+     },
+     "meaning": {
+      "bn": "সরকার শোধ না-ও করতে পারে বলে যে বাড়তি সুদ নেওয়া হয়।",
+      "en": "Extra interest charged because a government may not repay."
+     }
+    }
+   ],
+   "related": [
+    "t-debt",
+    "t-fis",
+    "x-sovdm",
+    "x-bddebt"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 9 and 10, pp. 217–259. Other sources: Reinhart, Rogoff and Savastano (2003), Debt Intolerance, NBER Working Paper 9908; Reinhart and Rogoff (2008), Banking Crises: An Equal Opportunity Menace, NBER Working Paper 14587; World Bank and IMF, Bangladesh: Joint Debt Sustainability Analysis, January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "fiscal-institutions-and-state-enterprises",
+   "type": "topic",
+   "title": {
+    "bn": "যে বাজেট ওঠানামা বাড়ায়: রাজস্ব প্রতিষ্ঠান ও রাষ্ট্রীয় প্রতিষ্ঠান",
+    "en": "Budgets that make booms and slumps worse: fiscal institutions and state enterprises"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "261–293",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "বেশির ভাগ মন্ত্রী জানেন, ভালো বছরে সঞ্চয় আর খারাপ বছরে খরচ করা উচিত। অনেকেই করেন উল্টোটা। তেজি সময়ে রাজস্ব ঢোকে, সবাই ভাগ চান, খরচ বাড়ে। মন্দা এলে ঋণদাতারা সরে যান, আর সবচেয়ে খারাপ সময়ে খরচ কাটতে হয়। একে বলে চক্রানুগ বাজেট (pro-cyclical budget)।",
+       "en": "Most ministers know that a budget should save in good years and spend in bad ones. Many do the opposite. Revenue pours in during a boom, everyone asks for a share, and spending rises. When the slump comes, lenders leave and spending has to be cut at the worst moment. This is a pro-cyclical budget."
+      },
+      {
+       "bn": "মন্তিয়েলের মতে, কারণটা অজ্ঞতা নয়, প্রতিষ্ঠান। প্রতিটি গোষ্ঠী নিজের প্রকল্পের পুরো সুবিধা পায়, কিন্তু করের বোঝা বয় সামান্য। অর্থনীতিবিদেরা একে বলেন যৌথ তহবিল সমস্যা (common pool problem)। রাষ্ট্রীয় প্রতিষ্ঠান সমস্যা বাড়ায়, কারণ বছরের পর বছর লোকসান দিয়েও সেগুলো বন্ধ হয় না (পৃ. ২৬১–২৯৩)।",
+       "en": "Montiel argues that the cause lies in institutions more than in ignorance. Each group enjoys the whole benefit of its own project and pays only a small part of the tax. Economists call this the common pool problem. State enterprises make it worse, because they can lose money year after year without closing (pp. 261–293)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "লক্ষ্যভিত্তিক বিধি একটি সংখ্যা বেঁধে দেয়, যেমন ঘাটতি বা ঋণের সীমা। নজর রাখা সহজ। তবে বেশি অনড় হলে মন্দার সময় খরচ কাটতে বাধ্য করে।",
+       "en": "Rules on targets set a number, such as a limit on the deficit or on debt. They are easy to watch. A rigid one can force cuts in a slump."
+      },
+      {
+       "bn": "প্রক্রিয়াভিত্তিক বিধি ঠিক করে, বাজেট কে প্রস্তাব করবে আর কে বদলাতে পারবে। অর্থমন্ত্রীর হাত যেখানে শক্ত আর হিসাব যেখানে খোলা, সেখানে ঘাটতি সাধারণত কম।",
+       "en": "Rules on procedure decide who may propose and change the budget. Where the finance minister has the stronger hand and the figures are open, deficits tend to be smaller."
+      },
+      {
+       "bn": "কাঠামোগত বিধি (structural rule) ওঠানামা বাদ দিয়ে হিসাব করে। ২০০০ সালে চিলি জিডিপির ১ শতাংশ কাঠামোগত উদ্বৃত্তের লক্ষ্য নেয় (পৃ. ২৭৬)। একই বছর ব্রাজিল রাজস্ব দায়বদ্ধতা আইন (Fiscal Responsibility Law) পাস করে।",
+       "en": "Structural rules look through the cycle. In 2000 Chile adopted a structural surplus of 1 per cent of GDP (p. 276). Brazil passed a Fiscal Responsibility Law in the same year."
+      },
+      {
+       "bn": "রাষ্ট্রীয় প্রতিষ্ঠান বেচলে বাজেটের লাভ হয় কেবল তখন, যখন ক্রেতা সেটি ভালো চালান বা রাষ্ট্রকে আর লোকসান টানতে হয় না। বিক্রির দামটাই লাভ নয়, কারণ রাষ্ট্র ভবিষ্যতের আয়ও ছেড়ে দেয়।",
+       "en": "Selling a state firm helps the budget only if the buyer runs it better or the state stops paying for its losses. The price alone is not a gain, because the state also gives up future income."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "স্বাভাবিক রাজস্ব জিডিপির ২০ শতাংশ, আর বিধি বলছে কাঠামোগত উদ্বৃত্ত থাকবে ১। তাই ব্যয় ঠিক হলো ১৯। তেজি সময়ে রাজস্ব ২২ হলে সরকার বাঁচায় ৩। মন্দায় তা ১৭-তে নামলে ঘাটতি হয় ২। ব্যয় পুরো সময় ১৯-ই থাকে। প্রতি বছর বাজেট মেলাতে হলে ব্যয় ২২ থেকে ১৭-তে নামত। তাতে তেজি ভাব আরও বাড়ত, পরে মন্দাও গভীর হতো।",
+       "en": "Normal revenue is 20 per cent of GDP and the rule asks for a structural surplus of 1. Spending is therefore set at 19. In a boom revenue reaches 22 and the government saves 3. In a slump it falls to 17 and the government runs a deficit of 2. Spending stays at 19 throughout. Under a yearly balanced budget it would have swung from 22 to 17, adding to the boom and then deepening the slump."
+      },
+      {
+       "bn": "এবার একটি রাষ্ট্রীয় প্রতিষ্ঠানের কথা ভাবুন। সেটি ৪০ টাকায় বিক্রি হলো, আর সেই টাকায় ১০ শতাংশ সুদের ঋণ শোধ হলো। বছরে সুদ বাঁচল ৪। প্রতিষ্ঠানটি আগে বছরে ৫ লোকসান দিলে মোট লাভ ৯। আর যদি বছরে ৬ মুনাফা দিত, তাহলে বিক্রি করে বাজেটের ক্ষতি বছরে ২।",
+       "en": "Now take a state firm. It is sold for 40 and the money repays debt at 10 per cent, so the budget saves 4 a year in interest. If the firm had been losing 5 a year, the gain is 9. If it had been paying a profit of 6, the sale costs the budget 2 a year."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "দেশগুলো কি এই চক্রানুগ অভ্যাস থেকে বেরোতে পারে? ফ্রাঙ্কেল, ভেগ ও ভুলেতিন বলেন, পারে। তাঁদের ২০১১ সালের গবেষণার আগের এক দশকে উন্নয়নশীল বিশ্বের প্রায় এক-তৃতীয়াংশ দেশ চক্রবিরোধী (countercyclical) বাজেটে গেছে। তাঁদের মতে, পার্থক্য গড়েছে শক্তিশালী প্রতিষ্ঠান। অর্থাৎ বিধি কাজে লাগে, যদি কেউ তা মানতে বাধ্য করে।",
+       "en": "Can countries escape the pro-cyclical habit? Frankel, Végh and Vuletin say yes. In the decade before their 2011 paper, about a third of the developing world moved to countercyclical budgets, and they find that stronger institutions made the difference. So rules matter, but only where someone enforces them."
+      }
+     ],
+     "src": {
+      "t": "Frankel, Végh and Vuletin (2011), On Graduation from Fiscal Procyclicality, NBER Working Paper 17619",
+      "u": "https://www.nber.org/papers/w17619"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "বেসরকারীকরণ নিয়ে শুরুর আশাবাদ এখন অনেকটাই কমেছে। ১৯৯০-এর দশকের মাঝামাঝি বিশ্বব্যাংক দেখেছিল, উন্নয়নশীল দেশে জিডিপির প্রায় ১১ শতাংশ তখনো রাষ্ট্রীয় প্রতিষ্ঠানের (পৃ. ২৯১)। পরের গবেষণাগুলো পর্যালোচনা করে এস্ট্রিন ও পেলেতিয়ে বলেন, মালিকানা বেসরকারি হলেই লাভ নিশ্চিত নয়। ফল নির্ভর করে তদারকি, সহায়ক সংস্কার আর ক্ষতির মুখে পড়া মানুষের প্রতি যত্নের ওপর।",
+       "en": "On privatisation the early optimism has faded. The World Bank found in the mid-1990s that state firms still produced about 11 per cent of GDP in developing countries (p. 291). Estrin and Pelletier, reviewing later studies, conclude that private ownership alone does not guarantee gains. Results depend on regulation, on complementary reforms and on care for those who may lose."
+      },
+      {
+       "bn": "চুক্তিও হতাশ করতে পারে। বিশ্বব্যাংকের একই নমুনায় সরকারি ব্যবস্থাপকদের সঙ্গে কর্মসম্পাদন চুক্তিতে উৎপাদনশীলতা বেড়েছে কদাচিৎ। বেসরকারি প্রতিষ্ঠানের হাতে ব্যবস্থাপনা দিলে তিনটির মধ্যে দুটিতে বেড়েছে (পৃ. ২৯২–২৯৩)। সই করা লক্ষ্যের চেয়ে ব্যবস্থাপকের ওপর সত্যিকারের চাপ বেশি কাজ করে বলে মনে হয়।",
+       "en": "Contracts can also disappoint. In the same World Bank sample, performance contracts with public managers rarely raised productivity, while handing management to private firms did so in two of three cases (pp. 292–293). Real pressure on managers seems to matter more than a signed target."
+      }
+     ],
+     "src": {
+      "t": "Estrin and Pelletier (2018), Privatization in Developing Countries, World Bank Research Observer",
+      "u": "https://openknowledge.worldbank.org/entities/publication/ae0f183f-f42a-57aa-9416-8cddefaa2c50"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আগে প্রক্রিয়া ঠিক করুন। সৎ পূর্বাভাস, একটিই বাজেট আর খোলা হিসাব চতুর কোনো লক্ষ্যের চেয়ে বেশি কাজ দেয়।",
+       "en": "Fix the process first. Honest forecasts, one budget and open accounts do more than a clever target."
+      },
+      {
+       "bn": "হঠাৎ পাওয়া আয় আসার সময়ই বাঁচান। পরে আর সুযোগ থাকে না।",
+       "en": "Save windfalls while they are arriving. Afterwards it is too late."
+      },
+      {
+       "bn": "রাষ্ট্রীয় প্রতিষ্ঠানের লোকসান বাজেটেই ধরুন, এমনকি তা গ্যারান্টি বা বকেয়া বিলের আড়ালে থাকলেও।",
+       "en": "Count the losses of state firms in the budget, even when they are hidden as guarantees or unpaid bills."
+      },
+      {
+       "bn": "বিক্রির আগে জিজ্ঞেস করুন, নতুন মালিককে তদারক করবে কে।",
+       "en": "Before a sale, ask who will regulate the new owner."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "রাষ্ট্রীয় প্রতিষ্ঠানের বোঝা কীভাবে বাজেটে আসে, তা দেখায় আইএমএফের জানুয়ারি ২০২৬-এর প্রতিবেদন। ২০২৪ সালের জুনে শেষ হওয়া অর্থবছরে (FY24) সব লোকসানের প্রায় ৭০ শতাংশ ছিল সবচেয়ে বড় পাঁচটি প্রতিষ্ঠানের। কারণ জ্বালানি আমদানির বাড়তি খরচ, আর গ্রাহকের কাছ থেকে নেওয়া দাম তাতে কুলায়নি। সরকার এদের গ্যারান্টি দেয়, আর FY25-এ ভর্তুকি দিয়েছে জিডিপির প্রায় ১ শতাংশ। আমার নিজের মত, প্রতি বছর বাজেটের পাশে এই লোকসানের হিসাব ছাপানো হবে সস্তা একটি প্রথম পদক্ষেপ। ঘাটতির একাংশ অন্য জায়গায় পড়ে থাকলে ঘাটতির ওপর বিধি বসিয়ে তেমন লাভ নেই।",
+       "en": "The IMF staff report of January 2026 shows how state firms reach the budget. In FY24, the year to June 2024, the five largest state-owned enterprises produced about 70 per cent of all such losses, driven by costly energy imports and prices to users that did not cover them. The government supports these firms with guarantees and with subsidies of about 1 per cent of GDP in FY25. My own view is that publishing these losses beside the budget every year would be a cheap first step. A rule on the deficit means little while part of the deficit sits elsewhere."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026",
+      "u": "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "চক্রানুগ নীতি",
+      "en": "pro-cyclical policy"
+     },
+     "meaning": {
+      "bn": "যে নীতি তেজি ভাব বাড়ায়, মন্দাও গভীর করে।",
+      "en": "Policy that adds to booms and deepens slumps."
+     }
+    },
+    {
+     "term": {
+      "bn": "কাঠামোগত ভারসাম্য",
+      "en": "structural balance"
+     },
+     "meaning": {
+      "bn": "অর্থনীতির ওঠানামার প্রভাব বাদ দিয়ে বাজেটের ভারসাম্য।",
+      "en": "The budget balance after removing the effect of the cycle."
+     }
+    },
+    {
+     "term": {
+      "bn": "যৌথ তহবিল সমস্যা",
+      "en": "common pool problem"
+     },
+     "meaning": {
+      "bn": "প্রতিটি গোষ্ঠী খরচের সামান্য অংশ বয় বলে হওয়া অতিরিক্ত ব্যয়।",
+      "en": "Overspending because each group pays only part of its cost."
+     }
+    },
+    {
+     "term": {
+      "bn": "নরম বাজেট সীমা",
+      "en": "soft budget constraint"
+     },
+     "meaning": {
+      "bn": "লোকসান হলে কেউ না কেউ মেটাবে, এই নিশ্চয়তা।",
+      "en": "Knowing that someone will always cover your losses."
+     }
+    }
+   ],
+   "related": [
+    "t-frules",
+    "t-soe",
+    "t-budcycle",
+    "t-pfm"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 11 and 12, pp. 261–293. Other sources: Frankel, Végh and Vuletin (2011), On Graduation from Fiscal Procyclicality, NBER Working Paper 17619; Estrin and Pelletier (2018), Privatization in Developing Countries, World Bank Research Observer; IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "high-inflation-and-stabilisation",
+   "type": "topic",
+   "title": {
+    "bn": "উচ্চ মূল্যস্ফীতি: কোথা থেকে আসে, কীভাবে থামে",
+    "en": "High inflation: where it comes from and how it ends"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "239, 296–324",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "খুব বেশি মূল্যস্ফীতি প্রায় সব সময়ই বাজেটের সমস্যা, যা দামের মধ্য দিয়ে বেরিয়ে আসে। সরকার যখন যথেষ্ট কর তুলতে, আর ধার করতে বা খরচ কমাতে পারে না, তখন কেন্দ্রীয় ব্যাংকের কাছে যায়। নতুন টাকায় বিল মেটে, দামও পেছন পেছন বাড়ে।",
+       "en": "Very high inflation is nearly always a budget problem that shows up in prices. A government that cannot tax enough, borrow more or cut spending turns to its central bank. New money pays the bills, and prices follow."
+      },
+      {
+       "bn": "খেলাপি আর মূল্যস্ফীতি তাই আত্মীয়। ১৯৪০–২০০৬ সময়ে খেলাপি দেশের অনুপাত আর উচ্চ মূল্যস্ফীতির দেশের অনুপাত একসঙ্গে ওঠানামা করেছে, সহসম্পর্ক (correlation) ০.৭৫ (পৃ. ২৯৭)। দুটিই পুরো দেনা না মেটানোর উপায়। মূল্যস্ফীতি কেন চেপে বসে, থামানো কেন এত কঠিন, আর সফল কর্মসূচিগুলোর মিল কোথায়, এ পাতায় আছে তা-ই।",
+       "en": "Default and inflation are therefore relatives. Over 1940–2006 the share of countries in default and the share with high inflation moved together, with a correlation of 0.75 (p. 297). Both are ways of not paying in full. This page explains why inflation takes hold, why it is so hard to stop and what successful programmes had in common."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "যাঁদের হাতে নগদ টাকা, মূল্যস্ফীতি তাঁদের ওপর করের মতো কাজ করে। তাঁরা যা হারান, রাষ্ট্র তা পায়। বোঝাটা গরিবের ওপর সবচেয়ে ভারী, কারণ তাঁদের সম্পদের বড় অংশ নগদ।",
+       "en": "Inflation works as a tax on people who hold cash. The state gains what they lose. The burden is heaviest for the poor, because more of what they own is cash."
+      },
+      {
+       "bn": "হার বাড়লে করের ভিত্তি ছোট হয়। মানুষ টাকা হাতে রাখতে চান না, তাই রাজস্ব এক জায়গায় চূড়ায় উঠে আবার নামে। একটি গবেষণায় চূড়াটি বছরে প্রায় ৬৮ শতাংশ মূল্যস্ফীতিতে, তবে আর্জেন্টিনাকে ধরলে তা ১৬০-এ চলে যায় (পৃ. ২৩৯)।",
+       "en": "The tax base shrinks as the rate rises. People flee from money, so revenue peaks and then falls. One study puts the peak near 68 per cent inflation a year, though including Argentina moves it to 160 (p. 239)."
+      },
+      {
+       "bn": "অভ্যাস একে টিকিয়ে রাখে। মজুরি, ভাড়া ও চুক্তি গত বছরের মূল্যস্ফীতি ধরে বাড়লে, বাজেট ঠিক হওয়ার পরও তা আগামী বছরে গড়ায়। একে বলে জড়তা (inertia)।",
+       "en": "Habits keep it going. Wages, rents and contracts that follow last year's inflation carry it into next year even after the budget is repaired. This is called inertia."
+      },
+      {
+       "bn": "অতি দ্রুত মূল্যস্ফীতি (hyperinflation) হঠাৎ থামতে পারে, কারণ তখন কেউ আর লম্বা চুক্তি করেন না। মাঝারি গতির পুরোনো মূল্যস্ফীতি মরে ধীরে (পৃ. ২৯৬–৩২৪)।",
+       "en": "Fast hyperinflation can stop suddenly, because nobody signs long contracts any more. Chronic inflation of moderate speed dies slowly (pp. 296–324)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "ধরা যাক, মূল্যস্ফীতি ১০ শতাংশ হলে মানুষের হাতে টাকা থাকে জিডিপির ৮ শতাংশ। মূল্যস্ফীতি-কর থেকে আসে ০.১০ × ৮ = জিডিপির ০.৮ শতাংশ। মূল্যস্ফীতি ৫০ শতাংশ হলে হাতে থাকে মাত্র ৪, কর আসে ২.০। আর ১০০ শতাংশ হলে হাতে থাকে ১.৫, করও আসে ১.৫।",
+       "en": "Suppose people hold money worth 8 per cent of GDP when inflation is 10 per cent. The inflation tax brings in 0.10 × 8 = 0.8 per cent of GDP. At 50 per cent inflation they hold only 4, and the tax brings in 2.0. At 100 per cent they hold 1.5, and it brings in 1.5."
+      },
+      {
+       "bn": "সরকারের দরকার জিডিপির ১.৫ শতাংশ হলে তা ১০ থেকে ৫০ শতাংশের মাঝামাঝি কোনো হারেই উঠে আসত। ১০০ শতাংশের কষ্ট সয়েও এর বেশি মেলে না। আর যদি দরকার হয় ৩ শতাংশ, স্থির কোনো মূল্যস্ফীতিতেই তা উঠবে না। তখন বাজেট না বদলানো পর্যন্ত দাম আরও জোরে ছোটে।",
+       "en": "A government that needs 1.5 per cent of GDP could reach it at a rate somewhere between 10 and 50 per cent, or suffer 100 per cent and collect no more. And if it needs 3 per cent, no steady inflation rate will do. Prices then accelerate until the budget changes."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "মূল্যস্ফীতি থামাতে গেলে কি মন্দা আসবেই? ফিশার, সাহায় ও ভেগ ১৩৩টি দেশ পরীক্ষা করে দেখেন, প্রায় এক-পঞ্চমাংশ দেশ বছরে ১০০ শতাংশের বেশি মূল্যস্ফীতি দেখেছে। এমন সময়ে প্রবৃদ্ধি ছিল খারাপ। বিনিময় হার বেঁধে দেওয়া কর্মসূচি অনেক সময় মন্দা নয়, তেজি ভাব দিয়ে শুরু হয়েছে। পরে সেই তেজি ভাব প্রতিযোগিতার শক্তি কমাতে পারে। তাই শুরুর সাফল্য দেখে কাজ শেষ ভাবা ঠিক নয়।",
+       "en": "Must ending inflation cause a slump? Fischer, Sahay and Végh studied 133 countries and found that nearly a fifth had known inflation above 100 per cent a year. Growth was poor during such episodes. Programmes that fixed the exchange rate often began with a boom, not a slump. The boom could later turn into a loss of competitiveness, so the early success was no proof that the job was done."
+      }
+     ],
+     "src": {
+      "t": "Fischer, Sahay and Végh (2002), Modern Hyper- and High Inflations, NBER Working Paper 8930",
+      "u": "https://www.nber.org/papers/w8930"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "ব্রুনো ও ইস্টারলি সংকট বলেছেন টানা দুই বা তার বেশি বছর ৪০ শতাংশের ওপরে মূল্যস্ফীতিকে। এমন সংকটে প্রবৃদ্ধি গড়ে ২.৮ শতাংশ বিন্দু কমেছে, পরে ৩.৮ ফিরেছে (পৃ. ৩২০)। ১৯৮৫ সালে ইসরায়েল ও ১৯৮৭ সালে মেক্সিকো সত্যিকারের বাজেট মেরামতের সঙ্গে মজুরি ও দাম নিয়ে সাময়িক সমঝোতা করে, দুটিই সফল হয়। বাজেট ঠিক না করে শুধু দাম বেঁধে দেওয়া কাজে আসেনি। বিশ্বাসযোগ্য নীতিবদলই আসল কথা, এই মতের পরিচিত সূচনা প্রথম বিশ্বযুদ্ধের পরের চারটি মূল্যস্ফীতি নিয়ে সার্জেন্টের লেখা।",
+       "en": "Bruno and Easterly defined a crisis as two or more years above 40 per cent inflation. Growth fell by 2.8 points on average during such crises and recovered by 3.8 afterwards (p. 320). Israel in 1985 and Mexico in 1987 joined real fiscal repair to a temporary agreement on wages and prices, and both succeeded. Freezes without fiscal repair failed. Sargent's classic study of four inflations after the First World War is the usual starting point for the view that a believable change of regime matters most."
+      }
+     ],
+     "src": {
+      "t": "Sargent (1982), The Ends of Four Big Inflations, in Inflation: Causes and Effects, NBER",
+      "u": "https://www.nber.org/books-and-chapters/inflation-causes-and-effects/ends-four-big-inflations"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আগে বাজেট মেরামত করুন। তা না হলে কোনো নোঙর বা দাম বাঁধা টিকবে না।",
+       "en": "Repair the budget first. Without that, no anchor or freeze will hold."
+      },
+      {
+       "bn": "সরকারকে কেন্দ্রীয় ব্যাংকের ঋণ দেওয়া বন্ধ করুন, আর তা আইনে লিখুন।",
+       "en": "Stop the central bank from lending to the government, and write it into law."
+      },
+      {
+       "bn": "গত বছরের মূল্যস্ফীতির সঙ্গে আগামী মজুরির বাঁধন ছাড়ান, তবে ন্যায্য সমঝোতায়, যা সবচেয়ে গরিবকে রক্ষা করে।",
+       "en": "Break the link between past inflation and next year's wages with a fair agreement that protects the poorest."
+      },
+      {
+       "bn": "বিনিময় হার বেঁধে দেওয়ার দিনই ঠিক করুন, কীভাবে সেখান থেকে বেরোবেন।",
+       "en": "Plan the exit from a fixed exchange rate on the day you adopt it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে মূল্যস্ফীতি বেশি, তবে এখানে আলোচিত চরম মাত্রার নয়। বাংলাদেশ ব্যাংকের হিসাবে ২০২৬ সালের আগস্টে তা ছিল ৮.২৬ শতাংশ, জুনে ৯.১৬ শতাংশ। খাদ্যে ৭.০২, অন্য পণ্যে ৯.৩২। এ অধ্যায়ের সংখ্যাগুলো তাই সরাসরি খাটে না। তবে অভ্যাস নিয়ে সতর্কবার্তাটি খাটে বলে আমার মনে হয়। দাম এই গতিতে যত দিন বাড়বে, মজুরি ও ভাড়াও তত তার সঙ্গে মিলিয়ে ঠিক হবে। একই বিবৃতি বলছে, ব্যাংক থেকে সরকারের ঋণ বাড়ছে। বাজেট আর দামের দেখা হয় ঠিক এখানেই।",
+       "en": "Bangladesh has high inflation, not the extreme kind studied here. Bangladesh Bank reports 8.26 per cent in August 2026, down from 9.16 per cent in June, with food at 7.02 and other items at 9.32. The figures of this chapter do not apply directly. The warning about habits does, in my view. The longer prices rise at this pace, the more wages and rents will be set to match. The same statement notes rising government borrowing from banks, which is where the budget and prices meet."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "মূল্যস্ফীতি-কর",
+      "en": "inflation tax"
+     },
+     "meaning": {
+      "bn": "হাতে থাকা টাকার মূল্য যতটা কমে, রাষ্ট্র যা পায়।",
+      "en": "The loss of value on money held, which the state gains."
+     }
+    },
+    {
+     "term": {
+      "bn": "নামিক নোঙর",
+      "en": "nominal anchor"
+     },
+     "meaning": {
+      "bn": "বিনিময় হারের মতো স্থির লক্ষ্য, যা দামের প্রত্যাশাকে পথ দেখায়।",
+      "en": "A fixed target, such as the exchange rate, that guides price expectations."
+     }
+    },
+    {
+     "term": {
+      "bn": "সূচক-সংযুক্তি",
+      "en": "indexation"
+     },
+     "meaning": {
+      "bn": "আগের মূল্যস্ফীতি ধরে মজুরি বা চুক্তি আপনা-আপনি বাড়ানো।",
+      "en": "Raising wages or contracts automatically with past inflation."
+     }
+    },
+    {
+     "term": {
+      "bn": "মিশ্র কর্মসূচি",
+      "en": "heterodox programme"
+     },
+     "meaning": {
+      "bn": "বাজেট মেরামতের সঙ্গে মজুরি ও দামে সাময়িক নিয়ন্ত্রণ।",
+      "en": "Fiscal repair combined with temporary control of wages and prices."
+     }
+    }
+   ],
+   "related": [
+    "t-cpi",
+    "t-fis",
+    "x-monetarism",
+    "x-monetary"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapter 13, with part of Chapter 9, pp. 239, 296–324. Other sources: Fischer, Sahay and Végh (2002), Modern Hyper- and High Inflations, NBER Working Paper 8930; Sargent (1982), The Ends of Four Big Inflations, in Inflation: Causes and Effects, NBER; Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "central-banks-and-inflation-targeting",
+   "type": "topic",
+   "title": {
+    "bn": "কেন্দ্রীয় ব্যাংকের স্বাধীনতা ও মূল্যস্ফীতির লক্ষ্যমাত্রা",
+    "en": "Central bank independence and inflation targeting"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "329–364",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "কেন্দ্রীয় ব্যাংক হঠাৎ একটু বাড়তি মূল্যস্ফীতি ঘটিয়ে কিছুদিনের জন্য উৎপাদন বাড়াতে পারে। মুশকিল হলো, মানুষ শেখে। চমকটি প্রত্যাশিত হয়ে গেলে মূল্যস্ফীতি উঁচুতেই থাকে, বাড়তি উৎপাদন মিলিয়ে যায়। সদিচ্ছা কেন যথেষ্ট নয়, আর কেন্দ্রীয় ব্যাংকের গঠন কেন জরুরি, মন্তিয়েল এই সহজ গল্প দিয়েই তা বোঝান।",
+       "en": "A central bank can surprise people with a little extra inflation and gain a burst of output. The trouble is that people learn. Once they expect the surprise, inflation stays high and the extra output disappears. Montiel uses this simple story to explain why good intentions are not enough and why the design of the central bank matters."
+      },
+      {
+       "bn": "অর্থনীতিবিদেরা একে বলেন সময়-অসংগতি (time inconsistency): আজকের সেরা প্রতিশ্রুতিটি কাল ভাঙতে ইচ্ছা করবে। এর দুটি সমাধান সবচেয়ে বেশি চেষ্টা হয়েছে। একটি কেন্দ্রীয় ব্যাংককে স্বাধীনতা দেওয়া। অন্যটি মূল্যস্ফীতির লক্ষ্যমাত্রা নির্ধারণ (inflation targeting), যেখানে ব্যাংক একটি সংখ্যা ঘোষণা করে এবং তার জবাবদিহি করে।",
+       "en": "Economists call this time inconsistency: the best promise today is one you will want to break tomorrow. Two answers have been tried most often. One gives the central bank independence. The other, inflation targeting, makes it announce a number and answer for it."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "স্বাধীনতা সিদ্ধান্তটি এমন কর্মকর্তাদের হাতে দেয়, যাঁদের মেয়াদ লম্বা আর যাঁরা পরের নির্বাচনের চেয়ে দামের কথা বেশি ভাবেন। আইন সরকারকে ঋণ দেওয়াও সীমিত করতে পারে (পৃ. ৩৩৬–৩৩৭)।",
+       "en": "Independence moves the decision to officials with long terms who care more about prices than about the next election. The law may also limit lending to the government (pp. 336–337)."
+      },
+      {
+       "bn": "মূল্যস্ফীতির লক্ষ্যমাত্রা পদ্ধতির চার অংশ: প্রকাশ্য লক্ষ্য, স্থির বিনিময় হারের মতো অন্য কোনো প্রতিশ্রুতি না থাকা, খোলামেলা ব্যাখ্যা আর জবাবদিহি (পৃ. ৩৫৫–৩৫৬)। নিউজিল্যান্ড শুরু করে ১৯৯০ সালে।",
+       "en": "Inflation targeting has four parts: a public target, no competing promise such as a fixed exchange rate, open explanation and accountability (pp. 355–356). New Zealand began in 1990."
+      },
+      {
+       "bn": "এর শর্ত আছে। ব্যাংকের হাতিয়ার ব্যবহারের স্বাধীনতা চাই, আর মূল্যস্ফীতির পূর্বাভাস দেওয়ার সামর্থ্যও চাই (পৃ. ৩৫৭)।",
+       "en": "It has conditions. The bank must be free to use its tools, and it must be able to forecast inflation (p. 357)."
+      },
+      {
+       "bn": "টেইলর বিধি (Taylor rule) সুদহার ঠিক করার একটি শুরু দেয়: মূল্যস্ফীতি লক্ষ্যের ওপরে গেলে সুদ বাড়ান, উৎপাদন স্বাভাবিকের নিচে নামলে কমান (পৃ. ৩৬২)। এটি দিকনির্দেশ, বিচারবুদ্ধির বিকল্প নয়।",
+       "en": "A Taylor rule gives a starting point for the interest rate: raise it when inflation is above target and lower it when output is below normal (p. 362). It is a guide and does not replace judgement."
+      },
+      {
+       "bn": "আগে আরও দুটি নোঙর চেষ্টা করা হয়েছিল। প্রতিশ্রুত বিনিময় হার সহজে চোখে পড়ে, কিন্তু পুঁজি বেরিয়ে যেতে পারলে তা রক্ষা করা কঠিন। টাকার পরিমাণ বাড়ার প্রতিশ্রুত হার ব্যর্থ হয়, যখন মানুষ হাতে রাখা টাকার পরিমাণ বদলে ফেলে (পৃ. ৩৫১–৩৫৪)।",
+       "en": "Two other anchors were tried first. A promised exchange rate is easy to see but hard to defend when capital can leave. A promised growth of money fails when people change how much money they hold (pp. 351–354)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "এমন একটি বিধি নিন, যেখানে স্বাভাবিক প্রকৃত সুদ ২, লক্ষ্য ৫ শতাংশ, আর দুটি ওজনই অর্ধেক। প্রত্যাশিত মূল্যস্ফীতি ৮ শতাংশ, উৎপাদন স্বাভাবিকের ১ শতাংশ নিচে। সুদ হওয়া উচিত ২ + ৮ + ০.৫ × (৮ − ৫) + ০.৫ × (−১) = ১১ শতাংশ।",
+       "en": "Use a rule with a normal real interest rate of 2, a target of 5 per cent and weights of one half. Expected inflation is 8 per cent and output is 1 per cent below normal. The rate should be 2 + 8 + 0.5 × (8 − 5) + 0.5 × (−1) = 11 per cent."
+      },
+      {
+       "bn": "তখন প্রকৃত সুদ ৩ শতাংশ, স্বাভাবিকের চেয়ে বেশি, তাই নীতি কড়া। ব্যাংক যদি ৯ শতাংশে থাকে, প্রকৃত সুদ মাত্র ১। দেখতে ৯ বেশি মনে হলেও নীতি তখন ঢিলা। কড়া বলার আগে সুদহারকে সব সময় প্রত্যাশিত মূল্যস্ফীতির সঙ্গে মেলান।",
+       "en": "The real rate is then 3 per cent, above normal, so policy is tight. If the bank holds the rate at 9 per cent instead, the real rate is only 1 and policy is loose, although 9 looks high. Always compare the interest rate with expected inflation before you call it tight."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "মূল্যস্ফীতির লক্ষ্যমাত্রা কি একটি অনড় বিধি? বার্নানকে ও মিশকিন বলেন, না। তাঁদের ভাষায় এটি সীমাবদ্ধ বিবেচনা (constrained discretion)। ব্যাংক লক্ষ্যে বাঁধা, কিন্তু পথ বেছে নিতে পারে, অভিঘাতেও সাড়া দিতে পারে। সমালোচকদের ভয়, লক্ষ্যের দোহাই দিয়ে কর্মসংস্থান উপেক্ষা করা হবে। সমর্থকদের উত্তর, খোলামেলা ব্যাখ্যাই ভারসাম্যকে সৎ রাখে।",
+       "en": "Is inflation targeting a rigid rule? Bernanke and Mishkin say no. They call it a framework of constrained discretion: the bank is bound to its goal but may choose how to get there and can respond to shocks. Critics fear that the target becomes an excuse to neglect jobs. Supporters answer that open explanation is what keeps the balance honest."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক ফল নিয়ে। লক্ষ্যমাত্রা নেওয়া উদীয়মান দেশগুলোতে মূল্যস্ফীতি কমেছে। কিন্তু একই সময়ে অন্য অনেক দেশেও কমেছে। তাই লাভ কতটা, তা মাপা কঠিন (পৃ. ৩৬০–৩৬১)।",
+       "en": "A second argument is about results. Inflation fell in the emerging economies that adopted a target, but it fell in many others too during the same years, so the gain is hard to measure (pp. 360–361)."
+      }
+     ],
+     "src": {
+      "t": "Bernanke and Mishkin (1997), Inflation Targeting: A New Framework for Monetary Policy?, NBER Working Paper 5893",
+      "u": "https://www.nber.org/papers/w5893"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "কাগজে লেখা আইন স্বাধীনতার দুর্বল প্রমাণ। ৭২টি দেশের একটি গবেষণা দেখায়, উন্নয়নশীল দেশে মূল্যস্ফীতির সম্পর্ক ছিল গভর্নর কত ঘন ঘন বদলান তার সঙ্গে। আইনি স্বাধীনতায় স্পষ্ট পার্থক্য হয়নি (পৃ. ৩৪০–৩৪১)। মিশকিন যোগ করেন, উদীয়মান অর্থনীতির জন্য এই পদ্ধতি সর্বরোগের ওষুধ নয়। চিলিতে এটি কাজ করেছে, চাপের মুখে ব্রাজিলকেও সাহায্য করেছে। তবে পাশে চাই সুস্থ বাজেট, সুস্থ ব্যাংক আর আস্থাভাজন কেন্দ্রীয় ব্যাংক।",
+       "en": "Law on paper is weak evidence of freedom. A study of 72 countries found that in developing countries inflation went with how often governors were replaced, and legal independence made no clear difference (pp. 340–341). Mishkin adds that targeting is no panacea for emerging economies. It worked in Chile and helped Brazil under stress, but it needs a sound budget, sound banks and a trusted central bank beside it."
+      }
+     ],
+     "src": {
+      "t": "Mishkin (2004), Can Inflation Targeting Work in Emerging Market Countries?, NBER Working Paper 10646",
+      "u": "https://www.nber.org/papers/w10646"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "গভর্নরের মেয়াদ সুরক্ষিত রাখুন। ঘন ঘন অপসারণ দুর্বল আইনের চেয়েও বেশি ক্ষতি করে।",
+       "en": "Protect the governor's term. Frequent dismissals do more harm than a weak law."
+      },
+      {
+       "bn": "মূল্যস্ফীতির লক্ষ্য আর বিনিময় হার, দুটির প্রতিশ্রুতি একসঙ্গে দেবেন না। একদিন দুটিতে সংঘাত হবেই।",
+       "en": "Do not promise both an inflation target and an exchange rate. One day they will clash."
+      },
+      {
+       "bn": "লক্ষ্য ছুঁতে না পারলে খোলাখুলি বলুন। চুপ থাকার চেয়ে আগেভাগে কারণ জানালে আস্থা টেকে।",
+       "en": "Explain misses openly. A reason given early protects trust better than silence."
+      },
+      {
+       "bn": "খারাপ ফলন বা তেলের অভিঘাতে সাবধানে এগোন। সুদ বাড়িয়ে ধান ফলানো যায় না। তবে একটি পণ্যের দাম লাফালে তা মজুরি ও ভাড়ায় ছড়িয়ে পড়া ঠেকানো যায়।",
+       "en": "Treat a bad harvest or an oil shock with care. Raising rates cannot grow rice, but it can stop one price jump from spreading to wages and rents."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ ব্যাংকের স্বাধীনতা রক্ষায় আইএমএফের কর্মকর্তারা কিছু আইনি বদলের কথা বলেছেন: পর্ষদে সরকারের কোনো প্রতিনিধি থাকবেন না, আর শীর্ষ ব্যবস্থাপনার মেয়াদ রাজনৈতিক চক্রের চেয়ে লম্বা হবে, যেমন ছয় বছর। প্রতিবেদনে সংস্কারের শেষ ধাপ হিসেবে আছে নমনীয় বিনিময় হারের সঙ্গে মূল্যস্ফীতির নমনীয় লক্ষ্যমাত্রা। আমার মন্তব্য ওপরের প্রমাণ ধরেই। গভর্নররা বাস্তবে কত দিন থাকেন, নতুন আইনের ভাষার চেয়ে সেটিই বেশি কথা বলবে।",
+       "en": "IMF staff list legal changes that they say would protect Bangladesh Bank's autonomy: no government representatives on its board, and terms for its senior management that are longer than the political cycle, for example six years. The report describes flexible inflation targeting, joined to a flexible exchange rate, as the final stage of reform. My comment follows the evidence above. How long governors actually stay will say more than the wording of the new law."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026",
+      "u": "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সময়-অসংগতি",
+      "en": "time inconsistency"
+     },
+     "meaning": {
+      "bn": "আজকের সেরা পরিকল্পনা পরে আর মানতে ইচ্ছা না করা।",
+      "en": "When the best plan today is not the one you will want to follow later."
+     }
+    },
+    {
+     "term": {
+      "bn": "হাতিয়ারের স্বাধীনতা",
+      "en": "instrument independence"
+     },
+     "meaning": {
+      "bn": "সরকারকে না জিজ্ঞেস করে সুদহার ঠিক করার স্বাধীনতা।",
+      "en": "Freedom to set interest rates without asking the government."
+     }
+    },
+    {
+     "term": {
+      "bn": "মূল মূল্যস্ফীতি",
+      "en": "core inflation"
+     },
+     "meaning": {
+      "bn": "কাঁচা খাবার ও জ্বালানির মতো দ্রুত ওঠানামা করা পণ্য বাদ দিয়ে মূল্যস্ফীতি।",
+      "en": "Inflation without items whose prices jump, such as fresh food and fuel."
+     }
+    },
+    {
+     "term": {
+      "bn": "উৎপাদন ব্যবধান",
+      "en": "output gap"
+     },
+     "meaning": {
+      "bn": "প্রকৃত উৎপাদন ও স্বাভাবিক উৎপাদনের ফারাক।",
+      "en": "The distance between actual output and its normal level."
+     }
+    }
+   ],
+   "related": [
+    "t-mm",
+    "t-cpi",
+    "x-cb",
+    "x-bdmon"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 14 and 15, pp. 329–364. Other sources: Bernanke and Mishkin (1997), Inflation Targeting: A New Framework for Monetary Policy?, NBER Working Paper 5893; Mishkin (2004), Can Inflation Targeting Work in Emerging Market Countries?, NBER Working Paper 10646; IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "equilibrium-real-exchange-rate",
+   "type": "topic",
+   "title": {
+    "bn": "মুদ্রার দর কি বেশি? ভারসাম্যপূর্ণ প্রকৃত বিনিময় হার",
+    "en": "Is the currency too strong? The equilibrium real exchange rate"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "369–390",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "এক ডলারের দাম কত টাকা, সেটি নামিক বিনিময় হার (nominal exchange rate)। রপ্তানিকারক, আমদানিকারক আর কারখানার চাকরির জন্য আসল হলো প্রকৃত বিনিময় হার (real exchange rate), যেখানে দেশ ও বিদেশের দামও ধরা হয়। দেশের দাম বিদেশের চেয়ে দ্রুত বাড়লে আর নামিক হার থেমে থাকলে দেশি পণ্য দামি হয়ে যায়। কেউ হার না ছুঁলেও মুদ্রার প্রকৃত দর তখন বেড়ে গেছে।",
+       "en": "The price of a dollar in taka is a nominal exchange rate. What matters for exporters, importers and factory jobs is the real exchange rate, which also counts prices at home and abroad. If home prices rise faster than foreign prices and the nominal rate stands still, home goods become expensive. The currency has appreciated in real terms although nobody touched the rate."
+      },
+      {
+       "bn": "মন্তিয়েল জানতে চান, ঠিক প্রকৃত হার কোনটি। তিনি নার্কসের ধারণা ধরেন: টেকসই নীতি ও বিশ্ব পরিস্থিতিতে যে হারে উৎপাদন স্বাভাবিক থাকে আর বৈদেশিক হিসাবও টেকে (পৃ. ৩৭৪)। আসল হার আর ঠিক হারের ফারাকই ভুল দর (misalignment)।",
+       "en": "Montiel asks what the right real rate would be. He follows Nurkse's idea: the rate that keeps output normal and the external accounts sustainable, given policies and world conditions that can last (p. 374). The gap between the actual and the right rate is misalignment."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "ঠিক হারটি স্থির নয়। রপ্তানির ভালো দাম, দীর্ঘস্থায়ী সাহায্য বা প্রবাসী আয়, কিংবা রপ্তানি খাতে দ্রুত উৎপাদনশীলতা বাড়লে তা সাধারণত শক্তিশালী হয়। রপ্তানির দাম দীর্ঘদিনের জন্য পড়লে তা দুর্বল হয়।",
+       "en": "The right rate is not fixed. Better export prices, more lasting aid or remittances, or faster productivity growth in export industries tend to make it stronger. A lasting fall in export prices makes it weaker."
+      },
+      {
+       "bn": "সরকারি ব্যয় দুই দিকেই ঠেলতে পারে। রাষ্ট্র মূলত দেশি সেবা কেনে নাকি আমদানি পণ্য, তার ওপর তা নির্ভর করে (পৃ. ৩৮২–৩৮৩)।",
+       "en": "Government spending can push either way, depending on whether the state buys mostly local services or imports (pp. 382–383)."
+      },
+      {
+       "bn": "ভুল দরে চাকরি ও প্রবৃদ্ধি দুটিরই ক্ষতি। দাম সহজে কমে না, তাই মুদ্রার দর বেশি হলে আসে মন্দা, পুঁজি পাচার, কখনো ধস (পৃ. ৩৭৮)।",
+       "en": "Misalignment costs jobs and growth. Prices are slow to fall, so an overvalued currency brings recession, capital flight and sometimes a crash (p. 378)."
+      },
+      {
+       "bn": "মাপা কঠিন। অর্থনীতিবিদেরা দামের স্তর তুলনা করেন, বাণিজ্যের সাড়া হিসাব করেন, পূর্ণ মডেল চালান বা তথ্যে দীর্ঘমেয়াদি সম্পর্ক খোঁজেন। প্রতিটি পদ্ধতি একটি পরিসর দেয়।",
+       "en": "Measuring it is hard. Economists compare price levels, estimate trade responses, run full models or fit long-run relations in the data. Each method gives a range."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "ডলারের দাম স্থানীয় মুদ্রায় ১০০ থেকে ১১২ হলো। একই সময়ে দেশের দাম ১০০ থেকে ১৩০, বিদেশের দাম ১০০ থেকে ১০৮। প্রকৃত হার ১১২ × ১০৮ ÷ ১৩০ = ৯৩.০। সংখ্যা কমা মানে মুদ্রা শক্তিশালী হওয়া। তাই প্রকৃত হিসাবে দর প্রায় ৭ শতাংশ বেড়েছে, যদিও শিরোনামে দেখা যায় ১২ শতাংশ দরপতন।",
+       "en": "A dollar rises from 100 to 112 units of local currency. Over the same period home prices rise from 100 to 130 and foreign prices from 100 to 108. The real rate is 112 × 108 ÷ 130 = 93.0. A lower number means a stronger currency, so it has appreciated by about 7 per cent in real terms, although the headline shows a depreciation of 12 per cent."
+      },
+      {
+       "bn": "ধরা যাক, রপ্তানির দামও স্থায়ীভাবে কমেছে, তাই ঠিক প্রকৃত হার এখন ১০৩। সেটি পেতে নামিক হার লাগবে ১০৩ × ১৩০ ÷ ১০৮ = ১২৪। ডলারের দাম ১১২, অর্থাৎ মুদ্রার দর প্রায় ১০ শতাংশ বেশি।",
+       "en": "Suppose export prices have also fallen for good, so the right real rate is now 103. The nominal rate that delivers it is 103 × 130 ÷ 108 = 124. The dollar costs 112, so the currency is roughly 10 per cent too strong."
+      },
+      {
+       "bn": "এ কারণেই শিরোনামের একটি সংখ্যা দেখে ভুল হয়। একই বিনিময় হার দেখে দুজন উল্টো সিদ্ধান্তে পৌঁছাতে পারেন, যদি শুধু একজন দেশের দাম মিলিয়ে দেখেন।",
+       "en": "This is why a single headline number misleads. Two people looking at the same exchange rate can reach opposite conclusions if only one of them has checked prices at home."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "দর বেশি হলে যদি ক্ষতি হয়, কম রাখলে কি লাভ? দানি রদ্রিক দেখান, হয়, বিশেষ করে গরিব দেশে। প্রকৃত দর কম থাকলে শিল্প লাভজনক হয়, আর দুর্বল প্রতিষ্ঠান ও বাজারের ব্যর্থতা শিল্পকেই সবচেয়ে বেশি ভোগায়। অন্যদের সতর্কতা, সস্তা মুদ্রা আসলে ভোক্তার ওপর কর, এতে সব সময় হস্তক্ষেপ লাগে, বাণিজ্য অংশীদারেরাও বিরক্ত হয়। প্রকৃত হারকে বেশি দিন ভারসাম্যের বাইরে রাখা নিয়ে মন্তিয়েলও সাবধানী।",
+       "en": "If overvaluation hurts, does undervaluation help? Dani Rodrik finds that it does, above all in poorer countries. A weaker real rate makes industry more profitable, and industry is where weak institutions and market failures bite hardest. Others warn that a cheap currency taxes consumers, needs constant intervention and annoys trading partners. Montiel is wary of holding a real rate away from equilibrium for long."
+      }
+     ],
+     "src": {
+      "t": "Rodrik (2008), The Real Exchange Rate and Economic Growth, Brookings Papers on Economic Activity",
+      "u": "https://www.brookings.edu/articles/the-real-exchange-rate-and-economic-growth/"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "আইএমএফ এখন ৪৯টি অর্থনীতিতে একটি পদ্ধতি ব্যবহার করে, নাম বৈদেশিক ভারসাম্য মূল্যায়ন (External Balance Assessment)। এর লেখকেরা জানান, ২০১২ সাল থেকে দুই দফা সংস্কার হয়েছে, তবু মাপার কিছু সমস্যা রয়ে গেছে। ২০১১ সালে মন্তিয়েলের সিদ্ধান্তও ছিল কাছাকাছি: মাত্রাটি নিখুঁতভাবে বের করা যায় না, কিন্তু বড় ভুল দর ধরা যায় (পৃ. ৩৯০)। যেমন থাইল্যান্ডে ১৯৯৬ সালেই বাথের দর বেশি বলে মনে হচ্ছিল (পৃ. ৩৮৭–৩৮৮)।",
+       "en": "The IMF now applies one method to 49 economies, the External Balance Assessment. Its authors describe two rounds of refinement since 2012 and still list open problems of measurement. Montiel reached a similar view in 2011: the level cannot be estimated precisely, but severe misalignment can be detected (p. 390). In Thailand, for example, the baht already looked overvalued by 1996 (pp. 387–388)."
+      }
+     ],
+     "src": {
+      "t": "Cubeddu and others (2019), The External Balance Assessment Methodology: 2018 Update, IMF Working Paper 19/65",
+      "u": "https://www.imf.org/en/publications/wp/issues/2019/03/19/the-external-balance-assessment-methodology-2018-update-46643"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শিরোনামের হার নয়, প্রকৃত হার দেখুন। শান্ত নামিক হারের আড়ালে বড় বদল লুকিয়ে থাকতে পারে।",
+       "en": "Watch the real rate, not the headline. A quiet nominal rate can hide a large real change."
+      },
+      {
+       "bn": "একাধিক পদ্ধতি ব্যবহার করুন। সবগুলো বড় ফারাক দেখালে তবেই ব্যবস্থা নিন।",
+       "en": "Use several methods and act only when they agree on a large gap."
+      },
+      {
+       "bn": "আগেভাগে ছোট ছোট ধাপে ঠিক করুন। বাধ্য হয়ে করলে পুরোটা একসঙ্গে করতে হয়।",
+       "en": "Correct early and in small steps. A forced correction comes all at once."
+      },
+      {
+       "bn": "দরের নিচে তাকান। ভালো বন্দর, বিদ্যুৎ ও দক্ষতা থাকলে যেকোনো বিনিময় হারেই রপ্তানিকারক বেশি আয় করেন। কোনো অবমূল্যায়ন এর বিকল্প হতে পারে না।",
+       "en": "Look beneath the price. Better ports, power and skills raise what exporters can earn at any exchange rate, and no devaluation can replace them."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৫ সালের জুনে শেষ হওয়া অর্থবছরের (FY25) জন্য আইএমএফের কর্মকর্তারা দুটি হিসাব দিয়েছেন। একটি মডেলে টাকার প্রকৃত দর ভারসাম্যের চেয়ে ৫.৭ শতাংশ বেশি, অন্যটিতে ৮.৫ শতাংশ। ২০২৪ সালের মে মাসে সরকারি হার ডলারপ্রতি ১১০ থেকে ১১৭ টাকা হয়, আর ২০২৪ সালের ডিসেম্বরের শেষে ১২২। কর্মকর্তাদের মতে, বৈদেশিক অবস্থান যেমন হওয়া উচিত, তার চেয়ে মাঝারি মাত্রায় দুর্বল। আমি কোনো সংখ্যাকেই নিখুঁত ধরব না। তবে দুটিই এক দিকে ইঙ্গিত করছে। যে দেশের রপ্তানির বেশির ভাগই কম লাভে বেচা পোশাক, তার জন্য এটিই কাজের সংকেত।",
+       "en": "IMF staff give two estimates for FY25, the year to June 2025. One model puts the taka 5.7 per cent above its equilibrium in real terms and the other 8.5 per cent. The official rate had moved from 110 to 117 taka per dollar in May 2024 and to 122 by the end of December 2024. The staff judged the external position to be moderately weaker than it should be. I would not read either number as exact. That both point the same way is the useful signal for an economy whose exports are mostly garments sold on narrow margins."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026",
+      "u": "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রকৃত কার্যকর বিনিময় হার",
+      "en": "real effective exchange rate"
+     },
+     "meaning": {
+      "bn": "বাণিজ্য অংশীদারদের গড় ধরে প্রকৃত বিনিময় হার।",
+      "en": "The real rate averaged over trading partners."
+     }
+    },
+    {
+     "term": {
+      "bn": "ভুল দর",
+      "en": "misalignment"
+     },
+     "meaning": {
+      "bn": "আসল প্রকৃত হার ও ভারসাম্য হারের ফারাক।",
+      "en": "The gap between the actual real rate and its equilibrium."
+     }
+    },
+    {
+     "term": {
+      "bn": "অতিমূল্যায়ন",
+      "en": "overvaluation"
+     },
+     "meaning": {
+      "bn": "মুদ্রার দর এত বেশি যে রপ্তানিকারক টিকতে পারেন না।",
+      "en": "A currency too strong for exporters to compete."
+     }
+    },
+    {
+     "term": {
+      "bn": "অবাণিজ্যিক পণ্য",
+      "en": "nontraded goods"
+     },
+     "meaning": {
+      "bn": "চুল কাটার মতো পণ্য ও সেবা, যা বিদেশে পাঠানো যায় না।",
+      "en": "Goods and services that cannot be shipped abroad, such as haircuts."
+     }
+    }
+   ],
+   "related": [
+    "x-fxrate",
+    "t-ca",
+    "x-intl",
+    "x-bdmon"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapter 16, pp. 369–390. Other sources: Rodrik (2008), The Real Exchange Rate and Economic Growth, Brookings Papers on Economic Activity; Cubeddu and others (2019), The External Balance Assessment Methodology: 2018 Update, IMF Working Paper 19/65; IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "exchange-rate-regimes",
+   "type": "topic",
+   "title": {
+    "bn": "স্থির, ভাসমান নাকি মাঝামাঝি: বিনিময় হার বাছাই ও পরিচালনা",
+    "en": "Fixed, floating or in between: choosing and managing an exchange rate"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "421–464",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "বিনিময় হার কি ভাসবে, স্থির থাকবে, নাকি ছোট ছোট ধাপে নড়বে? সব দেশের জন্য এক উত্তর নেই। মন্তিয়েল আটটি ব্যবস্থার তালিকা দেন, পুরো ভাসমান থেকে শুরু করে নিজের মুদ্রা একেবারে ছেড়ে দেওয়া পর্যন্ত (পৃ. ৪২৩)। প্রতিটি কিছু দেয়, কিছু নেয়।",
+       "en": "Should the exchange rate float, stay fixed or move in small steps? No answer suits every country. Montiel lists eight regimes, from a clean float to giving up the national currency altogether (p. 423). Each one offers something and takes something away."
+      },
+      {
+       "bn": "বিনিময় হারের কাজ দুটি। এটি দামের নোঙর হতে পারে, কারণ রোজ চোখে দেখা সংখ্যায় মানুষ ভরসা করে। আবার অভিঘাতও শুষে নিতে পারে: বিশ্ব পরিস্থিতি প্রতিকূল হলে রপ্তানি সস্তা হয়। যে হার কখনো নড়ে না, তা প্রথম কাজটি ভালো করে, দ্বিতীয়টি একেবারেই করে না (পৃ. ৪৪৮–৪৬৪)।",
+       "en": "The exchange rate has two jobs. It can anchor prices, because people trust a number they see every day. It can also absorb shocks, by letting exports become cheaper when the world turns against you. A rate that never moves does the first job well and the second not at all (pp. 448–464)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "চারটি সীমা সব পছন্দেই খাটে। দামের কোনো না কোনো নোঙর লাগে। নামিক হার দিয়ে প্রকৃত হার বেশি দিন ধরে রাখা যায় না। নোঙরটি সরকারের বাজেটের সঙ্গে মিলতে হবে। আর অবাধ পুঁজি, স্থির হার ও স্বাধীন মুদ্রানীতি একসঙ্গে মেলে না (পৃ. ৪২৫–৪২৯)।",
+       "en": "Four limits apply to every choice. Prices need some anchor. The nominal rate cannot fix the real rate for long. The anchor must fit the government budget. And free capital, a fixed rate and independent monetary policy cannot all be had together (pp. 425–429)."
+      },
+      {
+       "bn": "অভিঘাতের ধরন দেখে ব্যবস্থা বাছা যায়। সমস্যা মূলত বাণিজ্য ও উৎপাদন থেকে এলে ভাসমান হার সাহায্য করে। দেশের ভেতরে টাকার চাহিদা থেকে এলে স্থির হার বেশি শান্ত (পৃ. ৪৩৭–৪৩৯)।",
+       "en": "Shocks point to different regimes. If trouble comes mostly from trade and production, floating helps. If it comes from money demand at home, a fixed rate is calmer (pp. 437–439)."
+      },
+      {
+       "bn": "স্থির হার রক্ষা করতে রিজার্ভের সঙ্গে সুদহারও লাগে। আক্রমণের সময় আসল প্রশ্ন, সরকার উঁচু সুদের কষ্ট মেনে নেবে কি না (পৃ. ৪৫১)।",
+       "en": "A peg is defended with interest rates as well as reserves. The real question in an attack is whether the government will accept the pain of high rates (p. 451)."
+      },
+      {
+       "bn": "ধীরে চলা স্থির হার (crawling peg) ঘোষিত ছোট ধাপে নড়ে। ব্যান্ড (band) হারকে সীমার ভেতরে নড়তে দেয়। মানুষ বিশ্বাস করলে ব্যান্ড কাজে লাগে, না করলে তা একমুখী বাজির সুযোগ হয়ে দাঁড়ায় (পৃ. ৪৬০–৪৬১)।",
+       "en": "A crawling peg moves by small announced steps. A band lets the rate move inside limits. A band helps if people believe in it, and invites a one-way bet if they do not (pp. 460–461)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি দেশ ৫ শতাংশ মূল্যস্ফীতি চায়, অংশীদারদের ২ শতাংশ, আর গত বছর দেশে ছিল ৮ শতাংশ। সামনে তাকানো ধাপ হবে ৫ − ২ = ৩ শতাংশ। পেছনে তাকানো ধাপ হবে ৮ − ২ = ৬ শতাংশ।",
+       "en": "A country wants 5 per cent inflation, its partners have 2 per cent, and last year's inflation was 8 per cent. A forward-looking crawl moves the rate by 5 − 2 = 3 per cent. A backward-looking crawl moves it by 8 − 2 = 6 per cent."
+      },
+      {
+       "bn": "ধরা যাক, দাম আবার ৮ শতাংশ বাড়ল। প্রথম নিয়মে প্রকৃত হার হয় ১০৩ × ১০২ ÷ ১০৮ = ৯৭.৩, রপ্তানিকারক হারান প্রায় ৩ শতাংশ। দ্বিতীয় নিয়মে তা ১০৬ × ১০২ ÷ ১০৮ = ১০০.১, তাঁরা নিরাপদ। কিন্তু দ্বিতীয় নিয়ম সবাইকে এ-ও জানায় যে মূল্যস্ফীতির ক্ষতি পুষিয়ে দেওয়া হবে, তাই তা কমার কোনো টান থাকে না। একটি নিয়ম মূল্যস্ফীতি ঠেকাতে রপ্তানির ঝুঁকি নেয়। অন্যটি রপ্তানি বাঁচায়, মূল্যস্ফীতি মেনে নেয়।",
+       "en": "Say prices rise by 8 per cent again. With the first rule the real rate becomes 103 × 102 ÷ 108 = 97.3, so exporters lose about 3 per cent. With the second it is 106 × 102 ÷ 108 = 100.1, and they are safe. But the second rule also tells everyone that inflation will be paid for, so nothing pulls it down. One rule risks exports to fight inflation. The other protects exports and lives with inflation."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "দেশ যা বলে, তা কি করে? কালভো ও রাইনহার্ট ১৫৪টি বিনিময় হার ব্যবস্থা দেখে জানান, যারা ভাসমান বলে দাবি করে, তাদের অনেকেই তা নয়। রিজার্ভ আর সুদ দিয়ে তারা হার ধরে রাখে। লেখকেরা এর নাম দিয়েছেন ভাসার ভয় (fear of floating)। অর্থাৎ সরকারি নামের ওপর ভরসা করা গবেষণা ভুল দলের মধ্যে তুলনা করতে পারে।",
+       "en": "Do countries do what they say? Calvo and Reinhart looked at 154 exchange rate arrangements and found that many that claim to float do not. They hold the rate still with reserves and interest rates. The authors call this fear of floating. It means that studies which trust official labels may compare the wrong groups."
+      }
+     ],
+     "src": {
+      "t": "Calvo and Reinhart (2000), Fear of Floating, NBER Working Paper 7993",
+      "u": "https://www.nber.org/papers/w7993"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "১৯৬০–৯০ সময়ে ১৪০টি দেশের একটি গবেষণায় দেখা যায়, স্থির হারে মূল্যস্ফীতি কম, তবে প্রবৃদ্ধিও ধীর (পৃ. ৪৩৪)। কারও কারও মতে, পুঁজি সচল হলে টেকে শুধু দুই প্রান্ত: সত্যিকারের ভাসমান বা খুব শক্ত স্থির হার। মন্তিয়েল নিশ্চিত নন। অনেক উদীয়মান দেশ দুটির কোনোটির শর্তই পূরণ করে না (পৃ. ৪৪৫)। এই বিতর্কের পেছনের সতর্কতাকে সমর্থন করেন অবস্টফেল্ড, শ্যামবাফ ও টেইলর। ১৩০ বছরের বেশি সময়ে দেখা গেছে, পুঁজির বাজার খোলা রেখে হার স্থির করলে দেশ নিজের সুদহারের নিয়ন্ত্রণ হারায়।",
+       "en": "A study of 140 countries over 1960–90 found lower inflation under pegs, but slower growth too (p. 434). Some economists argue that with mobile capital only the two extremes survive, a true float or a hard peg. Montiel is not convinced: many emerging economies meet the conditions for neither (p. 445). Obstfeld, Shambaugh and Taylor support the caution behind this debate. Over more than 130 years, fixing the rate with open capital markets has cost countries control of their interest rates."
+      }
+     ],
+     "src": {
+      "t": "Obstfeld, Shambaugh and Taylor (2004), The Trilemma in History, NBER Working Paper 10396",
+      "u": "https://www.nber.org/papers/w10396"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ব্যবস্থা বাছুন নিজের অভিঘাত, বাজেট ও ব্যাংকের অবস্থা দেখে, হালফ্যাশন দেখে নয়।",
+       "en": "Choose the regime by your shocks, your budget and your banks, not by fashion."
+      },
+      {
+       "bn": "যা করেন, তা-ই বলুন। নামে ভাসমান কিন্তু কাজে স্থির হার প্রতিষ্ঠানকে বিভ্রান্ত করে, অপ্রস্তুতও রাখে।",
+       "en": "Say what you do. A stated float that is really a peg confuses firms and leaves them unprepared."
+      },
+      {
+       "bn": "শান্ত সময়ে, রিজার্ভ বাড়তে থাকলে, নমনীয়তার দিকে এগোন।",
+       "en": "Move towards flexibility in calm times, when reserves are growing."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নাম আর কাজের ফারাক বাংলাদেশেও দেখা যায়। আইএমএফের মতে, আইনত ব্যবস্থাটি ভাসমান। বাস্তবে একে ধরা হয়েছে স্থিতিশীল রাখা হার, এরপর ধীরে চলা হার, আর ২০২৫ সালের জানুয়ারি থেকে আবার স্থিতিশীল রাখা হার। ২০২৫ সালের মে মাসে বাংলাদেশ ব্যাংক ব্যান্ডসহ ধীরে চলা স্থির হার চালু করে। ২০২৫ সালের জুলাই থেকে তারা ২ বিলিয়নের বেশি মার্কিন ডলার কেনে। আইএমএফের কর্মকর্তারা বলছেন, কার্যত লক্ষ্য ছিল দর স্থির রাখা। কয়েক বছর রিজার্ভ হারানোর পর ডলার কেনা যুক্তিসংগত। আমার মতে এর মূল্য হলো, প্রতিষ্ঠান স্থির টাকাকে প্রতিশ্রুতি ধরে নিতে পারে, আর ডলারের দেনা অরক্ষিত রাখতে পারে।",
+       "en": "Bangladesh illustrates the gap between name and practice. According to the IMF, the legal regime is a float. In practice it has been classed as stabilised, then crawl-like, and from January 2025 as stabilised again. In May 2025 Bangladesh Bank introduced a crawling peg with a band. From July 2025 it bought more than US$2 billion, and IMF staff say it was in effect aiming at a steady price. Buying reserves was sensible after years of loss. In my view the cost is that firms may treat a stable taka as a promise and leave their dollar debts uncovered."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026",
+      "u": "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নিয়ন্ত্রিত ভাসমান হার",
+      "en": "managed float"
+     },
+     "meaning": {
+      "bn": "ভাসমান হার, যাতে কেন্দ্রীয় ব্যাংক প্রায়ই হাত দেয়।",
+      "en": "A floating rate that the central bank often influences."
+     }
+    },
+    {
+     "term": {
+      "bn": "মুদ্রা বোর্ড",
+      "en": "currency board"
+     },
+     "meaning": {
+      "bn": "কঠোর স্থির হার, যেখানে দেশি টাকার পেছনে বিদেশি রিজার্ভ থাকে।",
+      "en": "A strict peg in which local money is backed by foreign reserves."
+     }
+    },
+    {
+     "term": {
+      "bn": "মুদ্রার ঝুড়ি",
+      "en": "currency basket"
+     },
+     "meaning": {
+      "bn": "স্থির হারের মাপকাঠি হিসেবে একসঙ্গে নেওয়া কয়েকটি মুদ্রা।",
+      "en": "Several currencies used together as the reference for a peg."
+     }
+    },
+    {
+     "term": {
+      "bn": "ফাটকা আক্রমণ",
+      "en": "speculative attack"
+     },
+     "meaning": {
+      "bn": "দর পড়ার আগেই মুদ্রা বেচে দেওয়ার হিড়িক।",
+      "en": "A rush to sell a currency before it loses value."
+     }
+    }
+   ],
+   "related": [
+    "x-fxrate",
+    "x-ims",
+    "t-ca",
+    "x-reserves"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 18 and 19, pp. 421–464. Other sources: Calvo and Reinhart (2000), Fear of Floating, NBER Working Paper 7993; Obstfeld, Shambaugh and Taylor (2004), The Trilemma in History, NBER Working Paper 10396; IMF Country Report No. 26/24, Bangladesh: 2025 Article IV Consultation, January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "finance-repression-and-reform",
+   "type": "topic",
+   "title": {
+    "bn": "অর্থব্যবস্থা ও প্রবৃদ্ধি: আর্থিক দমন, সংস্কার ও ব্যাংক",
+    "en": "Finance and growth: repression, reform and the banks"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "469–576",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "ব্যাংক ও বাজার সঞ্চয়কে এমন মানুষের কাছে পৌঁছে দেয়, যাঁরা তা কাজে লাগাতে পারেন। মাঝপথে কাউকে ঋণগ্রহীতা খুঁজতে, যাচাই করতে, নজরে রাখতে ও টাকা আদায় করতে হয়। এতে খরচ আছে। ঋণগ্রহীতা যা দেন আর সঞ্চয়কারী যা পান, তার ফারাককে বলে বাহ্যিক অর্থায়ন প্রিমিয়াম (external finance premium)। ভালো অর্থব্যবস্থা এই ফারাক ছোট রাখে (পৃ. ৪৮০–৪৮১)।",
+       "en": "Banks and markets move savings to people who can use them. Along the way somebody has to find borrowers, judge them, watch them and make them pay. These tasks cost money. The gap between what borrowers pay and what savers earn is called the external finance premium, and a good financial system keeps it small (pp. 480–481)."
+      },
+      {
+       "bn": "অনেক সরকার হেঁটেছে উল্টো পথে। তারা সুদ বেঁধে দিয়েছে মূল্যস্ফীতির নিচে, ব্যাংককে সরকারি কাগজ রাখতে বাধ্য করেছে, কাকে ঋণ দিতে হবে তা-ও বলে দিয়েছে। এর নাম আর্থিক দমন (financial repression)। কেন এমন হয়েছে, কত ক্ষতি হয়েছে, আর হেলাফেলা করে তুলে নিলে কেন প্রায়ই ব্যাংকিং সংকট হয়েছে, মন্তিয়েলের অধ্যায়গুলো তা ব্যাখ্যা করে।",
+       "en": "Many governments have gone the other way. They set interest rates below inflation, made banks hold government paper and told them whom to lend to. This is financial repression. Montiel's chapters explain why it happened, what it cost and why removing it carelessly has often ended in a banking crisis."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "আর্থিক দমন মূলত একটি লুকানো কর। এতে রাষ্ট্র সস্তায় ধার পায়। ২৪টি দেশের একটি গবেষণায় এই লাভ গড়ে জিডিপির প্রায় ২ শতাংশ, ভারতে ২.৮৬ শতাংশ (পৃ. ৫০৫)।",
+       "en": "Repression is mainly a hidden tax. It lets the state borrow cheaply. One study of 24 countries put the gain at about 2 per cent of GDP on average, and at 2.86 per cent in India (p. 505)."
+      },
+      {
+       "bn": "প্রবৃদ্ধি নির্ভর করে তিনটি বিষয়ে, যার প্রতিটিতে অর্থব্যবস্থার হাত আছে: মানুষ কত সঞ্চয় করে, ব্যাংক হয়ে যেতে যেতে তার কতটা টেকে, আর তা কত ভালোভাবে কাজে লাগে (পৃ. ৪৯১–৪৯২)।",
+       "en": "Growth depends on three things that finance touches: how much people save, how much of it survives the journey through banks, and how well it is used (pp. 491–492)."
+      },
+      {
+       "bn": "মুক্ত ব্যাংকের জন্য শক্ত নিয়ম লাগে। আমানতের গ্যারান্টি থাকলে দুর্বল ব্যাংক জুয়া খেলতে চায়। তাই মূলধন, তদারকি ও ব্যাংক বন্ধের নিয়ম আগে চাই (পৃ. ৫২৭–৫৩৪)।",
+       "en": "Free banks need strong rules. Deposit guarantees tempt weak banks to gamble, so capital, supervision and closure rules must come first (pp. 527–534)."
+      },
+      {
+       "bn": "ক্রম গুরুত্বপূর্ণ। আগে অর্থনীতি স্থির ও ব্যাংক মেরামত করুন, পরে দেশের অর্থব্যবস্থা মুক্ত করুন, আর মূলধনি হিসাব খুলুন সবার শেষে (পৃ. ৫৪১–৫৪৪)।",
+       "en": "Order matters. Steady the economy and repair the banks, then free domestic finance, and open the capital account last (pp. 541–544)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি ব্যাংক ১০০ টাকা আমানত নিল, সুদ দেয় ৬ শতাংশ। ২০ টাকা রিজার্ভ রাখতে হয়, তাতে কোনো আয় নেই। চালানোর খরচ ২। লোকসান এড়াতে ৮০ টাকার ঋণ থেকে তুলতে হবে ৮, অর্থাৎ ঋণের সুদ ১০ শতাংশ। রিজার্ভ কমিয়ে ৫ করলে সুদ নামে ৮ ÷ ৯৫ = ৮.৪ শতাংশে।",
+       "en": "A bank takes a deposit of 100 and pays 6 per cent. It must keep 20 as reserves that earn nothing, and running costs are 2. To break even it needs 8 from the 80 it can lend, a lending rate of 10 per cent. Cut the reserve to 5 and the rate falls to 8 ÷ 95 = 8.4 per cent."
+      },
+      {
+       "bn": "এবার রিজার্ভ ২০ রেখেই ঋণের সুদে ৯ শতাংশের সীমা বসান। ব্যাংকের আয় ৭.২, আমানতকারীকে দিতে পারে মাত্র ৫.২। মূল্যস্ফীতি ৮ শতাংশ হলে সঞ্চয়কারীর টাকার মূল্য বছরে প্রায় ২.৮ শতাংশ কমে। তিনি চলে যান সোনা, জমি বা ডলারে। ব্যাংকের হাতে ঋণ দেওয়ার টাকাও কমে।",
+       "en": "Now add a ceiling of 9 per cent on loans while the reserve stays at 20. The bank earns 7.2 and can pay depositors only 5.2. If inflation is 8 per cent, savers lose about 2.8 per cent of their money's value each year. They move to gold, land or dollars, and the bank has less to lend."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "অর্থব্যবস্থা কি প্রবৃদ্ধি আনে, নাকি শুধু তার পেছনে চলে? রস লেভিনের পর্যালোচনা বলছে, ভালো অর্থব্যবস্থা প্রবৃদ্ধি বাড়ায়, আর উল্টো কারণ দিয়ে পুরো সম্পর্ক ব্যাখ্যা হয় না। পূর্ব এশিয়ার অভিজ্ঞতা গল্পটিকে জটিল করে। জাপান, কোরিয়া ও তাইওয়ান কিছুটা দমন নিয়েও দ্রুত বেড়েছে। তবে তা ছিল হালকা, মূল্যস্ফীতি ছিল কম, আর সস্তা ঋণ বাঁধা ছিল রপ্তানির ফলের সঙ্গে। এটি নকল করা কঠিন।",
+       "en": "Does finance cause growth or only follow it? Ross Levine's review concludes that better financial systems do raise growth, and that reverse causality does not explain the whole link. The East Asian record complicates the story. Japan, Korea and Taiwan grew fast with some repression, but it was mild, inflation was low and cheap credit was tied to export results. That is hard to copy."
+      }
+     ],
+     "src": {
+      "t": "Levine (2004), Finance and Growth: Theory and Evidence, NBER Working Paper 10766",
+      "u": "https://www.nber.org/papers/w10766"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "বেশি মানেই ভালো নয়। আরকঁ, বের্কেস ও পানিৎসা দেখান, বেসরকারি খাতে ঋণ জিডিপির প্রায় ১০০ শতাংশে পৌঁছালে তা প্রবৃদ্ধির ক্ষতি করতে শুরু করে। বেশির ভাগ উন্নয়নশীল দেশ এর অনেক নিচে। তাদের জন্য কঠিন প্রশ্নটি মান নিয়ে: ঋণ কে পায়, আর তা ফেরত আসে কি না।",
+       "en": "More is not always better. Arcand, Berkes and Panizza find that finance begins to harm growth when credit to the private sector reaches about 100 per cent of GDP. Most developing countries are far below that level. For them the harder question is quality: who gets the loan, and whether it is repaid."
+      },
+      {
+       "bn": "অর্থব্যবস্থা মন্দাকে আরও গভীরও করতে পারে। সম্পদের দাম পড়লে ঋণগ্রহীতার জামানত কমে, প্রিমিয়াম বাড়ে, ঋণ আরও সংকুচিত হয়। এর নাম আর্থিক ত্বরক (financial accelerator) (পৃ. ৪৯৪)। দুর্বল ব্যাংক খাত থাকলে সাধারণ মন্দা কেন দীর্ঘ হয়, এ থেকে তা বোঝা যায়।",
+       "en": "Finance can also deepen a slump. When asset values fall, borrowers have less to offer as security, the premium rises and lending shrinks further. This is the financial accelerator (p. 494). It explains why a weak bank sector turns an ordinary downturn into a long one."
+      }
+     ],
+     "src": {
+      "t": "Arcand, Berkes and Panizza (2012), Too Much Finance?, IMF Working Paper 12/161",
+      "u": "https://www.imf.org/en/publications/wp/issues/2016/12/31/too-much-finance-26011"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "রাষ্ট্রের টাকা লাগলে খোলাখুলি কর নিন। সঞ্চয়কারীর ওপর লুকানো করে আয়ের চেয়ে ক্ষতি বেশি।",
+       "en": "If the state needs money, tax openly. Hidden taxes on savers cost more than they raise."
+      },
+      {
+       "bn": "স্বাধীনতার আগে তদারকি গড়ুন। মুক্ত অথচ নজরহীন ব্যাংক বাজেটের জন্য বিপদ।",
+       "en": "Build supervision before freedom. A free but unwatched bank is a danger to the budget."
+      },
+      {
+       "bn": "খেলাপি ঋণ আগেভাগে স্বীকার করুন। লুকালে বিলটি শুধু আগামী দিনের করদাতার ঘাড়ে যায়।",
+       "en": "Recognise bad loans early. Hiding them only passes the bill to later taxpayers."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ ব্যাংকের হিসাবে খেলাপি ঋণের হার ৩২.৭৮ শতাংশ, আর ব্যাংকের মূলধন মারাত্মকভাবে ক্ষয় হয়েছে। ২০২৬ সালের আগস্ট পর্যন্ত এক বছরে বেসরকারি ঋণ বেড়েছে মাত্র ৪.৭৫ শতাংশ। এ অধ্যায়ের ভাষায়, বাহ্যিক অর্থায়ন প্রিমিয়াম খুব চওড়া হয়ে গেছে। যাঁরা শোধ করেননি, তাঁদের দাম দিচ্ছে সৎ প্রতিষ্ঠান। আমার মন্তব্য, শুধু সস্তা টাকায় এর সমাধান হবে না। জুলাইয়ে নীতি সুদহার কমেছে, তবু মূলধনহীন ব্যাংকের ঋণ দেওয়ার আগ্রহ বা ক্ষমতা কোনোটাই তেমন নেই। আগে ব্যাংক মেরামত।",
+       "en": "Bangladesh Bank reports a non-performing loan ratio of 32.78 per cent and says bank capital has been badly eroded. Private credit grew by only 4.75 per cent in the year to August 2026. In the language of this chapter, the external finance premium has become very wide: honest firms pay for those who did not repay. My comment is that cheaper money alone cannot fix this. The policy rate was cut in July, yet a bank without capital has little reason or ability to lend. Repairing the banks comes first."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নৈতিক ঝুঁকি",
+      "en": "moral hazard"
+     },
+     "meaning": {
+      "bn": "ক্ষতি অন্যের ঘাড়ে যাবে বলে বেশি ঝুঁকি নেওয়া।",
+      "en": "Taking more risk because someone else will bear the loss."
+     }
+    },
+    {
+     "term": {
+      "bn": "নির্দেশিত ঋণ",
+      "en": "directed credit"
+     },
+     "meaning": {
+      "bn": "রাষ্ট্রের বেছে দেওয়া খাতে ব্যাংকের বাধ্যতামূলক ঋণ।",
+      "en": "Loans that banks must give to sectors chosen by the state."
+     }
+    },
+    {
+     "term": {
+      "bn": "নগদ জমার বাধ্যবাধকতা",
+      "en": "reserve requirement"
+     },
+     "meaning": {
+      "bn": "আমানতের যে অংশ কেন্দ্রীয় ব্যাংকে রাখতে হয়।",
+      "en": "The share of deposits a bank must keep with the central bank."
+     }
+    },
+    {
+     "term": {
+      "bn": "শেষ ভরসার ঋণদাতা",
+      "en": "lender of last resort"
+     },
+     "meaning": {
+      "bn": "আতঙ্কের সময় সুস্থ ব্যাংককে ঋণ দেওয়া কেন্দ্রীয় ব্যাংক।",
+      "en": "A central bank that lends to sound banks in a panic."
+     }
+    }
+   ],
+   "related": [
+    "t-finsec",
+    "x-banking",
+    "x-finreg",
+    "x-irates"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 20–23, pp. 469–576. Other sources: Levine (2004), Finance and Growth: Theory and Evidence, NBER Working Paper 10766; Arcand, Berkes and Panizza (2012), Too Much Finance?, IMF Working Paper 12/161; Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "coping-with-capital-inflows",
+   "type": "topic",
+   "title": {
+    "bn": "বিদেশি টাকার ঢল: পুঁজিপ্রবাহ সামলানো",
+    "en": "When foreign money pours in: coping with capital inflows"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "536–539, 577–610",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "বিদেশি টাকা ঢুকতে থাকলে সাফল্য মনে হয়। শেয়ারের দাম বাড়ে, ঋণ সহজ হয়, মুদ্রা শক্তিশালী থাকে। তবু অর্থমন্ত্রীরা কেন চিন্তিত হন, মন্তিয়েল তা দেখান। বড় প্রবাহ এসেছে ঢেউয়ের মতো: ১৯৭৪–৮১, প্রায় ১৯৮৮ থেকে ১৯৯৬, আর ২০০২–০৮। প্রতিটি ঢেউ শেষ হয়েছে সংকটে (পৃ. ৫৭৮–৫৭৯)।",
+       "en": "Foreign money pouring in feels like success. Shares rise, credit is easy and the currency is strong. Montiel shows why finance ministers still worry. Large inflows have come in waves, in 1974–81, from about 1988 to 1996 and in 2002–08, and each wave ended in a crisis (pp. 578–579)."
+      },
+      {
+       "bn": "চারটি চিন্তা বড়। টাকা অপচয় হতে পারে। চাহিদা মাত্রা ছাড়াতে পারে। শক্তিশালী মুদ্রা রপ্তানিকারকের ক্ষতি করতে পারে। আর টাকা যেমন হঠাৎ এসেছিল, তেমনি হঠাৎ চলেও যেতে পারে (পৃ. ৫৮৩)। কৌশল হলো সুবিধা নেওয়া, আবার এই চারটিকে সামলে রাখা।",
+       "en": "Four worries stand out. The money may be wasted. Demand may overheat. A strong currency may hurt exporters. And the money may leave as suddenly as it came (p. 583). The art is to enjoy the benefits while keeping those four in check."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "ঠেলা আর টান আলাদা। ধনী দেশে সুদ কম থাকলে টাকা বাইরে ঠেলে, তাতে বোঝা যায় ঢেউ কখন শুরু হয়। দেশের ভালো সম্ভাবনা টাকা টানে, তাতে বোঝা যায় কে পায় (পৃ. ৫৮১–৫৮৩)।",
+       "en": "Push and pull are different. Low interest rates in rich countries push money out and explain when a wave starts. Good prospects at home pull it in and explain who receives it (pp. 581–583)."
+      },
+      {
+       "bn": "শিকলের প্রতিটি কড়ায় ব্যবস্থা নেওয়া যায়: প্রবাহ সীমিত করা, দেশের মানুষকে বাইরে বিনিয়োগ করতে দেওয়া, মুদ্রার দর বাড়তে দেওয়া, নতুন টাকা তুলে নেওয়া, রিজার্ভের হার বাড়ানো বা বাজেট কষা (পৃ. ৫৮৬–৫৯৫)।",
+       "en": "Policy can act at each link of the chain: limit inflows, let residents invest abroad, let the currency rise, mop up the new money, raise reserve requirements or tighten the budget (pp. 586–595)."
+      },
+      {
+       "bn": "টাকা তুলে নেওয়া বা নির্বীজকরণ (sterilisation) সবচেয়ে প্রচলিত হাতিয়ার। এতে খরচ হয়, আর কাজও করে কিছুদিন (পৃ. ৫৯২–৫৯৩)।",
+       "en": "Mopping up, called sterilisation, is the most common tool. It costs money and works only for a while (pp. 592–593)."
+      },
+      {
+       "bn": "কড়া বাজেটের ফল সবচেয়ে ভালো। বিশ্বব্যাংকের ২১ দেশের গবেষণায় যারা এর ওপর নির্ভর করেছে, তাদের বিনিয়োগ বেশি টিকেছে, প্রকৃত দরও কম বেড়েছে (পৃ. ৫৯৫–৫৯৬)।",
+       "en": "A tighter budget did best. In a World Bank study of 21 countries, those that relied on it kept more investment and faced less real appreciation (pp. 595–596)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "কেন্দ্রীয় ব্যাংক ১২০ দরে ৫ বিলিয়ন ডলার কিনল, আর বাজারে ছাড়ল ৬০০ বিলিয়ন স্থানীয় টাকা। সেই টাকা ফেরত নিতে বন্ড বেচল ৯ শতাংশ সুদে, আর ডলার থেকে আয় ৪ শতাংশ। ৫ শতাংশের এই ফারাকে বছরে খরচ ৩০ বিলিয়ন।",
+       "en": "A central bank buys 5 billion dollars at 120 each and pays out 600 billion in local money. To take that money back it sells bonds at 9 per cent, while the dollars earn 4 per cent. The gap of 5 per cent costs 30 billion a year."
+      },
+      {
+       "bn": "বন্ডের উঁচু সুদ আরও বিদেশি টাকা টানে, তাই একই কাজ আবার করতে হতে পারে। এরপর মুদ্রার দর ২ শতাংশ বাড়লে ডলারের স্থানীয় মূল্য কমে আরও ১২ বিলিয়ন। এর বদলে ধরা যাক, বাজেটে ১০০ বিলিয়ন বাঁচানো হলো। চাহিদা ঠান্ডা হয়, সুদ কমতে পারে, ডলারও কম আসে। প্রথম পথ উপসর্গ সারায়। দ্বিতীয়টি সারায় কারণ, তবে রাজনৈতিকভাবে কঠিন।",
+       "en": "The high bond rate also attracts more foreign money, so the bank may have to do it again. If the currency then rises by 2 per cent, the dollars lose another 12 billion in local value. Suppose instead that the budget saves 100 billion. Demand cools, interest rates can fall and fewer dollars come in. The first path treats the symptom. The second treats the cause, and it is politically harder."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "প্রবাহ কি সীমিত করা উচিত? একসময় আইএমএফ এর ঘোর বিরোধী ছিল। ২০১২ সালে কিছু ক্ষেত্রে নিয়ন্ত্রণ মেনে নেয়, আর ২০২২ সালের মার্চে তাদের পর্ষদ আরও এগোয়। বিদেশি মুদ্রায় দেনা জমতে থাকলে এখন ঢেউ আসার আগেই ব্যবস্থা নেওয়া যায়। তবে নিয়ন্ত্রণ সহায়ক হাতিয়ারই রয়ে গেছে। এটি ভালো অর্থনৈতিক নীতির বিকল্প নয়। পর্ষদ এখনো মনে করে, ভালোভাবে সামলাতে পারলে পুঁজির চলাচলে বড় সুবিধা আছে।",
+       "en": "Should a country limit inflows? The IMF was once firmly against it. In 2012 it accepted controls in some cases, and in March 2022 its Board went further. Countries may now act before a surge arrives if debts in foreign currency are building up. Controls remain a supplement. They are not meant to replace sound economic policy, and the Board still sees free flows as bringing large benefits when they are managed well."
+      }
+     ],
+     "src": {
+      "t": "IMF Press Release 22/97, Review of the Institutional View on Capital Flows, 30 March 2022",
+      "u": "https://www.imf.org/en/news/articles/2022/03/30/pr2297-executive-board-concludes-the-review-of-the-institutional-view-on-capital-flows"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "ফোর্বস ও ওয়ারনক চার ধরনের ঘটনা আলাদা করেন: বিদেশিদের হুড়মুড় করে ঢোকা, বিদেশিদের থেমে যাওয়া, দেশের মানুষের টাকা বাইরে পাঠানো, আর তাঁদের টাকা ফিরিয়ে আনা। বিশ্ববাজারের ভয় দিয়েই এই ঢেউগুলো সবচেয়ে ভালো বোঝা যায়। পুঁজি নিয়ন্ত্রণের সঙ্গে সম্পর্ক সামান্য। মন্তিয়েলের মতও কাছাকাছি: নিয়ন্ত্রণ পরিমাণের চেয়ে টাকার ধরন বেশি বদলায় বলে মনে হয় (পৃ. ৫৩৬–৫৩৯)।",
+       "en": "Forbes and Warnock separate four kinds of episode: foreigners rushing in, foreigners stopping, residents sending money out and residents bringing it home. Fear in world markets explains these waves best. Capital controls show little link with them. Montiel's reading is close to this: controls seem to change the kind of money that comes in more than the amount (pp. 536–539)."
+      },
+      {
+       "bn": "ঢেউয়ের সময় দেশ কী করে, পরে কেমন থাকবে তা তাতেই ঠিক হয়। মেক্সিকোর সংকটের পর যেসব উদীয়মান দেশ সবচেয়ে বেশি আঘাত পায়, তাদের প্রকৃত দর গড়ে ২০ শতাংশ বেড়েছিল, বাকিদের ৩.৫ শতাংশ (পৃ. ৫৯৯)। প্রবাহ তাদের ডোবায়নি। ডুবিয়েছে সেই টাকার ব্যবহার।",
+       "en": "What a country does during the wave decides how it fares afterwards. After Mexico's crisis, the emerging economies hit hardest had let their real exchange rates rise by 20 per cent on average, against 3.5 per cent in the rest (p. 599). Inflows did not doom them. The use they made of the inflows did."
+      }
+     ],
+     "src": {
+      "t": "Forbes and Warnock (2011), Capital Flow Waves: Surges, Stops, Flight, and Retrenchment, NBER Working Paper 17351",
+      "u": "https://www.nber.org/papers/w17351"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ভালো সময়ের একাংশ বাজেটে বাঁচান। চারটি চিন্তার সবগুলোতে কাজে লাগে, এমন হাতিয়ার এটিই।",
+       "en": "Save part of the good times in the budget. It is the one tool that helps against all four worries."
+      },
+      {
+       "bn": "যে টাকা থাকে, সেটি বেছে নিন। স্বল্পমেয়াদি দেনার চেয়ে প্রত্যক্ষ বিনিয়োগ ও দীর্ঘমেয়াদি ঋণ নিরাপদ।",
+       "en": "Prefer money that stays. Direct investment and long loans are safer than short-term debt."
+      },
+      {
+       "bn": "ঢেউ আসার আগে ব্যাংক শক্ত করুন, কারণ টাকা বইবে তারাই।",
+       "en": "Strengthen banks before the wave, because they will carry the money."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে মূল প্রবাহ বিদেশি বিনিয়োগকারীর টাকা নয়, প্রবাসী কর্মীদের আয়। বাংলাদেশ ব্যাংক জানাচ্ছে, ২০২৬ সালের জুলাইয়ে শুরু হওয়া FY27-এর প্রথম দুই মাসে প্রবাসী আয় বেড়েছে ১৮.৯ শতাংশ, আর FY26-এ লেনদেনের সার্বিক ভারসাম্যে উদ্বৃত্ত ছিল ৬.৬০ বিলিয়ন মার্কিন ডলার। শেয়ারবাজারের টাকার চেয়ে প্রবাসী আয় স্থির, তাই হঠাৎ পালানোর ঝুঁকি কম। তবে আমার মতে এ অধ্যায়ের বাকি প্রশ্নগুলো খাটে: ডলার কিনলে দেশে টাকা বাড়ে কি না, সেই টাকা তুলে নিতে খরচ কত, আর শক্তিশালী টাকা পোশাক রপ্তানিকারককে চাপে ফেলে কি না।",
+       "en": "Bangladesh's inflow is mainly the earnings of its workers abroad, not foreign investors' money. Bangladesh Bank reports that remittances grew by 18.9 per cent in the first two months of FY27, which began in July 2026, and that the overall balance of payments had a surplus of US$6.60 billion in FY26. Remittances are steadier than portfolio money, so sudden flight is a smaller risk. The other questions of this chapter still apply, in my view: whether buying the dollars adds to money at home, what it costs to absorb that money, and whether a strong taka squeezes garment exporters."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "হঠাৎ থেমে যাওয়া",
+      "en": "sudden stop"
+     },
+     "meaning": {
+      "bn": "বিদেশি ঋণ ও বিনিয়োগ আচমকা বন্ধ হওয়া।",
+      "en": "An abrupt end to foreign lending and investment."
+     }
+    },
+    {
+     "term": {
+      "bn": "পুঁজিপ্রবাহ ব্যবস্থাপনা",
+      "en": "capital flow management"
+     },
+     "meaning": {
+      "bn": "দেশে টাকা ঢোকা বা বেরোনো সীমিত করার ব্যবস্থা।",
+      "en": "Measures that limit money entering or leaving a country."
+     }
+    },
+    {
+     "term": {
+      "bn": "পোর্টফোলিও বিনিয়োগ",
+      "en": "portfolio investment"
+     },
+     "meaning": {
+      "bn": "প্রতিষ্ঠানের নিয়ন্ত্রণ না নিয়ে শেয়ার ও বন্ড কেনা।",
+      "en": "Buying shares and bonds without controlling the firm."
+     }
+    },
+    {
+     "term": {
+      "bn": "মাত্রাতিরিক্ত উত্তাপ",
+      "en": "overheating"
+     },
+     "meaning": {
+      "bn": "উৎপাদনের সামর্থ্যের চেয়ে দ্রুত চাহিদা বাড়া।",
+      "en": "Demand that grows faster than the economy can produce."
+     }
+    }
+   ],
+   "related": [
+    "t-ca",
+    "x-bop",
+    "x-bdrem",
+    "x-intfin"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapter 24, with part of Chapter 22, pp. 536–539, 577–610. Other sources: IMF Press Release 22/97, Review of the Institutional View on Capital Flows, 30 March 2022; Forbes and Warnock (2011), Capital Flow Waves: Surges, Stops, Flight, and Retrenchment, NBER Working Paper 17351; Bangladesh Bank, Quarterly Monetary Policy Statement, October–December 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "debt-banking-and-currency-crises",
+   "type": "topic",
+   "title": {
+    "bn": "দেনা, ব্যাংক ও মুদ্রা যখন একসঙ্গে ভাঙে",
+    "en": "When debt, banks and the currency fail together"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "611–679",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "আর্থিক সংকটে তিনটি জিনিস ভাঙতে পারে। সরকার দেনা শোধ বন্ধ করতে পারে। ব্যাংকগুলো একসঙ্গে ডুবতে পারে। মুদ্রার দর ধসে পড়তে পারে। প্রতিটি একা এলেই খারাপ। মন্তিয়েলের মূল কথা, এগুলো একসঙ্গে আসতে চায়, কারণ একটি অন্যটিকে উসকে দেয় (পৃ. ৬১১–৬১৩)।",
+       "en": "Three things can break in a financial crisis. A government may stop paying its debts. Banks may fail together. The currency may collapse. Each is bad alone. Montiel's main point is that they tend to arrive together, because each one can set off the others (pp. 611–613)."
+      },
+      {
+       "bn": "এই অধ্যায়গুলোতে একটি জরুরি পার্থক্য বারবার আসে। যে ঋণগ্রহীতা সময় পেলে শোধ করতে পারেন, কিন্তু আজ হাতে নগদ নেই, তাঁর তারল্যের অভাব (illiquid)। যিনি কখনোই পারবেন না, তিনি দেউলিয়া (insolvent)। প্রথমজনের লাগে সাময়িক ঋণ, দ্বিতীয়জনের লাগে দেনা মওকুফ। আতঙ্কের সময় কেউ নিশ্চিত থাকে না, সামনে কোনটি। তাতে সুস্থ ঋণগ্রহীতাও খাদে পড়তে পারেন।",
+       "en": "A useful distinction runs through these chapters. A debtor who can pay in time but has no cash today is illiquid. One who can never pay is insolvent. The first needs a bridge loan and the second needs a write-down. In a panic nobody is sure which case they are looking at, and a sound debtor can be pushed over the edge."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "অতিরিক্ত দেনা ভবিষ্যতের করের মতো কাজ করে। রাষ্ট্র কর বাড়াবে বা খেলাপি হবে মনে করলে বিনিয়োগকারীরা এখনই বিনিয়োগ কমান। খেলাপি হওয়ার বছর ও পরের বছর দেশের প্রবৃদ্ধি প্রায় ২ শতাংশ বিন্দু কমেছে (পৃ. ৬২০)।",
+       "en": "Too much debt works like a future tax. When investors expect the state to raise taxes or default, they invest less now. Defaulting countries grew about 2 points more slowly in the year of default and the next (p. 620)."
+      },
+      {
+       "bn": "নিজের মূলধনের তুলনায় অভিঘাত বড় হলে ব্যাংক ডোবে। উঁচু সুদ, জমি-বাড়ির দাম পড়া বা মুদ্রার অবমূল্যায়ন, যেকোনোটিই তা ঘটাতে পারে (পৃ. ৬৩৪–৬৩৭)।",
+       "en": "Banks fail when shocks are large compared with their own capital. High interest rates, falling property prices or a devaluation can all do it (pp. 634–637)."
+      },
+      {
+       "bn": "মুদ্রা সংকটের তিনটি পরিচিত গল্প আছে। ঘাটতি ধীরে ধীরে রিজার্ভ খেয়ে ফেলে। অথবা সরকার উঁচু সুদে ক্লান্ত হয়ে পড়ে। অথবা দর নড়লে ডলারে দেনাদাররা শেষ হয়ে যান (পৃ. ৬৫০–৬৫২)।",
+       "en": "Currency crises have three classic stories. A deficit slowly eats the reserves. Or the government tires of high interest rates. Or borrowers with dollar debts are ruined when the rate moves (pp. 650–652)."
+      },
+      {
+       "bn": "দেরি বিপদ বাড়ায়। রিজার্ভ দিয়ে সমস্যা ঢাকতে গেলে মুদ্রা সংকট ঋণসংকটেও গড়াতে পারে (পৃ. ৬৭৪–৬৭৬)।",
+       "en": "Delay makes it worse. Using reserves to hide a problem can turn a currency crisis into a debt crisis as well (pp. 674–676)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি ব্যাংক স্থানীয় মুদ্রায় ১০০ ঋণ দিয়েছে। আমানতকারীদের কাছে তার দেনা ৬০, আর বিদেশি ব্যাংকের কাছে ৩০। বিদেশি দেনা নেওয়া হয়েছিল ০.৩ ডলার-একক হিসেবে, যখন দর ছিল ১০০। নিজের মূলধন ১০।",
+       "en": "A bank has lent 100 in local currency. It owes depositors 60 and foreign banks 30, borrowed as 0.3 of a dollar unit when the rate was 100. Its own capital is 10."
+      },
+      {
+       "bn": "দর ১২০ হলে বিদেশি দেনা দাঁড়ায় ৩৬, মূলধন নামে ৪-এ। দর ১৪০ হলে দেনা ৪২, মূলধন −২। সব ঋণগ্রহীতা নিয়মিত শোধ করলেও ব্যাংকটি দেউলিয়া। এবার কেন্দ্রীয় ব্যাংকের সামনে নিষ্ঠুর এক পছন্দ। সুদ বাড়ালে মুদ্রা বাঁচতে পারে, কিন্তু ঋণগ্রহীতা ও ব্যাংকের ক্ষতি। সুদ কমালে ঋণগ্রহীতার সুবিধা, কিন্তু মুদ্রা দুর্বল হয়ে বিদেশি দেনা বাড়ে।",
+       "en": "If the rate moves to 120, the foreign debt becomes 36 and capital falls to 4. At 140 the debt is 42 and capital is −2. The bank is insolvent although every borrower is still paying. Now the central bank faces a cruel choice. Raising interest rates may save the currency but hurts borrowers and banks. Lowering them helps borrowers but weakens the currency and raises the foreign debt."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "কোন সংকট আগে আসে? লেভেন ও ভ্যালেন্সিয়া ১৯৭০ থেকে ২০১৭ সালের মধ্যে ১৫১টি বড় ব্যাংকিং সংকট গুনেছেন। তাঁদের তথ্যে, মুদ্রা ও সরকারি ঋণের সংকট সাধারণত ব্যাংকিং সংকটের সঙ্গে বা পরে আসে। তাই ব্যাংকের দিকে কড়া নজর রাখা যুক্তিসংগত। তবে এতে প্রমাণ হয় না যে ব্যাংকই সব সময় কারণ। বেপরোয়া বাজেট বা স্থির বিনিময় হার আগে ব্যাংককে দুর্বল করতে পারে।",
+       "en": "Which crisis comes first? Laeven and Valencia count 151 systemic banking crises between 1970 and 2017. In their data, currency and sovereign debt crises tend to come at the same time as banking crises or after them. This supports watching banks closely. It does not prove that banks are always the cause, since a reckless budget or a fixed exchange rate can weaken banks first."
+      }
+     ],
+     "src": {
+      "t": "Laeven and Valencia (2018), Systemic Banking Crises Revisited, IMF Working Paper 18/206",
+      "u": "https://www.imf.org/en/publications/wp/issues/2018/09/14/systemic-banking-crises-revisited-46232"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "আস্থা কত দ্রুত চলে যেতে পারে, তা দেখায় ১৯৯৪ সালের মেক্সিকো। নতুন সরকার দায়িত্ব নেওয়ার সময় ১১০ বিলিয়ন মার্কিন ডলারের টাকা ও আমানতের বিপরীতে রিজার্ভ ছিল ১২.৫ বিলিয়ন মার্কিন ডলার (পৃ. ৬৬০)। রাইনহার্ট ও রোগফ দেখান, ধনী-গরিব সব দেশেই ব্যাংকিং সংকটের আগে একই ছবি: সম্পদের দাম ফুলে ওঠে, বিদেশি টাকা ঢোকে, ঋণ মাত্রা ছাড়ায়। পরে সরকারি ঋণ খাড়া হয়ে ওঠে।",
+       "en": "Mexico in 1994 shows how fast trust can go. Money and deposits of US$110 billion stood against reserves of US$12.5 billion when a new government took office (p. 660). Reinhart and Rogoff find a common pattern before banking crises in rich and poor countries alike: asset prices boom, foreign money pours in and credit runs ahead. Afterwards government debt climbs steeply."
+      },
+      {
+       "bn": "১৯৯৭ সালের থাইল্যান্ড যোগ করে সততার শিক্ষা। দেশটির কেন্দ্রীয় ব্যাংক আগাম চুক্তিতে ২৩ বিলিয়নের বেশি মার্কিন ডলার দেওয়ার প্রতিশ্রুতি দিয়ে রেখেছিল। তাই প্রকাশিত রিজার্ভ আসলের চেয়ে অনেক শক্তিশালী দেখাত (পৃ. ৬৬৪–৬৭৩)। সত্য বেরিয়ে এলে আস্থা ধীরে কমেনি। একেবারে উধাও হয়ে গেছে।",
+       "en": "Thailand in 1997 adds a lesson about honesty. Its central bank had promised to deliver over US$23 billion through forward contracts, so the reserves it published looked far stronger than they were (pp. 664–673). When the truth came out, confidence did not fall slowly. It vanished."
+      }
+     ],
+     "src": {
+      "t": "Reinhart and Rogoff (2008), Banking Crises: An Equal Opportunity Menace, NBER Working Paper 14587",
+      "u": "https://www.nber.org/papers/w14587"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "তিনটি বিষয় একসঙ্গে দেখুন: মুদ্রার অতিরিক্ত দর, দুর্বল ব্যাংক আর খোলা মূলধনি হিসাব। যেকোনো দুটি থাকলে অস্বস্তি, তিনটিই থাকলে বিপদ।",
+       "en": "Watch three things together: an overvalued currency, weak banks and an open capital account. Any two are uncomfortable; all three are dangerous."
+      },
+      {
+       "bn": "পুরো অর্থনীতির ডলারের দেনা গুনুন, ব্যাংক ও প্রতিষ্ঠানেরটিও ধরে।",
+       "en": "Count dollar debts across the whole economy, including those of banks and firms."
+      },
+      {
+       "bn": "রিজার্ভ ও খেলাপি ঋণ নিয়ে মানুষকে সত্য বলুন। লুকানো সংখ্যা সমস্যাকে আতঙ্কে পরিণত করে।",
+       "en": "Tell the public the truth about reserves and bad loans. Hidden numbers turn a problem into a panic."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বিশ্বব্যাংক ও আইএমএফের জানুয়ারি ২০২৬-এর যৌথ বিশ্লেষণ দুর্বল ব্যাংককে সরকারি কোষাগারের সঙ্গে জুড়ে দেখিয়েছে। ২০২৫ সালের মার্চের শেষে খেলাপি ঋণ মোট ঋণের ২৪ শতাংশে পৌঁছায়, আর ব্যাংকব্যবস্থার মূলধনের অনুপাত নামে ৬.৪ শতাংশে। প্রতিবেদনের মতে, এই অনুপাতও বাড়িয়ে দেখানো। বাজেটের ওপর খরচ আসবে বলেই তাদের ধারণা। চেনা রেসিপির একটি উপাদান বাংলাদেশে নেই: মূলধনি হিসাব মূলত বন্ধ, আর পালিয়ে যাওয়ার মতো বিদেশি বিনিয়োগও কম। আমার মতে এতে সময় মেলে। তবে বিল মাফ হয় না।",
+       "en": "The joint World Bank and IMF analysis of January 2026 links weak banks to the public purse. By the end of March 2025 bad loans had reached 24 per cent of the total and the capital ratio of the banking system had fallen to 6.4 per cent, a figure the report calls overstated. It expects costs for the budget. Bangladesh lacks one part of the classic recipe, because its capital account is largely closed and foreign investors hold little that could flee. In my view that buys time. It does not remove the bill."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "World Bank and IMF, Bangladesh: Joint Debt Sustainability Analysis, January 2026",
+      "u": "https://documents1.worldbank.org/curated/en/099031026152040124/pdf/BOSIB-1ddb40f3-1fc8-4fac-a7e3-3453630474f8.pdf"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ঋণের ভার",
+      "en": "debt overhang"
+     },
+     "meaning": {
+      "bn": "এত বড় দেনা, যা নতুন বিনিয়োগে নিরুৎসাহিত করে।",
+      "en": "Debt so large that it discourages new investment."
+     }
+    },
+    {
+     "term": {
+      "bn": "মুদ্রার অমিল",
+      "en": "currency mismatch"
+     },
+     "meaning": {
+      "bn": "আয় দেশি মুদ্রায়, কিন্তু দেনা বিদেশি মুদ্রায়।",
+      "en": "Owing in foreign currency while earning in local currency."
+     }
+    },
+    {
+     "term": {
+      "bn": "সংক্রমণ",
+      "en": "contagion"
+     },
+     "meaning": {
+      "bn": "এক দেশ থেকে আরেক দেশে সংকট ছড়ানো।",
+      "en": "The spread of a crisis from one country to another."
+     }
+    },
+    {
+     "term": {
+      "bn": "নিয়ন্ত্রকের ছাড়",
+      "en": "regulatory forbearance"
+     },
+     "meaning": {
+      "bn": "সেরে উঠবে আশায় দুর্বল ব্যাংককে নিয়ম ভাঙতে দেওয়া।",
+      "en": "Letting weak banks break the rules in the hope they recover."
+     }
+    }
+   ],
+   "related": [
+    "x-crises",
+    "t-debt",
+    "t-finsec",
+    "x-finreg"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 25–27, pp. 611–679. Other sources: Laeven and Valencia (2018), Systemic Banking Crises Revisited, IMF Working Paper 18/206; Reinhart and Rogoff (2008), Banking Crises: An Equal Opportunity Menace, NBER Working Paper 14587; World Bank and IMF, Bangladesh: Joint Debt Sustainability Analysis, January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  },
+  {
+   "slug": "lessons-from-crises",
+   "type": "topic",
+   "title": {
+    "bn": "সংকট কী শেখাল: মেক্সিকো ১৯৯৪ থেকে মহামন্দা ২০০৮",
+    "en": "What the crises taught: from Mexico 1994 to the Great Recession of 2008"
+   },
+   "authors": "Peter J. Montiel",
+   "bookPages": "680–743",
+   "sections": [
+    {
+     "id": "what",
+     "h": {
+      "bn": "বিষয়টি কী নিয়ে",
+      "en": "What this subject is about"
+     },
+     "p": [
+      {
+       "bn": "১৯৯৪ সালে পড়ে মেক্সিকো, ১৯৯৭ সালে থাইল্যান্ড ও তার প্রতিবেশীরা, এরপর রাশিয়া, ব্রাজিল, তুরস্ক ও আর্জেন্টিনা। এক দশক পরে ঝড় শুরু হয় ধনী দেশে। বেশির ভাগ উদীয়মান অর্থনীতি সেবার আগের চেয়ে ভালোভাবে টিকে যায়। মাঝের সময়ে কী শেখা হলো, বইয়ের শেষ দুই অধ্যায় সেটিই জানতে চায়।",
+       "en": "Mexico fell in 1994, Thailand and its neighbours in 1997, then Russia, Brazil, Turkey and Argentina. A decade later the storm started in the rich countries, and most emerging economies came through better than before. The last two chapters of the book ask what was learned in between."
+      },
+      {
+       "bn": "উত্তরটি কোনো তত্ত্ব নয়, বরং প্রতিরক্ষার একটি তালিকা। বাইরের অভিঘাত থামানো যায় না। কিন্তু আঘাত এলে দেশ কতটা ভঙ্গুর থাকবে, তা সে ঠিক করতে পারে। মন্তিয়েল লেখা শেষ করেন ২০১০ সালে। তাই যেখানে পরের প্রমাণ আছে, এ পাতায় তা যোগ করা হয়েছে।",
+       "en": "The answer is a list of defences more than a theory. Outside shocks cannot be stopped. A country can decide how vulnerable it is when they hit. Montiel finished writing in 2010, so the page adds later evidence where it exists."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "l": [
+      {
+       "bn": "ভালো বাজেট লাগে, তবে তাতেই হয় না। ১৯৯৭ সালে এশিয়ার কয়েকটি দেশের সরকারি অর্থব্যবস্থা ভালোই ছিল। তবু তারা পড়ে যায়, কারণ বেসরকারি প্রতিষ্ঠান ও ব্যাংক খারাপভাবে ধার করেছিল (পৃ. ৬৮৪–৬৮৭)।",
+       "en": "Good budgets are needed but are not enough. Several Asian countries had sound public finances in 1997 and still fell, because private firms and banks had borrowed badly (pp. 684–687)."
+      },
+      {
+       "bn": "কী পালাতে পারে, তা দিয়ে রিজার্ভ মাপুন। কত মাসের আমদানি চলবে, সেটি পুরোনো মাপ। পুঁজি সচল হলে রিজার্ভকে মেলাতে হবে ব্যাপক মুদ্রা (broad money) ও স্বল্পমেয়াদি সরকারি দেনার সঙ্গে (পৃ. ৬৯৬)।",
+       "en": "Judge reserves by what could run. Months of imports is the old measure. With mobile capital, compare reserves with broad money and short-term public debt (p. 696)."
+      },
+      {
+       "bn": "২০০৮ সালে অনেক দেশকে বাঁচিয়েছে পাঁচটি উন্নতি: সুস্থ ব্যাংক, শক্তিশালী কেন্দ্রীয় ব্যাংক, নমনীয় বিনিময় হার, ভালো বাজেট ও বড় রিজার্ভ (পৃ. ৭২৯–৭৩১)।",
+       "en": "Five improvements protected many countries in 2008: healthier banks, stronger central banks, more flexible rates, better budgets and larger reserves (pp. 729–731)."
+      },
+      {
+       "bn": "ব্যবস্থা নেওয়ার সুযোগ আগেই অর্জন করতে হয়। এশিয়ার দেশগুলো খরচ বাড়াতে ও সুদ কমাতে পেরেছিল। ২০০৯ সালের প্রথম ভাগে প্রণোদনা প্রবৃদ্ধিতে যোগ করে প্রায় ১.৭৫ শতাংশ বিন্দু (পৃ. ৭৩৯)। স্থির হার ও বিদেশি মুদ্রার ঋণ নিয়ে উদীয়মান ইউরোপকে উল্টো কষতে হয়েছে (পৃ. ৭৩৪)।",
+       "en": "Room to act is earned beforehand. Asian economies could spend and cut rates, and stimulus added about 1.75 points to growth in the first half of 2009 (p. 739). Emerging Europe, with fixed rates and foreign-currency loans, had to tighten (p. 734)."
+      },
+      {
+       "bn": "পুঁজি নিয়ন্ত্রণ প্রবাহের পরিমাণের চেয়ে ধরন বেশি বদলায় (পৃ. ৬৯০)। এতে মেরামতের সময় মেলে। কিন্তু মেরামতের বিকল্প এটি নয়।",
+       "en": "Controls on capital change the mix of inflows more than the amount (p. 690). They can buy time for repairs, and they cannot replace the repairs."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "একটি হিসাব করা উদাহরণ",
+      "en": "A worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি দেশের রিজার্ভ ৩০ বিলিয়ন ডলার, মাসে আমদানি ৬ বিলিয়ন। তাতে ৫ মাস চলে, দেখতে স্বস্তিকর।",
+       "en": "A country has reserves of 30 billion dollars and imports of 6 billion a month. That covers 5 months, which looks comfortable."
+      },
+      {
+       "bn": "তার ব্যাপক মুদ্রা ৯০ বিলিয়নের সমান, আর স্বল্পমেয়াদি সরকারি দেনা ২২ বিলিয়ন। তাই নীতিগতভাবে ১১২ বিলিয়ন ডলার চাইতে পারে। রিজার্ভে মেটে তার মাত্র ২৭ শতাংশ। সঞ্চয়কারী ও ঋণদাতারা ৩০ শতাংশ সরাতে চাইলে লাগবে ৩৩.৬ বিলিয়ন, কেন্দ্রীয় ব্যাংকের হাত খালি হয়ে যাবে। পুঁজি নিয়ন্ত্রণ বা ভাসমান হার থাকলে ফল বদলায়। কারণ তখন সবাই বেরোতে পারে না, অথবা দর নিজেই মানিয়ে নেয়। শিক্ষা হলো, আপনার দেশে কোন পরীক্ষা খাটে, তা জানা।",
+       "en": "Its broad money is worth 90 billion and its short-term public debt 22 billion, so 112 billion could in principle ask for dollars. Reserves cover only 27 per cent of that. If savers and lenders try to move 30 per cent, they need 33.6 billion and the central bank runs out. Capital controls or a floating rate would change the result, since not everyone can leave or the price adjusts. The lesson is to know which test fits your country."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "The main debate"
+     },
+     "p": [
+      {
+       "bn": "২০০৮ সালে রিজার্ভ আর নমনীয় হার কি সত্যিই দেশকে বাঁচিয়েছে? মন্তিয়েল এদের অনেকটা কৃতিত্ব দেন। ব্লঁশার, দাস ও ফারুকি ততটা নিশ্চিত নন। সংকটের প্রথম মাসগুলো দেখে তাঁরা জানান, ক্ষতির বড় অংশের ব্যাখ্যা মেলে বাণিজ্য পড়ে যাওয়া ও বিদেশি অর্থ হারানোতে। রিজার্ভ বা বিনিময় হার ব্যবস্থার ভূমিকার পক্ষে প্রমাণ কম। দুই মত ভিন্ন সময় নিয়ে, তাই দুটিই আংশিক ঠিক হতে পারে।",
+       "en": "Did reserves and flexible rates really protect countries in 2008? Montiel gives them much of the credit. Blanchard, Das and Faruqee are less sure. Looking at the first months of the crisis, they find that falling trade and the loss of foreign finance explain a good deal of the damage, with little support for a role of reserves or of the exchange rate regime. The two views cover different periods, so both may be partly right."
+      }
+     ],
+     "src": {
+      "t": "Blanchard, Das and Faruqee (2010), The Initial Impact of the Crisis on Emerging Market Countries, Brookings Papers on Economic Activity",
+      "u": "https://www.brookings.edu/articles/the-initial-impact-of-the-crisis-on-emerging-market-countries/"
+     }
+    },
+    {
+     "id": "evidence",
+     "h": {
+      "bn": "প্রমাণ কী যোগ করে",
+      "en": "What the evidence adds"
+     },
+     "p": [
+      {
+       "bn": "পরের গবেষণায় বাইরের বিশ্বের শক্তি আরও বেশি মনে হয়। রে এমন এক বৈশ্বিক চক্রের কথা বলেন, যেখানে ঋণ ও সম্পদের দাম বিনিময় হার ব্যবস্থার তোয়াক্কা না করেই সীমান্ত পেরোয়। তিনি ঠিক হলে এই তালিকার প্রতিরক্ষা ক্ষতি কমাবে, কিন্তু পুরো সুরক্ষা দেবে না। তখন বিনিময় ব্যবস্থা বাছাইয়ের চেয়ে ব্যাংক ও ঋণের নিয়ম বেশি জরুরি।",
+       "en": "Later work makes the outside world look even more powerful. Rey describes a global cycle in credit and asset prices that crosses borders whatever the exchange rate regime. If she is right, the defences on this list reduce the damage but cannot give full protection, and rules for banks and borrowing matter more than the choice of regime."
+      }
+     ],
+     "src": {
+      "t": "Rey (2015), Dilemma not Trilemma, NBER Working Paper 21162",
+      "u": "https://www.nber.org/papers/w21162"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শান্ত বছরগুলোতে ঋণ কমান, ব্যাংক পরিষ্কার করুন, আর হারকে একটু নড়তে দিন।",
+       "en": "Use calm years to lower debt, clean up banks and let the rate move a little."
+      },
+      {
+       "bn": "সরকারি ঋণের মতোই নজর রাখুন বিদেশ থেকে নেওয়া বেসরকারি ঋণে।",
+       "en": "Watch private borrowing abroad as closely as public borrowing."
+      },
+      {
+       "bn": "দীর্ঘমেয়াদি ঋণে একটু বেশি খরচ করুন। দৌড়ঝাঁপের বিরুদ্ধে এটি সস্তা বিমা।",
+       "en": "Pay a little more for long-term debt. It is cheap insurance against a run."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "মন্তিয়েল লিখেছেন, ২০০৮–০৯ সালে এশিয়ার নিম্ন আয়ের পোশাক রপ্তানিকারক দেশগুলো আঘাত পেয়েছিল, কিন্তু সাড়া দেওয়ার সুযোগ ছিল সামান্য (পৃ. ৭৩৩–৭৩৪)। সতর্কবার্তাটি বাংলাদেশের জন্য এখনো খাটে। আইএমএফের হিসাবে ২০২৫ সালের জুনে শেষ হওয়া অর্থবছরে (FY25) মোট রিজার্ভ ছিল ২৬.৮ বিলিয়ন মার্কিন ডলার, অর্থাৎ ৩.৮ মাসের আমদানি। ব্যাপক মুদ্রা জিডিপির ৪৬.৫ শতাংশ। দেশে সাধারণত আমদানির মাপটিই ব্যবহার হয়। আমি যাচাইয়ের জন্য বড় মাপটিও যোগ করতাম। তবে মনে রাখতে হবে, পুঁজি নিয়ন্ত্রণ থাকায় এখানে হঠাৎ বেরিয়ে যাওয়া কঠিন। সবচেয়ে সরু প্রতিরক্ষা বাজেট, কারণ কর আদায় জিডিপির ৬.৯ শতাংশ।",
+       "en": "Montiel notes that low-income Asian exporters of garments were hit in 2008–09 and had little room to respond (pp. 733–734). That warning still fits Bangladesh. The IMF puts gross reserves at US$26.8 billion in FY25, the year to June 2025, or 3.8 months of imports, and broad money at 46.5 per cent of GDP. The import measure is the usual one at home. I would add the broader one as a check, while remembering that controls on capital make a sudden exit harder here. The thinnest defence is the budget, with tax at 6.9 per cent of GDP."
+      }
+     ],
+     "own": true,
+     "src": {
+      "t": "IMF Press Release 26/029, Bangladesh 2025 Article IV consultation, 30 January 2026",
+      "u": "https://www.imf.org/en/news/articles/2026/01/30/pr-26029-bangladesh-imf-executive-board-concludes-2025-article-iv-consultation"
+     }
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "রিজার্ভের পর্যাপ্ততা",
+      "en": "reserve adequacy"
+     },
+     "meaning": {
+      "bn": "সম্ভাব্য প্রয়োজনের জন্য রিজার্ভ যথেষ্ট কি না।",
+      "en": "Whether reserves are large enough for likely needs."
+     }
+    },
+    {
+     "term": {
+      "bn": "নীতির সুযোগ",
+      "en": "policy space"
+     },
+     "meaning": {
+      "bn": "সংকট না ডেকে খরচ বাড়ানো বা সুদ কমানোর জায়গা।",
+      "en": "Room to spend more or cut rates without causing a crisis."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিচ্ছিন্নতা",
+      "en": "decoupling"
+     },
+     "meaning": {
+      "bn": "ধনী দেশে মন্দা হলেও উদীয়মান দেশ বাড়তে পারে, এই ধারণা।",
+      "en": "The idea that emerging economies can grow when rich ones slump."
+     }
+    },
+    {
+     "term": {
+      "bn": "রাজস্ব প্রণোদনা",
+      "en": "fiscal stimulus"
+     },
+     "meaning": {
+      "bn": "চাহিদা ধরে রাখতে বাড়তি সরকারি ব্যয় বা কর ছাড়।",
+      "en": "Extra public spending or tax cuts to support demand."
+     }
+    }
+   ],
+   "related": [
+    "x-crises",
+    "x-reserves",
+    "x-ims",
+    "t-finsec"
+   ],
+   "source": "Montiel, Peter J. (2011) Macroeconomics in Emerging Markets, second edition, New York: Cambridge University Press, Chapters 28 and 29, pp. 680–743. Other sources: Blanchard, Das and Faruqee (2010), The Initial Impact of the Crisis on Emerging Market Countries, Brookings Papers on Economic Activity; Rey (2015), Dilemma not Trilemma, NBER Working Paper 21162; IMF Press Release 26/029, Bangladesh 2025 Article IV consultation, 30 January 2026.",
+   "sourceUrl": "https://doi.org/10.1017/CBO9780511977497"
+  }
+ ]
+}
