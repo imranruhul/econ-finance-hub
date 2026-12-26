@@ -1304,20 +1304,31 @@ function drawExtra(k,id){var f=FIGFOR[k],el=document.getElementById(id);if(f&&el
 function wrapTxt(t,n){var w=String(t).split(/\s+/),L=[],c='';w.forEach(function(x){if((c+' '+x).trim().length>n){if(c)L.push(c);c=x}else c=(c+' '+x).trim()});if(c)L.push(c);if(L.length>4){L=L.slice(0,4);L[3]+='…'}return L}
 function mmTree(el,root){var uid=0;
  (function walk(n,d,ci){n.id=uid++;n.d=d;n.ci=ci;n.open=d<1;(n.c||[]).forEach(function(k,i){walk(k,d+1,d===0?i:ci)})})(root,0,0);
+ var TK=root.c||[],tot=0,acc=0;TK.forEach(function(k){k.wt=1+(k.c||[]).length;tot+=k.wt});TK.forEach(function(k){k.side=acc<tot/2?0:1;acc+=k.wt});
  el.innerHTML='<div class="mmz"><div class="mmbar"><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="fit">Fit</button><button type="button" data-a="all">Open all</button><button type="button" data-a="none">Close all</button></div><svg class="mmsvg" role="img" aria-label="Mind map of '+esc(root.t)+'"><g></g></svg></div><p class="note">Tap a branch to open or close it. Pinch, scroll or use + and − to zoom; drag to move around.</p>';
  var svg=el.querySelector('svg'),g=svg.querySelector('g'),tx=12,ty=12,sc=1,lay,COL=['--c1','--c2','--c3','--c4','--accent','--gold','--red'];
  function apply(){g.setAttribute('transform','translate('+tx+','+ty+') scale('+sc+')')}
- function layout(){var y=0,N=[],E=[],W=0;(function place(n){n.L=wrapTxt(n.t,n.d===0?20:(n.leaf?34:24));n.h=n.L.length*16+14;n.w=n.d===0?180:(n.leaf?250:190);n.x=n.d*225;W=Math.max(W,n.x+n.w);
-  var k=n.open?(n.c||[]):[];if(!k.length){n.y=y+n.h/2;y+=n.h+10}else{k.forEach(place);n.y=(k[0].y+k[k.length-1].y)/2;k.forEach(function(c){E.push([n,c])})}N.push(n)})(root);return {N:N,E:E,W:W,H:y}}
+ function layout(){var sm=SMALL(),R=root,N=[R],E=[],GAP=sm?20:40,BW=sm?140:190,LW=sm?200:250,COLW=BW+GAP,rw=sm?124:170,dy=sm?56:50;
+  R.side=0;R.L=wrapTxt(R.t,sm?13:18);R.h=R.L.length*16+14;R.w=rw;R.x=-rw/2;R.y=0;
+  var x0=R.x,x1=R.x+rw,y0=-R.h/2,y1=R.h/2,sides=[[],[]];(R.open?(R.c||[]):[]).forEach(function(k){sides[k.side].push(k)});sides[1].reverse();
+  sides.forEach(function(S,sd){if(!S.length)return;var y=0,dir=sd?-1:1,G=[];
+   S.forEach(function(b,i){if(i)y+=dy;var g=[];(function place(n){n.side=sd;n.L=wrapTxt(n.t,n.leaf?(sm?26:34):(sm?17:24));n.h=n.L.length*16+14;n.w=n.leaf?LW:BW;var off=rw/2+GAP+(n.d-1)*COLW;n.x=dir>0?off:-off-n.w;
+    var k=n.open?(n.c||[]):[];if(!k.length){n.y=y+n.h/2;y+=n.h+10}else{k.forEach(place);n.y=(k[0].y+k[k.length-1].y)/2;k.forEach(function(c){E.push([n,c])})}g.push(n)})(b);y-=10;G.push(g)});
+   G.forEach(function(g){var lo=1e9,hi=-1e9;g.forEach(function(n){n.y-=y/2;lo=Math.min(lo,n.y-n.h/2);hi=Math.max(hi,n.y+n.h/2)});
+    var d=Math.max(lo-R.h/2,-R.h/2-hi,0),sh=(rw/2+GAP-16)*Math.max(0,Math.min(1,(d-4)/30));
+    g.forEach(function(n){n.x-=dir*sh;N.push(n);x0=Math.min(x0,n.x);x1=Math.max(x1,n.x+n.w);y0=Math.min(y0,n.y-n.h/2);y1=Math.max(y1,n.y+n.h/2)});
+    E.push([R,g[g.length-1]])})});
+  return {N:N,E:E,x0:x0,y0:y0,W:x1-x0,H:y1-y0}}
  function draw(){lay=layout();var s='';
-  lay.E.forEach(function(e){var a=e[0],b=e[1],x1=a.x+a.w,x2=b.x,mx=(x1+x2)/2;s+='<path d="M'+x1+','+a.y+' C'+mx+','+a.y+' '+mx+','+b.y+' '+x2+','+b.y+'" fill="none" stroke="'+css(COL[b.ci%COL.length])+'" stroke-width="2" opacity=".7"/>'});
+  lay.E.forEach(function(e){var a=e[0],b=e[1],r=!b.side,x1=a.d===0?0:(r?a.x+a.w:a.x),x2=r?b.x:b.x+b.w,mx=(x1+x2)/2;s+='<path d="M'+x1+','+a.y+' C'+mx+','+a.y+' '+mx+','+b.y+' '+x2+','+b.y+'" fill="none" stroke="'+css(COL[b.ci%COL.length])+'" stroke-width="2" opacity=".7"/>'});
   lay.N.forEach(function(n){var c=css(n.d===0?'--brand':COL[n.ci%COL.length]),kids=(n.c||[]).length;
    s+='<g class="mmn" data-id="'+n.id+'" style="cursor:'+(kids?'pointer':'default')+'"><rect x="'+n.x+'" y="'+(n.y-n.h/2)+'" width="'+n.w+'" height="'+n.h+'" rx="10" fill="'+(n.d===0?c:css('--surface'))+'" stroke="'+c+'" stroke-width="'+(n.d<2?2:1.2)+'"/>';
-   n.L.forEach(function(l,i){s+='<text x="'+(n.x+10)+'" y="'+(n.y-n.h/2+20+i*16)+'" font-size="'+(n.leaf?12:13)+'" fill="'+(n.d===0?css('--bg'):css('--ink'))+'"'+(n.d<2?' font-weight="600"':'')+'>'+esc(l)+'</text>'});
-   if(kids)s+='<circle cx="'+(n.x+n.w)+'" cy="'+n.y+'" r="10" fill="'+c+'"/><text x="'+(n.x+n.w)+'" y="'+(n.y+4)+'" font-size="12" text-anchor="middle" fill="#fff">'+(n.open?'−':kids)+'</text>';
+   n.L.forEach(function(l,i){s+='<text x="'+(n.x+(n.side&&kids?16:10))+'" y="'+(n.y-n.h/2+20+i*16)+'" font-size="'+(n.leaf?12:13)+'" fill="'+(n.d===0?css('--bg'):css('--ink'))+'"'+(n.d<2?' font-weight="600"':'')+'>'+esc(l)+'</text>'});
+   var bx=n.d===0?0:(n.side?n.x:n.x+n.w),by=n.d===0?n.y+n.h/2:n.y;if(kids)s+='<circle cx="'+bx+'" cy="'+by+'" r="10" fill="'+c+'"/><text x="'+bx+'" y="'+(by+4)+'" font-size="12" text-anchor="middle" fill="#fff">'+(n.open?'−':kids)+'</text>';
    s+='</g>'});
   g.innerHTML=s;apply()}
- function fit(){var r=svg.getBoundingClientRect(),w=r.width||600,h=r.height||400;sc=Math.max(.25,Math.min(1.4,Math.min(w/(lay.W+30),h/(lay.H+30))));tx=12;ty=Math.max(8,(h-lay.H*sc)/2);apply()}
+ function SMALL(){return (svg.getBoundingClientRect().width||600)<560}
+ function fit(){var r=svg.getBoundingClientRect(),w=r.width||600,h=r.height||400,top=(el.querySelector('.mmbar').offsetHeight||40)+14;sc=Math.max(.25,Math.min(1.4,Math.min(w/(lay.W+24),(h-top)/(lay.H+24))));tx=(w-lay.W*sc)/2-lay.x0*sc;ty=top+(h-top-lay.H*sc)/2-lay.y0*sc;apply()}
  function find(id){var f=null;(function w(n){if(n.id==id)f=n;(n.c||[]).forEach(w)})(root);return f}
  function setAll(o){(function w(n){if(n.c&&n.d>0)n.open=o;(n.c||[]).forEach(w)})(root);root.open=true;draw();fit()}
  el.querySelector('.mmbar').addEventListener('click',function(e){var a=e.target.dataset.a;if(!a)return;
@@ -1461,6 +1472,22 @@ function crumb(parts){return '<p class="crumb">'+parts.map(function(p,i){return 
 function pagerLinks(p,n,up){return '<nav class="pager">'+(p?'<a href="'+p[0]+'"><small>← Previous</small>'+esc(p[1])+'</a>':'<a href="'+up[0]+'"><small>↑ Back to</small>'+esc(up[1])+'</a>')+(n?'<a class="nx" href="'+n[0]+'"><small>Next →</small>'+esc(n[1])+'</a>':'<a class="nx" href="'+up[0]+'"><small>↑ Back to</small>'+esc(up[1])+'</a>')+'</nav>'}
 function pager(a,k){var L=NAV[a].items,i=-1;L.forEach(function(it,j){if(it.k===k)i=j});var f=function(it){return it&&[itemHref(it),it.t]};return pagerLinks(f(L[i-1]),f(L[i+1]),['#area-'+a,NAV[a].t])}
 /* ---------- level 1: subject area landing ---------- */
+var ATHEME={
+A:{'t-ppf':0,intro:0,posnorm:0,systems:0,'t-sd':1,'t-el':1,cpb:1,mstruct:2,industrial:2,digital:2,'t-ext':3,'t-pt':4},
+B:{'t-gdp':0,'t-cpi':0,unemp:0,'t-adas':1,'t-islm':1,cycles:1,'t-solow':2,prod:2,forecast:3,bdst:4,bdplan:4},
+C:{'t-fis':0,public:0,'t-frules':0,bdfis:0,revexp:1,'t-revpolicy':1,bdrev:1,'t-budcycle':2,'t-mtbf':2,'t-pfm':2,'t-debt':3,sovdm:3,'t-debtmgt':3,bddebt:3,polecon:4,inst:4,'t-soe':4},
+D:{'t-mm':0,monetary:0,banking:1,irates:2,cb:3,bdmon:3,islamic:4},
+E:{'t-bond':0,financial:0,'t-port':1,markets:1,deriv:1,corpfin:2,personal:2,finreg:3,'t-finsec':3,incl:4,green:4,fintech:4,devfin:4},
+F:{'t-ca':0,intl:0,wto:0,regional:0,bdtrade:0,bop:1,curacc:1,reserves:1,bdrem:1,fxr:2,fxrate:2,intfin:2,flows:3,fdi:3,crises:3,ims:4,imfwb:4,global:4,outlook:4},
+G:{dev:0,'t-gini':0,bdpov:0,emp:0,hdi:1,health:1,edu:1,bdldc:1,labour:2,gender:2,urban:3,transport:3,agri:3,exper:4,welfare:4},
+H:{env:0,resource:1,energy:2,climate:3,bdclim:4},
+I:{math:0,stats:0,ols:1,ts:1,panel:1,cross:1,spatial:1,impact:2,'t-did':2,iv:2,rd:2,psm:2,ml:3,io:3,cba:3,'t-gdp':4,'t-cpi':4,'t-debt':4,'t-gini':4},
+J:{classical:0,neoclass:0,austrian:0,newclass:0,supply:0,keynes:1,newk:1,postk:1,mmt:1,monetarism:2,endog:3,schump:3,marxian:4,'t-schools':'Comparing the schools'}};
+/* area mind map: theme branches, each holding its own topics; a topic not listed above goes to a separate branch so nothing is lost */
+function areaTree(a){var A=NAV[a],B=AOV[a][1].map(function(c){return {t:c[0],c:[]}}),M=ATHEME[a]||{};
+ A.items.forEach(function(it){var g=GD[it.k],n={t:it.t,c:g?g.c.slice(0,4).map(function(x){return {t:x,leaf:1}}):[{t:it.s,leaf:1}]},i=M[it.k],b=typeof i==='number'?B[i]:null;
+  if(!b){var nm=typeof i==='string'?i:'Other topics';b=B.filter(function(x){return x.t===nm})[0];if(!b){b={t:nm,c:[]};B.push(b)}}b.c.push(n)});
+ return {t:A.t.replace(/^[A-J]\. /,''),c:B.filter(function(b){return b.c.length})}}
 function renderArea(a){var A=NAV[a],O=AOV[a];lastArea=a;var mods=A.items.filter(function(i){return i.m}).length;
  sect('areapage').innerHTML=crumb([['#home','Home'],['',A.t]])+'<h2 class="sec-h">'+esc(A.t)+'</h2>'+
  '<p class="lead">'+esc(A.d)+' '+A.items.length+' topics'+(mods?', including '+mods+' full module'+(mods>1?'s':'')+' with interactive labs':'')+'.</p>'+(a==='C'?'<p><a class="bigbtn" href="#paths-p0">Follow the FEEM companion path</a></p>':'')+
@@ -1468,7 +1495,7 @@ function renderArea(a){var A=NAV[a],O=AOV[a];lastArea=a;var mods=A.items.filter(
  '<h4>Main components</h4><ul class="comp">'+O[1].map(function(c){return '<li><b>'+esc(c[0])+':</b> '+esc(c[1])+'</li>'}).join('')+'</ul>'+
  '<h4>Mind map of this area</h4><div class="mmwrap"></div>'+
  '<h4>Choose a topic</h4>'+bdToggle()+'<div class="icards">'+A.items.filter(function(it){return !BDONLY||it.bd}).map(function(it){return '<a class="icard" href="'+itemHref(it)+'"><span class="ty">'+(it.m?'Full module · interactive lab · quiz':'Study guide · notes · mind map')+'</span><h3>'+esc(it.t)+'</h3><p>'+esc(it.s)+'</p>'+(it.bd?'<span class="bdtag">Bangladesh</span>':'')+'<span class="go">Open topic →</span></a>'}).join('')+'</div>';bindBd(function(){renderArea(a)});
- mmTree($('#areapage .mmwrap'),{t:A.t.replace(/^[A-J]\. /,''),c:O[1].map(function(c){return {t:c[0],c:[{t:c[1],leaf:1}]}}).concat([{t:'All topics ('+A.items.length+')',c:A.items.map(function(it){var g=GD[it.k];return {t:it.t,c:g?g.c.slice(0,4).map(function(x){return {t:x,leaf:1}}):[{t:it.s,leaf:1}]}})}])})}
+ mmTree($('#areapage .mmwrap'),areaTree(a))}
 /* ---------- level 2 and deeper: topic, component, sub-component ---------- */
 function topicInfo(k){var m=k.indexOf('t-')===0,g=GD[k];return {m:m,g:g,title:m?$('#'+k+' h3').textContent:g.t,href:'#'+(m?k:'x-'+k),area:areaOf(k)||(g&&g.a)}}
 function nodeAt(w,path){var arr=w.sec,n=null;for(var i=0;i<path.length;i++){n=arr&&arr[path[i]];if(!n)return null;arr=n.s}return n}
