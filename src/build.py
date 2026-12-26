@@ -54,7 +54,7 @@ src = src.replace('.cat li a{color:var(--accent);font-weight:600;text-decoration
 # header logo + name
 logo = open(os.path.join(D, 'logo-mark.svg'), encoding='utf-8').read().replace('<svg ', '<svg aria-hidden="true" style="width:34px;height:34px;flex:none" ', 1)
 src = src.replace('<strong style="font-family:var(--serif);font-size:17px;letter-spacing:.3px">Econ<span style="color:#e0b25a"> &amp; </span>Finance Knowledge Hub</strong>',
- '<a href="#" class="brand" style="display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none">' + logo + '<strong style="font-family:var(--serif);font-size:17px;letter-spacing:.3px"><span class="ef">Economics<span style="color:#e0b25a"> &amp; </span>Finance</span> <span class="kh">Knowledge Hub</span></strong></a>')
+ '<a href="#" class="brand" style="display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none">' + logo + '<strong style="font-family:var(--serif);font-size:22px;line-height:1.1;letter-spacing:.3px"><span class="ef">Eco<span style="color:#e0b25a">fin</span>hub</span> <span class="kh">Economics and Finance Knowledge Hub</span></strong></a>')
 
 # icons, manifest and app meta
 def b64(p): return base64.b64encode(open(os.path.join(D, p), 'rb').read()).decode()
@@ -63,7 +63,7 @@ head = ('<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;ba
  '<link rel="manifest" href="manifest.webmanifest">\n'
  '<meta name="theme-color" content="#1f3a5f">\n<meta name="apple-mobile-web-app-capable" content="yes">\n'
  '<meta name="mobile-web-app-capable" content="yes">\n'
- '<meta name="apple-mobile-web-app-title" content="Econ Hub">\n<meta name="application-name" content="Economics & Finance Knowledge Hub">\n'
+ '<meta name="apple-mobile-web-app-title" content="Ecofinhub">\n<meta name="application-name" content="Ecofinhub">\n'
  '<meta name="description" content="Economics and finance from foundations to advanced theory: modules, interactive models, study guides, mind maps, glossary and library.">\n') % (b64('icon-64.png'), b64('icon-180.png'))
 src = src.replace('<title>', head + '<title>', 1)
 

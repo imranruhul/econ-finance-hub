@@ -1,4 +1,6 @@
-# Economics & Finance Knowledge Hub
+# Ecofinhub
+
+**Economics and Finance Knowledge Hub**
 
 An interactive learning site for economics and finance: 27 full modules at three levels (beginner, intermediate, advanced), 26 interactive models and calculators, 27 scored quizzes, a filterable video library, 101 study guides with mind maps and figures, learning paths, a searchable glossary and a resource library.
 
@@ -56,7 +58,7 @@ To use your own domain later (for example a name you register), add it under **S
 
 ## Install it as an app with the open-book icon
 
-**Desktop (Edge or Chrome):** open the GitHub Pages address, then Edge ⋯ → Apps → *Install this site as an app*, or Chrome ⋮ → *Cast, save and share* → *Install page as app*. The open-book icon and the name "Econ Hub" come from `manifest.webmanifest`.
+**Desktop (Edge or Chrome):** open the GitHub Pages address, then Edge ⋯ → Apps → *Install this site as an app*, or Chrome ⋮ → *Cast, save and share* → *Install page as app*. The open-book icon and the name "Ecofinhub" come from `manifest.webmanifest`.
 
 **iPhone:** open the GitHub Pages address in Safari → Share → *Add to Home Screen*. The open-book icon is used automatically.
 

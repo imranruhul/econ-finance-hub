@@ -22,7 +22,7 @@ VIDS = video_json(D, [g['k'] for g in G] + list(intro))
 src = src.replace('<meta name="viewport" content="width=device-width, initial-scale=1">',
  '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
  '<meta name="apple-mobile-web-app-status-bar-style" content="default">', 1)
-src = src.replace('<title>Economics & Finance Knowledge Hub</title>', '<title>Economics & Finance Knowledge Hub</title>\n'
+src = src.replace('<title>Ecofinhub | Economics and Finance Knowledge Hub</title>', '<title>Ecofinhub | Economics and Finance Knowledge Hub</title>\n'
  '<meta name="claude:search" content="An economics and finance learning app with six sections: subject areas from foundations to econometrics, a Ministry of Finance area on budgets, debt and public financial management, the Bangladesh economy, videos and reference. '
  'Each topic opens its own page with explanations, interactive charts, mind maps, video lessons, scored quizzes and saved progress. Works like an online course or study handbook on phone and desktop.">', 1)
 
@@ -133,7 +133,7 @@ body.pm .topic>summary h3,body.pm .topic>summary .cat{display:none}
 .lead{font-size:17px;color:var(--muted);max-width:760px}.comp li{margin:6px 0}.comps .icard h3{font-size:17px}
 .wiki-intro{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:10px 0}
 a.bigbtn{display:inline-flex;align-items:center;text-decoration:none}
-@media(max-width:600px){.brand strong{font-size:22px!important;line-height:1.1}.brand .ef{display:block;white-space:nowrap}.brand .kh{display:block;font-size:15px;letter-spacing:1.5px;color:#cfe0f2;margin-top:2px}.brand svg{width:48px!important;height:48px!important}}
+.brand .ef{display:block;white-space:nowrap}.brand .kh{display:block;font-size:12px;font-weight:400;letter-spacing:.3px;color:#cfe0f2;margin-top:2px;text-wrap:balance}@media(max-width:600px){.brand strong{font-size:26px!important;line-height:1.1}.brand svg{width:48px!important;height:48px!important}}
 .lrow .chips{flex-wrap:nowrap;margin:0}.hbtn,#themeBtn{min-height:44px;font-size:14px!important;padding:6px 12px!important}
 .lvbtn{min-height:40px}.tb input[type=number]{min-height:40px}.bm{min-height:36px}
 .drawer{border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:10px 0 16px;padding:0 12px}.drawer summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:15px}.drawer summary::before{content:"+";font-weight:700;color:var(--accent);width:1em}.drawer[open] summary::before{content:"−"}.drawer summary span{color:var(--muted);font-size:13px}.drawer .chips{flex-wrap:wrap}
