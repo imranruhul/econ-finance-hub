@@ -198,5 +198,57 @@
   "t-soe",
   "t-budcycle"
  ],
- "file": "trainings/accounting-basics.json"
+ "file": "trainings/accounting-basics.json",
+ "materials": [
+  {
+   "t": "Conceptual Framework for Financial Reporting",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2018,
+   "u": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework.html",
+   "d": {
+    "en": "The core concepts behind financial statements: their elements, recognition and measurement.",
+    "bn": "আর্থিক বিবরণীর মূল ধারণা: এর উপাদান, স্বীকৃতি ও পরিমাপ।"
+   }
+  },
+  {
+   "t": "IAS 1 Presentation of Financial Statements",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2024,
+   "u": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements.html",
+   "d": {
+    "en": "The standard on what a full set of financial statements contains. IFRS 18 replaces it from 1 January 2027.",
+    "bn": "পূর্ণাঙ্গ আর্থিক বিবরণীতে কী থাকবে, সে বিষয়ক মান। ১ জানুয়ারি ২০২৭ থেকে IFRS 18 এর স্থলাভিষিক্ত হবে।"
+   }
+  },
+  {
+   "t": "IFRS 18 Presentation and Disclosure in Financial Statements",
+   "pub": "IFRS Foundation (IASB)",
+   "year": 2024,
+   "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/",
+   "d": {
+    "en": "The new presentation standard for reporting periods starting on or after 1 January 2027.",
+    "bn": "১ জানুয়ারি ২০২৭ বা তার পরে শুরু হওয়া প্রতিবেদনকালের জন্য উপস্থাপন বিষয়ক নতুন মান।"
+   }
+  },
+  {
+   "t": "Cash Basis IPSAS: Financial Reporting under the Cash Basis of Accounting",
+   "pub": "IPSASB",
+   "year": 2017,
+   "u": "https://www.ipsasb.org/publications/revised-cash-basis-ipsas",
+   "d": {
+    "en": "The public-sector standard for governments that report on a cash basis.",
+    "bn": "নগদ ভিত্তিতে প্রতিবেদন প্রস্তুতকারী সরকারের জন্য সরকারি খাতের মান।"
+   }
+  },
+  {
+   "t": "Government Finance Statistics Manual 2014",
+   "pub": "International Monetary Fund",
+   "year": 2014,
+   "u": "https://www.imf.org/external/np/sta/gfsm",
+   "d": {
+    "en": "The international standard for classifying and recording government revenue, spending, assets and debt.",
+    "bn": "সরকারি রাজস্ব, ব্যয়, সম্পদ ও ঋণ শ্রেণিবিন্যাস ও লিপিবদ্ধ করার আন্তর্জাতিক মানদণ্ড।"
+   }
+  }
+ ]
 }

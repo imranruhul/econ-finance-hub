@@ -200,5 +200,55 @@
   "t-pfm",
   "t-soe"
  ],
- "file": "trainings/feem.json"
+ "file": "trainings/feem.json",
+ "materials": [
+  {
+   "t": "FEEM course page",
+   "pub": "Institute of Public Finance Bangladesh",
+   "u": "https://ipf.org.bd/site/feem.aspx",
+   "d": {
+    "en": "The official course page: nine modules on fiscal policy, macroeconomics, public financial management and development issues.",
+    "bn": "কোর্সের দাপ্তরিক পাতা: রাজস্ব নীতি, সামষ্টিক অর্থনীতি, সরকারি আর্থিক ব্যবস্থাপনা ও উন্নয়ন বিষয়ে নয়টি মডিউল।"
+   }
+  },
+  {
+   "t": "Strengthening PFM Framework, course for FEEM participants",
+   "pub": "International Monetary Fund",
+   "year": 2026,
+   "u": "https://www.imf.org/en/capacity-development/training/icdtc/schedule/sa/2026/pfm-sgsa26-31",
+   "d": {
+    "en": "IMF course for FEEM participants nominated by IPF: medium-term budget frameworks, strategic budgeting, fiscal transparency and fiscal risks.",
+    "bn": "আইপিএফ মনোনীত এফইইএম অংশগ্রহণকারীদের জন্য আইএমএফের কোর্স: মধ্যমেয়াদি বাজেট কাঠামো, কৌশলগত বাজেটিং, রাজস্ব স্বচ্ছতা ও রাজস্ব ঝুঁকি।"
+   }
+  },
+  {
+   "t": "Finance Division website: budget documents",
+   "pub": "Finance Division, Government of Bangladesh",
+   "u": "https://mof.portal.gov.bd/",
+   "d": {
+    "en": "Budget documents, including the budget speech, MTBF and MTMPS.",
+    "bn": "বাজেট বক্তৃতা, এমটিবিএফ ও এমটিএমপিএস-সহ বাজেট দলিল।"
+   }
+  },
+  {
+   "t": "PEFA 2016 Framework",
+   "pub": "PEFA Secretariat",
+   "year": 2016,
+   "u": "https://www.pefa.org/node/119",
+   "d": {
+    "en": "The international framework for assessing public financial management performance.",
+    "bn": "সরকারি আর্থিক ব্যবস্থাপনার কার্যকারিতা মূল্যায়নের আন্তর্জাতিক কাঠামো।"
+   }
+  },
+  {
+   "t": "Government Finance Statistics Manual 2014",
+   "pub": "International Monetary Fund",
+   "year": 2014,
+   "u": "https://www.imf.org/external/np/sta/gfsm",
+   "d": {
+    "en": "The international standard for classifying and recording government revenue, spending, assets and debt.",
+    "bn": "সরকারি রাজস্ব, ব্যয়, সম্পদ ও ঋণ শ্রেণিবিন্যাস ও লিপিবদ্ধ করার আন্তর্জাতিক মানদণ্ড।"
+   }
+  }
+ ]
 }
