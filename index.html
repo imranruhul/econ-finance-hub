@@ -10,12 +10,12 @@
 <meta name="theme-color" content="#1f3a5f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Ecofinhub">
-<meta name="application-name" content="Ecofinhub">
+<meta name="apple-mobile-web-app-title" content="EcoFinHub">
+<meta name="application-name" content="EcoFinHub">
 <meta name="author" content="Imran Ruhul">
 <meta name="copyright" content="© 2026 Imran Ruhul">
 <meta name="description" content="Economics and finance from foundations to advanced theory: modules, interactive models, study guides, mind maps, glossary and library.">
-<title>Ecofinhub | Economics and Finance Knowledge Hub</title>
+<title>EcoFinHub | Economics and Finance Knowledge Hub</title>
 <meta name="claude:search" content="An economics and finance learning app with six sections: subject areas from foundations to econometrics, a Ministry of Finance area on budgets, debt and public financial management, the Bangladesh economy, videos and reference. Each topic opens its own page with explanations, interactive charts, mind maps, video lessons, scored quizzes and saved progress. Works like an online course or study handbook on phone and desktop.">
 <style>
 :root{--bg:#f7f5f0;--surface:#ffffff;--surface2:#efece4;--ink:#1b2333;--muted:#5a6475;--line:#dcd7cb;--brand:#1f3a5f;--accent:#0f7c74;--gold:#b5832a;--red:#b4443a;--c1:#1f6fb2;--c2:#c2532f;--c3:#2e8b57;--c4:#8a5cb8;--serif:Georgia,"Iowan Old Style","Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -154,12 +154,31 @@ body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-
 .bcovl figcaption{font-size:.85em;color:var(--muted);margin-top:6px}
 details.trs{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;background:var(--surface)}details.trs>summary{cursor:pointer;font-weight:600;color:var(--brand)}details.trs[open]>summary{margin-bottom:6px}.trmat{padding-left:20px}.trmat li{margin:8px 0}.bookpg details.q{background:var(--surface2);border-radius:6px;padding:6px 10px;margin:6px 0}.bookpg details.q summary{cursor:pointer;font-weight:600}.blang{display:flex;gap:8px;margin:14px 0 4px}.blang button{min-height:44px;min-width:88px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}.blang button[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}.bookpg{max-width:760px}.bookpg[lang=bn]{line-height:1.8;font-family:"Noto Sans Bengali","Nirmala UI","Kohinoor Bangla","Bangla Sangam MN",var(--sans)}.bookpg[lang=bn] :is(h2,h3,h4){font-family:"Noto Serif Bengali","Nirmala UI","Kohinoor Bangla",var(--serif);line-height:1.45}.bookpg li{margin:8px 0}.bookpg a{overflow-wrap:anywhere}.bdis{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--surface2);font-weight:600}.bterms dt{font-weight:700;margin-top:12px}.bterms dd{margin:2px 0 0}.bchs{list-style:none;padding:0}.bchs small{display:block;color:var(--muted)}</style>
 <style>:root[data-lang="bn"]{--sans:"Noto Sans Bengali","Hind Siliguri","Kohinoor Bangla","Bangla Sangam MN","Nirmala UI","Vrinda",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:"Noto Serif Bengali","Noto Sans Bengali","Kohinoor Bangla","Bangla Sangam MN","Nirmala UI","Vrinda",Georgia,serif}:root[data-lang="bn"] body{line-height:1.75}:root[data-lang="bn"] h1,:root[data-lang="bn"] h2,:root[data-lang="bn"] h3{line-height:1.4}:root[data-lang="bn"] .chip,:root[data-lang="bn"] .tabs a{white-space:nowrap}#langSw{display:inline-flex;border:1px solid rgba(255,255,255,.5);border-radius:6px;overflow:hidden}#langSw .hbtn{border:0;border-radius:0;font-weight:600}#langSw .hbtn[aria-pressed=true]{background:#fff;color:#1f3a5f}</style>
+<style>
+#sbar{display:none;position:fixed;top:0;left:0;right:0;z-index:60;height:52px;align-items:center;gap:10px;padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));background:#1f3a5f;color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:14px}
+@media(min-width:701px){body.sbon #sbar{display:flex}body.sbon #tabwrap{visibility:hidden}}
+#sbar .sbbrand{flex:none;display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:18px;white-space:nowrap}
+#sbar .sbbrand svg{width:26px;height:26px;flex:none}
+#sbar .hbtn{min-height:34px;padding:4px 10px;font-size:13px;flex:none;display:inline-flex;align-items:center;gap:6px;text-decoration:none;white-space:nowrap}
+#sbar .sbhome svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+#sbtabs{flex:1;min-width:0;display:flex;gap:2px;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#sbtabs::-webkit-scrollbar{display:none}
+#sbtabs a,#sbtabs button{flex:none;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.9);text-decoration:none;font:inherit;white-space:nowrap;cursor:pointer}
+#sbtabs a:hover,#sbtabs button:hover{background:rgba(255,255,255,.14)}
+#sbtabs a.on-tab{background:#fff;color:#1f3a5f;font-weight:600}
+#sbar .sbarr{flex:none;width:30px;height:34px;border:0;border-radius:6px;background:rgba(255,255,255,.12);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+#sbLang{flex:none;display:inline-flex;border:1px solid rgba(255,255,255,.5);border-radius:6px;overflow:hidden}
+#sbLang .hbtn{border:0;border-radius:0;font-weight:600}
+#sbLang .hbtn[aria-pressed=true]{background:#fff;color:#1f3a5f}
+@media(max-width:1000px){#sbar .sbbrand .ef{display:none}}
+</style>
+<style>/* EcoFinHub wordmark: picked purple #534AB7, teal #1D9E75, pink #D4537E; shown here in lighter shades of the same hues because the bars behind it are navy in light and dark mode (4.5:1 contrast) */.ef .e1{color:#A19CD8}.ef .e2{color:#22B888}.ef .e3{color:#E188A6}</style>
 </head>
 <body>
 <header>
 <div class="topbar" style="background:#1f3a5f;color:#fff;padding:10px 16px;font-size:14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between">
 <a href="#" class="brand" style="display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none"><svg aria-hidden="true" style="width:34px;height:34px;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="20 40 184 150"><path d="M30 70 Q80 52 112 72 L112 176 Q80 156 30 174 Z" fill="#8db4e2"/><path d="M194 70 Q144 52 112 72 L112 176 Q144 156 194 174 Z" fill="#4fc2b8"/><rect x="48" y="132" width="14" height="26" fill="#1f3a5f"/><rect x="70" y="114" width="14" height="44" fill="#1f3a5f"/><rect x="140" y="122" width="14" height="36" fill="#1f3a5f"/><rect x="162" y="98" width="14" height="60" fill="#1f3a5f"/><path d="M40 120 L84 92 L112 102 L184 50" fill="none" stroke="#e0b25a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="184" cy="50" r="9" fill="#e0b25a"/></svg>
-<strong style="font-family:var(--serif);font-size:22px;line-height:1.1;letter-spacing:.3px"><span class="ef">Eco<span style="color:#e0b25a">fin</span>hub</span> <span class="kh">Economics and Finance Knowledge Hub</span></strong></a>
+<strong style="font-family:var(--serif);font-size:22px;line-height:1.1;letter-spacing:.3px"><span class="ef"><span class="e1">Eco</span><span class="e2">Fin</span><span class="e3">Hub</span></span> <span class="kh">Economics and Finance Knowledge Hub</span></strong></a>
 <nav style="display:flex;gap:14px;flex-wrap:wrap;align-items:center"><button class="browse-btn hbtn" type="button">Search and browse</button>
 <span id="langSw" role="group" aria-label="Language" data-notr><button class="hbtn" type="button" data-l="en" lang="en" aria-pressed="true">English</button><button class="hbtn" type="button" data-l="bn" lang="bn" aria-pressed="false">বাংলা</button></span>
 <button id="themeBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px;cursor:pointer" aria-label="Switch between light and dark">Theme</button>
@@ -1056,7 +1075,7 @@ sections: intro, objectives, basic, detailed, terms, models, maths, charts,
 <div id="browse" role="dialog" aria-label="Search and browse"></div>
 <nav id="bbar" aria-label="Main sections"><a href="#home" data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a><a href="#learn" data-v="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-5-2-8-2v14c3 0 6 0 8 2 2-2 5-2 8-2V4c-3 0-6 0-8 2zM12 6v14"/></svg>Learn</a><a href="#bangladesh" data-v="bangladesh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5zM5 9v8M10 9v8M14 9v8M19 9v8M3 20h18"/></svg>Bangladesh</a><a href="#videos" data-v="videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM10 9l5 3-5 3z"/></svg>Videos</a><button class="browse-btn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.5 15.5L21 21"/></svg>Search</button></nav>
 <footer style="border-top:1px solid var(--line);padding:20px 16px;text-align:center;color:var(--muted);font-size:13px">
-Ecofinhub: Economics and Finance Knowledge Hub · Original explanations; external resources belong to their publishers and are linked with attribution. Illustrative numbers are labelled. Built December 2026.
+EcoFinHub: Economics and Finance Knowledge Hub · Original explanations; external resources belong to their publishers and are linked with attribution. Illustrative numbers are labelled. Built December 2026.
 <p class="credit" style="margin:6px 0 0">Developed by Imran Ruhul · © 2026 Imran Ruhul. All rights reserved.</p>
 </footer>
 
@@ -1742,5 +1761,32 @@ openHash();
 })();
 </script>
 
+<div id="sbar" aria-label="Quick bar">
+<a href="#home" class="sbbrand" data-notr aria-label="EcoFinHub"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="20 40 184 150"><path d="M30 70 Q80 52 112 72 L112 176 Q80 156 30 174 Z" fill="#8db4e2"/><path d="M194 70 Q144 52 112 72 L112 176 Q144 156 194 174 Z" fill="#4fc2b8"/><rect x="48" y="132" width="14" height="26" fill="#1f3a5f"/><rect x="70" y="114" width="14" height="44" fill="#1f3a5f"/><rect x="140" y="122" width="14" height="36" fill="#1f3a5f"/><rect x="162" y="98" width="14" height="60" fill="#1f3a5f"/><path d="M40 120 L84 92 L112 102 L184 50" fill="none" stroke="#e0b25a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="184" cy="50" r="9" fill="#e0b25a"/></svg><span class="ef"><span class="e1">Eco</span><span class="e2">Fin</span><span class="e3">Hub</span></span></a>
+<a href="#home" class="hbtn sbhome"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Home</span></a>
+<button class="sbarr" type="button" data-d="-1" aria-label="Scroll tabs left">‹</button>
+<nav id="sbtabs" aria-label="Sections"></nav>
+<button class="sbarr" type="button" data-d="1" aria-label="Scroll tabs right">›</button>
+<button class="hbtn sbtheme" type="button" aria-label="Switch between light and dark"><span aria-hidden="true">◐</span><span>Theme</span></button>
+<span id="sbLang" role="group" aria-label="Language" data-notr><button class="hbtn" type="button" data-l="en" lang="en">English</button><button class="hbtn" type="button" data-l="bn" lang="bn">বাংলা</button></span>
+</div>
+<script>
+/* slim bar: desktop only, shown once the full header has scrolled out of view */
+(function(){
+ var bar=document.getElementById('sbar'),strip=document.getElementById('sbtabs'),tabs=document.getElementById('tabs'),hd=document.querySelector('header');
+ if(!bar||!tabs||!hd)return;
+ [].forEach.call(tabs.children,function(el){if(el.getAttribute('data-v')==='home')return;var c=el.cloneNode(true);c.removeAttribute('id');strip.appendChild(c)});
+ strip.addEventListener('click',function(e){var b=e.target.closest('button.browse-btn');if(b){var o=tabs.querySelector('.browse-btn');if(o)o.click()}});
+ [].forEach.call(bar.querySelectorAll('.sbarr'),function(b){b.onclick=function(){strip.scrollBy({left:+b.getAttribute('data-d')*320,behavior:'smooth'})}});
+ bar.querySelector('.sbtheme').onclick=function(){var t=document.getElementById('themeBtn');if(t)t.click()};
+ var L=document.documentElement.getAttribute('data-lang')==='bn'?'bn':'en';
+ [].forEach.call(document.querySelectorAll('#sbLang button'),function(b){var l=b.getAttribute('data-l');b.setAttribute('aria-pressed',l===L?'true':'false');b.onclick=function(){var o=document.querySelector('#langSw button[data-l="'+l+'"]');if(o)o.click()}});
+ function sync(){var on=null;[].forEach.call(strip.querySelectorAll('a[data-v]'),function(a){var o=tabs.querySelector('a[data-v="'+a.getAttribute('data-v')+'"]');var c=!!(o&&o.classList.contains('on-tab'));a.classList.toggle('on-tab',c);if(c)on=a});return on}
+ function centre(){var a=sync();if(a)strip.scrollLeft=a.offsetLeft-strip.offsetLeft-strip.clientWidth/2+a.clientWidth/2}
+ new MutationObserver(sync).observe(tabs,{subtree:true,attributes:true,attributeFilter:['class']});
+ var was=false;function onS(){var on=hd.getBoundingClientRect().bottom<=0;if(on!==was){was=on;document.body.classList.toggle('sbon',on);if(on)centre()}}
+ window.addEventListener('scroll',onS,{passive:true});window.addEventListener('resize',onS);window.addEventListener('hashchange',function(){setTimeout(function(){onS();centre()},0)});onS();sync();
+})();
+</script>
 </body>
 </html>
