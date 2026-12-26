@@ -132,6 +132,25 @@
    "licence": "All rights reserved",
    "file": "books/econometric-analysis-of-panel-data.json",
    "pages": 12
+  },
+  {
+   "slug": "econometric-analysis-greene",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "অর্থমিতিক বিশ্লেষণ",
+    "en": "Econometric Analysis"
+   },
+   "authors": "William H. Greene",
+   "year": 2018,
+   "publisher": "Pearson, New York",
+   "field": {
+    "bn": "অর্থমিতি",
+    "en": "Econometrics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/econometric-analysis-greene.json",
+   "pages": 13
   }
  ]
 }
