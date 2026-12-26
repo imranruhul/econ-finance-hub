@@ -42,8 +42,7 @@ src = src.replace('>Start a learning path</a>', '>Start with Foundations</a>', 1
 
 tabs = ['<nav id="tabs" class="tabs" aria-label="Sections"><button class="browse-btn tmenu" type="button" aria-label="All topics">☰</button>',
         '<a href="#home" data-v="home">Home</a>']
-# as published: the 'Ideas & History' tab opens #bangladesh, not #area-J
-TABS = [('bangladesh' if a == 'J' else 'area-' + a, f[1]) for a, f in FIELDS.items()] + [('videos', 'Videos'), ('books', 'Books'), ('more', 'Reference')]
+TABS = [('area-' + a, f[1]) for a, f in FIELDS.items()] + [('videos', 'Videos'), ('books', 'Books'), ('more', 'Reference')]
 tabs += ['<a href="#%s" data-v="%s">%s</a>' % (k, k, html.escape(l)) for k, l in TABS]
 tabs.append('</nav>')
 src = src.replace('</header>', '', 1).replace('<div id="hero"', '</header>\n' + ''.join(tabs) + '\n<div id="hero"', 1)
@@ -57,7 +56,7 @@ def _ic(d): return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="%s"/></
 BBAR = ('<nav id="bbar" aria-label="Main sections">'
  + ''.join('<a href="#%s" data-v="%s">%s%s</a>' % (k, k, _ic(d), l) for k, l, d in [
   ('home', 'Home', 'M4 11l8-7 8 7v9h-5v-6H9v6H4z'), ('learn', 'Learn', 'M12 6c-2-2-5-2-8-2v14c3 0 6 0 8 2 2-2 5-2 8-2V4c-3 0-6 0-8 2zM12 6v14'),
-  ('area-J', 'Bangladesh', 'M3 9l9-5 9 5zM5 9v8M10 9v8M14 9v8M19 9v8M3 20h18'), ('videos', 'Videos', 'M3 5h18v14H3zM10 9l5 3-5 3z')])
+  ('bangladesh', 'Bangladesh', 'M3 9l9-5 9 5zM5 9v8M10 9v8M14 9v8M19 9v8M3 20h18'), ('videos', 'Videos', 'M3 5h18v14H3zM10 9l5 3-5 3z')])
  + '<button class="browse-btn" type="button">' + _ic('M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.5 15.5L21 21') + 'Search</button></nav>')
 # new views + browse menu
 src = src.replace('<footer ', '<section id="areapage" class="wrap" style="display:none"></section>\n<section id="gpage" class="wrap" style="display:none"></section>\n'
