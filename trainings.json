@@ -1,0 +1,56 @@
+{
+ "trainings": [
+  {
+   "slug": "accounting-basics",
+   "name": {
+    "bn": "হিসাববিজ্ঞানের মৌলিক ধারণা ও আর্থিক বিবরণী",
+    "en": "Accounting Basics & Financial Statements"
+   },
+   "field": {
+    "bn": "হিসাববিজ্ঞান",
+    "en": "Accounting"
+   },
+   "source": {
+    "bn": "অর্থ বিভাগ, বাংলাদেশ সরকার · ২০২৫",
+    "en": "Finance Division, Government of Bangladesh · 2025"
+   },
+   "file": "trainings/accounting-basics.json"
+  },
+  {
+   "slug": "feem",
+   "name": {
+    "bn": "এফইইএম (FEEM)",
+    "en": "FEEM"
+   },
+   "field": {
+    "bn": "সরকারি অর্থব্যবস্থা",
+    "en": "Public finance"
+   },
+   "source": {
+    "bn": "ইনস্টিটিউট অব পাবলিক ফাইন্যান্স (আইপিএফ), ৩৪তম কোর্স · ২০২৫",
+    "en": "Institute of Public Finance (IPF), 34th course · 2025"
+   },
+   "file": "trainings/feem.json",
+   "full": {
+    "bn": "রাজস্ব অর্থনীতি ও অর্থনৈতিক ব্যবস্থাপনা",
+    "en": "Fiscal Economics and Economic Management"
+   }
+  },
+  {
+   "slug": "imf-sti-fiscal-rules",
+   "name": {
+    "bn": "আইএমএফ এসটিআই: রাজস্ব নিয়ম ও কাঠামো",
+    "en": "IMF STI Fiscal Rules & Frameworks"
+   },
+   "field": {
+    "bn": "রাজস্ব নীতি",
+    "en": "Fiscal policy"
+   },
+   "source": {
+    "bn": "আইএমএফ–সিঙ্গাপুর রিজিওনাল ট্রেনিং ইনস্টিটিউট (এসটিআই) · ২০২৬",
+    "en": "IMF–Singapore Regional Training Institute (STI) · 2026"
+   },
+   "file": "trainings/imf-sti-fiscal-rules.json"
+  }
+ ]
+}

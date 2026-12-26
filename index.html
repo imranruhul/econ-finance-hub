@@ -142,7 +142,7 @@ body.gridup #tabwrap{display:none}
 body.scrolled #tabwrap{display:none}body.scrolled #fbtn{display:block}
 body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top)}body.tabsopen #fbtn{display:none}}
 </style>
-<style>.blang{display:flex;gap:8px;margin:14px 0 4px}.blang button{min-height:44px;min-width:88px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}.blang button[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}.bookpg{max-width:760px}.bookpg[lang=bn]{line-height:1.8;font-family:"Noto Sans Bengali","Nirmala UI","Kohinoor Bangla","Bangla Sangam MN",var(--sans)}.bookpg[lang=bn] :is(h2,h3,h4){font-family:"Noto Serif Bengali","Nirmala UI","Kohinoor Bangla",var(--serif);line-height:1.45}.bookpg li{margin:8px 0}.bookpg a{overflow-wrap:anywhere}.bdis{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--surface2);font-weight:600}.bterms dt{font-weight:700;margin-top:12px}.bterms dd{margin:2px 0 0}.bchs{list-style:none;padding:0}.bchs small{display:block;color:var(--muted)}</style>
+<style>.bookpg details.q{background:var(--surface2);border-radius:6px;padding:6px 10px;margin:6px 0}.bookpg details.q summary{cursor:pointer;font-weight:600}.blang{display:flex;gap:8px;margin:14px 0 4px}.blang button{min-height:44px;min-width:88px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}.blang button[aria-pressed=true]{background:var(--brand);color:var(--bg);border-color:var(--brand)}.bookpg{max-width:760px}.bookpg[lang=bn]{line-height:1.8;font-family:"Noto Sans Bengali","Nirmala UI","Kohinoor Bangla","Bangla Sangam MN",var(--sans)}.bookpg[lang=bn] :is(h2,h3,h4){font-family:"Noto Serif Bengali","Nirmala UI","Kohinoor Bangla",var(--serif);line-height:1.45}.bookpg li{margin:8px 0}.bookpg a{overflow-wrap:anywhere}.bdis{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--surface2);font-weight:600}.bterms dt{font-weight:700;margin-top:12px}.bterms dd{margin:2px 0 0}.bchs{list-style:none;padding:0}.bchs small{display:block;color:var(--muted)}</style>
 </head>
 <body>
 <header>
@@ -154,7 +154,7 @@ body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-
 </nav>
 </div>
 </header>
-<nav id="tabs" class="tabs" aria-label="Sections"><button class="browse-btn tmenu" type="button" aria-label="All topics">☰</button><a href="#home" data-v="home">Home</a><a href="#area-A" data-v="area-A">Foundations &amp; Micro</a><a href="#area-B" data-v="area-B">Macro &amp; Growth</a><a href="#area-C" data-v="area-C">Public Finance</a><a href="#area-D" data-v="area-D">Money &amp; Banking</a><a href="#area-E" data-v="area-E">Finance &amp; Markets</a><a href="#area-F" data-v="area-F">International &amp; Trade</a><a href="#area-G" data-v="area-G">Development &amp; Welfare</a><a href="#area-H" data-v="area-H">Environment &amp; Climate</a><a href="#area-I" data-v="area-I">Methods &amp; Data</a><a href="#area-J" data-v="area-J">Ideas &amp; History</a><a href="#videos" data-v="videos">Videos</a><a href="#books" data-v="books">Books</a><a href="#more" data-v="more">Reference</a></nav>
+<nav id="tabs" class="tabs" aria-label="Sections"><button class="browse-btn tmenu" type="button" aria-label="All topics">☰</button><a href="#home" data-v="home">Home</a><a href="#area-A" data-v="area-A">Foundations &amp; Micro</a><a href="#area-B" data-v="area-B">Macro &amp; Growth</a><a href="#area-C" data-v="area-C">Public Finance</a><a href="#area-D" data-v="area-D">Money &amp; Banking</a><a href="#area-E" data-v="area-E">Finance &amp; Markets</a><a href="#area-F" data-v="area-F">International &amp; Trade</a><a href="#area-G" data-v="area-G">Development &amp; Welfare</a><a href="#area-H" data-v="area-H">Environment &amp; Climate</a><a href="#area-I" data-v="area-I">Methods &amp; Data</a><a href="#area-J" data-v="area-J">Ideas &amp; History</a><a href="#videos" data-v="videos">Videos</a><a href="#books" data-v="books">Books</a><a href="#trainings" data-v="trainings">Trainings</a><a href="#more" data-v="more">Reference</a></nav>
 <div id="hero" style="max-width:1120px;margin:0 auto;padding:32px 16px 24px">
 <p style="margin:0 0 8px;color:var(--gold);font-weight:600;letter-spacing:1px;text-transform:uppercase;font-size:13px">An open learning institution for economics and finance</p>
 <h1 style="margin:0 0 14px;font-size:clamp(30px,5vw,48px);color:var(--brand)">From scarcity to sovereign debt: learn economics the way it is practised</h1>
@@ -813,6 +813,8 @@ body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-
 <p class="sec-sub">Plain definitions of core terms. Type to filter.</p>
 <input id="gq" class="fbox" type="search" placeholder="Filter terms…" aria-label="Filter glossary">
 <div class="gl" id="gl">
+<div class="gi"><b>Accounting equation</b><span>Assets equal liabilities plus equity. Every entry keeps it in balance.</span></div>
+<div class="gi"><b>Accrual basis</b><span>Recording revenue and expenses when they are earned or incurred, not when cash moves.</span></div>
 <div class="gi"><b>Aggregate demand</b><span>Total planned spending on an economy's output at each price level.</span></div>
 <div class="gi"><b>Annual Development Programme (ADP)</b><span>Bangladesh's annual public investment plan, the development part of the budget.</span></div>
 <div class="gi"><b>Arbitrage</b><span>Profiting from price differences for the same asset across markets.</span></div>
@@ -821,6 +823,7 @@ body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-
 <div class="gi"><b>Basis point</b><span>One hundredth of a percentage point (0.01%).</span></div>
 <div class="gi"><b>Beta (β)</b><span>Sensitivity of an asset's return to market returns.</span></div>
 <div class="gi"><b>Broad money (M2)</b><span>Currency plus demand and time deposits.</span></div>
+<div class="gi"><b>Budget and Accounting Classification System (BACS)</b><span>Bangladesh's common codes for budget and accounts, showing who spends, on what and for which purpose.</span></div>
 <div class="gi"><b>Capital adequacy ratio</b><span>Bank capital relative to risk-weighted assets (Basel framework).</span></div>
 <div class="gi"><b>Comparative advantage</b><span>Ability to produce a good at a lower opportunity cost than others.</span></div>
 <div class="gi"><b>Consumer surplus</b><span>Difference between what buyers are willing to pay and what they pay.</span></div>
@@ -829,28 +832,36 @@ body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-
 <div class="gi"><b>Crowding out</b><span>Public borrowing raising interest rates and reducing private investment.</span></div>
 <div class="gi"><b>Current account</b><span>Trade in goods and services plus primary and secondary income flows.</span></div>
 <div class="gi"><b>Deadweight loss</b><span>Lost total surplus when output departs from the efficient level.</span></div>
+<div class="gi"><b>Debt anchor</b><span>A medium-term debt-to-GDP level that guides the yearly fiscal rules.</span></div>
 <div class="gi"><b>Debt sustainability analysis (DSA)</b><span>Projection and stress-testing of debt ratios to judge default risk.</span></div>
 <div class="gi"><b>Deflator (GDP)</b><span>Nominal GDP ÷ real GDP × 100; a broad price index.</span></div>
 <div class="gi"><b>Depreciation (capital)</b><span>Wear and obsolescence of the capital stock.</span></div>
 <div class="gi"><b>Depreciation (currency)</b><span>A fall in a currency's value against others.</span></div>
 <div class="gi"><b>Difference-in-differences</b><span>Comparing changes over time between treated and control groups.</span></div>
 <div class="gi"><b>Discount rate</b><span>Rate used to convert future values to present values.</span></div>
+<div class="gi"><b>Double-entry bookkeeping</b><span>Recording each transaction as a debit in one account and an equal credit in another.</span></div>
 <div class="gi"><b>Duration</b><span>Weighted average time to a bond's cash flows; measures interest-rate sensitivity.</span></div>
 <div class="gi"><b>Elasticity</b><span>Percentage response of one variable to a 1% change in another.</span></div>
 <div class="gi"><b>Endogeneity</b><span>Correlation between a regressor and the error term, biasing estimates.</span></div>
 <div class="gi"><b>Equilibrium</b><span>A state where no agent has an incentive to change behaviour; in markets, Qd = Qs.</span></div>
+<div class="gi"><b>Escape clause</b><span>A pre-defined condition, such as a deep recession, under which a fiscal rule can be suspended for a time.</span></div>
+<div class="gi"><b>Expenditure rule</b><span>A limit on the level or growth of government spending.</span></div>
 <div class="gi"><b>Externality</b><span>A cost or benefit affecting third parties not reflected in prices.</span></div>
+<div class="gi"><b>Fiscal council</b><span>An independent public body that assesses fiscal plans, forecasts and compliance with rules.</span></div>
 <div class="gi"><b>Fiscal deficit</b><span>Government expenditure exceeding revenue in a period.</span></div>
 <div class="gi"><b>Fiscal multiplier</b><span>Change in output per unit change in government spending or taxes.</span></div>
+<div class="gi"><b>Fiscal rule</b><span>A lasting numerical limit on a budget aggregate, such as debt, the deficit or spending.</span></div>
 <div class="gi"><b>Foreign exchange reserves</b><span>External assets held by the central bank, often measured in months of imports.</span></div>
 <div class="gi"><b>GDP</b><span>Market value of final goods and services produced within a country in a period.</span></div>
 <div class="gi"><b>Gini coefficient</b><span>Inequality measure from 0 (equal) to 1 (one person has all).</span></div>
 <div class="gi"><b>GNI</b><span>GDP plus net primary income from abroad.</span></div>
+<div class="gi"><b>iBAS++</b><span>The government's Integrated Budget and Accounting System for budget preparation, releases, payments and accounts.</span></div>
 <div class="gi"><b>Inflation targeting</b><span>Monetary framework with a public numerical inflation target.</span></div>
 <div class="gi"><b>Instrumental variable</b><span>A variable that shifts the regressor but affects the outcome only through it.</span></div>
 <div class="gi"><b>Liquidity trap</b><span>Situation where monetary easing fails to lower rates or raise spending.</span></div>
 <div class="gi"><b>Loss aversion</b><span>Losses weighing more than equal-sized gains.</span></div>
 <div class="gi"><b>Marginal propensity to consume</b><span>Share of an extra unit of disposable income that is spent.</span></div>
+<div class="gi"><b>Medium-Term Budget Framework (MTBF)</b><span>A three-year budget plan that links spending ceilings to policy priorities.</span></div>
 <div class="gi"><b>Monetary policy</b><span>Central bank actions on interest rates and liquidity to achieve price and financial stability.</span></div>
 <div class="gi"><b>Moral hazard</b><span>Taking more risk when protected from consequences.</span></div>
 <div class="gi"><b>MTMPS</b><span>Medium-Term Macroeconomic Policy Statement, presented with Bangladesh's budget.</span></div>
@@ -871,11 +882,14 @@ body.tabsopen #tabwrap{display:flex;position:fixed;top:0;left:0;right:0;padding-
 <div class="gi"><b>Reserve money</b><span>Currency in circulation plus bank reserves at the central bank.</span></div>
 <div class="gi"><b>Risk premium</b><span>Extra expected return demanded for bearing risk.</span></div>
 <div class="gi"><b>Sharpe ratio</b><span>Excess return per unit of volatility.</span></div>
-<div class="gi"><b>Steady state</b><span>A position where key per-worker variables are constant (growth models).</span></div>
 <div class="gi"><b>Stagflation</b><span>High inflation combined with stagnant output and rising unemployment.</span></div>
+<div class="gi"><b>Steady state</b><span>A position where key per-worker variables are constant (growth models).</span></div>
 <div class="gi"><b>Tax-to-GDP ratio</b><span>Tax revenue as a share of GDP; a key measure of fiscal capacity.</span></div>
 <div class="gi"><b>Terms of trade</b><span>Export prices relative to import prices.</span></div>
 <div class="gi"><b>Total factor productivity</b><span>Output growth not explained by measured inputs.</span></div>
+<div class="gi"><b>Treasury Single Account (TSA)</b><span>One government account, or a linked set, through which all receipts and payments flow.</span></div>
+<div class="gi"><b>Trial balance</b><span>A list of all ledger balances; total debits should equal total credits.</span></div>
+<div class="gi"><b>Working capital</b><span>Current assets minus current liabilities.</span></div>
 <div class="gi"><b>Yield curve</b><span>Yields plotted against maturity for similar-risk bonds.</span></div>
 <div class="gi"><b>Yield to maturity</b><span>The discount rate equating a bond's price to its cash flows.</span></div>
 </div>
@@ -1398,7 +1412,7 @@ function renderProgress(){var ks=allKeys(),q=Object.keys(QUIZ),m=q.filter(functi
  '<h3>By subject area</h3><ul class="plist">'+Object.keys(NAV).map(function(a){var it=NAV[a].items,n=it.filter(function(i){return (PROG[i.k]||{}).r}).length;return '<li><a href="#area-'+a+'">'+esc(NAV[a].short)+'</a><span>'+n+' of '+it.length+' read</span>'+bar(n,it.length)+'</li>'}).join('')+'</ul>'+
  '<h3>All quizzes</h3><ul class="plist">'+q.map(function(k){return '<li><a href="'+hrefOf(k)+'-quiz">'+esc(titleOf(k))+'</a><span>'+(levelOf(k)?levelOf(k)+' · '+PROG[k].b+'%':'Not started')+'</span></li>'}).join('')+'</ul>'}
 function renderHome(){var l=store.get('last',null),q=Object.keys(QUIZ),m=q.filter(function(k){return levelOf(k)==='Mastered'}).length;
- var T=[['#learn','Learn','Ten fields, from foundations to ideas and history'],['#area-C','Public finance','Budget cycle, MTBF, fiscal rules, revenue, debt, PFM and SOEs, with a FEEM path'],['#bangladesh','Bangladesh in practice','Every Bangladesh topic across the ten areas'],['#videos','Videos','Lessons you can filter by topic, level and length'],['#books','Books','Independent study notes on books, in Bangla and English'],['#progress','My progress',m+' of '+q.length+' quizzes mastered'],['#more','Reference','Glossary, library, paths, saved modules and labs']];
+ var T=[['#learn','Learn','Ten fields, from foundations to ideas and history'],['#area-C','Public finance','Budget cycle, MTBF, fiscal rules, revenue, debt, PFM and SOEs, with a FEEM path'],['#bangladesh','Bangladesh in practice','Every Bangladesh topic across the ten areas'],['#videos','Videos','Lessons you can filter by topic, level and length'],['#books','Books','Independent study notes on books, in Bangla and English'],['#trainings','Trainings','Notes from economics and finance trainings, in Bangla and English'],['#progress','My progress',m+' of '+q.length+' quizzes mastered'],['#more','Reference','Glossary, library, paths, saved modules and labs']];
  sect('homebox').innerHTML=fieldGrid()+(l&&titleOf(l)!==l?'<a class="cont" href="'+hrefOf(l)+'"><span>Continue</span><b>'+esc(titleOf(l))+'</b></a>':'')+'<div class="tiles">'+T.map(function(t){return '<a href="'+t[0]+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></a>'}).join('')+'</div>';var h=sect('hero'),g=sect('homebox').querySelector('#fieldgrid');if(h&&g){var o=h.querySelector('#fieldgrid');if(o)o.remove();h.insertBefore(g,h.firstChild)}}
 function renderMore(){sect('more').innerHTML='<h2 class="sec-h">Reference</h2><div class="tiles">'+[['#glossary','Glossary','Plain definitions, by letter'],['#library','Library','Data, journals, courses and channels'],['#paths','Learning paths','Ordered routes, including FEEM'],['#reading','Saved modules','Your reading list'],['#progress','My progress','Quiz scores and topics read'],['#guide','About','How the hub is built and kept accurate']].map(function(t){return '<a href="'+t[0]+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></a>'}).join('')+'</div>'+
  '<h3>Interactive labs</h3><ul class="plist two">'+$$('#topics .topic').filter(function(t){return $('.lab[data-w]',t)}).map(function(t){return '<li><a href="#'+t.id+'-mod">'+esc($('.lab .lt',t).textContent.replace(/^Interactive lab: /,'').replace(/^./,function(c){return c.toUpperCase()}))+'</a></li>'}).join('')+'</ul>'}
@@ -1554,7 +1568,7 @@ function renderBd(){lastArea=null;var h=crumb([['#home','Home'],['','Bangladesh 
 (function(){var c=$('#learn .cats');if(!c)return;c.innerHTML=Object.keys(NAV).map(function(a){var A=NAV[a];return '<div class="cat"><h3><a class="alink" href="#area-'+a+'">'+esc(A.t)+'</a></h3><p>'+esc(A.d)+'</p><ul>'+A.items.map(function(it){return '<li'+(it.m?' class="on"':'')+'><a href="'+itemHref(it)+'">'+esc(it.t)+'</a></li>'}).join('')+'</ul><a class="aopen" href="#area-'+a+'">Open '+esc(A.short)+' →</a></div>'}).join('')})();
 
 /* ---------- field tabs reachable on every screen ---------- */
-function fieldLinks(){return [['#home','Home']].concat(Object.keys(NAV).map(function(a){return ['#area-'+a,NAV[a].short]})).concat([['#bangladesh','Bangladesh in practice'],['#videos','Videos'],['#books','Books'],['#more','Reference']])}
+function fieldLinks(){return [['#home','Home']].concat(Object.keys(NAV).map(function(a){return ['#area-'+a,NAV[a].short]})).concat([['#bangladesh','Bangladesh in practice'],['#videos','Videos'],['#books','Books'],['#trainings','Trainings'],['#more','Reference']])}
 function fieldGrid(){return '<div id="fieldgrid"><button type="button" class="fopen">Choose a field ▾</button><nav class="fgrid" aria-label="Fields">'+Object.keys(NAV).map(function(a){return '<a href="#area-'+a+'">'+esc(NAV[a].short)+'</a>'}).join('')+'</nav></div>'}
 (function(){var sh=document.createElement('div');sh.id='fsheet';sh.setAttribute('role','dialog');sh.setAttribute('aria-label','Choose a field');
  sh.innerHTML='<div class="bhead"><strong>Go to</strong><button type="button" class="fclose" aria-label="Close">✕</button></div><nav>'+fieldLinks().map(function(l){return '<a href="'+l[0]+'">'+esc(l[1])+'</a>'}).join('')+'</nav>';document.body.appendChild(sh);
@@ -1576,8 +1590,8 @@ function bt(o){return esc((o&&(o[BLANG]||o.en))||'')}
 function bUrl(u){return /^https:\/\//.test(u||'')?esc(u).replace(/"/g,'&quot;'):'#books'}
 function bNum(n){n=String(n);return BLANG==='bn'?n.replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]}):n}
 function bGet(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json()})}
-function bShow(html,h){var gp=sect('gpage');gp.innerHTML='<div class="blang" role="group" aria-label="Language">'+[['bn','বাংলা'],['en','English']].map(function(l){return '<button type="button" lang="'+l[0]+'" data-l="'+l[0]+'" aria-pressed="'+(l[0]===BLANG)+'">'+l[1]+'</button>'}).join('')+'</div><div class="bookpg" lang="'+BLANG+'">'+html+'</div>';
- $$('.blang button',gp).forEach(function(b){b.onclick=function(){BLANG=b.dataset.l;try{localStorage.setItem('hubBookLang',BLANG)}catch(e){}renderBooks(h);var n=$('.blang [data-l="'+BLANG+'"]');if(n)n.focus()}})}
+function bShow(html,h,fn){var gp=sect('gpage');gp.innerHTML='<div class="blang" role="group" aria-label="Language">'+[['bn','বাংলা'],['en','English']].map(function(l){return '<button type="button" lang="'+l[0]+'" data-l="'+l[0]+'" aria-pressed="'+(l[0]===BLANG)+'">'+l[1]+'</button>'}).join('')+'</div><div class="bookpg" lang="'+BLANG+'">'+html+'</div>';
+ $$('.blang button',gp).forEach(function(b){b.onclick=function(){BLANG=b.dataset.l;try{localStorage.setItem('hubBookLang',BLANG)}catch(e){}(fn||renderBooks)(h);var n=$('.blang [data-l="'+BLANG+'"]');if(n)n.focus()}})}
 function bParts(s){return (s.p||[]).map(function(x){return '<p>'+bt(x)+'</p>'}).join('')+(s.l?'<ul>'+s.l.map(function(x){return '<li>'+bt(x)+'</li>'}).join('')+'</ul>':'')}
 function bFoot(B,P){var L=B.licence;return '<h4>'+bt(BL.src)+'</h4><p lang="en">'+(P?esc(P.source)+' <a href="'+bUrl(P.sourceUrl)+'" target="_blank" rel="noopener">'+esc(P.sourceUrl)+'</a>':esc(B.authors)+' ('+B.year+') '+esc(B.title.en)+'. '+esc(B.edition)+'. '+esc(B.publisher)+'. ISBN '+esc(B.isbn)+'. <a href="'+bUrl(B.doi)+'" target="_blank" rel="noopener">'+esc(B.doi)+'</a>')+'</p>'+(L?'<p class="credit"><span lang="en">'+esc(L.attribution)+' <a href="'+bUrl(L.url)+'" target="_blank" rel="noopener">'+esc(L.name)+'</a>.</span> '+bt(L.note)+'</p>':'')}
 function renderBooks(h){var fail=function(e){console.error(e);if(location.hash.slice(1)===h)bShow('<p>'+bt(BL.err)+'</p>',h)};
@@ -1590,6 +1604,26 @@ function renderBooks(h){var fail=function(e){console.error(e);if(location.hash.s
  if(!P){bShow(crumb(cr.concat([['',B.title[BLANG]]]))+'<h2 class="sec-h">'+bt(B.title)+'</h2><p class="lead" lang="en">'+esc(B.authors)+' · '+B.year+' · '+esc(B.publisher)+'</p>'+dis+'<h4>'+bt(BL.overview)+'</h4>'+bParts({p:B.overview})+'<h4>'+bt(BL.who)+'</h4><p>'+bt(B.whoShouldRead)+'</p><h4>'+bt(BL.pages)+'</h4><div class="icards">'+B.pages.map(function(p){return '<a class="icard" href="'+up+'-'+esc(p.slug)+'">'+(p.chapter?'<span class="ty">'+bt(BL.ch)+' '+bNum(p.chapter)+'</span>':'')+'<h3>'+bt(p.title)+'</h3></a>'}).join('')+'</div><h4>'+bt(BL.sum)+'</h4>'+bParts({p:B.summary})+(B.summarySource?'<p class="note">'+bt(B.summarySource)+'</p>':'')+'<h4>'+bt(BL.chs)+'</h4><ol class="bchs">'+(B.chapters||[]).map(function(c){var t=(c.n?bNum(c.n)+'. ':'')+bt(c.title);return '<li>'+(c.page?'<a href="'+up+'-'+esc(c.page)+'">'+t+'</a>':t)+' <small lang="en">'+esc(c.authors)+'</small></li>'}).join('')+'</ol>'+bFoot(B),h);return}
  var lk=function(p){return p&&[up+'-'+p.slug,p.title[BLANG]]};
  bShow(crumb(cr.concat([[up,B.title[BLANG]],['',P.title[BLANG]]]))+'<p class="xcat">'+(P.chapter?bt(BL.ch)+' '+bNum(P.chapter)+' · ':'')+bt(BL.pg)+' '+bNum(P.bookPages)+' · <span lang="en">'+esc(P.authors)+'</span></p><h2 class="sec-h">'+bt(P.title)+'</h2>'+dis+P.sections.map(function(s){var b='<h4>'+bt(s.h)+'</h4>'+(s.own?'<p class="note">'+bt(BL.own)+'</p>':'')+bParts(s)+(s.src?'<p class="note">'+bt(BL.fig)+': <a lang="en" href="'+bUrl(s.src.u)+'" target="_blank" rel="noopener">'+esc(s.src.t)+'</a></p>':'');return s.own?'<div class="bdbox">'+b+'</div>':b}).join('')+'<h4>'+bt(BL.terms)+'</h4><dl class="bterms">'+P.terms.map(function(t){return '<dt>'+bt(t.term)+(BLANG==='bn'?' <span lang="en">('+esc(t.term.en)+')</span>':'')+'</dt><dd>'+bt(t.meaning)+'</dd>'}).join('')+'</dl>'+(P.related&&P.related.length?'<h4>'+bt(BL.rel)+'</h4><div class="chips wrapc" lang="en">'+P.related.map(function(k){return tabA('#'+k,topicInfo(k.replace(/^x-/,'')).title,false)}).join('')+'</div>':'')+bFoot(B,P)+pagerLinks(lk(B.pages[i-1]),lk(B.pages[i+1]),[up,B.title[BLANG]]),h)}
+/* ---------- trainings: index and one page per training; text is {bn,en} in trainings.json and trainings/<slug>.json ---------- */
+var TRS=null,TR={};
+var TL={tr:{bn:'প্রশিক্ষণ',en:'Trainings'},lead:{bn:'অর্থনীতি ও অর্থায়ন বিষয়ক প্রশিক্ষণের নোট, বাংলা ও ইংরেজিতে। প্রতিটি পাতায় সূত্র উল্লেখ আছে।',en:'Notes from economics and finance trainings, in Bangla and English. Each page names its source.'},src:{bn:'সূত্র',en:'Source'},overview:{bn:'প্রশিক্ষণ সম্পর্কে',en:'Overview'},who:{bn:'কাদের জন্য',en:'Who it is for'},covers:{bn:'প্রশিক্ষণের বিষয়বস্তু',en:'What the training covers'},map:{bn:'মাইন্ড ম্যাপ',en:'Mind map'},sess:{bn:'সেশনভিত্তিক নোট',en:'Session notes'},pend:{bn:'কোর্সের উপকরণ থেকে সেশনভিত্তিক নোট যোগ করা হবে।',en:'Session notes will be added from the course materials.'},check:{bn:'নিজেকে যাচাই করুন',en:'Check yourself'},path:{bn:'এফইইএম সহায়ক পাঠক্রম অনুসরণ করুন',en:'Follow the FEEM companion path'}};
+function renderTrainings(h){var fail=function(e){console.error(e);if(location.hash.slice(1)===h)bShow('<p>'+bt(BL.err)+'</p>',h,renderTrainings)},cr=[['#home',BL.home[BLANG]]];
+ if(!TRS){bShow('<p class="note">'+bt(BL.load)+'</p>',h,renderTrainings);bGet('trainings.json').then(function(d){TRS=d.trainings;if(location.hash.slice(1)===h)renderTrainings(h)}).catch(fail);return}
+ var i=-1;TRS.forEach(function(t,j){if(h==='training-'+t.slug)i=j});var e=TRS[i];
+ if(!e){bShow(crumb(cr.concat([['',TL.tr[BLANG]]]))+'<h2 class="sec-h">'+bt(TL.tr)+'</h2><p class="lead">'+bt(TL.lead)+'</p><div class="icards">'+TRS.map(function(t){return '<a class="icard" href="#training-'+esc(t.slug)+'"><span class="ty">'+bt(t.field)+'</span><h3>'+bt(t.name)+'</h3>'+(t.full?'<p>'+bt(t.full)+'</p>':'')+'<p>'+bt(TL.src)+': '+bt(t.source)+'</p></a>'}).join('')+'</div>',h,renderTrainings);return}
+ var D=TR[e.slug];
+ if(!D){bShow('<p class="note">'+bt(BL.load)+'</p>',h,renderTrainings);bGet(e.file).then(function(d){TR[e.slug]=d;if(location.hash.slice(1)===h)renderTrainings(h)}).catch(fail);return}
+ var L=function(o){return (o&&(o[BLANG]||o.en))||''},lk=function(t){return t&&['#training-'+t.slug,L(t.name)]};
+ bShow(crumb(cr.concat([['#trainings',TL.tr[BLANG]],['',L(D.name)]]))+'<p class="xcat">'+bt(D.field)+'</p><h2 class="sec-h">'+bt(D.name)+'</h2>'+(D.full?'<p class="lead">'+bt(D.full)+'</p>':'')+'<p><b>'+bt(TL.src)+':</b> '+bt(D.source)+'</p><p class="bdis">'+bt(D.disclaimer)+'</p>'+
+  '<h4>'+bt(TL.overview)+'</h4>'+bParts({p:D.overview})+'<h4>'+bt(TL.who)+'</h4><p>'+bt(D.who)+'</p>'+(D.path?'<p><a class="bigbtn" href="#'+esc(D.path)+'">'+bt(TL.path)+'</a></p>':'')+
+  '<h4>'+bt(TL.covers)+'</h4>'+D.covers.map(function(c){return '<p><b>'+bt(c.h)+'</b></p>'+bParts(c)}).join('')+
+  '<h4>'+bt(TL.map)+'</h4><div class="mmwrap"></div>'+
+  '<h4>'+bt(TL.sess)+'</h4>'+((D.sessions||[]).length?D.sessions.map(function(s){return '<p><b>'+bt(s.h)+'</b></p>'+bParts(s)}).join(''):'<p class="note">'+bt(TL.pend)+'</p>')+
+  '<h4>'+bt(BL.terms)+'</h4><dl class="bterms">'+D.terms.map(function(t){return '<dt>'+bt(t.term)+(BLANG==='bn'&&t.term.bn!==t.term.en?' <span lang="en">('+esc(t.term.en)+')</span>':'')+'</dt><dd>'+bt(t.meaning)+'</dd>'}).join('')+'</dl>'+
+  '<h4>'+bt(TL.check)+'</h4>'+D.check.map(function(q){return '<details class="q"><summary>'+bt(q.q)+'</summary><p>'+bt(q.a)+'</p></details>'}).join('')+
+  (D.related&&D.related.length?'<h4>'+bt(BL.rel)+'</h4><div class="chips wrapc" lang="en">'+D.related.map(function(k){return tabA('#'+k,topicInfo(k).title,false)}).join('')+'</div>':'')+
+  pagerLinks(lk(TRS[i-1]),lk(TRS[i+1]),['#trainings',TL.tr[BLANG]]),h,renderTrainings);
+ mmTree($('#gpage .mmwrap'),{t:L(D.name),c:D.covers.map(function(c){return {t:L(c.h),c:c.l.map(function(x){return {t:L(x),leaf:1}})}})})}
 function route(){var h=decodeURIComponent(location.hash.slice(1));pageMode=false;
  var m=h.match(/^(x-[a-z]+|t-[a-z]+)(?:-(mod|full|src|quiz|s[\d-]+))?$/);
  if(m&&!NOTES){sect('gpage').innerHTML='<p class="note" style="padding:20px">Loading…</p>';showOnly(['gpage']);loadNotes().then(route);return}
@@ -1598,6 +1632,7 @@ function route(){var h=decodeURIComponent(location.hash.slice(1));pageMode=false
  else if(h==='videos'){renderVideos();showOnly([h]);setTab(h)}
  else if(h==='progress'){renderProgress();showOnly([h]);setTab(h)}
  else if(h==='books'||h.indexOf('book-')===0){renderBooks(h);showOnly(['gpage']);setTab('books')}
+ else if(h==='trainings'||h.indexOf('training-')===0){renderTrainings(h);showOnly(['gpage']);setTab('trainings')}
  else if(h==='more'){renderMore();showOnly([h]);setTab(h)}
  else if(h==='bangladesh'){renderBd();showOnly(['areapage']);setTab(h)}
  else if(/^area-[A-J]$/.test(h)){renderArea(h.slice(5));showOnly(['areapage']);setTab(h)}
@@ -1620,7 +1655,7 @@ function closeBrowse(){var b=sect('browse');if(b&&b.classList.contains('open')){
 function filterBrowse(q){var h=searchAll(q);sect('bres').innerHTML=h;sect('ball').hidden=!!h}
 (function(){var b=sect('browse');b.innerHTML='<div class="bhead"><strong>Search and browse</strong><button type="button" id="bclose" aria-label="Close menu">✕</button></div><input id="bq" type="search" placeholder="Search topics, terms, videos, sources" aria-label="Search the hub"><div id="bres" class="sres"></div><div id="ball">'+
  Object.keys(NAV).map(function(a){var A=NAV[a];return '<details><summary>'+esc(A.t)+' <span>'+A.items.length+'</span></summary><ul><li><a href="#area-'+a+'"><b>Open the '+esc(A.short)+' page</b></a></li>'+A.items.map(function(it){return '<li><a href="'+itemHref(it)+'">'+esc(it.t)+(it.m?' <em>module</em>':'')+'</a></li>'}).join('')+'</ul></details>'}).join('')+
- '<ul class="bmore"><li><a href="#books">Books</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#library">Library</a></li><li><a href="#paths">Learning paths</a></li><li><a href="#reading">My reading list</a></li><li><a href="#progress">My progress</a></li><li><a href="#videos">Video library</a></li><li><a href="#guide">About and roadmap</a></li></ul></div>';
+ '<ul class="bmore"><li><a href="#books">Books</a></li><li><a href="#trainings">Trainings</a></li><li><a href="#glossary">Glossary</a></li><li><a href="#library">Library</a></li><li><a href="#paths">Learning paths</a></li><li><a href="#reading">My reading list</a></li><li><a href="#progress">My progress</a></li><li><a href="#videos">Video library</a></li><li><a href="#guide">About and roadmap</a></li></ul></div>';
  sect('bclose').onclick=closeBrowse;sect('bq').addEventListener('input',function(){filterBrowse(this.value)});
  $$('.browse-btn').forEach(function(x){x.addEventListener('click',openBrowse)});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeBrowse()});

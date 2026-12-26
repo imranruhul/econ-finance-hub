@@ -1,0 +1,202 @@
+{
+ "slug": "accounting-basics",
+ "name": {
+  "bn": "হিসাববিজ্ঞানের মৌলিক ধারণা ও আর্থিক বিবরণী",
+  "en": "Accounting Basics & Financial Statements"
+ },
+ "field": {
+  "bn": "হিসাববিজ্ঞান",
+  "en": "Accounting"
+ },
+ "source": {
+  "bn": "অর্থ বিভাগ, বাংলাদেশ সরকার · ২০২৫",
+  "en": "Finance Division, Government of Bangladesh · 2025"
+ },
+ "disclaimer": {
+  "bn": "হাবের নিজস্ব ভাষায় লেখা স্বতন্ত্র অধ্যয়ন নোট। এটি কোর্সের দাপ্তরিক উপকরণ নয়।",
+  "en": "Independent study notes written in the hub's own words. Not official course material."
+ },
+ "overview": [
+  {
+   "bn": "লেনদেন কীভাবে লিপিবদ্ধ হয় এবং সেগুলো কীভাবে আর্থিক বিবরণীতে রূপ নেয়, এই প্রশিক্ষণে তা দেখানো হয়। হিসাব সমীকরণ ও দুতরফা দাখিলা পদ্ধতি থেকে শুরু করে প্রধান বিবরণীগুলো এবং সরকারি সংস্থা ও রাষ্ট্রায়ত্ত প্রতিষ্ঠানের প্রতিবেদন পর্যন্ত এর পরিধি।",
+   "en": "This training covers how transactions are recorded and how they add up to financial statements. It moves from the accounting equation and double-entry bookkeeping to the main statements, and then to how public bodies and state-owned enterprises report."
+  },
+  {
+   "bn": "নীতি-কর্মকর্তার জন্য এর লাভ হলো আত্মবিশ্বাসের সঙ্গে স্থিতিপত্র বা রাষ্ট্রায়ত্ত প্রতিষ্ঠানের হিসাব পড়তে পারা, এবং নগদভিত্তিক সরকারি হিসাব কী দেখাতে পারে আর কী পারে না, তা বোঝা।",
+   "en": "For a policy officer, the payoff is reading a balance sheet or an SOE's accounts with confidence, and knowing what cash-basis government accounts can and cannot show."
+  }
+ ],
+ "who": {
+  "bn": "হিসাববিজ্ঞানে নতুন কর্মকর্তা এবং যাঁরা বাজেট, রাষ্ট্রায়ত্ত প্রতিষ্ঠানের হিসাব বা নিরীক্ষা প্রতিবেদন পর্যালোচনা করেন।",
+  "en": "Officers new to accounting, and anyone who reviews budgets, SOE accounts or audit reports."
+ },
+ "covers": [
+  {
+   "h": {
+    "bn": "লেনদেন লিপিবদ্ধকরণ",
+    "en": "Recording transactions"
+   },
+   "l": [
+    {
+     "bn": "হিসাব সমীকরণ: সম্পদ = দায় + মালিকানা স্বত্ব",
+     "en": "The accounting equation: assets = liabilities + equity"
+    },
+    {
+     "bn": "দুতরফা দাখিলা: প্রতিটি ডেবিটের সমপরিমাণ ক্রেডিট থাকে",
+     "en": "Double-entry: every debit has an equal credit"
+    },
+    {
+     "bn": "জাবেদা, খতিয়ান ও রেওয়ামিল",
+     "en": "Journal, ledger and trial balance"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "আর্থিক বিবরণী",
+    "en": "The financial statements"
+   },
+   "l": [
+    {
+     "bn": "আর্থিক অবস্থার বিবরণী (স্থিতিপত্র)",
+     "en": "Statement of financial position (balance sheet)"
+    },
+    {
+     "bn": "আয় বিবরণী: রাজস্ব, ব্যয় ও মুনাফা",
+     "en": "Income statement: revenue, expenses and profit"
+    },
+    {
+     "bn": "নগদ প্রবাহ বিবরণী: পরিচালন, বিনিয়োগ ও অর্থায়ন",
+     "en": "Cash flow statement: operating, investing and financing"
+    },
+    {
+     "bn": "মালিকানা স্বত্বের পরিবর্তন ও টীকা",
+     "en": "Changes in equity, and the notes"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "হিসাবের ভিত্তি ও মান",
+    "en": "Bases and standards"
+   },
+   "l": [
+    {
+     "bn": "নগদ ভিত্তি বনাম উপার্জন ভিত্তি",
+     "en": "Cash basis versus accrual basis"
+    },
+    {
+     "bn": "কোম্পানির জন্য আইএফআরএস, সরকারি খাতের জন্য আইপিএসএএস",
+     "en": "IFRS for companies, IPSAS for the public sector"
+    }
+   ]
+  },
+  {
+   "h": {
+    "bn": "সংখ্যা বিশ্লেষণ",
+    "en": "Reading the numbers"
+   },
+   "l": [
+    {
+     "bn": "তারল্য, স্বচ্ছলতা ও মুনাফা-অনুপাত",
+     "en": "Liquidity, solvency and profitability ratios"
+    },
+    {
+     "bn": "রাষ্ট্রায়ত্ত প্রতিষ্ঠানের হিসাবে সতর্কসংকেত",
+     "en": "Warning signs in SOE accounts"
+    }
+   ]
+  }
+ ],
+ "sessions": [],
+ "terms": [
+  {
+   "term": {
+    "bn": "হিসাব সমীকরণ",
+    "en": "Accounting equation"
+   },
+   "meaning": {
+    "bn": "সম্পদ সমান দায় যোগ মালিকানা স্বত্ব। প্রতিটি দাখিলা এই সমতা বজায় রাখে।",
+    "en": "Assets equal liabilities plus equity. Every entry keeps it in balance."
+   }
+  },
+  {
+   "term": {
+    "bn": "দুতরফা দাখিলা পদ্ধতি",
+    "en": "Double-entry bookkeeping"
+   },
+   "meaning": {
+    "bn": "প্রতিটি লেনদেন দুবার লেখা: এক হিসাবে ডেবিট এবং অন্য হিসাবে সমপরিমাণ ক্রেডিট।",
+    "en": "Recording each transaction twice, as a debit in one account and an equal credit in another."
+   }
+  },
+  {
+   "term": {
+    "bn": "রেওয়ামিল",
+    "en": "Trial balance"
+   },
+   "meaning": {
+    "bn": "খতিয়ানের সব হিসাবের জেরের তালিকা। মোট ডেবিট ও মোট ক্রেডিট সমান হওয়ার কথা।",
+    "en": "A list of all ledger balances. Total debits should equal total credits."
+   }
+  },
+  {
+   "term": {
+    "bn": "উপার্জন ভিত্তি",
+    "en": "Accrual basis"
+   },
+   "meaning": {
+    "bn": "নগদ লেনদেনের সময় নয়, আয় অর্জিত বা ব্যয় সংঘটিত হওয়ার সময় তা লিপিবদ্ধ করা।",
+    "en": "Recording revenue and expenses when they are earned or incurred, not when cash moves."
+   }
+  },
+  {
+   "term": {
+    "bn": "চলতি মূলধন",
+    "en": "Working capital"
+   },
+   "meaning": {
+    "bn": "চলতি সম্পদ বিয়োগ চলতি দায়; স্বল্পমেয়াদি তারল্যের দ্রুত পরীক্ষা।",
+    "en": "Current assets minus current liabilities; a quick check on short-term liquidity."
+   }
+  }
+ ],
+ "check": [
+  {
+   "q": {
+    "bn": "একটি মন্ত্রণালয় নগদ ৫০ লাখ টাকায় একটি গাড়ি কিনল। মোট সম্পদের কী হবে?",
+    "en": "A ministry buys a vehicle for Tk 50 lakh in cash. What happens to its total assets?"
+   },
+   "a": {
+    "bn": "কোনো পরিবর্তন হবে না। একটি সম্পদ (নগদ) ৫০ লাখ টাকা কমে, আরেকটি (যানবাহন) সমপরিমাণ বাড়ে।",
+    "en": "Nothing. One asset (cash) falls by Tk 50 lakh and another (vehicles) rises by the same amount."
+   }
+  },
+  {
+   "q": {
+    "bn": "মুনাফা অর্জনকারী প্রতিষ্ঠানেরও নগদ অর্থ ফুরিয়ে যেতে পারে কেন?",
+    "en": "Why can a profitable company still run out of cash?"
+   },
+   "a": {
+    "bn": "বিক্রয় হওয়ার সময়ই মুনাফা গণনা হয়, কিন্তু ক্রেতা পরে টাকা দিতে পারে; তা ছাড়া বিনিয়োগ ও ঋণ পরিশোধেও নগদ যায়। নগদ প্রবাহ বিবরণী এই ব্যবধান দেখায়।",
+    "en": "Profit counts a sale when it is made, but customers may pay later, and cash also goes to investment and debt repayment. The cash flow statement shows this gap."
+   }
+  },
+  {
+   "q": {
+    "bn": "নগদভিত্তিক সরকারি হিসাবে কী বাদ পড়ে?",
+    "en": "What does a cash-basis government account leave out?"
+   },
+   "a": {
+    "bn": "যে অর্থ পাওনা হয়েছে কিন্তু এখনো পরিশোধ হয়নি, যেমন বকেয়া ও পেনশন দায়, এবং সরকারের মালিকানাধীন সম্পদের মূল্য।",
+    "en": "Amounts owed but not yet paid, such as arrears and pension promises, and the value of assets the government owns."
+   }
+  }
+ ],
+ "related": [
+  "t-pfm",
+  "t-soe",
+  "t-budcycle"
+ ],
+ "file": "trainings/accounting-basics.json"
+}
