@@ -1308,15 +1308,14 @@ function mmTree(el,root){var uid=0;
  el.innerHTML='<div class="mmz"><div class="mmbar"><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="fit">Fit</button><button type="button" data-a="all">Open all</button><button type="button" data-a="none">Close all</button></div><svg class="mmsvg" role="img" aria-label="Mind map of '+esc(root.t)+'"><g></g></svg></div><p class="note">Tap a branch to open or close it. Pinch, scroll or use + and − to zoom; drag to move around.</p>';
  var svg=el.querySelector('svg'),g=svg.querySelector('g'),tx=12,ty=12,sc=1,lay,COL=['--c1','--c2','--c3','--c4','--accent','--gold','--red'];
  function apply(){g.setAttribute('transform','translate('+tx+','+ty+') scale('+sc+')')}
- function layout(){var sm=SMALL(),R=root,N=[R],E=[],GAP=sm?20:40,BW=sm?140:190,LW=sm?200:250,COLW=BW+GAP,rw=sm?124:170,dy=sm?56:50;
+ function layout(){var sm=SMALL(),R=root,N=[R],E=[],GAP=sm?20:40,BW=sm?140:190,LW=sm?200:250,COLW=BW+GAP,rw=sm?124:170,dy=sm?26:24;
   R.side=0;R.L=wrapTxt(R.t,sm?13:18);R.h=R.L.length*16+14;R.w=rw;R.x=-rw/2;R.y=0;
   var x0=R.x,x1=R.x+rw,y0=-R.h/2,y1=R.h/2,sides=[[],[]];(R.open?(R.c||[]):[]).forEach(function(k){sides[k.side].push(k)});sides[1].reverse();
   sides.forEach(function(S,sd){if(!S.length)return;var y=0,dir=sd?-1:1,G=[];
    S.forEach(function(b,i){if(i)y+=dy;var g=[];(function place(n){n.side=sd;n.L=wrapTxt(n.t,n.leaf?(sm?26:34):(sm?17:24));n.h=n.L.length*16+14;n.w=n.leaf?LW:BW;var off=rw/2+GAP+(n.d-1)*COLW;n.x=dir>0?off:-off-n.w;
     var k=n.open?(n.c||[]):[];if(!k.length){n.y=y+n.h/2;y+=n.h+10}else{k.forEach(place);n.y=(k[0].y+k[k.length-1].y)/2;k.forEach(function(c){E.push([n,c])})}g.push(n)})(b);y-=10;G.push(g)});
-   G.forEach(function(g){var lo=1e9,hi=-1e9;g.forEach(function(n){n.y-=y/2;lo=Math.min(lo,n.y-n.h/2);hi=Math.max(hi,n.y+n.h/2)});
-    var d=Math.max(lo-R.h/2,-R.h/2-hi,0),sh=(rw/2+GAP-16)*Math.max(0,Math.min(1,(d-4)/30));
-    g.forEach(function(n){n.x-=dir*sh;N.push(n);x0=Math.min(x0,n.x);x1=Math.max(x1,n.x+n.w);y0=Math.min(y0,n.y-n.h/2);y1=Math.max(y1,n.y+n.h/2)});
+   G.forEach(function(g){
+    g.forEach(function(n){n.y-=y/2;N.push(n);x0=Math.min(x0,n.x);x1=Math.max(x1,n.x+n.w);y0=Math.min(y0,n.y-n.h/2);y1=Math.max(y1,n.y+n.h/2)});
     E.push([R,g[g.length-1]])})});
   return {N:N,E:E,x0:x0,y0:y0,W:x1-x0,H:y1-y0}}
  function draw(){lay=layout();var s='';
