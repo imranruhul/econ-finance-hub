@@ -227,6 +227,25 @@
    "licence": "All rights reserved",
    "file": "books/macroeconomics-blanchard.json",
    "pages": 16
+  },
+  {
+   "slug": "environmental-economics-kolstad",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "পরিবেশ অর্থনীতি",
+    "en": "Environmental Economics"
+   },
+   "authors": "Charles D. Kolstad",
+   "year": 2011,
+   "publisher": "Oxford University Press, New York and Oxford",
+   "field": {
+    "bn": "পরিবেশ অর্থনীতি",
+    "en": "Environmental economics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/environmental-economics-kolstad.json",
+   "pages": 16
   }
  ]
 }

@@ -1,0 +1,3407 @@
+{
+ "slug": "environmental-economics-kolstad",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "পরিবেশ অর্থনীতি",
+  "en": "Environmental Economics"
+ },
+ "authors": "Charles D. Kolstad",
+ "year": 2011,
+ "edition": "2nd edition",
+ "publisher": "Oxford University Press, New York and Oxford",
+ "isbn": "978-0-19-973264-7",
+ "doi": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "চার্লস কোলস্টাড নানাভাবে একটি প্রশ্নই তোলেন: পরিবেশ কতটা রক্ষা করা উচিত, আর তার সেরা উপায় কী? শুরু হয় মূল্যবোধ ও বাজার দিয়ে। একা বাজার কেন বেশি দূষণ তৈরি করে, তিনি তা দেখান। তারপর বোঝান, যে পরিষ্কার বাতাস বা শান্ত পার্ক কেউ বেচে না, তার মূল্য কীভাবে মাপা যায়। সবচেয়ে বড় অংশে আছে সরকারের হাতিয়ারের তুলনা: আদেশ, মাশুল, অনুমতিপত্র, আদালত ও স্বেচ্ছা চুক্তি। শেষের অধ্যায়গুলোতে আসে ঝুঁকি, বাণিজ্য, আন্তর্জাতিক চুক্তি ও প্রবৃদ্ধি।",
+   "en": "Charles Kolstad asks one question in many forms: how much should we protect the environment, and what is the best way to do it? He begins with values and markets, and shows why markets alone produce too much pollution. He then explains how to measure what clean air or a quiet park is worth when nobody sells them. The longest part compares the tools of government, from orders and fees to permits, courts and voluntary deals. The last chapters take up risk, trade, treaties and growth."
+  },
+  {
+   "bn": "দ্বিতীয় সংস্করণে চার ভাগে ২০টি অধ্যায়। এই নোটে সেগুলো বইয়ের ক্রম মেনে ১৬টি বিষয়ে সাজানো হয়েছে, সহজ ভাষায় ও নতুন উদাহরণে। গণিতের বেশির ভাগ রাখা হয়েছে বইয়ের জন্য। প্রতিটি বিষয়ের শেষে বাংলাদেশ নিয়ে ছোট একটি মন্তব্যও আছে, যা নোট লেখকের নিজের মত, বইয়ের কথা নয়।",
+   "en": "The second edition has 20 chapters in four parts. These notes group them into 16 topics, in the order of the book, with plain words and new examples. Most of the mathematics is left to the book. Each topic ends with a short comment on Bangladesh, which is the note writer's own view and not the book's."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "যাঁরা ব্যষ্টিক অর্থনীতির প্রথম কোর্স শেষ করেছেন, বইটি তাঁদেরই সবচেয়ে কাজে লাগবে। নোটগুলো কাজে আসবে আরও কয়েকজনের: পরিবেশের নিয়ম লেখেন এমন কর্মকর্তা, দূষণ নিয়ে লেখেন এমন সাংবাদিক, আর নিজের নদীর প্রকল্প বিচার করতে চান এমন নাগরিক। এখানে ক্যালকুলাস লাগবে না।",
+  "en": "Students who have finished a first course in microeconomics will gain most from the book. The notes also suit officials who write environmental rules, journalists who report on pollution, and citizens who want to judge a project on their river. No calculus is needed here."
+ },
+ "summary": [
+  {
+   "bn": "বইটি শুরু হয় সরল একটি ছবি দিয়ে। অর্থনীতি প্রকৃতি থেকে উপকরণ নেয়, ফেরত দেয় বর্জ্য। দূষণ তাই বিরল দুর্ঘটনা নয়, জিনিস বানানোর স্বাভাবিক ফল। লক্ষ্য শূন্য দূষণ নয়, কারণ তাতে উৎপাদনও শূন্য। লক্ষ্য সেই মাত্রা, যেখানে আরও এক একক পরিষ্কারের খরচ আর ঠেকানো ক্ষতি সমান।",
+   "en": "The book opens with a simple picture. The economy takes materials from nature and gives waste back. Pollution is therefore not a rare accident but a normal product of making things. The aim is not zero pollution, which would mean zero production. The aim is the level where one more unit of cleaning costs as much as the harm it prevents."
+  },
+  {
+   "bn": "বাজার এই মাত্রা ধরতে পারে না, কারণ পরিষ্কার বাতাসের মালিক নেই, দামও নেই। দূষণকারীর টাকা বাঁচে, পড়শি কাশেন। অর্থনীতিবিদেরা একে বলেন বাহ্যিক প্রভাব (externality)। খোলা সাগর আর বনেও একই ক্ষতি হয়। কাউকে আটকানো না গেলে সবাই বেশি বেশি নেয়। কেউ পরিকল্পনা করে না, তবু শেষে ক্ষতি হয় মাত্রার চেয়ে বেশি।",
+   "en": "Markets miss this level because clean air has no owner and no price. The polluter saves money, and the neighbour coughs. Economists call this an externality. Open seas and forests suffer in the same way, since each user takes too much when nobody can be kept out. The result is too much harm, although nobody planned it."
+  },
+  {
+   "bn": "ঠিক মাত্রা খুঁজতে এমন জিনিসের মূল্য মাপতে হয়, যা বিক্রি হয় না। বইয়ে আছে তিনটি পথ। বাড়ির দাম ও মজুরি বলে দেয় নীরবতা বা নিরাপত্তার জন্য মানুষ কত দেয়। ভ্রমণ আর আত্মরক্ষার খরচ আরও কিছু জানায়। আবার সতর্ক জরিপে মানুষকে সরাসরিও জিজ্ঞেস করা যায়, তবে উত্তর নিতে হয় সাবধানে।",
+   "en": "To find the right level we must value things that are not sold. The book explains three roads. House prices and wages reveal what people pay for quiet or safety. Travel and protective spending reveal more. And careful surveys can ask people directly, though their answers need caution."
+  },
+  {
+   "bn": "বইয়ের মাঝখানে নীতির তুলনা। আদেশ বোঝা সহজ, কিন্তু প্রায়ই প্রতিষ্ঠানকে বেশি খরচের পথে ঠেলে। মাশুল বা অনুমতিপত্রের বাজারে একই ফল মেলে কম খরচে, কারণ প্রতিটি প্রতিষ্ঠান নিজের সেরা উপায় খুঁজে নেয়। কোনটি সেরা, তা নির্ভর করে নিয়ন্ত্রক কী জানেন না, ধোঁয়া কোথায় পড়ে, আর ফাঁকি ধরা যায় কি না, এসবের ওপর।",
+   "en": "The middle of the book compares policies. An order is easy to understand but often makes firms cut in costly ways. A fee or a permit market reaches the same result more cheaply, because each firm finds its own best method. The best choice depends on what the regulator does not know, on where the smoke falls, and on whether cheating can be caught."
+  },
+  {
+   "bn": "ব্যক্তিগত দর-কষাকষি আর স্বেচ্ছা অঙ্গীকারেরও জায়গা আছে, তবে ছোট। পক্ষ অল্প হলে দর-কষাকষি চলে। অঙ্গীকার টেকে যখন পেছনে আইন থাকে, কিংবা পরিচ্ছন্ন পথে টাকাও বাঁচে।",
+   "en": "Private bargains and voluntary promises have a place, but a modest one. Bargains work when the parties are few. Promises work when the law stands behind them or when the clean way also saves money."
+  },
+  {
+   "bn": "শেষের অধ্যায়গুলো দৃষ্টি বাড়ায়। কিছু ক্ষতি অনিশ্চিত, আবার ফেরানোও যায় না। তাই অপেক্ষা করে জেনে নেওয়ার মূল্য থাকতে পারে। ধোঁয়া সীমান্ত পেরোয়, আর চুক্তি টেকে শুধু সদস্যরা থাকতে চাইলে। প্রবৃদ্ধির সঙ্গে বাতাস পরিষ্কার হতে পারে, তবে মানুষ নিয়ম চাইলে তবেই। প্রকৃতি যা হারায়, সাধারণ জাতীয় হিসাব তা আড়াল করে।",
+   "en": "The last chapters widen the view. Some harm is uncertain and cannot be undone, so waiting to learn may have value. Smoke crosses borders, and treaties hold only if members prefer to stay. Growth can bring cleaner air, but only when people demand rules, and ordinary national accounts hide what nature has lost."
+  },
+  {
+   "bn": "শেষ পর্যন্ত বার্তাটি কাজের। প্রকৃতির প্রতি দরদ আর খরচের হিসাব পরস্পরের শত্রু নয়। আনাড়ি নিয়মে যে টাকা নষ্ট হয়, তা দিয়ে আরেকটি নদী পরিষ্কার করা যেত। ভালো নীতি তাই লক্ষ্য খুলে বলে, খরচ গোনে, আর কাজ শেষে ফল যাচাই করে দেখে।",
+   "en": "The lasting message is practical. Caring about nature and counting costs are not enemies. Money wasted on a clumsy rule is money that could have cleaned another river. A good policy therefore states its goal, counts its cost and checks its result."
+  }
+ ],
+ "summarySource": {
+  "bn": "২০টি অধ্যায়ের মূল পাঠ (পৃ. ৩–৪৪২) অবলম্বনে লেখা। অনুশীলনী, টীকা ও গ্রন্থপঞ্জি ব্যবহার করা হয়নি। বইটির সর্বস্বত্ব সংরক্ষিত (© ২০১১, ২০০০ Oxford University Press, Inc.), তাই বইয়ের নিজস্ব পাঠ, সারণি ও চিত্র এখানে দেওয়া হয়নি।",
+  "en": "Based on the main text of all 20 chapters (pp. 3–442). The problem sets, the notes and the reference list were not used. The book is under full copyright (© 2011, 2000 Oxford University Press, Inc.), so its own text, tables and figures are not reproduced."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "পরিবেশ ও অর্থনীতি",
+    "en": "The Environment and Economics"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 3,
+   "page": "economy-and-environment"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "মূল্যবোধভিত্তিক ও বাস্তবভিত্তিক অর্থনৈতিক বিশ্লেষণ",
+    "en": "Normative and Positive Economic Analysis"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 30,
+   "page": "economy-and-environment"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "সামাজিক পছন্দ: পরিবেশ কতটা রক্ষা করব?",
+    "en": "Social Choice: How Much Environmental Protection?"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 43,
+   "page": "how-much-protection"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "দক্ষতা ও বাজার",
+    "en": "Efficiency and Markets"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 69,
+   "page": "efficiency-and-markets"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "বাজারের ব্যর্থতা: গণপণ্য, গণ-অপকার ও বাহ্যিক প্রভাব",
+    "en": "Market Failure: Public Goods, Public Bads, and Externalities"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 89,
+   "page": "market-failure-and-open-access"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "পরিবেশ কর্মসূচি নিয়ে সিদ্ধান্ত",
+    "en": "Making Decisions about Environmental Programs"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 114,
+   "page": "benefit-cost-analysis"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "পরিবেশগত পণ্যের চাহিদা",
+    "en": "Demand for Environmental Goods"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 133,
+   "page": "demand-and-hedonic-prices"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "হেডোনিক দাম পদ্ধতি",
+    "en": "Hedonic Price Methods"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 152,
+   "page": "demand-and-hedonic-prices"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "পরিবারের উৎপাদন",
+    "en": "Household Production"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 178,
+   "page": "household-choices-and-surveys"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "নির্মিত বাজার",
+    "en": "Constructed Markets"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 199,
+   "page": "household-choices-and-surveys"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "দূষণ নিয়ন্ত্রণ",
+    "en": "Regulating Pollution"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 219,
+   "page": "choosing-how-to-regulate"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "নিঃসরণের দাম ও মাশুল",
+    "en": "Emission Prices and Fees"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 241,
+   "page": "emission-fees"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "মালিকানার অধিকার",
+    "en": "Property Rights"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 262,
+   "page": "property-rights-and-permits"
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "স্থান ও সময়জুড়ে নিয়ন্ত্রণ",
+    "en": "Regulation over Space and Time"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 284,
+   "page": "pollution-in-space-and-time"
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "নিয়ন্ত্রণের খরচ অজানা থাকলে",
+    "en": "Regulation with Unknown Control Costs"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 304,
+   "page": "hidden-costs-and-enforcement"
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "পরিদর্শন, আইন মানানো ও নৈতিক ঝুঁকি",
+    "en": "Audits, Enforcement, and Moral Hazard"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 324,
+   "page": "hidden-costs-and-enforcement"
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "স্বেচ্ছা পদক্ষেপ ও চুক্তি",
+    "en": "Voluntary Actions and Agreements"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 346,
+   "page": "voluntary-action"
+  },
+  {
+   "n": 18,
+   "title": {
+    "bn": "ঝুঁকি ও অনিশ্চয়তা সামলানো",
+    "en": "Managing Risk and Uncertainty"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 367,
+   "page": "risk-and-uncertainty"
+  },
+  {
+   "n": 19,
+   "title": {
+    "bn": "আন্তর্জাতিক ও আন্তঃআঞ্চলিক প্রতিযোগিতা",
+    "en": "International and Interregional Competition"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 397,
+   "page": "trade-and-treaties"
+  },
+  {
+   "n": 20,
+   "title": {
+    "bn": "পরিবেশ, প্রবৃদ্ধি ও উন্নয়ন",
+    "en": "Environment, Growth, and Development"
+   },
+   "authors": "Charles D. Kolstad",
+   "startPage": 423,
+   "page": "growth-and-green-accounts"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "economy-and-environment",
+   "type": "topic",
+   "title": {
+    "bn": "অর্থনীতি, পরিবেশ ও দুই ধরনের প্রশ্ন",
+    "en": "The economy, the environment and two kinds of question"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "3–42",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কোলস্টাড শুরু করেন একটি সোজা কথা দিয়ে। দূষণের গোড়ায় আছে অর্থনীতি। উৎপাদক ও ভোক্তা কাজ করেন অন্যের ক্ষতির হিসাব না রেখেই (পৃ. ৩)। নোংরা নদীর পেছনে সব সময় খারাপ মানুষ থাকে না। থাকে এমন সব সিদ্ধান্ত, যার ক্ষতির বিল কেউ পাঠায় না।",
+       "en": "Kolstad starts from a plain claim. Pollution is an economic problem at its root, because producers and consumers act without counting the damage they do to others (p. 3). A dirty river is seldom the result of bad people. It is the result of choices for which nobody sends a bill."
+      },
+      {
+       "bn": "পুরো বই জুড়ে দুটি প্রশ্ন ঘুরে আসে। কতটা দূষণ মেনে নেওয়া যায়? আর দূষণকারীকে সেই মাত্রায় আনা যায় কীভাবে (পৃ. ৫)? প্রথম প্রশ্নের জন্য ক্ষতি আর লাভের তুলনা দরকার। অর্থনীতিবিদেরা সাধারণত এর মাপকাঠি ধরেন মূল্য দেওয়ার ইচ্ছাকে (willingness to pay)। দ্বিতীয় প্রশ্নটি নিয়ম, দাম আর প্রণোদনার।",
+       "en": "Two questions run through the whole book. How much pollution is acceptable? And how can polluters be led to that level (p. 5)? The first needs a way to compare harm with gain, and economists usually use willingness to pay. The second is about rules, prices and incentives."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "দুই ধরনের কথাকে আলাদা রাখতে হয়। ইতিবাচক অর্থনীতি (positive economics) বলে কী ঘটে বা ঘটবে। আদর্শমূলক অর্থনীতি (normative economics) বলে কী করা উচিত। তাই তার জন্য তথ্যের সঙ্গে মূল্যবোধও লাগে (পৃ. ৬)। \"জ্বালানিতে কর বসালে গাড়ি চালানো কমবে\" প্রথম ধরনের কথা। \"জ্বালানিতে কর বসানো উচিত\" দ্বিতীয় ধরনের।",
+       "en": "Two kinds of statement must be kept apart. Positive economics (what is) explains and predicts. Normative economics (what should be) recommends, and so it needs a value judgement as well as facts (p. 6). \"A fuel tax will cut driving\" is positive. \"Fuel should be taxed\" is normative."
+      },
+      {
+       "bn": "জলবায়ু পরিবর্তনে দুটিই দেখা যায়। একটি গবেষণা যুক্তরাষ্ট্রের ২,৯৩৩টি কাউন্টির জমির দাম তুলনা করে দেখেছে, জলবায়ুর সঙ্গে কৃষি কীভাবে বদলায়। কোন কাউন্টিকে কত গুরুত্ব দেওয়া হলো, তার ওপর নির্ভর করে ফল এসেছে ১৪১ বিলিয়ন ডলার ক্ষতি, নয়তো ৩৫ বিলিয়ন ডলার লাভ (পৃ. ৩২–৩৪, ৩৮)। অর্থাৎ কী ঘটবে, সেই প্রশ্নেরও একাধিক উত্তর হতে পারে।",
+       "en": "Climate change shows both at work. One study compared land values across 2,933 counties in the United States to see how farming responds to climate. It found a loss of $141 billion or a gain of $35 billion, depending on how the counties were weighted (pp. 32–34, 38). Even a positive question can have more than one answer."
+      },
+      {
+       "bn": "নীতির ফল মিশ্র, তবে হতাশার নয়। ওজোনস্তর নষ্ট করা গ্যাসের উৎপাদন ১৯৯৫ সালে ছিল ১৯৮৬ সালের ২০ শতাংশ (পৃ. ১২)। কিন্তু ১৯৯০ থেকে ২০০৫ সালের মধ্যে বনভূমি ৪০.৭৭ থেকে কমে ৩৯.৫২ মিলিয়ন বর্গকিলোমিটার হয়েছে (পৃ. ১৫)। যেখানে নিয়ম স্পষ্ট, দায়ীও চেনা, সেখানে উন্নতি এসেছে। যেখানে মালিকানা ও দায় ঝাপসা, সেখানে আসেনি।",
+       "en": "The record of policy is mixed but not hopeless. World output of ozone-destroying gases in 1995 was 20 per cent of its 1986 level (p. 12). Forests, however, shrank from 40.77 to 39.52 million square kilometres between 1990 and 2005 (p. 15). Where there was a clear rule and a clear culprit, progress came. Where ownership and responsibility were vague, it did not."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি ডাইং কারখানা বছরে ৮০ লাখ টাকায় বর্জ্যপানি শোধন করতে পারে। শোধন না করলে ভাটির কৃষকের ফসলে ক্ষতি ৫০ লাখ টাকা, আর পরিবারগুলোর অসুখে ক্ষতি ৬০ লাখ টাকা। কারখানার খাতায় দেখা যায় শুধু ৮০ লাখ টাকার খরচ। তাই সে কিছুই করে না।",
+       "en": "The figures are made up. A dyeing plant can treat its waste water for Tk 8 million a year. Untreated, the water costs downstream farmers Tk 5 million in lost crops and costs families Tk 6 million in illness. The plant's own accounts show only the Tk 8 million, so it does nothing."
+      },
+      {
+       "bn": "হিসাবের অংশটি ইতিবাচক: শোধনে খরচ ৮০ লাখ, আর এড়ানো ক্ষতি ১ কোটি ১০ লাখ, নিট লাভ ৩০ লাখ টাকা। এরপর আসে আদর্শমূলক অংশ। টাকাটা কে দেবে, কারখানা, ক্রেতা, না সরকার? হিসাব বলে শোধন করা লাভজনক। কার খরচ বহন করা উচিত, তা বলে না।",
+       "en": "The positive part is the arithmetic: treatment costs 8 and avoids harm worth 11, a net gain of 3. The normative part comes next. Should the plant pay, or the buyers, or the state? The sum tells us that treatment is worthwhile. It does not tell us who ought to bear the cost."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "পরিবেশ অর্থনীতিবিদ আর বাস্তুতান্ত্রিক অর্থনীতিবিদদের (ecological economists) মতভেদ খোদ প্রকৃতিকে নিয়ে। প্রথম দল মানুষের পছন্দ দেখে এবং বিনিময় মেনে নেয়। দ্বিতীয় দল জোর দেয় সীমা আর ভবিষ্যৎ প্রজন্মের দাবির ওপর। বইয়ের পরীক্ষাটি পারমাণবিক বর্জ্য নিয়ে। বাট্টা (discounting) করলে দূর ভবিষ্যতের ক্ষতি খুব ছোট দেখায়, যা অনেকের পক্ষে মানা কঠিন (পৃ. ৯)।",
+       "en": "Environmental and ecological economists disagree about nature itself. The first group looks at human preferences and allows trade-offs. The second stresses limits and the claims of future generations. Nuclear waste is the book's test case: discounting makes harm in the far future look tiny, which many people find hard to accept (p. 9)."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক জলবায়ু নিয়ে। নর্ডহাউস ও স্টার্ন একই ধরনের মডেল ব্যবহার করেও একেবারে আলাদা পরামর্শে পৌঁছান। প্রধান কারণ, তাঁরা আলাদা বাট্টার হার বেছেছিলেন (পৃ. ৩৪–৩৯)। বিবাদটা বিজ্ঞানের যতটা, নৈতিকতারও ততটা। তাই ফল দেখার আগে পাঠকের দেখা উচিত কোন বাট্টার হার ধরা হয়েছে, আর কেন সেটিই ধরা হয়েছে।",
+       "en": "The second dispute is over climate. Nordhaus and Stern used the same kind of model and reached very different advice, mainly because they chose different discount rates (pp. 34–39). The quarrel was about ethics as much as science. Readers should therefore look for the rate before they look at the result."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোন আইন করা হবে, সে প্রশ্নের আগে দেখুন কার ক্ষতি হচ্ছে আর কে তার বিল পাচ্ছে না।",
+       "en": "Ask who is harmed and who gets no bill before asking which law to pass."
+      },
+      {
+       "bn": "যেকোনো প্রতিবেদনে পূর্বাভাস আর সুপারিশ আলাদা রাখুন। সুপারিশের পেছনে কোন মূল্যবোধ, তা খুলে বলুন।",
+       "en": "In any report, separate the forecast from the recommendation, and state the values behind the second."
+      },
+      {
+       "bn": "একাধিক অনুমানে ফল দেখান। একটিমাত্র সংখ্যা আসল বিতর্ক ঢেকে রাখে।",
+       "en": "Show the result under more than one assumption. One number hides the argument."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে এই বিল বড়। বিশ্বব্যাংকের হিসাবে দূষণ ও অন্যান্য পরিবেশগত ঝুঁকির সঙ্গে বছরে ২,৭২,০০০-এর বেশি অকালমৃত্যুর যোগ আছে। এর ক্ষতি ২০১৯ সালের জিডিপির ১৭.৬ শতাংশের সমান। বইয়ের হিসাবে যুক্তরাষ্ট্র দূষণ নিয়ন্ত্রণে খরচ করে জিডিপির প্রায় ২ শতাংশ (পৃ. ২৪–২৬)। দুটি সংখ্যা দুই জিনিস মাপে, একটি ক্ষতি, অন্যটি নিয়ন্ত্রণের খরচ। তাই সরাসরি তুলনা চলে না।",
+       "en": "The bill in Bangladesh is large. The World Bank linked pollution and other environmental risks to more than 272,000 early deaths a year, with a cost equal to 17.6 per cent of GDP in 2019. The book puts American spending on pollution control at about 2 per cent of GDP (pp. 24–26). The two figures measure different things, damage in one case and control in the other, so they cannot be compared directly."
+      },
+      {
+       "bn": "তবু আমার মনে হয়, সস্তা অনেক পদক্ষেপ এখনো নেওয়া বাকি। ইটভাটা, যানবাহন, চুলা, কারখানা, কোন উৎস থেকে কত ক্ষতি, তার একটি বার্ষিক প্রকাশ্য তালিকা থাকলে বাজেটের আলোচনায় বেশি কাজে লাগত। আরেকটি সাধারণ সতর্কবার্তা ততটা লাগবে না।",
+       "en": "Still, my reading is that many cheap steps have not yet been taken. A yearly public table of damage by source, such as kilns, vehicles, stoves and factories, would help the budget debate more than another general warning."
+      }
+     ],
+     "src": {
+      "t": "World Bank, press release on the Bangladesh Country Environmental Analysis, 28 March 2024",
+      "u": "https://www.worldbank.org/en/news/press-release/2024/03/28/addressing-environmental-pollution-is-critical-for-bangladesh-s-growth-and-development"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "World Bank (2024) Addressing Environmental Pollution is Critical for Bangladesh's Growth and Development, press release, 28 March.",
+       "en": "World Bank (2024) Addressing Environmental Pollution is Critical for Bangladesh's Growth and Development, press release, 28 March."
+      },
+      {
+       "bn": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350.",
+       "en": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350."
+      },
+      {
+       "bn": "World Bank (2023) Bangladesh Needs Urgent Actions to Curb Air Pollution, press release, 28 March.",
+       "en": "World Bank (2023) Bangladesh Needs Urgent Actions to Curb Air Pollution, press release, 28 March."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "মূল্য দেওয়ার ইচ্ছা",
+      "en": "Willingness to pay"
+     },
+     "meaning": {
+      "bn": "কোনো কিছু পেতে একজন মানুষ সর্বোচ্চ যতটা ছাড়তে রাজি।",
+      "en": "The most a person would give up to have something."
+     }
+    },
+    {
+     "term": {
+      "bn": "ইতিবাচক অর্থনীতি",
+      "en": "Positive economics"
+     },
+     "meaning": {
+      "bn": "কী ঘটে তা নিয়ে কথা, যা যাচাই করা যায়।",
+      "en": "Statements about what happens, open to test."
+     }
+    },
+    {
+     "term": {
+      "bn": "আদর্শমূলক অর্থনীতি",
+      "en": "Normative economics"
+     },
+     "meaning": {
+      "bn": "কী করা উচিত তা নিয়ে কথা।",
+      "en": "Statements about what should be done."
+     }
+    },
+    {
+     "term": {
+      "bn": "বাট্টাকরণ",
+      "en": "Discounting"
+     },
+     "meaning": {
+      "bn": "পরে আসা লাভ-ক্ষতিকে কম গুরুত্ব দেওয়া।",
+      "en": "Giving less weight to gains and losses that come later."
+     }
+    }
+   ],
+   "related": [
+    "x-env",
+    "x-posnorm",
+    "x-climate",
+    "t-ext"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapters 1, 2, pp. 3–42. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "how-much-protection",
+   "type": "topic",
+   "title": {
+    "bn": "সামাজিক পছন্দ: আমরা কতটা সুরক্ষা চাই?",
+    "en": "Social choice: how much protection do we want?"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "43–68",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্রকৃতি নিয়ে মানুষের মত এক নয়। একজন পাহাড়টি চান পাথর তোলার জন্য, আরেকজন চান সেটি যেমন আছে তেমনই থাকুক। নিয়ম লেখার আগে সমাজকে অনেক মত থেকে একটি সিদ্ধান্তে আসতে হয়। কাজটি ন্যায্যভাবে কীভাবে করা যায়, এই অধ্যায়ের প্রশ্ন সেটিই।",
+       "en": "People differ about nature. One person wants a hill for a quarry, another wants it left alone. Before any rule can be written, a society has to turn many opinions into one decision. This chapter asks how that can be done fairly."
+      },
+      {
+       "bn": "সবার আগে আসে মূল্যবোধ। কোনো কিছুর দাম থাকতে পারে কাজে লাগে বলে, আবার শুধু সেটি আছে বলেই। কেউ কেন্দ্রে রাখেন মানুষকে, কেউ সব প্রাণকে। কেউ জোর দেন টেকসইতার (sustainability) ওপর, যা দুর্বল বা সবল হতে পারে (পৃ. ৪৬–৫০)। দুর্বল ধারণায় হারানো প্রকৃতির জায়গা নিতে পারে যন্ত্র বা দক্ষতা। সবল ধারণা বলে, প্রকৃতির কিছু জিনিসের বিকল্প নেই।",
+       "en": "Values come first. Something may matter because it is useful, or it may matter in itself. Some people put human beings at the centre, others put all living things there, and others stress sustainability, which can be weak or strong (pp. 46–50). Weak sustainability lets machines and skills stand in for lost nature. Strong sustainability says some natural things have no substitute."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "কোন অবস্থা ভালো, তা দেখতে অর্থনীতিবিদেরা কয়েকটি পরীক্ষা ব্যবহার করেন। কেউ লাভবান হলেন, আর কারও ক্ষতি হলো না, এমন বদলকে বলে প্যারেটো উন্নতি (Pareto improvement)। এমন ঘটনা বিরল। ক্যালডর–হিকস পরীক্ষা (Kaldor–Hicks test) একটু ঢিলা। যাঁরা লাভবান, তাঁরা চাইলে ক্ষতিগ্রস্তদের পুষিয়ে দিতে পারতেন কি না, সেটিই দেখা হয়, টাকা সত্যিই দেওয়া হোক বা না হোক (পৃ. ৫২–৫৫)। লাভ-খরচ বিশ্লেষণ দাঁড়িয়ে আছে এই দ্বিতীয় পরীক্ষার ওপর।",
+       "en": "Economists compare states of the world with several tests. A change is a Pareto improvement if someone gains and nobody loses. That is rare. The Kaldor–Hicks test is looser: those who gain could in principle compensate those who lose, even if no money changes hands (pp. 52–55). Benefit–cost analysis rests on this second test."
+      },
+      {
+       "bn": "আরেকটি পথ ভোট। তাতেও ফাঁদ আছে। তিনটি বিকল্প থাকলে সংখ্যাগরিষ্ঠ মানুষ প্রথমটিকে দ্বিতীয়টির চেয়ে, দ্বিতীয়টিকে তৃতীয়টির চেয়ে, আবার তৃতীয়টিকে প্রথমটির চেয়ে ভালো বলতে পারেন। তখন ফল নির্ভর করে কোন ভোট আগে হলো তার ওপর (পৃ. ৫৫–৫৭)।",
+       "en": "Voting is another route, and it has traps. With three options, a majority can prefer the first to the second, the second to the third, and the third to the first. The result then depends on the order of the votes (pp. 55–57)."
+      },
+      {
+       "bn": "তৃতীয় পথ সামাজিক কল্যাণ অপেক্ষক (social welfare function), অর্থাৎ সবার ভালো থাকাকে এক হিসাবে আনার নিয়ম। বেনথামপন্থী সবার উপযোগ সমান গুরুত্বে যোগ করেন। রলসপন্থী দেখেন কেবল সবচেয়ে খারাপ অবস্থার মানুষটিকে (পৃ. ৫৭–৫৮)। অ্যারো প্রমাণ করেছেন, যুক্তিসঙ্গত কয়েকটি শর্ত একসঙ্গে মেনে ব্যক্তির পছন্দক্রম থেকে সমাজের পছন্দক্রম বানানোর কোনো নিয়ম নেই (পৃ. ৫৮–৬০)। সামাজিক পছন্দের নিখুঁত যন্ত্র তাই নেই।",
+       "en": "A third route is a social welfare function (a rule that adds up everyone's well-being). A Benthamite adds all utilities equally. A Rawlsian looks only at the person who is worst off (pp. 57–58). Arrow proved that no rule can turn individual rankings into a social ranking and still meet a short list of reasonable conditions (pp. 58–60). There is no perfect machine for social choice."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি শহরকে জলাভূমি নিয়ে একটি পরিকল্পনা বেছে নিতে হবে। ক পরিকল্পনায় জলাভূমি থাকে। খ পরিকল্পনায় অর্ধেক ভরাট করে বাড়ি হয়। প্রথম দলে ১০০টি জেলে পরিবার। তাদের প্রত্যেকের কল্যাণ ক-তে ২০, খ-তে ৮। দ্বিতীয় দলে ১০০টি সচ্ছল পরিবার। তাদের কল্যাণ ক-তে ৪০, খ-তে ৬০।",
+       "en": "The figures are made up. A town must choose one plan for a wetland. Plan A keeps it, and plan B fills half for housing. Group one has 100 fishing families, and each has a well-being of 20 under A and 8 under B. Group two has 100 better-off families, and each has 40 under A and 60 under B."
+      },
+      {
+       "bn": "সোজা যোগফলে খ এগিয়ে: ৬,৮০০ বনাম ৬,০০০। রলসের পরীক্ষায় ক এগিয়ে, কারণ সবচেয়ে গরিব পরিবার সেখানে পায় ২০, খ-তে মাত্র ৮। ২০ লাভ থেকে ১২ ক্ষতি পোষানো গেলে ক্যালডর–হিকস খ মেনে নেবে। কিন্তু টাকা যদি আসলে দেওয়া না হয়, জেলে পরিবারগুলো শুধু গরিবই হলো। কোন পদ্ধতি বাছা হলো, উত্তর ঠিক করে সেটিই।",
+       "en": "The simple sum favours B: 6,800 against 6,000. The Rawlsian test favours A, since the poorest have 20 there and only 8 under B. Kaldor–Hicks would accept B if the gain of 20 could cover the loss of 12. If the payment is never made, the fishing families are simply poorer. The method chosen decides the answer."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "স্যাগফের আপত্তি হলো, মানুষ দোকানে ভোক্তা, কিন্তু জনজীবনে নাগরিক। তাই কেনাকাটা দেখে বোঝা যায় না তাঁরা কোনটিকে ঠিক মনে করেন (পৃ. ৬০)। অর্থনীতিবিদ জবাবে বলতে পারেন, বাজেট সীমিত। তুলনা করতে না চাওয়াও একটি পছন্দ, শুধু সেটি আড়ালে থাকে।",
+       "en": "Sagoff's criticism is that people act as consumers in a shop but as citizens in public life, so their purchases do not reveal what they think is right (p. 60). An economist can reply that budgets are limited, and that a refusal to compare is also a choice, only a hidden one."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক তাঁদের নিয়ে, যাঁরা ভোট দিতে পারেন না। সবার আগে আসে ভবিষ্যৎ প্রজন্ম। অ্যারো ও তাঁর সহলেখকেরা (২০১৩) বলেন, দূর ভবিষ্যতের লাভ-খরচে বাড়তি যত্ন লাগে। কমতে থাকা বাট্টার হার তার একটি সৎ উপায়। তবু সিদ্ধান্ত নেন আজকের জীবিত মানুষই।",
+       "en": "A second debate is about those who cannot vote, above all future generations. Arrow and others (2013) argue that costs and benefits far in the future need special care, and that a falling discount rate is one honest way to give it. The choice still belongs to living people."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোন পরীক্ষা ব্যবহার হলো, তা বলুন। \"দক্ষ\" আর \"ন্যায্য\" এক দাবি নয়।",
+       "en": "State which test was used. \"Efficient\" and \"fair\" are different claims."
+      },
+      {
+       "bn": "ক্ষতিপূরণ দেওয়া সম্ভব বলেই যদি প্রকল্প পাস হয়, তবে তা কীভাবে দেওয়া হবে সেটিও লিখে দিন।",
+       "en": "If a project passes only because losers could be paid, set out how they will be paid."
+      },
+      {
+       "bn": "কোন বিকল্পে আগে ভোট, তা সভা শুরুর আগেই ঠিক করুন।",
+       "en": "Fix the order of options and votes before the meeting begins."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "এই বিতর্কে বাংলাদেশের সংবিধানের একটি অবস্থান আছে। ২০১১ সালে যোগ হওয়া ১৮ক অনুচ্ছেদ রাষ্ট্রকে বর্তমান ও ভবিষ্যৎ নাগরিকের জন্য পরিবেশ রক্ষা ও উন্নয়ন করতে বলে। প্রাকৃতিক সম্পদ, জলাভূমি, বন ও বন্যপ্রাণী রক্ষার কথাও সেখানে আছে। এটি রাষ্ট্র পরিচালনার মূলনীতি, তাই আদালতের মাধ্যমে সরাসরি বলবৎ করা যায় না।",
+       "en": "The Constitution of Bangladesh takes a side in this debate. Article 18A, inserted in 2011, asks the State to protect and improve the environment and to safeguard natural resources, wetlands, forests and wildlife for present and future citizens. It is a principle of state policy, so a court cannot enforce it directly."
+      },
+      {
+       "bn": "\"ভবিষ্যৎ নাগরিক\" কথাটিকে আমি সবল টেকসইতার দিকে একটি ইঙ্গিত হিসেবে পড়ি। বাস্তবে গণশুনানিতে গরিব মানুষের গলা শোনা যায় কম। আমার প্রস্তাব, জলাভূমি বা বন নিয়ে প্রতিটি সিদ্ধান্তে মোট লাভের পাশে ক্ষতিগ্রস্ত দলগুলোর নাম ও সংখ্যা থাকুক।",
+       "en": "I read the words \"future citizens\" as a hint towards the stronger idea of sustainability. In practice the poor speak softly at public hearings. My suggestion is that every decision on a wetland or forest should list the groups that lose, with their numbers, next to the total gain."
+      }
+     ],
+     "src": {
+      "t": "Laws of Bangladesh, Constitution, Article 18A",
+      "u": "https://bdlaws.minlaw.gov.bd/act-367/part-details-199.html?lang=en"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Government of Bangladesh, The Constitution of the People's Republic of Bangladesh, Article 18A (inserted by the Fifteenth Amendment, 2011), Laws of Bangladesh website.",
+       "en": "Government of Bangladesh, The Constitution of the People's Republic of Bangladesh, Article 18A (inserted by the Fifteenth Amendment, 2011), Laws of Bangladesh website."
+      },
+      {
+       "bn": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350.",
+       "en": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্যারেটো উন্নতি",
+      "en": "Pareto improvement"
+     },
+     "meaning": {
+      "bn": "যে বদলে কারও ভালো হয়, কারও ক্ষতি হয় না।",
+      "en": "A change that helps someone and harms nobody."
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্যালডর–হিকস পরীক্ষা",
+      "en": "Kaldor–Hicks test"
+     },
+     "meaning": {
+      "bn": "ক্ষতি পুষিয়ে দিয়েও লাভবানদের হাতে কিছু থাকে কি না।",
+      "en": "Winners could repay losers and still gain."
+     }
+    },
+    {
+     "term": {
+      "bn": "সামাজিক কল্যাণ অপেক্ষক",
+      "en": "Social welfare function"
+     },
+     "meaning": {
+      "bn": "সবার কল্যাণকে এক হিসাবে আনার নিয়ম।",
+      "en": "A rule for combining everyone's well-being."
+     }
+    },
+    {
+     "term": {
+      "bn": "সবল টেকসইতা",
+      "en": "Strong sustainability"
+     },
+     "meaning": {
+      "bn": "প্রকৃতির কিছু সম্পদ যেমন আছে তেমনই রাখতে হবে।",
+      "en": "Some natural assets must be kept as they are."
+     }
+    }
+   ],
+   "related": [
+    "x-welfare",
+    "x-polecon",
+    "x-env",
+    "t-sd"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 3, pp. 43–68. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "efficiency-and-markets",
+   "type": "topic",
+   "title": {
+    "bn": "দক্ষতা, বাজার ও সমপ্রান্তিক নিয়ম",
+    "en": "Efficiency, markets and the equimarginal rule"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "69–88",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতিতে দক্ষতার (efficiency) অর্থ সংকীর্ণ। কারও ক্ষতি না করে আর কারও ভালো করা যখন সম্ভব নয়, সেই অবস্থাই দক্ষ। এমন সব বিন্দু মিলে হয় প্যারেটো সীমান্ত (Pareto frontier), অর্থাৎ যা সম্ভব তার শেষ প্রান্ত। তার অনেক বিন্দুতে বৈষম্য প্রবল। তাই দক্ষ মানেই ভালো নয়।",
+       "en": "Efficiency has a narrow meaning in economics. An outcome is efficient if no one can be made better off without making someone else worse off. The set of such points is the Pareto frontier (the edge of what is possible). Many points on it are very unequal, so efficient does not mean good."
+      },
+      {
+       "bn": "অধ্যায়টি পরিষ্কার পরিবেশকে আর দশটা পণ্যের মতোই দেখে। অন্য কিছু ছাড়লে তা বেশি পাওয়া যায়। প্রশ্ন হলো সেই সীমান্তে পৌঁছানো যায় কীভাবে, আর সাধারণ বাজার একা তা পারে কি না।",
+       "en": "The chapter treats a cleaner environment as a good like any other. People can have more of it by giving up something else. The question is how to reach the frontier, and whether ordinary markets can do it alone."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "কড়া কয়েকটি শর্ত মিললে বাজার ভালো কাজ করে। কল্যাণ অর্থনীতির দুটি উপপাদ্য (welfare theorems) বলে, প্রতিযোগিতার বাজার দক্ষ ফলে পৌঁছায়, আর সম্পদের শুরুর বণ্টন বদলে যেকোনো দক্ষ ফলে পৌঁছানো যায়। শর্তের মধ্যে আছে পূর্ণ মালিকানা, অনেক ছোট ক্রেতা-বিক্রেতা, পুরো তথ্য আর বিনা খরচে লেনদেন (পৃ. ৮১–৮২)। পরিষ্কার বাতাস প্রথম শর্তেই আটকে যায়, কারণ তার কোনো মালিক নেই।",
+       "en": "Markets do well under strict conditions. Two welfare theorems say that a competitive market reaches an efficient result, and that any efficient result can be reached from some starting division of wealth. The conditions include complete property rights, many small traders, full information and no cost of making deals (pp. 81–82). Clean air fails the first condition at once, because nobody owns it."
+      },
+      {
+       "bn": "অধ্যায়ের সবচেয়ে কাজের ধারণা সমপ্রান্তিক নীতি (equimarginal principle)। কয়েকটি কারখানাকে দূষণ কমাতে হলে মোট খরচ সবচেয়ে কম হয় তখন, যখন শেষ এককটি কমানোর খরচ সব কারখানায় সমান। এক কারখানায় সেই খরচ ৩০০ আর অন্যটিতে ৫০ হলে দ্বিতীয়টিরই বেশি কমানো উচিত, প্রথমটির কম।",
+       "en": "The most useful idea in the chapter is the equimarginal principle. If several plants must cut pollution, the total cost is lowest when the last unit cut costs the same at every plant. If it costs 300 at one plant and 50 at another, the second should do more and the first less."
+      },
+      {
+       "bn": "বাস্তব নিয়ম এই পরীক্ষায় কমই পাস করে। ইউরোপীয় ইউনিয়নে শেষ টনটি কমানোর খরচ ইতালিতে ছিল প্রায় ৩০০ ইসিইউ, অথচ ফ্রান্স ও জার্মানিতে ৫০-এর অনেক নিচে (পৃ. ৭৯–৮০)। এরপর লাভ-ক্ষতি গোনা হয় উদ্বৃত্ত (surplus) দিয়ে। দূষণ কমার উপকার হলো এড়ানো ক্ষতি (পৃ. ৮২–৮৬)।",
+       "en": "Real rules seldom meet this test. In the European Union the cost of the last ton was about 300 ECU in Italy and far below 50 in France and Germany (pp. 79–80). Gains and losses are then counted with surplus. The benefit of less pollution is the damage avoided (pp. 82–86)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। দুই ভাটাকে মিলে ১০ টন কালি কমাতে হবে। ক ভাটায় প্রতি বাড়তি টনের খরচ আগেরটির চেয়ে ১,০০০ টাকা বেশি। অর্থাৎ ১,০০০, ২,০০০, ৩,০০০, এভাবে চলে। খ ভাটায় প্রতি বাড়তি টনে খরচ বাড়ে ৪,০০০ টাকা করে।",
+       "en": "The figures are made up. Two brick makers must together cut 10 tons of soot. At kiln A each further ton costs Tk 1,000 more than the last, so the costs run 1,000, 2,000, 3,000 and so on. At kiln B each further ton costs Tk 4,000 more."
+      },
+      {
+       "bn": "সমান ভাগে ৫ টন করে কমালে ক-এর খরচ ১৫,০০০ টাকা, খ-এর ৬০,০০০, মোট ৭৫,০০০। এবার ক কমাক ৮ টন, খ ২ টন। শেষ টনের খরচ দুই জায়গাতেই ৮,০০০। ক দেয় ৩৬,০০০, খ দেয় ১২,০০০, মোট ৪৮,০০০ টাকা। বাতাস সমান পরিষ্কার, অথচ বাঁচল ২৭,০০০ টাকা। ক-এর কাছে ভাগটা অন্যায় মনে হলে খ সেই সাশ্রয়ের একটা অংশ তাকে দিতে পারে।",
+       "en": "An equal split of 5 tons each costs Tk 15,000 at A and Tk 60,000 at B, or 75,000 in all. Now let A cut 8 tons and B cut 2. The last ton costs 8,000 at both. A pays 36,000 and B pays 12,000, a total of 48,000. The air is just as clean, and Tk 27,000 has been saved. If the split seems unfair to A, B can pay A part of the saving."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "দক্ষতা কি আদৌ ঠিক লক্ষ্য? সমালোচক বলেন, এতে যাঁর টাকা আছে তিনিই এগিয়ে থাকেন, কারণ মূল্য দেওয়ার ইচ্ছা আয়ের ওপর নির্ভর করে। প্রচলিত জবাব হলো কাজ দুটি আলাদা রাখা। আগে সবচেয়ে সস্তা উপায় খুঁজুন, তারপর খরচ ন্যায্যভাবে ভাগ করুন। তবে ভাগটা বাস্তবে যতটা হয়, জবাবটিও ততটাই ভালো।",
+       "en": "Is efficiency the right goal at all? A critic says it favours those who already have money, since willingness to pay depends on income. The usual answer is to separate the two jobs: find the cheapest way to clean up, then share the cost fairly. That answer is only as good as the sharing that really takes place."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক হলো, কারখানায় কারখানায় খরচের ফারাক সত্যিই এত বড় কি না। ভারতের এক শহরের পরীক্ষা বলছে, বড়ই। ধূলিকণা ছাড়ার অধিকার কেনাবেচা করতে দিলে একই নিঃসরণে দূষণ কমানোর খরচ আনুমানিক ১১ শতাংশ কমে (গ্রিনস্টোন ও অন্যান্য, ২০২৫)। একই গবেষণায় দেখা যায়, বাজারে থাকা কারখানা পুরোনো আদেশে চলা কারখানার চেয়ে দূষণও কম করেছে। মাপের ওপর ভরসা রাখা গেলে সস্তা আর পরিচ্ছন্ন তাই একসঙ্গে চলতে পারে।",
+       "en": "A second debate is whether plants really differ so much. A trial in an Indian city suggests that they do. When plants could trade the right to emit dust, abatement cost an estimated 11 per cent less for the same emissions (Greenstone and others, 2025). The same study found that plants in the market also polluted less than plants under the old orders. So cheaper and cleaner can go together when readings are reliable."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শেষ টনের খরচ না দেখে অসমান কারখানাকে সমান কমানোর আদেশ দেবেন না। প্রতিটি কারখানার কাছ থেকে খরচের হিসাব নিন, আর তার কয়েকটি নিজে যাচাই করে দেখুন।",
+       "en": "Do not order equal cuts from unequal plants without looking at the cost of the last ton. Ask each plant for its own cost figures, and check a few of them."
+      },
+      {
+       "bn": "সবচেয়ে সস্তা পরিকল্পনা আর খরচের ন্যায্য ভাগ, দুটি ঠিক করুন দুই ধাপে।",
+       "en": "Settle the cheapest plan and the fair sharing of cost as two separate steps."
+      },
+      {
+       "bn": "আগে খুঁজুন জ্বালানি বাঁচানো বদল। তাতে হয়তো বাড়তি খরচই লাগবে না।",
+       "en": "Look first for changes that save fuel, since those may cost nothing."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "প্রথম ধাপ কত সস্তা হতে পারে, বাংলাদেশের ইটভাটা তার উদাহরণ। ২৭৬টি ভাটার এক পরীক্ষায় মালিকদের ইট সাজানো ও জ্বালানি দেওয়ার ভালো উপায় শেখানো হয়। সহায়তা পাওয়া ভাটার ৬৫ শতাংশ কাজের ধরন বদলায়, জ্বালানির ব্যবহার কমে ১০.৫ শতাংশ। নতুন যন্ত্র লাগেনি।",
+       "en": "Brick kilns in Bangladesh show how cheap the first steps can be. A trial in 276 kilns taught owners better ways of stacking bricks and feeding fuel. Of the kilns offered help, 65 per cent changed their practice, and energy use fell by 10.5 per cent. No new equipment was needed."
+      },
+      {
+       "bn": "আমার মতে এই ভাটাগুলো সীমান্তের ভেতরে ছিল, তাই মুনাফা ও বাতাস দুটিই একসঙ্গে ভালো হতে পেরেছে। নীতির প্রথম কাজ প্রশিক্ষণ আর জ্বালানি সাশ্রয়ের পরামর্শ দিয়ে এমন লাভ তুলে আনা। খরুচে আদেশ আসুক তার পরে, আর যাক সেই কারখানায়, যেখানে আরেক টন কমানো তখনো সস্তা।",
+       "en": "In my view these kilns were working inside the frontier, so both profit and air could improve together. Policy should collect such gains first through training and fuel-saving advice. Costly orders should come after that, and should go to the plants where a further ton is still cheap to cut."
+      }
+     ],
+     "src": {
+      "t": "Brooks, N. and others (2025), brick kiln trial in Bangladesh, summary by Stanford University",
+      "u": "https://fsi.stanford.edu/node/37827"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Brooks, N. and others (2025) Reducing emissions and air pollution from informal brick kilns: Evidence from Bangladesh, Science 388 (6747).",
+       "en": "Brooks, N. and others (2025) Reducing emissions and air pollution from informal brick kilns: Evidence from Bangladesh, Science 388 (6747)."
+      },
+      {
+       "bn": "Greenstone, M. and others (2025) Can Pollution Markets Work in Developing Countries? Experimental Evidence from India, The Quarterly Journal of Economics.",
+       "en": "Greenstone, M. and others (2025) Can Pollution Markets Work in Developing Countries? Experimental Evidence from India, The Quarterly Journal of Economics."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্যারেটো সীমান্ত",
+      "en": "Pareto frontier"
+     },
+     "meaning": {
+      "bn": "যেসব অবস্থায় একজনের ক্ষতি ছাড়া আরেকজনের লাভ হয় না।",
+      "en": "All outcomes where nobody can gain unless another loses."
+     }
+    },
+    {
+     "term": {
+      "bn": "সমপ্রান্তিক নীতি",
+      "en": "Equimarginal principle"
+     },
+     "meaning": {
+      "bn": "শেষ এককের খরচ সবখানে সমান হলে মোট খরচ সবচেয়ে কম।",
+      "en": "Costs are lowest when the last unit costs the same everywhere."
+     }
+    },
+    {
+     "term": {
+      "bn": "উদ্বৃত্ত",
+      "en": "Surplus"
+     },
+     "meaning": {
+      "bn": "দামের বাইরে ক্রেতা বা বিক্রেতার বাড়তি লাভ।",
+      "en": "Value to a buyer or seller beyond the price."
+     }
+    },
+    {
+     "term": {
+      "bn": "কল্যাণ উপপাদ্য",
+      "en": "Welfare theorems"
+     },
+     "meaning": {
+      "bn": "প্রতিযোগিতার বাজার ও দক্ষতার সম্পর্ক নিয়ে দুটি ফল।",
+      "en": "Two results that link competitive markets and efficiency."
+     }
+    }
+   ],
+   "related": [
+    "t-pt",
+    "t-ppf",
+    "x-welfare",
+    "x-env"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 4, pp. 69–88. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "market-failure-and-open-access",
+   "type": "topic",
+   "title": {
+    "bn": "বাজারের ব্যর্থতা: উন্মুক্ত সম্পদ, বহিঃপ্রভাব ও গণদ্রব্য",
+    "en": "Market failure: open access, externalities and public goods"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "89–113",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "পরিবেশের ক্ষেত্রে বাজার ব্যর্থ হয় চেনা কয়েকটি পথে। প্রথমটি উন্মুক্ত প্রবেশ (open access)। মাছ ধরতে কারও বাধা না থাকলে প্রতিটি নৌকা গোনে নিজের মাছ, অন্যের ভাগ থেকে কতটা নিল তা গোনে না। মুনাফা ফুরিয়ে না যাওয়া পর্যন্ত নৌকা আসতেই থাকে (পৃ. ৮৯–৯১)। সাগর ছিল সমৃদ্ধ, অথচ সেই সমৃদ্ধি থেকে শেষে কারও আয় থাকে না।",
+       "en": "Markets fail for the environment in a few regular ways. The first is open access. When anyone may fish, each boat counts its own catch and ignores the fish it takes from others. Boats keep coming until the profit is gone (pp. 89–91). The sea was rich, yet nobody ends up earning from that richness."
+      },
+      {
+       "bn": "দ্বিতীয়টি বহিঃপ্রভাব (externality), অর্থাৎ অন্যের ওপর এমন প্রভাব, যা কাজটি যিনি করছেন তাঁকে ভাবতে হয় না (পৃ. ৯২)। চেনা উদাহরণ ধোঁয়া। তৃতীয়টি গণদ্রব্য (public good), যেমন বন্যার সতর্কবার্তা বা স্থিতিশীল জলবায়ু। কাউকে বাদ দেওয়া যায় না, আর একজন ব্যবহার করলে অন্যের জন্য কমেও না।",
+       "en": "The second is the externality (an effect on others that the person causing it does not have to weigh) (p. 92). Smoke is the standard case. The third is the public good, such as flood warnings or a stable climate. Nobody can be kept out, and one person's use leaves no less for the next."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "দুটি বৈশিষ্ট্য দিয়ে পণ্য ভাগ করা যায়। বর্জনযোগ্যতা (excludability) দেখে, কাউকে বাইরে রাখা যায় কি না। প্রতিদ্বন্দ্বিতা (rivalry) দেখে, একজনের ব্যবহারে বাকিটা কমে কি না (পৃ. ৯৫–১০০)। শার্টে দুটিই আছে। বেতার সম্প্রচারে একটিও নেই। মাছের ক্ষেত্রে একজন ধরলে অন্যের কমে, অথচ ঘিরে রাখা কঠিন। সে কারণেই অতিব্যবহার হয়।",
+       "en": "Two features sort goods into types. Excludability asks whether people can be kept out. Rivalry asks whether one person's use reduces what is left (pp. 95–100). A shirt has both. A public broadcast has neither. A fishery is rival but hard to close, and that is why it is overused."
+      },
+      {
+       "bn": "গণদ্রব্য কতটা থাকা উচিত? একই একক সবাই ভোগ করেন, তাই তাঁদের মূল্যগুলো যোগ হয়। স্যামুয়েলসনের নিয়ম (Samuelson rule) বলে, সবার প্রান্তিক মূল্য দেওয়ার ইচ্ছার যোগফল প্রান্তিক খরচের সমান হওয়া পর্যন্ত জোগান দিন (পৃ. ১০১)। ব্যক্তিগত পণ্যে যোগ হয় পরিমাণ, গণদ্রব্যে যোগ হয় মূল্য।",
+       "en": "How much of a public good should there be? Everyone enjoys the same unit, so their values are added together. The Samuelson rule says to keep supplying it until the sum of everyone's marginal willingness to pay equals the marginal cost (p. 101). For a private good the quantities are added; for a public good the values are."
+      },
+      {
+       "bn": "কাগজে-কলমে সমাধান হলো ব্যক্তিভেদে দাম। প্রত্যেকে নিজের মূল্যটুকু দেবেন, যাকে বলে লিন্ডাল দাম (Lindahl price)। কিন্তু মানুষের কারণ আছে মূল্য কমিয়ে বলে অন্যকে দিয়ে খরচ করানোর। এটিই বিনা ভাড়ায় চড়া (free riding) (পৃ. ১০৮–১০৯)। বাঁধের টাকা তাই সাধারণত আসে কর থেকে, চাঁদার বাক্স থেকে নয়।",
+       "en": "Personal prices would solve the problem on paper. Each person would pay his or her own value, a Lindahl price. But people have a reason to understate that value and let others pay, which is free riding (pp. 108–109). That is why taxes, and not collection boxes, usually pay for dykes."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি বিলে ৫টি নৌকায় দিনে মোট ১০,০০০ টাকার মাছ ওঠে, ১০টি নৌকায় ১২,০০০ টাকার, ১২টি নৌকাতেও ১২,০০০ টাকার। প্রতিটি নৌকা চালাতে দিনে লাগে ১,০০০ টাকা।",
+       "en": "The figures are made up. A lake gives a total daily catch worth Tk 10,000 with 5 boats, 12,000 with 10 boats and 12,000 with 12. Each boat costs Tk 1,000 a day to run."
+      },
+      {
+       "bn": "৫টি নৌকায় মুনাফা ৫,০০০ টাকা। ১০টিতে ২,০০০। ১২টিতে শূন্য, আর তখনই নতুন নৌকা আসা থামে। শেষ নৌকাগুলো মোট মাছে কিছুই যোগ করেনি। গ্রাম যদি সংখ্যা ৫-এ বেঁধে দেয় আর আয় ভাগ করে নেয়, তাহলে ডাঙায় থাকা মানুষসহ সবার লাভ। কঠিন কাজ হলো ষষ্ঠ নৌকাটিকে ঠেকানো। বাস্তবে গ্রামের লাগবে নৌকার একটি তালিকা, পানিতে পাহারা, আর এমন একটি শাস্তি যা প্রতিবেশীরাও ন্যায্য বলে মানেন। এসব ছাড়া সীমা শুধু কথার কথা।",
+       "en": "With 5 boats the profit is 5,000. With 10 it is 2,000. With 12 it is zero, and only then do newcomers stop. The last boats added nothing to the catch. If the village limits the number to 5 and shares the income, everyone gains, including those who stay ashore. The hard part is keeping the sixth boat out. In practice the village needs a list of boats, a watch on the water and a penalty that neighbours accept. Without these the limit is only talk."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সরকার বা ব্যক্তিমালিককে কি আসতেই হবে? অস্ট্রম দেখেছেন, ব্যবহারকারীরা নিজেরাই সাধারণ সম্পত্তি অনেক সময় চমকে দেওয়ার মতো ভালো সামলান। নিয়ম বানানো ও মানানোয় তাঁদের অংশ নেওয়া জরুরি বলেই মনে হয় (নোবেল পুরস্কার, ২০০৯)। তাই উন্মুক্ত প্রবেশ আর সাধারণ সম্পত্তি এক নয়। প্রথমটিতে নিয়ম নেই, দ্বিতীয়টিতে আছে স্থানীয় নিয়ম।",
+       "en": "Must the state or a private owner step in? Ostrom found that common property is often surprisingly well managed by the users themselves, and that their part in making and enforcing the rules appears to be essential (Nobel Prize, 2009). Open access and common property are therefore not the same. The first has no rules, and the second has local ones."
+      },
+      {
+       "bn": "সাগরের অবস্থা নিয়েও মতভেদ আছে। ২০০৬ সালের একটি গবেষণা সতর্ক করেছিল, শতাব্দীর মাঝামাঝি সব মৎস্যক্ষেত্র ধসে পড়তে পারে। ২০০৮ সালের আরেকটি দেখায়, যেখানে ধরার ভাগ বেঁধে দেওয়া আছে, সেখানে অবস্থা অনেক ভালো (পৃ. ৯৭)। নিয়ম দিয়ে গতিপথ বদলানো যায় কি না, বিতর্কের একটি অংশ ছিল সেটিই।",
+       "en": "The state of the sea is also disputed. One study in 2006 warned of the collapse of all fisheries by mid-century. Another in 2008 found that fisheries with catch shares did much better (p. 97). The dispute was partly about whether rules can still change the trend."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আগে ব্যর্থতার ধরন চিনুন। উন্মুক্ত সম্পদে লাগে প্রবেশের সীমা, গণদ্রব্যে লাগে অর্থ।",
+       "en": "Name the failure first. Open access needs a limit on entry, and a public good needs funding."
+      },
+      {
+       "bn": "নিয়মে স্থানীয় ব্যবহারকারীর সত্যিকার ভূমিকা রাখুন। তখন তাঁরা মানাতেও সাহায্য করবেন।",
+       "en": "Give local users a real part in the rules, so that they also help to enforce them."
+      },
+      {
+       "bn": "যা থেকে কাউকে বাদ দেওয়া যায় না, তার জন্য চাঁদার ওপর ভরসা করবেন না।",
+       "en": "Do not rely on donations for things that nobody can be kept out of."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "ইলিশ হাজার হাজার নৌকার ভাগের সম্পদ। ডিম ছাড়ার সুযোগ দিতে ২০২৫ সালে ৪ থেকে ২৫ অক্টোবর, মোট ২২ দিন ইলিশ ধরা ও বেচা নিষিদ্ধ ছিল। ৬,২০,১৪০টি জেলে পরিবারের প্রতিটিকে ২৫ কেজি চাল দেওয়ার কথা ছিল।",
+       "en": "Hilsa is a resource that thousands of boats share. In 2025 the government banned catching and selling it for 22 days, from 4 to 25 October, so that the fish could spawn. It promised 25 kg of rice to each of 620,140 fishing households."
+      },
+      {
+       "bn": "এই চালকে আমি দেখি একটি জনসেবার মজুরি হিসেবে। যাঁরা মাছ ধরা থামান, তাঁরা সবার জন্য বেশি মাছ রেখে যান। দুর্বলতা হলো, কতটা আয় হারাল তার সঙ্গে সহায়তা বাড়ে না। মহাজনের কাছে দেনা থাকলে পরিবারটি রাতে নদীতে নামতেও পারে। নিষেধাজ্ঞার আগেই নগদ টাকা দেওয়া আর নদী পাহারায় জেলেদের সংগঠনকে রাখা, দুটিই এই অধ্যায় ও অস্ট্রমের কথার সঙ্গে মেলে।",
+       "en": "I see the rice as a payment for a public service: those who stop fishing leave more fish for everyone. The weak point is that the payment does not grow with the income lost. A family with debts to a boat owner may still go out at night. Paying in cash before the ban starts, and asking fishers' groups to help watch the river, would fit both this chapter and Ostrom."
+      }
+     ],
+     "src": {
+      "t": "UNB, hilsa catching and sales banned for 22 days, 29 September 2025",
+      "u": "https://unb.com.bd/category/Bangladesh/hilsa-catching-sales-banned-for-22-days-from-oct-4/169456"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Nobel Prize (2009) The Prize in Economic Sciences 2009, popular information on Elinor Ostrom.",
+       "en": "Nobel Prize (2009) The Prize in Economic Sciences 2009, popular information on Elinor Ostrom."
+      },
+      {
+       "bn": "Nobel Prize (1991) The Prize in Economic Sciences 1991, press release on Ronald Coase.",
+       "en": "Nobel Prize (1991) The Prize in Economic Sciences 1991, press release on Ronald Coase."
+      },
+      {
+       "bn": "United News of Bangladesh (2025) Hilsa catching, sales banned for 22 days from Oct 4, 29 September.",
+       "en": "United News of Bangladesh (2025) Hilsa catching, sales banned for 22 days from Oct 4, 29 September."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "উন্মুক্ত প্রবেশ",
+      "en": "Open access"
+     },
+     "meaning": {
+      "bn": "যে সম্পদ যে কেউ বিনা বাধায় ব্যবহার করতে পারে।",
+      "en": "A resource that anyone may use without limit."
+     }
+    },
+    {
+     "term": {
+      "bn": "বহিঃপ্রভাব",
+      "en": "Externality"
+     },
+     "meaning": {
+      "bn": "অন্যের ওপর এমন প্রভাব, যার হিসাব কর্তাকে রাখতে হয় না।",
+      "en": "An effect on others that the person causing it need not weigh."
+     }
+    },
+    {
+     "term": {
+      "bn": "গণদ্রব্য",
+      "en": "Public good"
+     },
+     "meaning": {
+      "bn": "সবাই মিলে ভোগ করে, কাউকে বাদ দেওয়া যায় না।",
+      "en": "Shared by all; nobody can be kept out."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিনা ভাড়ায় চড়া",
+      "en": "Free riding"
+     },
+     "meaning": {
+      "bn": "অন্যকে খরচ করতে দিয়ে নিজে সুবিধা নেওয়া।",
+      "en": "Enjoying a benefit while leaving others to pay."
+     }
+    }
+   ],
+   "related": [
+    "t-ext",
+    "x-public",
+    "x-resource",
+    "x-inst"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 5, pp. 89–113. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "benefit-cost-analysis",
+   "type": "topic",
+   "title": {
+    "bn": "লাভ-খরচ বিশ্লেষণ ও সময়ের দাম",
+    "en": "Benefit–cost analysis and the price of time"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "114–132",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "দূষণ কমানোর কর্মসূচিতে যে টাকা লাগে, তা দিয়ে স্কুলও হতে পারত। লাভ-খরচ বিশ্লেষণ (benefit–cost analysis) জানতে চায়, কর্মসূচি যা নেয় তার চেয়ে বেশি ফেরত দেয় কি না। কোলস্টাডের কাছে এটি সিদ্ধান্তের একটি উপাদান, নিজে সিদ্ধান্ত নয় (পৃ. ১১৪–১১৫)। আইন, ন্যায্যতা ও রাজনীতিরও সেখানে জায়গা আছে।",
+       "en": "A clean-up programme takes money that could build schools. Benefit–cost analysis asks whether the programme gives back more than it takes. Kolstad treats it as one input to a decision, and not as the decision itself (pp. 114–115). Law, fairness and politics also have a place at the table."
+      },
+      {
+       "bn": "নিয়ন্ত্রণের দক্ষ মাত্রা সেখানে, যেখানে শেষ এককটি পরিষ্কার করার খরচ তাতে ঠেকানো ক্ষতির সমান। বইয়ের বাল্টিমোরের উদাহরণে ধূলিকণার সবচেয়ে ভালো লক্ষ্য দাঁড়ায় ৮৭ মাইক্রোগ্রাম, বছরে নিট লাভ প্রায় ৪৫ মিলিয়ন ডলার (পৃ. ১১৭–১১৮)। আরও কড়া লক্ষ্যে লাভের চেয়ে খরচ বেশি হতো।",
+       "en": "The efficient level of control is where the last unit of cleaning costs as much as the harm it prevents. In the book's Baltimore case, the best target for dust came out at 87 micrograms, with a net gain of about $45 million a year (pp. 117–118). A stricter target would have cost more than it gave."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "খরচ সাধারণত এখন, লাভ পরে। তাই পরের টাকাকে বাট্টা (discount) করে আজকের মূল্যে আনতে হয়। কোন হার নেওয়া হলো, তাতে বড় ফারাক হয়। একশ বছর পরের এক ডলার ১ শতাংশ হারে আজ প্রায় ৩৬ সেন্ট, আর ৫ শতাংশ হারে ১ সেন্টেরও কম (পৃ. ১২০)।",
+       "en": "Costs often come now and benefits later, so later sums must be discounted (converted to today's value). The choice of rate is powerful. One dollar a hundred years from now is worth about 36 cents today at 1 per cent, and less than 1 cent at 5 per cent (p. 120)."
+      },
+      {
+       "bn": "হারটি আসে কোথা থেকে? র‍্যামজির সূত্র (Ramsey formula) দুটি জিনিস যোগ করে। একটি নিছক অধৈর্য। অন্যটি আয়ের বৃদ্ধি, যাকে গুণ করা হয় মানুষ ধনী হলে বাড়তি টাকার কদর কত দ্রুত কমে তা দিয়ে। স্টার্নের বাছাইয়ে হার দাঁড়ায় ১.৪ শতাংশ, নর্ডহাউসের বাছাইয়ে ৫.৫ শতাংশ (পৃ. ১২১–১২২)। প্রথম হারে মডেল ২০১৫ সালে ৫৩ শতাংশ নিঃসরণ কমাতে বলে, দ্বিতীয় হারে ১৫ শতাংশ (পৃ. ১২২)।",
+       "en": "Where does a rate come from? Ramsey's formula adds two things: pure impatience, and the growth of income multiplied by how fast an extra taka loses value as people grow richer. Stern's choices gave 1.4 per cent and Nordhaus's gave 5.5 per cent (pp. 121–122). With the first, the model asked for a 53 per cent cut in emissions in 2015. With the second it asked for 15 per cent (p. 122)."
+      },
+      {
+       "bn": "তিনটি সঙ্গী পদ্ধতি এই বিশ্লেষণকে পূর্ণ করে। ভারবহন বিশ্লেষণ (incidence analysis) দেখে কার লাভ আর কার খরচ (পৃ. ১২৩–১২৫)। ব্যয়-কার্যকারিতা বিশ্লেষণ (cost-effectiveness analysis) লক্ষ্যটি ধরে নিয়ে সেখানে যাওয়ার সবচেয়ে সস্তা পথ খোঁজে (পৃ. ১২৬–১২৭)। বহুমানদণ্ড বিশ্লেষণ (multicriteria analysis) বিকল্পগুলোকে নানা মাপে নম্বর দেয়, তবে কোন মাপের ওজন কত, সে তর্ক থেকেই যায় (পৃ. ১২৭–১২৮)।",
+       "en": "Three companions complete the method. Incidence analysis asks who gains and who pays (pp. 123–125). Cost-effectiveness analysis takes the goal as given and looks for the cheapest way to reach it (pp. 126–127). Multicriteria analysis scores options on several scales, though the weights are always open to argument (pp. 127–128)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি খাল পরিষ্কার করতে এখন লাগে ১০ কোটি টাকা। পরের পাঁচ বছরের প্রতিটির শেষে লাভ আসে ৩ কোটি টাকা, বাট্টা ছাড়া মোট ১৫ কোটি।",
+       "en": "The figures are made up. Cleaning a canal costs Tk 100 million now. It brings benefits of Tk 30 million at the end of each of the next five years, or 150 million without discounting."
+      },
+      {
+       "bn": "১০ শতাংশ হারে লাভের আজকের মূল্য ১১.৩৭ কোটি টাকা, অর্থাৎ প্রকল্পে নিট লাভ ১.৩৭ কোটি। ২০ শতাংশ হারে মূল্য ৮.৯৭ কোটি, নিট ক্ষতি ১.০৩ কোটি। খাল একই আছে, বদলেছে শুধু আমাদের অধৈর্য। এবার ধরুন খরচ পড়ল ব্যবসায়ীদের ওপর, আর লাভ গেল উজানের পরিবারে। মোট অঙ্কে তা বোঝা যায় না। তাই কার কত, তার আলাদা তালিকা লাগে।",
+       "en": "At 10 per cent the benefits are worth 113.7 million today, so the project gains 13.7 million. At 20 per cent they are worth 89.7 million, and the project loses 10.3 million. The canal has not changed. Only our impatience has. Now suppose the cost falls on traders and the gain goes to families upstream. The total says nothing about that, which is why incidence needs its own table."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সব বছরের জন্য কি একই হার চলবে? অ্যারো ও অন্যান্যরা (২০১৩) বলেন, সময়ের সঙ্গে কমতে থাকা হারের পক্ষে জোরালো যুক্তি আছে। আসল হার ১ বা ৭ শতাংশ হওয়ার সম্ভাবনা সমান হলে একশ বছর পরের ১,০০০ ডলারের আজকের গড় মূল্য ১৮৪.৪০ ডলার। মাঝের ৪ শতাংশ হারে তা মাত্র ১৮.৩২ ডলার। হার অজানা হলে দূর ভবিষ্যতের গুরুত্ব বাড়ে। তাঁরা জানান, ফ্রান্স ও যুক্তরাজ্যে কমতে থাকা হার চালু আছে।",
+       "en": "Should one rate be used for all years? Arrow and others (2013) say there are strong reasons for a rate that falls with time. If the true rate may be 1 or 7 per cent with equal chance, $1,000 in a hundred years is worth $184.40 on average today. At the middle rate of 4 per cent it is worth only $18.32. Not knowing the rate raises the weight of the far future. They note that France and the United Kingdom already use falling rates."
+      },
+      {
+       "bn": "অন্য বিতর্ক দামহীন জিনিস নিয়ে, যেমন একটি জীবন বা একটি প্রজাতি। বাদ দিলে সেগুলোর দাম ধরা হয় শূন্য। ঢোকালে আসে মিথ্যা নির্ভুলতার ঝুঁকি। ভালো প্রতিবেদন একটি সীমা দেয়, আর যা মাপা গেল না তা লিখে জানায়। তখন পাঠক নিজেই বুঝতে পারেন মোট অঙ্কে কী কী বাদ পড়েছে।",
+       "en": "The other dispute is over things without a price, such as a life or a species. Leaving them out counts them as zero. Putting them in invites false precision. A sensible report gives a range, and lists in words what could not be valued. The reader can then judge what the total has left out."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "অন্তত দুটি বাট্টার হারে নিট লাভ দেখান।",
+       "en": "Report the net benefit at two or more discount rates."
+      },
+      {
+       "bn": "প্রতিটি মূল্যায়নে কে খরচ দেন আর কে লাভ পান, তার তালিকা রাখুন।",
+       "en": "Add a table of who pays and who gains to every appraisal."
+      },
+      {
+       "bn": "লক্ষ্য আইনে ঠিক করা থাকলে সেখানে পৌঁছানোর খরচ তুলনা করুন, লক্ষ্য নিয়ে নতুন তর্ক নয়।",
+       "en": "When the goal is fixed by law, compare the costs of reaching it, and do not reopen the goal."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "পরিকল্পনা কমিশনের প্রকল্প মূল্যায়ন ছকে পরিবেশ ও জলবায়ু পরিবর্তনের ওপর প্রভাব বিশ্লেষণ করতে হয়। এমন বিশ্লেষণে কী ধরা পড়তে পারে, তা দেখা যায় দক্ষতার পাতায় বলা ইটভাটার পরীক্ষায়। শুধু কার্বন ডাই-অক্সাইড কমার হিসাব ধরেই সেখানে সামাজিক লাভ ছিল খরচের ৬৫ গুণ।",
+       "en": "The Planning Commission's assessment format for new projects requires an analysis of effects on the environment and climate change. The brick kiln trial described on the efficiency page shows what such an analysis can reveal: its social benefits outweighed its costs by 65 to 1, counting only the cuts in carbon dioxide."
+      },
+      {
+       "bn": "ছকটিতে আমি দুটি জিনিস যোগ করতাম। প্রথমত, বাঁধের মতো পঞ্চাশ বছরের বেশি টেকা কাজে কম হারে ফল কী দাঁড়ায়, তার একটি লাইন। দ্বিতীয়ত, যেসব প্রভাবের দাম ধরা হয়নি তার সোজা তালিকা। দুটিতে ঘণ্টাখানেক লাগবে, অথচ পরে অনুমোদনের পক্ষে দাঁড়ানো সহজ হবে।",
+       "en": "I would add two things to the form. The first is a sensitivity line that repeats the result at a lower rate for works that last beyond fifty years, such as embankments. The second is a plain list of effects that were not valued. Both would take an hour, and both would make the approval easier to defend later."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Planning Commission, Ministry Assessment Format, 2018",
+      "u": "https://plandiv.portal.gov.bd//sites/default/files/files/plandiv.portal.gov.bd/publications/1a74a015_8483_46bc_93ff_0f479f2d6152/MAF.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350.",
+       "en": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350."
+      },
+      {
+       "bn": "Brooks, N. and others (2025) Reducing emissions and air pollution from informal brick kilns: Evidence from Bangladesh, Science 388 (6747).",
+       "en": "Brooks, N. and others (2025) Reducing emissions and air pollution from informal brick kilns: Evidence from Bangladesh, Science 388 (6747)."
+      },
+      {
+       "bn": "Bangladesh Planning Commission, Programming Division (2018) Ministry Assessment Format.",
+       "en": "Bangladesh Planning Commission, Programming Division (2018) Ministry Assessment Format."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নিট লাভ",
+      "en": "Net benefit"
+     },
+     "meaning": {
+      "bn": "মোট লাভ থেকে মোট খরচ বাদ দিলে যা থাকে।",
+      "en": "Total benefits minus total costs."
+     }
+    },
+    {
+     "term": {
+      "bn": "বাট্টার হার",
+      "en": "Discount rate"
+     },
+     "meaning": {
+      "bn": "প্রতি বছর পরের টাকার গুরুত্ব যে হারে কমে।",
+      "en": "The yearly rate at which later sums lose weight."
+     }
+    },
+    {
+     "term": {
+      "bn": "ভারবহন",
+      "en": "Incidence"
+     },
+     "meaning": {
+      "bn": "শেষ পর্যন্ত কার ঘাড়ে খরচ বা কার হাতে লাভ।",
+      "en": "Who finally bears a cost or enjoys a gain."
+     }
+    },
+    {
+     "term": {
+      "bn": "ব্যয়-কার্যকারিতা",
+      "en": "Cost-effectiveness"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট লক্ষ্যে সবচেয়ে কম খরচে পৌঁছানো।",
+      "en": "Reaching a fixed goal at the lowest cost."
+     }
+    }
+   ],
+   "related": [
+    "x-cba",
+    "x-climate",
+    "x-public",
+    "x-env"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 6, pp. 114–132. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "demand-and-hedonic-prices",
+   "type": "topic",
+   "title": {
+    "bn": "পরিচ্ছন্ন পরিবেশের চাহিদা ও বাড়ির দামে তার ছাপ",
+    "en": "Demand for a clean environment and what house prices reveal"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "133–177",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "পরিষ্কার বাতাস কেউ বস্তায় বেচে না। তাই এর কোনো দাম নেই, বিক্রির হিসাব থেকে চাহিদারেখাও আঁকা যায় না (পৃ. ১৩৪–১৩৫)। অথচ মানুষ এর মূল্য দেয়, আর ভালো নীতির জন্য জানতে হয় কতটা। এই দুই অধ্যায় উত্তর খোঁজে অন্য বাজারে মানুষের বাছাইয়ে।",
+       "en": "Nobody sells clean air by the bag, so there is no price to read and no demand curve to draw from sales (pp. 134–135). Yet people do value it, and a good policy needs to know how much. These two chapters look for the answer in choices that people make in other markets."
+      },
+      {
+       "bn": "এই মূল্যের কয়েকটি ভাগ আছে। ব্যবহারমূল্য (use value) আসে মাছ ধরা, গোসল বা শ্বাস নেওয়া থেকে। অব্যবহারমূল্য (nonuse value) আসে একটি বন আছে, সন্তানদের জন্যও থাকবে, এটুকু জানা থেকে (পৃ. ১৩৯–১৪০)। পদ্ধতিও দুই পরিবারের। প্রকাশিত পছন্দ (revealed preference) দেখে মানুষ কী করে। ব্যক্ত পছন্দ (stated preference) সরাসরি জিজ্ঞাসা করে (পৃ. ১৪০–১৪১)।",
+       "en": "The value has parts. Use value comes from fishing, bathing or breathing. Nonuse value comes from knowing that a forest exists or will be left for children (pp. 139–140). Methods fall into two families. Revealed preference reads what people do. Stated preference asks them (pp. 140–141)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "হেডোনিক পদ্ধতি (hedonic method) কাজ করে বাড়ি নিয়ে। একটি ফ্ল্যাট আসলে অনেক কিছুর প্যাকেট: ঘর, তলা, কর্মস্থলের দূরত্ব, বাইরের বাতাস। শুধু বাতাস ছাড়া দুটি ফ্ল্যাটের সব এক হলে ভাড়ার ফারাকটাই ভালো বাতাসের দাম। অনেক ফ্ল্যাটের তথ্য থাকলে নির্ভরণ বিশ্লেষণ (regression) অংশগুলো আলাদা করে। বইয়ে শিকাগোর একটি গবেষণায় প্রতি মাইক্রোগ্রাম ধূলিকণার দাম এসেছে প্রায় ৩০০ ডলার (পৃ. ১৭০–১৭১)।",
+       "en": "The hedonic method uses houses. A flat is a bundle: rooms, floor, distance to work and the air outside. If two flats are alike in all but the air, the gap in rent is what the market pays for better air. With many flats, regression separates the parts. The book reports a study of Chicago with a value of about $300 per microgram of dust (pp. 170–171)."
+      },
+      {
+       "bn": "মজুরিতেও একই রকম সংকেত থাকে। মৃত্যুর ঝুঁকি ১০,০০০-এ ১ বাড়লে শ্রমিকেরা যদি বছরে ৬০০ ডলার বেশি চান, তবে এমন ১০,০০০ জন মিলে একটি প্রত্যাশিত মৃত্যুর জন্য পান ৬০ লাখ ডলার। এটিই পরিসংখ্যানগত জীবনের মূল্য (value of a statistical life) (পৃ. ১৭১–১৭৩)। এটি ছোট ঝুঁকির দাম, চেনা কোনো মানুষের দাম নয়।",
+       "en": "Wages carry the same kind of signal. If workers ask for $600 more a year to accept an extra risk of death of 1 in 10,000, then 10,000 such workers together receive $6 million for one expected death. That is the value of a statistical life (pp. 171–173). It is a price for small risks, and never the price of a known person."
+      },
+      {
+       "bn": "পদ্ধতিটির সঙ্গে দুটি সতর্কতা যায়। ভাড়ার ফারাক হলো প্রান্তের দাম, পুরো চাহিদারেখা নয়। তাই শুধু এটি দিয়ে বড় পরিবর্তনের মূল্য ধরা যায় না (পৃ. ১৬৮–১৬৯)। আবার পরিবারগুলো নিজেরাই বাছাই হয়ে যায়। পরিষ্কার বাতাস যাঁদের কাছে বেশি জরুরি, তাঁরা সেদিকেই সরে যান (পৃ. ১৬১–১৬৪)।",
+       "en": "Two warnings go with the method. The gap in rent is a price at the margin. It is not a full demand curve, so it cannot value a large change by itself (pp. 168–169). And families sort themselves: those who care most about clean air move towards it (pp. 161–164)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। ময়লার ভাগাড়ের পাশের রাস্তায় ফ্ল্যাটের ভাড়া মাসে ১২,৫০০ টাকা। ১ কিলোমিটার দূরের রাস্তায় ১৪,০০০ টাকা। দ্বিতীয় দলের ফ্ল্যাট ১০০ বর্গফুট বড়, আর এলাকার ভাড়া থেকে দেখা যায় প্রতি বর্গফুটে ৫ টাকা যোগ হয়।",
+       "en": "The figures are made up. Flats on a street beside a waste dump rent for Tk 12,500 a month. Flats on a street 1 km away rent for Tk 14,000. The second group is larger by 100 square feet, and local rents show that each square foot adds Tk 5."
+      },
+      {
+       "bn": "কাঁচা ফারাক ১,৫০০ টাকা। আকারের জন্য ৫০০, তাই ভাগাড়ের জন্য মাসে ১,০০০ টাকা। ভাগাড়ের পাশে ৩০০টি ফ্ল্যাট থাকলে বছরে ক্ষতি ৩৬ লাখ টাকা। এটি সর্বনিম্ন হিসাব। এতে ক্রেতা ও স্কুলের শিশুদের কথা নেই। স্বাস্থ্যঝুঁকির কথা যে ভাড়াটেরা জানেন না, তাঁদের কথাও নেই। আসল ক্ষতি তাই সম্ভবত এই অঙ্কের চেয়ে বেশ কিছুটা বড়।",
+       "en": "The raw gap is Tk 1,500. Size explains 500, so the dump explains 1,000 a month. With 300 flats beside the dump, the loss is Tk 3.6 million a year. That is a lower limit. It leaves out shoppers, schoolchildren, and tenants who do not know about the health risk. The true loss is probably larger."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "নোংরা বাতাসে কি দাম কমে, নাকি নোংরা জায়গাগুলো অন্য দিক থেকেও আলাদা? চে ও গ্রিনস্টোন (২০০৫) যুক্তরাষ্ট্রের নির্মল বায়ু আইন ব্যবহার করে এর জবাব খুঁজেছেন। যেসব কাউন্টিকে বাতাস পরিষ্কার করতে বাধ্য করা হয়েছিল, সেখানে দাম বেশি বেড়েছে। ধূলিকণা ১ শতাংশ কমলে বাড়ির দাম ০.২০ থেকে ০.৩৫ শতাংশ বেড়েছে। সাধারণ তুলনায় এই সম্পর্ক চোখ এড়িয়ে যেতে পারে।",
+       "en": "Does dirty air lower the price, or do dirty places differ in other ways too? Chay and Greenstone (2005) used the American Clean Air Act to deal with this. Prices rose more in counties that were forced to clean up. They found that a 1 per cent fall in dust raised house values by 0.20 to 0.35 per cent. Simple comparisons can miss this link."
+      },
+      {
+       "bn": "আরেকটি বিতর্ক একই রকম শোনায় এমন দুটি প্রশ্ন নিয়ে। পরিষ্কার পানি পেতে কত দেবেন? আর তা হারাতে কত নেবেন? দ্বিতীয় উত্তরটি প্রায়ই অনেক বড় হয় (পৃ. ১৪৬–১৪৮)। কোনটি ব্যবহার হবে, তা নির্ভর করে অধিকারটি কার বলে ধরা হচ্ছে তার ওপর।",
+       "en": "Another dispute concerns two questions that seem the same. What would you pay to gain clean water? What would you accept to lose it? The second answer is often far higher (pp. 146–148). Which to use depends on who is thought to own the right."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ব্যয়বহুল জরিপের আগে ভাড়া ও মজুরির তথ্য দিয়ে ক্ষতির মূল্য দেখুন।",
+       "en": "Use rents and wages to value harm before paying for a costly survey."
+      },
+      {
+       "bn": "হেডোনিক হিসাবকে সর্বনিম্ন ধরুন। যে বিপদের কথা মানুষ জানে না, তার দামও ধরতে পারে না।",
+       "en": "Treat hedonic figures as a lower limit, because people cannot price a danger they do not know."
+      },
+      {
+       "bn": "এলাকাভিত্তিক দূষণের তথ্য প্রকাশ করুন। মানুষ যা দেখতে পায়, বাজার কেবল তারই দাম ধরে।",
+       "en": "Publish local pollution data. Markets can only price what people can see."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "খুলনায় পদ্ধতিটি ব্যবহার করা হয়েছে। ২০২০ সালের একটি গবেষণায় দেখা যায়, পাঁচ ধাপের মাপে জলাবদ্ধতা এক ধাপ খারাপ হলে ভাড়া কমে ৩.৭ শতাংশ। বর্জ্য ফেলার অবস্থা এক ধাপ খারাপ হলে কমে ৯.৮ শতাংশ। খোলা জায়গার ১০০ মিটার কাছে থাকলে ভাড়া বাড়ে ২ শতাংশ।",
+       "en": "The method has been tried in Khulna. A 2020 study found that rents fell by 3.7 per cent for each step of worse waterlogging on a five-point scale, and by 9.8 per cent for each step of worse waste dumping. Being 100 metres closer to open space raised rent by 2 per cent."
+      },
+      {
+       "bn": "আমার কাছে সিটি করপোরেশনের জন্য বার্তাটি বাস্তব। বর্জ্য সরানো ও নিষ্কাশন পুরো রাস্তার মূল্য বাড়ায়, আর সেই লাভের একাংশ হোল্ডিং করের মাধ্যমে ফিরতে পারে। তবে সতর্কতাও চাই। এলাকা ভালো হলে ভাড়াও বাড়তে পারে। তখন লাভ যাবে মালিকের ঘরে, যদি পরিকল্পনায় ভাড়াটের সুরক্ষা না থাকে।",
+       "en": "To me the message for city corporations is practical. Waste collection and drainage raise the value of whole streets, and part of that gain could return through holding tax. A caution is needed as well: when an area improves, tenants may face higher rents. The gain then goes to the owner, unless the plan protects those who rent."
+      }
+     ],
+     "src": {
+      "t": "Islam, M. S. and others (2020), urban housing market in Khulna, Journal of Urban Management",
+      "u": "https://doaj.org/article/71aa19e4f99548b1af75803c790e1a0e"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Chay, K. and Greenstone, M. (2005) Does air quality matter? Evidence from the housing market, Journal of Political Economy 113 (2), 376–424.",
+       "en": "Chay, K. and Greenstone, M. (2005) Does air quality matter? Evidence from the housing market, Journal of Political Economy 113 (2), 376–424."
+      },
+      {
+       "bn": "Islam, M. S., Hossain, R., Morshed, M. M. and Afrin, S. (2020) The value of environmental (dis)amenities in the urban housing market: Evidence from Khulna, Bangladesh, Journal of Urban Management 9 (2), 180–190.",
+       "en": "Islam, M. S., Hossain, R., Morshed, M. M. and Afrin, S. (2020) The value of environmental (dis)amenities in the urban housing market: Evidence from Khulna, Bangladesh, Journal of Urban Management 9 (2), 180–190."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "হেডোনিক দাম",
+      "en": "Hedonic price"
+     },
+     "meaning": {
+      "bn": "দামের যে অংশ একটি বৈশিষ্ট্যের জন্য।",
+      "en": "The part of a price that is due to one feature."
+     }
+    },
+    {
+     "term": {
+      "bn": "ব্যবহারমূল্য",
+      "en": "Use value"
+     },
+     "meaning": {
+      "bn": "কোনো জায়গা বা সম্পদ ব্যবহার করে যে মূল্য মেলে।",
+      "en": "Value from using a place or resource."
+     }
+    },
+    {
+     "term": {
+      "bn": "অব্যবহারমূল্য",
+      "en": "Nonuse value"
+     },
+     "meaning": {
+      "bn": "কোনো কিছু আছে, শুধু এটুকু জানার মূল্য।",
+      "en": "Value from knowing that something exists."
+     }
+    },
+    {
+     "term": {
+      "bn": "পরিসংখ্যানগত জীবনের মূল্য",
+      "en": "Value of a statistical life"
+     },
+     "meaning": {
+      "bn": "একটি প্রত্যাশিত মৃত্যু এড়াতে একটি দল মিলে যা দেয়।",
+      "en": "What a group pays to avoid one expected death."
+     }
+    }
+   ],
+   "related": [
+    "t-el",
+    "x-urban",
+    "x-env",
+    "x-health"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapters 7, 8, pp. 133–177. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "household-choices-and-surveys",
+   "type": "topic",
+   "title": {
+    "bn": "পরিবারের বাছাই ও জরিপ দিয়ে প্রকৃতির মূল্য মাপা",
+    "en": "Valuing nature through household choices and surveys"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "178–218",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "দূষণ থেকে বাঁচতে পরিবার টাকা খরচ করে। পানি ফোটায়, মাস্ক কেনে, ডাক্তারের কাছে যায়। আবার প্রকৃতির কাছে যেতেও খরচ করে, বাসে বা নৌকায়। দুই ধরনের খরচই একটি চিহ্ন রেখে যায়, যা থেকে মূল্য পড়া যায় (পৃ. ১৭৮–১৭৯)।",
+       "en": "Families spend money to escape pollution. They boil water, buy masks and visit a doctor. They also spend money to reach nature, by bus or boat. Both kinds of spending leave a trace that can be read as value (pp. 178–179)."
+      },
+      {
+       "bn": "কিছু মূল্য কোনো চিহ্নই রাখে না। যিনি কোনো দিন বাঘ দেখবেন না, তিনিও চাইতে পারেন বাঘ টিকে থাকুক। প্রশ্ন না করলে এই অস্তিত্বমূল্য (existence value) জানা যায় না। তাই দ্বিতীয় অধ্যায়টি জরিপ ও পরীক্ষা নিয়ে (পৃ. ১৯৯)।",
+       "en": "Some values leave no trace at all. A person who will never see a tiger may still want tigers to survive. Only a question can bring this existence value to light, and so the second of these chapters is about surveys and experiments (p. 199)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রথম পদ্ধতি আত্মরক্ষার খরচ (defensive expenditure)। বাতাস ভালো হলে পরিবারের ওষুধ কম লাগে। সেই সাশ্রয় থেকে লাভের মোটামুটি ধারণা মেলে। হিসাবটি সাধারণত কম আসে, কারণ পরিবারটি শরীরেও ভালো থাকে (পৃ. ১৮১–১৮২)। ভারতের কানপুরের এক গবেষণায় পরিষ্কার বাতাসের বার্ষিক লাভ ধরা হয়েছে ১১২.৫ মিলিয়ন রুপি (পৃ. ১৮৬–১৮৭)।",
+       "en": "Defensive spending is the first method. If air improves, a family buys less medicine, and the saving is a rough guide to the gain. It is usually too low, because the family also feels better (pp. 181–182). In Kanpur, India, one study put the yearly gain from cleaner air at Rs 112.5 million (pp. 186–187)."
+      },
+      {
+       "bn": "দ্বিতীয়টি ভ্রমণব্যয় পদ্ধতি (travel cost method)। ১৯৪৭ সালে জাতীয় উদ্যানের জন্য এর প্রস্তাব দেন হোটেলিং (পৃ. ১৮৭–১৮৮, ১৯৭)। একবার যাওয়ার আসল দাম হলো ভাড়া, প্রবেশমূল্য আর পথে কাটানো সময়ের মূল্য (পৃ. ১৮৯)। যাঁরা দূরে থাকেন, তাঁদের দাম বেশি, আসাও কম। এভাবেই চাহিদারেখা পাওয়া যায়। পথের সময়ের মূল্য সাধারণত ধরা হয় মজুরির ২০ থেকে ৫০ শতাংশ (পৃ. ১৯৪)।",
+       "en": "The travel cost method is the second. Hotelling suggested it in 1947 for national parks (pp. 187–188, 197). The real price of a visit is the fare, plus the entry fee, plus the value of time on the road (p. 189). Those who live far away pay more and come less often. This gives a demand curve. Travel time is usually valued at 20 to 50 per cent of the wage (p. 194)."
+      },
+      {
+       "bn": "তৃতীয়টি শর্তাধীন মূল্যায়ন (contingent valuation)। এতে একটি পরিবর্তনের বর্ণনা দেওয়া হয়, টাকা কীভাবে নেওয়া হবে বলা হয়, তারপর জিজ্ঞাসা করা হয় তিনি দেবেন কি না। সিউলে নিরাপদ কলের পানির জন্য পরিবারগুলো মাসে প্রায় ২,৫৬০ ওন দিতে রাজি ছিল (পৃ. ২০১–২০৩)। একটি বিখ্যাত তেল-দুর্ঘটনার পর দুই নোবেলজয়ীসহ একটি বিশেষজ্ঞ দল এমন জরিপের কড়া নিয়ম ঠিক করে (পৃ. ২০৩)।",
+       "en": "Contingent valuation is the third. It describes a change, explains how payment would be made, and asks whether the person would pay. In Seoul, households were ready to pay about 2,560 won a month for safer tap water (pp. 201–203). After a famous oil spill, a panel of experts that included two Nobel laureates set strict rules for such surveys (p. 203)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি হ্রদের কাছে দুটি শহর। কাছের শহর থেকে একবার যেতে লাগে ২০০ টাকা, মাসে যাওয়া হয় ৫০০ বার। দূরের শহর থেকে লাগে ৬০০ টাকা, যাওয়া হয় ১০০ বার। শহর দুটি অন্য সব দিকে এক। তাই খরচ এক টাকা বাড়লে একবার যাওয়া কমে।",
+       "en": "The figures are made up. Two towns lie near a lake. From the near town a visit costs Tk 200, and 500 visits are made a month. From the far town it costs Tk 600, and there are 100 visits. The towns are otherwise alike, so each extra taka of cost loses one visit."
+      },
+      {
+       "bn": "দর্শনার্থীর উদ্বৃত্ত হলো যাওয়ার সংখ্যার অর্ধেককে সেই বাড়তি খরচ দিয়ে গুণ, যা হলে কেউ আর যেত না। কাছের শহরে ১,২৫,০০০ টাকা, দূরেরটিতে ৫,০০০, মোট ১,৩০,০০০। ১০০ টাকা প্রবেশমূল্য বসালে যাওয়া নামবে ৪০০ ও ০ বারে। আয় হবে ৪০,০০০ টাকা, কিন্তু মোট মূল্য নেমে আসবে ১,২০,০০০-এ। দূরের শহরের হ্রদ দেখা পুরোই বন্ধ হবে। দূর থেকে আসা মানুষের জন্য আলাদা করে কম প্রবেশমূল্য রাখলে এই হারানো মূল্যের অন্তত কিছুটা ধরে রাখা যেত।",
+       "en": "Visitors' surplus is half of visits times the extra cost that would stop all visits: 125,000 for the near town and 5,000 for the far one, so 130,000 in all. A fee of Tk 100 would cut visits to 400 and 0. It would raise Tk 40,000, but the total value would fall to 120,000. The far town would lose its lake days entirely. A lower fee for visitors from far away would keep some of that value."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "জরিপের উত্তরের কি কোনো মানে আছে? সমালোচকেরা বলেন, কথা দিতে টাকা লাগে না। একটি পরিচিত পরীক্ষায় ২,০০০, ২০,০০০ বা ২,০০,০০০ পাখি বাঁচাতে মানুষ প্রায় একই টাকা দিতে চেয়েছিল (পৃ. ২০৮)। একে মূল্য বলার চেয়ে ভালো লাগা কেনা বলেই মনে হয়।",
+       "en": "Do survey answers mean anything? Critics note that a promise costs nothing. In one well-known test, people gave similar amounts to save 2,000, 20,000 or 200,000 birds (p. 208). That looks more like buying a good feeling than stating a value."
+      },
+      {
+       "bn": "সমর্থকেরা বলেন, খারাপ জরিপে খারাপ উত্তরই মেলে। জনস্টন ও অন্যান্যরা (২০১৭) ভালো জরিপের যে পরামর্শ দিয়েছেন, তা আগের বিশেষজ্ঞ দলের চেয়ে বিস্তৃত। কোলস্টাডের জবাবের সুরও কাছাকাছি। যেসব পরীক্ষায় মানুষ সত্যিই টাকা দেয়, সেগুলো দিয়ে জরিপ যাচাই ও ঠিক করা যায় (পৃ. ২১০–২১৩)।",
+       "en": "Supporters answer that poor surveys give poor answers. Johnston and others (2017) set out best-practice advice that goes further than the older expert panel. Kolstad's reply is similar in spirit: experiments in which people pay real money can test and correct the surveys (pp. 210–213)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "সম্ভব হলে দুটি পদ্ধতি ব্যবহার করুন, আর ফল আলাদা হলে কারণ খুঁজুন।",
+       "en": "Use two methods where possible, and ask why they differ."
+      },
+      {
+       "bn": "প্রবেশমূল্য বাড়ানোর আগে দেখুন কোন দর্শনার্থীরা আসা বন্ধ করবেন।",
+       "en": "Before raising an entry fee, find out which visitors would stop coming."
+      },
+      {
+       "bn": "জরিপে পরিবর্তনটি ঠিক কী, আর টাকা ঠিক কীভাবে দিতে হবে, স্পষ্ট বলুন।",
+       "en": "In a survey, name the exact change and the exact way of paying."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২১ সালের একটি গবেষণা সুন্দরবনের জন্য ভ্রমণব্যয় পদ্ধতি ব্যবহার করেছে। ৪২১ জন পর্যটকের সাক্ষাৎকার থেকে হিসাব দাঁড়িয়েছে, সেখানকার পর্যটন অর্থনীতিতে বছরে প্রায় ৫৩ মিলিয়ন মার্কিন ডলার যোগ করে। পর্যটক বাছা হয়েছিল হাতের কাছে যাঁদের পাওয়া গেছে তাঁদের থেকে। তাই সংখ্যাটি মোটামুটি।",
+       "en": "A 2021 study used the travel cost method for the Sundarbans. From interviews with 421 tourists it estimated that tourism there adds about 53 million US dollars a year to the economy. The visitors were chosen by convenience, so the figure is a rough one."
+      },
+      {
+       "bn": "পর্যটন আসলে গল্পের ছোট অংশ। বনটি উপকূলকে আড়াল দেয়, জেলেদের গ্রাম চালায়। যাঁরা কোনো দিন যাননি, তাঁদেরও অনেকে চান বনটি থাকুক। আমার মনে হয়, এই চাওয়া নিয়ে যত্ন করে একটি জাতীয় জরিপ হলে বন বিভাগ বাজেটের আলোচনায় শক্ত যুক্তি পাবে। সেখানে মোবাইল বিলে ছোট একটি চার্জের মতো বাস্তব পরিশোধের উপায় থাকা চাই।",
+       "en": "Tourism is also the smaller part of the story. The forest shelters the coast and feeds fishing villages, and many citizens who never go there want it kept. I think a careful national survey of that wish, with a real payment method such as a small charge on mobile bills, would give the Forest Department a stronger case in budget talks."
+      }
+     ],
+     "src": {
+      "t": "Nobi, M. N. and others (2021), economic valuation of tourism of the Sundarban",
+      "u": "https://arxiv.org/abs/2110.00182v1"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Johnston, R. J. and others (2017) Contemporary Guidance for Stated Preference Studies, Journal of the Association of Environmental and Resource Economists 4 (2), 319–405.",
+       "en": "Johnston, R. J. and others (2017) Contemporary Guidance for Stated Preference Studies, Journal of the Association of Environmental and Resource Economists 4 (2), 319–405."
+      },
+      {
+       "bn": "Nobi, M. N. and others (2021) Economic valuation of tourism of the Sundarban Mangroves, Bangladesh, Journal of Ecology and The Natural Environment.",
+       "en": "Nobi, M. N. and others (2021) Economic valuation of tourism of the Sundarban Mangroves, Bangladesh, Journal of Ecology and The Natural Environment."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "আত্মরক্ষার খরচ",
+      "en": "Defensive expenditure"
+     },
+     "meaning": {
+      "bn": "দূষণের ক্ষতি এড়াতে যে টাকা খরচ হয়।",
+      "en": "Money spent to avoid harm from pollution."
+     }
+    },
+    {
+     "term": {
+      "bn": "ভ্রমণব্যয় পদ্ধতি",
+      "en": "Travel cost method"
+     },
+     "meaning": {
+      "bn": "যাওয়ার খরচ দেখে জায়গার মূল্য বোঝার পদ্ধতি।",
+      "en": "Reads a place's value from the cost of reaching it."
+     }
+    },
+    {
+     "term": {
+      "bn": "শর্তাধীন মূল্যায়ন",
+      "en": "Contingent valuation"
+     },
+     "meaning": {
+      "bn": "মানুষ কত দিতে রাজি, তা জানার জরিপ।",
+      "en": "A survey that asks what people would pay."
+     }
+    },
+    {
+     "term": {
+      "bn": "অস্তিত্বমূল্য",
+      "en": "Existence value"
+     },
+     "meaning": {
+      "bn": "যা কখনো ব্যবহার করা হবে না, তারও যে মূল্য।",
+      "en": "Value of something one never expects to use."
+     }
+    }
+   ],
+   "related": [
+    "x-exper",
+    "x-env",
+    "x-health",
+    "x-resource"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapters 9, 10, pp. 178–218. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "choosing-how-to-regulate",
+   "type": "topic",
+   "title": {
+    "bn": "দূষণ নিয়ন্ত্রণ: আদেশ, দাম না দায়?",
+    "en": "Regulating pollution: orders, prices or liability"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "219–240",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কতটা দূষণ মানা হবে ঠিক হলে লাগে একটি হাতিয়ার। নিয়ন্ত্রণ কেন থাকে, তার দুটি পুরোনো তত্ত্ব আছে। জনস্বার্থ তত্ত্ব (public interest theory) বলে, রাষ্ট্র বাজারের ব্যর্থতা সারায়। স্বার্থগোষ্ঠী তত্ত্ব (interest group theory) বলে, সংগঠিত গোষ্ঠী নিজেদের জন্যই নিয়ন্ত্রণ চায় ও আদায় করে (পৃ. ২১৯–২২১)। দুটিতেই কিছু সত্য আছে। ভালো কর্মকর্তা প্রথমটি লেখার সময় দ্বিতীয়টি মনে রাখেন।",
+       "en": "Once a society knows how much pollution it will accept, it needs a tool. Two old theories explain why regulation exists. In the public interest view, the state repairs a market failure. In the interest group view, regulation is something that organised groups demand and obtain for themselves (pp. 219–221). Both are partly true, and a good official remembers the second when drafting the first."
+      },
+      {
+       "bn": "হাতিয়ার দুই পরিবারের। আদেশ ও নিয়ন্ত্রণ (command and control) দূষণকারীকে বলে দেয় কী করতে হবে। অর্থনৈতিক প্রণোদনা (economic incentives) দূষণকে খরচের বিষয় বানায়, তবে উপায়টি খোলা রাখে।",
+       "en": "The tools form two families. Command and control tells the polluter what to do. Economic incentives make pollution costly and leave the method open."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আদেশ ও নিয়ন্ত্রণ দুই রকম। প্রযুক্তি মান (technology standard) যন্ত্রের নাম বলে দেয়, যেমন একটি ফিল্টার। ফলাফল মান (performance standard) ফলটি বলে, যেমন লিটারে কত গ্রাম, আর পথটি প্রতিষ্ঠানের হাতে ছাড়ে (পৃ. ২২৩–২২৫)। এসব নিয়ম বোঝা সহজ, জটিল ক্ষেত্রে ফলও মোটামুটি নিশ্চিত। কিন্তু প্রচুর তথ্য লাগে, আর নিয়মের চেয়ে ভালো করার কোনো কারণ প্রতিষ্ঠানের থাকে না (পৃ. ২২৫–২২৬)।",
+       "en": "Command and control comes in two forms. A technology standard names the device, such as a filter. A performance standard names the result, such as grams per litre, and leaves the route to the firm (pp. 223–225). These rules are easy to understand and give a fairly sure result in complex cases. But they demand much information, and a firm has no reason to do better than the rule (pp. 225–226)."
+      },
+      {
+       "bn": "একই আদেশ সবার জন্য হলে অপচয়ও হতে পারে। যুক্তরাষ্ট্রের পানিদূষণ নিয়মে শেষ কিলোগ্রামটি সরানোর খরচ শিল্পভেদে ছিল ০.১০ থেকে ৩.১৫ ডলার (পৃ. ২২৭)। জীবন রক্ষার নিয়মগুলোয় একটি জীবন বাঁচানোর খরচ ছিল ০.১০ মিলিয়ন থেকে ৭২,০০০ মিলিয়ন ডলার (পৃ. ২২৬, ২২৮)।",
+       "en": "Uniform orders can also be wasteful. In American rules on water pollution, the cost of removing the last kilogram ranged from $0.10 to $3.15 across industries (p. 227). For rules that protect life, the cost per life saved ran from $0.10 million to $72,000 million (pp. 226, 228)."
+      },
+      {
+       "bn": "প্রণোদনা প্রধানত তিন রকম: প্রতি এককে মাশুল, কেনাবেচার উপযোগী অনুমতিপত্র, আর দায় (liability), যাতে ক্ষতি হওয়ার পর দূষণকারীকে তা পোষাতে হয় (পৃ. ২২৬–২২৯)। আরেকটি বাছাই বাকি থাকে। লক্ষ্যটি হতে পারে নালা দিয়ে কতটা বেরোচ্ছে, অথবা নদীতে কতটা পাওয়া যাচ্ছে। দ্বিতীয়টি ক্ষতির কাছাকাছি, প্রথমটি যাচাই করা সহজ (পৃ. ২৩২–২৩৫)।",
+       "en": "Incentives come in three main types: a fee on each unit, a permit that can be bought and sold, and liability, which makes the polluter pay for harm after it happens (pp. 226–229). One more choice remains. A target can limit what leaves the pipe, or it can limit what is found in the river. The second is closer to the harm, and the first is easier to check (pp. 232–235)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি নিয়মে প্রতি টন চামড়ায় ২ কেজি রাসায়নিক ছাড়া যায়। দশটি ট্যানারির প্রতিটি বছরে ১,০০০ টন চামড়া বানায়। নদীতে যায় ২০,০০০ কেজি।",
+       "en": "The figures are made up. A rule lets each tannery release 2 kg of chemical per ton of leather. Ten tanneries each make 1,000 tons a year, so the river receives 20,000 kg."
+      },
+      {
+       "bn": "ব্যবসা ভালো চলল, উৎপাদন বাড়ল অর্ধেক। প্রতিটি ট্যানারি এখনো নিয়ম মানছে, অথচ নদীতে যাচ্ছে ৩০,০০০ কেজি। টনপ্রতি সীমা হার নিয়ন্ত্রণ করে, মাছ টের পায় মোট পরিমাণ। অনুমতিপত্রসহ ২০,০০০ কেজির একটি সর্বোচ্চ সীমা মোটটা ধরে রাখত। মাশুল থাকলে অন্তত প্রতি বাড়তি টন চামড়া নদীর খরচটাও বহন করত।",
+       "en": "Business is good, and output rises by half. Every tannery still obeys the rule, but the river now receives 30,000 kg. A limit per ton controls the rate, and the fish feel the total. A cap of 20,000 kg with permits would hold the total. A fee would at least make each extra ton of leather carry its own cost to the river."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতিবিদেরা প্রণোদনা পছন্দ করেন, তবু পৃথিবীর বেশির ভাগ নিয়ম এখনো আদেশ। একটি কারণ আস্থা। নিষেধাজ্ঞা শক্ত শোনায়, আর মাশুল শোনায় দূষণের লাইসেন্সের মতো। আরেকটি কারণ, প্রণোদনায় ভালো মাপজোখ লাগে। মিটার দেখার কেউ না থাকলে মাশুল হয়ে যায় সততার ওপর কর। মিশ্র ব্যবস্থাও সম্ভব। আদেশ একটি ন্যূনতম মান বেঁধে দেয়, যার নিচে কোনো কারখানা নামতে পারে না। আর মাশুল বা অনুমতিপত্রের দাম পুরস্কার দেয় তাদের, যারা আরও এগিয়ে যায়।",
+       "en": "Economists like incentives, yet most rules in the world are still orders. One reason is trust: a ban sounds firm, while a fee sounds like a licence to pollute. Another is that incentives need good measurement. Where nobody reads a meter, a fee is a tax on honesty. A mixed system is also possible. An order sets a floor that no plant may go below, and a fee or a permit price rewards those who go further."
+      },
+      {
+       "bn": "সাফল্যের পেছনে অদ্ভুত কারণও থাকে। শ্মালেনসি ও স্ট্যাভিন্সের (২০১৩) মতে যুক্তরাষ্ট্রের সালফার বাজার ভালো চলেছে। তাঁরা যোগ করেন, সাশ্রয়ের একটি অংশ এসেছিল আগের রেল সংস্কার থেকে, যাতে পরিষ্কার কয়লা আনা সস্তা হয়। ভারতে অবশ্য দৈবচয়িত পরীক্ষায় দেখা গেছে, ধূলিকণার বাজারে থাকা কারখানা ৯৯ শতাংশ সময় দায় মিটিয়েছে, সাধারণ আদেশে তা ৬৬ শতাংশ (গ্রিনস্টোন ও অন্যান্য, ২০২৫)।",
+       "en": "Success also has odd causes. Schmalensee and Stavins (2013) judge that the American sulphur market performed well. They add that part of the saving came from an earlier reform of the railways, which made cleaner coal cheaper to move. In India, by contrast, a randomised trial found that plants in a dust market met their obligations 99 per cent of the time, against 66 per cent under ordinary orders (Greenstone and others, 2025)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ক্ষতি যেখানে মোট পরিমাণে, সীমাও দিন মোট পরিমাণে। হারের সঙ্গে কারখানার সংখ্যাও গুনুন, কারণ নতুন কারখানা এলে নদীর বোঝা বাড়ে।",
+       "en": "Set limits on the total where harm depends on the total. Count plants as well as rates, because new plants add to the load."
+      },
+      {
+       "bn": "ফল বলে দিন, যন্ত্র বাছুক প্রতিষ্ঠান। তবে ফল মাপা না গেলে অন্য কথা।",
+       "en": "Name results and leave the machine to the firm, unless results cannot be measured."
+      },
+      {
+       "bn": "নিয়মটি কে চেয়েছিল আর তা নতুন প্রতিষ্ঠানকে আটকায় কি না, খোঁজ নিন।",
+       "en": "Ask who lobbied for a rule, and whether it keeps new firms out."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ মূলত আদেশের ওপর চলে। পরিবেশ সংরক্ষণ বিধিমালা, ২০২৩ শিল্পপ্রকল্পকে সবুজ, হলুদ, কমলা ও লাল শ্রেণিতে ভাগ করে। অবস্থানগত ও পরিবেশগত ছাড়পত্র নেওয়ার নিয়মও তাতে আছে। এটি কাজ শুরুর আগের অনুমতির ব্যবস্থা। পঞ্চম বছরে নালা দিয়ে কী বেরোচ্ছে, শুধু এ থেকে তা জানা যায় না।",
+       "en": "Bangladesh relies mainly on orders. The Environment Conservation Rules, 2023 sort industrial projects into green, yellow, orange and red classes, and set out how to obtain location and environmental clearance. This is a system of permission before the start, and it says little by itself about what flows out in the fifth year."
+      },
+      {
+       "bn": "আমার প্রস্তাব দুটিকে জোড়া দেওয়া। লাল শ্রেণির কারখানায় মিটার বসুক, আর তার পাঠ সবাই দেখতে পাক। ছাড়পত্র নবায়ন হোক সেই পাঠ দেখে। সংখ্যায় ভরসা এলে মাশুল বা অনুমতিপত্রের বাজার সম্ভব হবে। তা না হলে এই অধ্যায়ের সব হাতিয়ার শুধু কাগজ। তাই আগে আসুক মিটার, তারপর বাকি সব।",
+       "en": "My suggestion is to join the two. Let red-class plants install meters whose readings are public. Then renew the clearance on the basis of those readings. Once numbers can be trusted, a fee or a permit market becomes possible. Without them, every tool in this chapter is only paper. The meters should therefore come first."
+      }
+     ],
+     "src": {
+      "t": "UNEP LEAP, Bangladesh Environment Conservation Rules, 2023 (SRO No. 53)",
+      "u": "https://leap.unep.org/en/countries/bd/national-legislation/environment-conservation-rules-2023-sro-no-53"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Schmalensee, R. and Stavins, R. N. (2013) The SO2 Allowance Trading System: The Ironic History of a Grand Policy Experiment, Journal of Economic Perspectives 27 (1), 103–122.",
+       "en": "Schmalensee, R. and Stavins, R. N. (2013) The SO2 Allowance Trading System: The Ironic History of a Grand Policy Experiment, Journal of Economic Perspectives 27 (1), 103–122."
+      },
+      {
+       "bn": "Greenstone, M. and others (2025) Can Pollution Markets Work in Developing Countries? Experimental Evidence from India, The Quarterly Journal of Economics.",
+       "en": "Greenstone, M. and others (2025) Can Pollution Markets Work in Developing Countries? Experimental Evidence from India, The Quarterly Journal of Economics."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "আদেশ ও নিয়ন্ত্রণ",
+      "en": "Command and control"
+     },
+     "meaning": {
+      "bn": "দূষণকারীকে কী করতে হবে, তা বলে দেওয়া নিয়ম।",
+      "en": "Rules that tell polluters what they must do."
+     }
+    },
+    {
+     "term": {
+      "bn": "ফলাফল মান",
+      "en": "Performance standard"
+     },
+     "meaning": {
+      "bn": "ফলের ওপর সীমা, উপায় খোলা।",
+      "en": "A limit on the result, with the method left open."
+     }
+    },
+    {
+     "term": {
+      "bn": "দায়",
+      "en": "Liability"
+     },
+     "meaning": {
+      "bn": "ক্ষতি হওয়ার পর তা পোষানোর বাধ্যতা।",
+      "en": "A duty to pay for harm after it occurs."
+     }
+    },
+    {
+     "term": {
+      "bn": "পারিপার্শ্বিক মান",
+      "en": "Ambient standard"
+     },
+     "meaning": {
+      "bn": "আশপাশের বাতাস বা পানিতে দূষণের সীমা।",
+      "en": "A limit on pollution in the surrounding air or water."
+     }
+    }
+   ],
+   "related": [
+    "x-industrial",
+    "x-inst",
+    "t-ext",
+    "x-env"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 11, pp. 219–240. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "emission-fees",
+   "type": "topic",
+   "title": {
+    "bn": "নিঃসরণ মাশুল: দূষণের দাম বসানো",
+    "en": "Emission fees: putting a price on pollution"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "241–261",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "দূষণের প্রতি এককে মাশুল (emission fee) একটি সরল কাজ করে। অচেনা মানুষের ক্ষতিকে এনে বসায় প্রতিষ্ঠানের নিজের খরচের খাতায়। এরপর প্রতিষ্ঠান প্রতি এককে দুটি সংখ্যা মেলায়: মাশুল কত, আর দূষণ না করতে খরচ কত। যতক্ষণ পরিষ্কার করা সস্তা, ততক্ষণ সে পরিষ্কার করে।",
+       "en": "A fee on each unit of pollution does a simple thing. It turns the harm done to strangers into a cost in the firm's own books. The firm then compares two numbers for each unit: the fee it would pay, and the cost of not polluting. It cleans up as long as cleaning is cheaper."
+      },
+      {
+       "bn": "এ থেকে দুটি ফল আসে। প্রতিটি প্রতিষ্ঠান থামে সেখানে, যেখানে শেষ এককের খরচ মাশুলের সমান। তাই ওপরের আদেশ ছাড়াই সমপ্রান্তিক নিয়ম পূরণ হয় (পৃ. ২৪১–২৪৩)। আর দক্ষ মাত্রায় প্রান্তিক ক্ষতি যত, মাশুল যদি তত হয়, দূষণের পরিমাণও ঠিক হয়। অর্থনীতিবিদ পিগুর নামে একে বলে পিগুভীয় মাশুল (Pigovian fee) (পৃ. ২৪৩–২৪৪)।",
+       "en": "Two things follow. Every firm stops where its last unit costs the same fee, so the equimarginal rule is met without any order from above (pp. 241–243). And if the fee equals the marginal damage at the efficient level, the amount of pollution is right as well. That is a Pigovian fee, named after Pigou (pp. 243–244)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সড়কে মাশুল কীভাবে কাজ করে, লন্ডন তার উদাহরণ। ২০০৩ সালে শহরকেন্দ্রে গাড়ি চালাতে দিনে ৫ পাউন্ড নেওয়া শুরু হয়, ২০০৫ সালে তা হয় ৮ পাউন্ড। ব্যক্তিগত গাড়ি প্রায় এক-তৃতীয়াংশ কমে, গতি বাড়ে প্রায় ২০ শতাংশ (পৃ. ২৪৩)।",
+       "en": "London shows a fee at work on roads. In 2003 the city began to charge £5 a day to drive in the centre, and raised the charge to £8 in 2005. Private car traffic fell by about a third, and speeds rose by about 20 per cent (p. 243)."
+      },
+      {
+       "bn": "উল্টো সরকার যদি কমানোর জন্য টাকা দেয়? একটি প্রতিষ্ঠানের কাছে এককপ্রতি ভর্তুকি আর মাশুলের সংকেত একই। কিন্তু পুরো শিল্পের কাছে নয়। ভর্তুকি দুর্বল প্রতিষ্ঠানকে টিকিয়ে রাখে, নতুনদেরও টানে। ফলে মোট দূষণ বেড়েও যেতে পারে (পৃ. ২৪৭–২৫১)। মাশুল আর ভর্তুকির তফাত হলো, বাতাসের অধিকার শুরুতে কার হাতে ধরা হচ্ছে।",
+       "en": "Could the state pay firms to cut instead? For one firm, a subsidy per unit cut gives the same signal as a fee. For the whole industry it does not. The subsidy keeps weak firms alive and draws new ones in, so total pollution can end up higher (pp. 247–251). A fee and a subsidy differ in who starts with the right to the air."
+      },
+      {
+       "bn": "কর কর্মকর্তাদের জন্য দুটি জটিলতা জরুরি। যে প্রতিষ্ঠানের বাজারে একচেটিয়া জোর আছে, সে এমনিতেই কম বেচে। পুরো মাশুল বসলে উৎপাদন ক্রেতার জন্য ভালো মাত্রার আরও নিচে নামতে পারে (পৃ. ২৫২–২৫৪)। আবার মাশুল থেকে আয় আসে। তা দিয়ে শ্রমের কর কমালে দ্বিতীয় একটি লাভ হয়, যাকে বলে দ্বৈত লভ্যাংশ (double dividend)। তবে মাশুলে দামও বাড়ে, প্রকৃত মজুরি কমে, আর সেই ক্ষতি বড় হতে পারে (পৃ. ২৫৫–২৫৮)। যুক্তরাষ্ট্র নিয়ে একটি সরল হিসাবে সেরা মাশুল প্রান্তিক ক্ষতির ৬৩ শতাংশ (পৃ. ২৫৮)।",
+       "en": "Two complications matter for tax officials. A firm with market power already sells too little, so a full fee may push output further below what is good for buyers (pp. 252–254). And the fee brings in money. Using it to cut taxes on work gives a second gain, the so-called double dividend. But the fee also raises prices, which lowers real wages, and that loss can be large (pp. 255–258). One simple calculation for the United States puts the best fee at 63 per cent of marginal damage (p. 258)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি কারখানা বছরে ১০ টন নিঃসরণ করে। প্রথম টন সরাতে লাগে ১,০০০ টাকা, দ্বিতীয়টি ২,০০০, তৃতীয়টি ৩,০০০, এভাবে। প্রতি টনে ক্ষতি ৪,০০০ টাকা।",
+       "en": "The figures are made up. A plant emits 10 tons a year. The first ton costs Tk 1,000 to remove, the second 2,000, the third 3,000, and so on. Each ton does harm worth Tk 4,000."
+      },
+      {
+       "bn": "৪,০০০ টাকা মাশুলে কারখানা ৪ টন সরায়। তাতে খরচ ১০,০০০ টাকা, আর বাকি ৬ টনের মাশুল ২৪,০০০। মোট বিল ৩৪,০০০ টাকা। প্রতি টন সরালে ৪,০০০ টাকা ভর্তুকি দিলেও সে ৪ টনই সরায়। তবে এবার পায় ১৬,০০০ টাকা, হাতে থাকে ৬,০০০। আজকের বাতাস একই। কিন্তু পরের বছর দ্বিতীয় নীতিটি পাশেই আরেকটি কারখানা ডেকে আনতে পারে।",
+       "en": "With a fee of Tk 4,000 the plant removes 4 tons. That costs 10,000, and it pays 24,000 for the other 6 tons. Its total bill is 34,000. With a subsidy of Tk 4,000 per ton removed it also removes 4 tons, but now it receives 16,000 and comes out 6,000 ahead. The air is the same today. Next year the second policy may bring a new plant next door."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "মাশুল কি গরিবের প্রতি ন্যায্য? গরিব পরিবার আয়ের বড় অংশ প্রায়ই জ্বালানিতে খরচ করে। উত্তর নির্ভর করে টাকাটা কোথায় যায় তার ওপর। প্রতিটি পরিবারকে সমান ভাগে ফেরত দিলে অনেক গরিব পরিবার লাভবান হতে পারে। বাজেটে হারিয়ে গেলে তাদের ক্ষতি।",
+       "en": "Is a fee fair to the poor? Poorer families often spend a larger share of income on fuel. The answer depends on what happens to the money. If it is returned as an equal payment to each household, many poor families can gain. If it vanishes into the budget, they lose."
+      },
+      {
+       "bn": "আরেকটি প্রশ্ন, মাশুল আসলে কতটা ছড়িয়েছে। বিশ্বব্যাংকের (২০২৬) হিসাবে কার্বনের দাম বসানোর নীতি এখন ৮৭টি। বিশ্বের গ্রিনহাউস গ্যাসের ২৯ শতাংশের সামান্য বেশি এর আওতায়। ২০২৫ সালে এ থেকে আয় হয়েছে ১০৭ বিলিয়ন ডলারের বেশি। গড় দাম টনপ্রতি প্রায় ২১ ডলার। হাতিয়ারটি আর বিরল নয়, তবে দাম এখনো প্রায়ই কম।",
+       "en": "Another question is how far fees have really spread. The World Bank (2026) counts 87 carbon pricing policies. They cover just over 29 per cent of world greenhouse gas emissions and raised more than $107 billion in 2025. The average price is nearly $21 a ton. The tool is no longer rare, but it is still often set low."
+      }
+     ],
+     "src": {
+      "t": "World Bank, carbon pricing press release, 19 May 2026",
+      "u": "https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "মাশুল বাঁধুন দূষণের সঙ্গেই, তার কোনো আলগা চিহ্নের সঙ্গে নয়। ধোঁয়া মাপা না গেলে যে জ্বালানি থেকে ধোঁয়া হয়, তার ওপর মাশুল বসান।",
+       "en": "Tie the fee to the pollution itself and not to a loose sign of it. Where smoke cannot be metered, charge the fuel that makes it."
+      },
+      {
+       "bn": "মাশুলের ঘোষণার দিনই বলুন টাকাটা কোথায় যাবে।",
+       "en": "Announce the use of the money on the same day as the fee."
+      },
+      {
+       "bn": "দূষণ কমানোর স্থায়ী ভর্তুকি এড়িয়ে চলুন। এতে দূষণকারী শিল্পটাই বড় হতে পারে।",
+       "en": "Avoid lasting subsidies for cutting pollution, since they can enlarge the industry."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে সবুজ নামের একটি চার্জ আছে। একের বেশি গাড়ি থাকলে প্রতিটি বাড়তি গাড়িতে পরিবেশ সারচার্জ দিতে হয়। দ্য ডেইলি স্টার জানায়, ১,৫০০ সিসি পর্যন্ত ইঞ্জিনে তা বছরে ২৫,০০০ টাকা, ৩,৫০০ সিসির ওপরে ৩,৫০,০০০ টাকা। ২০২৬–২৭ করবর্ষ থেকে বৈদ্যুতিক গাড়ি এর বাইরে।",
+       "en": "Bangladesh has a charge with a green name. An owner of more than one vehicle pays an environmental surcharge on each additional one. According to The Daily Star, it runs from Tk 25,000 a year for engines up to 1,500 cc to Tk 350,000 for those above 3,500 cc, and electric vehicles are exempt from the 2026–27 tax year."
+      },
+      {
+       "bn": "এই অধ্যায়ের চোখে এটি ধোঁয়ার দামের চেয়ে সম্পদের ওপর কর বেশি। যে দ্বিতীয় গাড়ি গ্যারেজে পড়ে থাকে, আর যেটি সারা দিন চলে, দুটির চার্জ সমান। একমাত্র বাসের মালিক পুরোনো বাস চালিয়েও কিছু দেন না। আমার মতে বেশি সালফারের জ্বালানিতে ছোট একটি মাশুল, কিংবা ফিটনেস পরীক্ষার সঙ্গে যুক্ত মাশুল, ক্ষতির অনেক কাছাকাছি হতো।",
+       "en": "Judged by this chapter, it is a tax on wealth more than a price on smoke. A second car that stays in the garage pays the same as one driven all day, and an old bus with a single owner pays nothing. In my view a small levy on high-sulphur fuel, or a fee linked to the fitness test, would come much closer to the harm."
+      }
+     ],
+     "src": {
+      "t": "The Daily Star, How Bangladesh's surcharge and wealth tax system works, 18 October 2025",
+      "u": "https://www.thedailystar.net/business/news/how-bangladeshs-surcharge-and-wealth-tax-system-works-4013321"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "World Bank (2026) Direct Carbon Pricing Covers Nearly One Third of Global Emissions, press release, 19 May.",
+       "en": "World Bank (2026) Direct Carbon Pricing Covers Nearly One Third of Global Emissions, press release, 19 May."
+      },
+      {
+       "bn": "The Daily Star (2025) How Bangladesh's surcharge and wealth tax system works, 18 October.",
+       "en": "The Daily Star (2025) How Bangladesh's surcharge and wealth tax system works, 18 October."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নিঃসরণ মাশুল",
+      "en": "Emission fee"
+     },
+     "meaning": {
+      "bn": "ছাড়া দূষণের প্রতি এককে যে চার্জ।",
+      "en": "A charge for each unit of pollution released."
+     }
+    },
+    {
+     "term": {
+      "bn": "পিগুভীয় মাশুল",
+      "en": "Pigovian fee"
+     },
+     "meaning": {
+      "bn": "দক্ষ মাত্রায় প্রান্তিক ক্ষতির সমান মাশুল।",
+      "en": "A fee equal to marginal damage at the efficient level."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রান্তিক সাশ্রয়",
+      "en": "Marginal savings"
+     },
+     "meaning": {
+      "bn": "এক একক বেশি নিঃসরণ করে প্রতিষ্ঠানের যা বাঁচে।",
+      "en": "What a firm saves by emitting one more unit."
+     }
+    },
+    {
+     "term": {
+      "bn": "দ্বৈত লভ্যাংশ",
+      "en": "Double dividend"
+     },
+     "meaning": {
+      "bn": "পরিষ্কার বাতাসের সঙ্গে অন্য কর কমানোর লাভ।",
+      "en": "Cleaner air plus a gain from cutting other taxes."
+     }
+    }
+   ],
+   "related": [
+    "t-revpolicy",
+    "x-climate",
+    "x-green",
+    "t-ext"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 12, pp. 241–261. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "property-rights-and-permits",
+   "type": "topic",
+   "title": {
+    "bn": "মালিকানার অধিকার, দর-কষাকষি ও বিনিময়যোগ্য অনুমতিপত্র",
+    "en": "Property rights, bargaining and tradable permits"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "262–283",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "রোনাল্ড কোস একটি অস্বস্তিকর প্রশ্ন তুলেছিলেন। কারখানা পড়শির ক্ষতি করলে রাষ্ট্রকেই আসতে হবে কেন? দুজন তো কথা বলতে পারেন। যেকোনো এক পক্ষকে স্পষ্ট অধিকার দিন, বিনা খরচে দর-কষাকষি করতে দিন। অধিকার যার হাতেই থাক, তাঁরা দক্ষ ফলেই পৌঁছাবেন (পৃ. ২৬২–২৬৭)। এটিই কোসের উপপাদ্য (Coase theorem)। কে টাকা দেবে তা ঠিক করে অধিকার, বাতাস কতটা পরিষ্কার হবে তা নয়।",
+       "en": "Ronald Coase asked an awkward question. If a factory harms its neighbour, why must the state step in? The two could simply talk. Give either side a clear right, let them bargain at no cost, and they will reach the efficient result whoever holds the right (pp. 262–267). This is the Coase theorem. The right decides who pays, and not how clean the air will be."
+      },
+      {
+       "bn": "কোস কখনো ভাবেননি দর-কষাকষি বিনা খরচের ব্যাপার। \"শূন্য লেনদেন খরচের দুনিয়া\" নিয়ে গবেষণায় পড়ে থাকতে তিনি মানা করেছেন (পৃ. ২৬৭)। তাঁর আসল শিক্ষা হলো, চুক্তি করার খরচ (transaction cost) দেখলেই বোঝা যায় কেন কিছু সমস্যায় আইন লাগে।",
+       "en": "Coase did not think bargaining was free. He warned against \"the world of zero transactions costs\" as an object of study (p. 267). His real lesson is that the cost of making a deal explains why some problems need law."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সত্যিকার দর-কষাকষিও ঘটে। যুক্তরাষ্ট্রের ওহাইওর চেশায়ার শহরে একটি কয়লাবিদ্যুৎকেন্দ্রের মালিক প্রায় ৯০টি বাড়ির জন্য ১৩ মিলিয়ন ডলার দেন, শহরটিই উঠে যায় (পৃ. ২৬৯)। ফ্রান্সে ভিতেল পানি কোম্পানি ঝরনা পরিষ্কার রাখতে কৃষকদের টাকা দেয়, যাতে তাঁরা চাষের ধরন বদলান (পৃ. ২৮৩)। দুই জায়গাতেই এক ধনী পক্ষের সামনে ছিলেন অল্প কিছু মানুষ। ক্ষতিগ্রস্ত অনেক হলে প্রত্যেকে আশায় থাকেন অন্য কেউ টাকা দেবেন (পৃ. ২৬৮–২৬৯)।",
+       "en": "Real bargains do occur. In Cheshire, Ohio, the owner of a coal plant paid $13 million for about 90 homes, and the town disappeared (p. 269). In France the Vittel water company paid farmers to change how they farmed, so that its springs would stay clean (p. 283). In each case one rich party faced a limited number of people. With many victims, each hopes the others will pay (pp. 268–269)."
+      },
+      {
+       "bn": "বিনিময়যোগ্য অনুমতিপত্র (tradable permit) এমন এক অধিকার তৈরি করে, যা বেচা যায়। সরকার মোট পরিমাণ বেঁধে দেয়, আর ততটার অনুমতিপত্র ছাড়ে। যার কমানোর উপায় সস্তা, সে বাড়তি অনুমতিপত্র বেচে। যার খরচ বেশি, সে কেনে। তখন মাশুলের কাজটা করে বাজারদর। যুক্তরাষ্ট্রের সালফার কর্মসূচির লক্ষ্য ছিল নিঃসরণ ২০ থেকে ১০ মিলিয়ন টনে নামানো (পৃ. ২৭৩–২৭৪)।",
+       "en": "Tradable permits create a right that can be sold. The state fixes the total and issues permits for it. A firm with cheap ways to cut sells its spare permits, and a firm with costly ones buys. The market price then does the work of a fee. The American sulphur programme was built to bring emissions down from 20 to 10 million tons (pp. 273–274)."
+      },
+      {
+       "bn": "অনুমতিপত্র বিনা মূল্যে দেওয়া যায়, নিলামেও তোলা যায়। তত্ত্বে শেষ পর্যন্ত দূষণের ছবি একই থাকে। টাকার হিসাব এক থাকে না। বিনা মূল্যের অনুমতিপত্র পুরোনো দূষণকারীর জন্য উপহার, আর নিলামের টাকা পায় জনগণ (পৃ. ২৭৪–২৭৬)। বড় মালিক দাম বাঁকিয়ে দিতে পারে (পৃ. ২৭৬–২৭৮)। আবার প্রতিটি ছোট লেনদেনে কাগজপত্র লাগলে সরল ব্যবস্থাই সুন্দর ব্যবস্থার চেয়ে ভালো (পৃ. ২৭৯–২৮০)।",
+       "en": "Permits can be given away or auctioned. In theory the final pattern of pollution is the same. The money is not: free permits are a gift to old polluters, while an auction pays the public (pp. 274–276). A large holder can bend the price (pp. 276–278), and if every small trade needs paperwork, a simple system may beat an elegant one (pp. 279–280)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি বেকারি রাতের কাজে সপ্তাহে ৬,০০০ টাকা আয় করে। শব্দে পাশের ক্লিনিকের ক্ষতি ৯,০০০ টাকা। নীরবতার অধিকার ক্লিনিকের হলে বেকারি যথেষ্ট টাকা দিতে পারবে না, শব্দ থামবে। কাজের অধিকার বেকারির হলে ক্লিনিক তাকে ৬,০০০ থেকে ৯,০০০-এর মাঝামাঝি কিছু দেবে। শব্দ তখনো থামবে।",
+       "en": "The figures are made up. A bakery earns Tk 6,000 a week from night work, and the noise costs the clinic next door Tk 9,000. If the clinic has a right to quiet, the bakery cannot offer enough, and the noise stops. If the bakery has a right to work, the clinic pays it something between 6,000 and 9,000, and the noise also stops."
+      },
+      {
+       "bn": "এবার ক্লিনিকের জায়গায় ভাবুন ৩০টি বাড়ি, প্রতিটির ক্ষতি ৩০০ টাকা। মোট ক্ষতি তখনো ৯,০০০। কিন্তু সভায় বসতে প্রতি বাড়ির ১৫০ টাকার সময় লাগলে চুক্তির খরচ দাঁড়ায় ৪,৫০০ টাকা, আর চুক্তি থেকে লাভ মাত্র ৩,০০০। কোনো রফা হবে না। তখন রাতের শব্দ নিয়ে সোজা একটি নিয়মই ভালো।",
+       "en": "Now replace the clinic with 30 homes, each losing Tk 300. The total harm is still 9,000. But if each home needs Tk 150 of time to attend meetings, making the deal costs 4,500, and the gain from it is only 3,000. No bargain will be struck. A plain rule on night noise now does better."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "রাষ্ট্র দুর্বল হলে কি অনুমতিপত্রের বাজার চলে? বহু বছর অনেক বিশেষজ্ঞ বলেছেন, না। ভারতের গুজরাটের পরীক্ষা কিছুটা আশা দেয়। ধূলিকণার বাজারে রাখা কারখানা সাধারণ নিয়মের কারখানার তুলনায় ২০ থেকে ৩০ শতাংশ নিঃসরণ কমিয়েছে (গ্রিনস্টোন ও অন্যান্য, ২০২৫)। তবে সে জন্য চালু মিটার লেগেছে, আর লেগেছে এমন নিয়ন্ত্রক যারা এটি চেয়েছে।",
+       "en": "Can permit markets work where the state is weak? For years many experts said no. The trial in the Indian state of Gujarat gives some hope. Plants placed in a dust market cut emissions by 20 to 30 per cent compared with plants under ordinary rules (Greenstone and others, 2025). The market needed working meters, though, and a regulator that wanted it."
+      },
+      {
+       "bn": "রাজনীতিও বাজার ভেঙে দিতে পারে। শ্মালেনসি ও স্ট্যাভিন্স (২০১৩) দেখান, বহু বছরের ভালো ফলের পর আদালতের রায় ও নতুন নিয়মে যুক্তরাষ্ট্রের সালফার বাজার কীভাবে ধসে পড়ে। রাষ্ট্র ইচ্ছেমতো ছোট করে দিতে পারে, এমন অধিকার দুর্বল সম্পদ।",
+       "en": "Markets can also be undone by politics. Schmalensee and Stavins (2013) describe how court rulings and new regulation led the American sulphur market to collapse, after years of good results. A right that the state can shrink at will is a weak asset."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "অধিকার কার, লিখে দিন। অস্পষ্ট অধিকারে জেতে শক্ত পক্ষ।",
+       "en": "Write down who holds the right. Unclear rights help the stronger side."
+      },
+      {
+       "bn": "পক্ষ অল্প হলে তাঁদের দর-কষাকষি করতে দিন। অনেক হলে নিয়ম বা বাজার লাগবে।",
+       "en": "Leave the parties to bargain when they are few, and use rules or markets when they are many."
+      },
+      {
+       "bn": "অনুমতিপত্রের অন্তত একাংশ নিলামে তুলুন, আর কার হাতে কত, প্রকাশ করুন।",
+       "en": "Auction at least part of the permits, and publish who holds them."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬ সালের ডিসেম্বরে মন্ত্রিসভা বাংলাদেশ কার্বন বাজার কাঠামোর খসড়া অনুমোদন করেছে। উদ্দেশ্য, প্যারিস চুক্তির ৬ অনুচ্ছেদের আওতায় বেচাকেনায় দেশের অংশ নেওয়া। পরিকল্পনায় আছে একটি পরিচালনা পর্ষদ, একটি কারিগরি কমিটি, আর একই হ্রাস দুবার গোনা ঠেকানোর ব্যবস্থা।",
+       "en": "In December 2026 the Cabinet approved the draft Bangladesh Carbon Market Framework, so that the country can take part in trade under Article 6 of the Paris Agreement. The plan includes a governing board, a technical committee, and steps to stop one reduction from being counted twice."
+      },
+      {
+       "bn": "এই বাজার বিদেশিদের কাছে হ্রাস বেচে, দেশের ভেতরের দূষণে সীমা বসায় না। আমার চোখে অধ্যায়টি দুটি সতর্কতা দেয়। গ্রামের মানুষ ম্যানগ্রোভ লাগালে বা চুলা বদলালে ক্রেডিটের মালিক কে, আগে তা ঠিক হোক। আর সবচেয়ে সস্তা হ্রাসগুলো তাড়াহুড়ো করে বেচা ঠিক নয়। নিজের লক্ষ্য পূরণে দেশের সেগুলো লাগবে।",
+       "en": "This market sells reductions to foreigners. It does not cap pollution at home. The chapter suggests two cautions, in my view. First settle who owns the credit when a village plants mangroves or changes its stoves. And do not sell the cheapest cuts too early, because the country will need them for its own targets."
+      }
+     ],
+     "src": {
+      "t": "UNB, Cabinet clears carbon market framework, 8 December 2026",
+      "u": "https://unb.com.bd/category/Bangladesh/cabinet-clears-carbon-market-framework-for-bangladeshs-global-participation/202255"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Nobel Prize (1991) The Prize in Economic Sciences 1991, press release on Ronald Coase.",
+       "en": "Nobel Prize (1991) The Prize in Economic Sciences 1991, press release on Ronald Coase."
+      },
+      {
+       "bn": "Greenstone, M. and others (2025) Can Pollution Markets Work in Developing Countries? Experimental Evidence from India, The Quarterly Journal of Economics.",
+       "en": "Greenstone, M. and others (2025) Can Pollution Markets Work in Developing Countries? Experimental Evidence from India, The Quarterly Journal of Economics."
+      },
+      {
+       "bn": "Schmalensee, R. and Stavins, R. N. (2013) The SO2 Allowance Trading System: The Ironic History of a Grand Policy Experiment, Journal of Economic Perspectives 27 (1), 103–122.",
+       "en": "Schmalensee, R. and Stavins, R. N. (2013) The SO2 Allowance Trading System: The Ironic History of a Grand Policy Experiment, Journal of Economic Perspectives 27 (1), 103–122."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "কোসের উপপাদ্য",
+      "en": "Coase theorem"
+     },
+     "meaning": {
+      "bn": "অধিকার স্পষ্ট ও দর-কষাকষি বিনা খরচে হলে ফল দক্ষ।",
+      "en": "With clear rights and free bargaining, the result is efficient."
+     }
+    },
+    {
+     "term": {
+      "bn": "লেনদেন খরচ",
+      "en": "Transaction cost"
+     },
+     "meaning": {
+      "bn": "চুক্তি খোঁজা, করা ও মানানোর খরচ।",
+      "en": "The cost of finding, making and enforcing a deal."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিনিময়যোগ্য অনুমতিপত্র",
+      "en": "Tradable permit"
+     },
+     "meaning": {
+      "bn": "নির্দিষ্ট পরিমাণ নিঃসরণের বিক্রিযোগ্য অধিকার।",
+      "en": "A right to emit a fixed amount that can be sold."
+     }
+    },
+    {
+     "term": {
+      "bn": "পুরোনোদের বিনা মূল্যে বরাদ্দ",
+      "en": "Grandfathering"
+     },
+     "meaning": {
+      "bn": "আগের দূষণ দেখে বিনা মূল্যে অনুমতিপত্র দেওয়া।",
+      "en": "Giving permits free on the basis of past pollution."
+     }
+    }
+   ],
+   "related": [
+    "t-ext",
+    "x-inst",
+    "x-climate",
+    "x-markets"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 13, pp. 262–283. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "pollution-in-space-and-time",
+   "type": "topic",
+   "title": {
+    "bn": "স্থান ও সময়ের ভেতর দূষণ",
+    "en": "Pollution in space and time"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "284–303",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "এক টন ধোঁয়া সব জায়গায় এক নয়। স্কুলের পাশে ছাড়লে ক্ষতি অনেক, ফাঁকা মাঠের ওপর হয়তো সামান্য। সময়ও জরুরি। কিছু দূষক কয়েক দিনে মিলিয়ে যায়, কিছু জমে থাকে এক শতাব্দী। আগের নিয়মগুলোকে এই অধ্যায় জায়গা আর সময়ের সঙ্গে মিলিয়ে নেয়।",
+       "en": "A ton of smoke is not the same everywhere. Released beside a school it does much harm, and released over empty land it may do little. Time matters too. Some pollutants vanish in days, while others pile up for a century. This chapter adjusts the earlier rules for place and for time."
+      },
+      {
+       "bn": "চিমনির সঙ্গে জায়গার সম্পর্ক বোঝায় স্থানান্তর সহগ (transfer coefficient)। এখানে এক একক বেশি ছাড়লে ওখানে মাপা দূষণ কতটা বাড়ে, সেটিই এই সংখ্যা। বাতাসের দিক, উচ্চতা আর দূরত্ব তা ঠিক করে (পৃ. ২৮৪–২৮৬)। প্রতিটি উৎস আর প্রতিটি মাপকেন্দ্রের জোড়ার জন্য সংখ্যাটি আলাদা।",
+       "en": "The link between a chimney and a place is the transfer coefficient (how much one extra unit emitted here adds to the pollution measured there). Wind, height and distance decide it (pp. 284–286). Each pair of source and receptor has its own number."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সমপ্রান্তিক নিয়ম তাই একটু বদলায়। প্রতিটি উৎসে শেষ টনের খরচ সমান হওয়ার কথা নয়। সমান হবে সেই খরচকে স্থানান্তর সহগ দিয়ে ভাগ করলে যা দাঁড়ায়, অর্থাৎ মাপকেন্দ্রের বাতাস এক একক পরিষ্কার করার খরচ (পৃ. ২৮৬–২৮৭)। উজান বাতাসে কাছাকাছি থাকা উৎসের বেশি কমানো উচিত, তার নিজের খরচ বেশি হলেও।",
+       "en": "The equimarginal rule changes a little. What should be equal is not the cost of the last ton at each source. It is that cost divided by the transfer coefficient, in other words the cost of making the air at the receptor one unit cleaner (pp. 286–287). A source that is upwind and close should do more, even if its own costs are higher."
+      },
+      {
+       "bn": "সব উৎসের জন্য এক মাশুল তখন ভুল, কারণ তা জায়গা দেখে না। নিখুঁত উত্তর হলো প্রতিটি মাপকেন্দ্রের জন্য আলাদা পারিপার্শ্বিক মাশুল (ambient fee) বা অনুমতিপত্র (পৃ. ২৮৮–২৯২)। মাপকেন্দ্র অনেক হলে তা গোলকধাঁধা হয়ে যায়। প্রচলিত আপস অঞ্চলভাগ। একটি অঞ্চলের ভেতরে সব উৎসের জন্য এক দাম (পৃ. ২৯৩)।",
+       "en": "One fee for all sources is then wrong, because it ignores place. The exact answer is an ambient fee, or an ambient permit, set for each receptor (pp. 288–292). With many receptors this becomes a maze. Zones are the usual compromise: within a zone all sources face one price (p. 293)."
+      },
+      {
+       "bn": "সময়ের কথা আসে মজুদ দূষকে (stock pollutant)। যে গ্যাস বাতাসে থেকে যায়, তার আজকের এক টন ক্ষতি করে পরের প্রতিটি বছরে, যত দিন না ক্ষয় হয়। তাই ঠিক মাশুল হলো ভবিষ্যতের সব ক্ষতির যোগফল, আজকের মূল্যে আনা (পৃ. ২৯৩–২৯৫)।",
+       "en": "Stock pollutants bring in time. When a gas stays in the air, a ton released today does harm in every later year until it decays. The right fee therefore adds up the future harm, discounted to today (pp. 293–295)."
+      },
+      {
+       "bn": "এত নিখুঁত হয়ে কি লাভ আছে? সেন্ট লুইসে ২৭টি উৎস ও নয়টি মাপকেন্দ্র নিয়ে একটি গবেষণা হয়। সেখানে সাধারণ আদেশের খরচ ছিল সেরা পরিকল্পনার দশ গুণ পর্যন্ত (পৃ. ২৯৭–২৯৯)।",
+       "en": "Does this precision pay? In a study of St. Louis with 27 sources and nine receptors, ordinary orders cost up to ten times what the best plan needed (pp. 297–299)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি স্কুলের বাতাস পরিষ্কার করতে হবে। ক ভাটা উজান বাতাসে। তার প্রতি টন নিঃসরণ স্কুলে ০.৫ একক ধুলা যোগ করে। খ ভাটা দূরে, যোগ করে ০.১ একক। দুটির ধুলাই যায় একই শ্রেণিকক্ষের দিকে। পরের টনটি কমাতে ক-তে লাগে ৪,০০০ টাকা, খ-তে ২,০০০।",
+       "en": "The figures are made up. A school wants cleaner air. Kiln A is upwind, and each ton it emits adds 0.5 units of dust at the school. Kiln B is further away and adds 0.1 units. Both send dust towards the same classrooms. The next ton costs Tk 4,000 to cut at A and Tk 2,000 at B."
+      },
+      {
+       "bn": "দেখতে খ সস্তা। কিন্তু স্কুলে ধুলা এক একক কমাতে ক-তে খরচ ৮,০০০ টাকা, খ-তে ২০,০০০। তাই আগে ক। এবার মজুদের উদাহরণ। একটি হ্রদে বছরে ১০ টন রাসায়নিক ঢোকে, আর জমে থাকা অংশের ২০ শতাংশ ক্ষয় হয়। ক্ষয় যখন ঢোকার সমান, মজুদ তখন থামে, অর্থাৎ ৫০ টনে। ঢোকা অর্ধেক করলে মজুদ নামবে ২৫ টনে, তবে বহু বছর পরে।",
+       "en": "B looks cheaper. But one unit less dust at the school costs 8,000 at A and 20,000 at B, so A should act first. Now a stock example. A lake receives 10 tons of a chemical each year and loses 20 per cent of what it holds. The stock climbs until the yearly loss equals the inflow, which happens at 50 tons. Halving the inflow brings it to 25, but only after many years."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "অঞ্চল কত ছোট হওয়া উচিত? ছোট অঞ্চল ক্ষতির কাছাকাছি থাকে, কিন্তু ক্রেতা-বিক্রেতা কম, তাই বাজার পাতলা। বড় অঞ্চলে বেচাকেনা সহজ, তবে সব ধুলা একটি গরিব এলাকায় জমে যেতে পারে। নিয়ন্ত্রক আসলে দুই রকম ভুলের একটি বেছে নেন।",
+       "en": "How fine should zones be? Small zones track the harm better, but each has few traders, so its market is thin. Large zones trade easily but may let dust gather in one poor district. The regulator is choosing between two kinds of error."
+      },
+      {
+       "bn": "মজুদ দূষকে বিবাদ আবার বাট্টার হার নিয়ে। অ্যারো ও অন্যান্যরা (২০১৩) দেখান, স্থির হারের বদলে কমতে থাকা হার নিলে এক টন কার্বনের সামাজিক খরচ দুই থেকে তিন গুণ পর্যন্ত বাড়ে। দুই ক্ষেত্রেই পদার্থবিদ্যা এক। আলাদা শুধু ভবিষ্যতের ওজন।",
+       "en": "For stock pollutants the quarrel is again about the discount rate. Arrow and others (2013) show that the social cost of a ton of carbon rises as much as two or three times when a falling rate replaces a constant one. The physics is the same in both cases. Only the weight of the future differs."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "মানুষ যেখানে শ্বাস নেয় সেখানে মাপুন, তারপর ধুলার উৎস খুঁজুন।",
+       "en": "Measure where people breathe, and trace the dust back to its source."
+      },
+      {
+       "bn": "এমন অল্প কয়েকটি অঞ্চল করুন, যা কর্মকর্তারা সত্যিই চালাতে পারবেন। মাপকেন্দ্রের তথ্যে ধোঁয়ার গতিপথ বদলেছে দেখা গেলে অঞ্চলের সীমানাও নতুন করে আঁকুন।",
+       "en": "Use a few zones that officials can really run. Redraw them when the monitors show that the smoke has moved."
+      },
+      {
+       "bn": "দীর্ঘস্থায়ী দূষকে আগেভাগে কাজ করুন। মজুদ কমে ধীরে।",
+       "en": "For pollutants that last, act early, because the stock falls slowly."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "ঢাকা একা তার বাতাস পরিষ্কার করতে পারবে না। বিশ্বব্যাংক ২০২৩ সালে জানায়, ঢাকাসহ অনেক শহরে দূষণের মাত্র এক-তৃতীয়াংশ আসে শহরের ভেতর থেকে। দক্ষিণ এশিয়ায় তারা ছয়টি বড় বায়ু-অঞ্চল (airshed) চিহ্নিত করেছে, যেখানে বাতাস ভাগাভাগি হয়। বাংলাদেশ আছে ভারত, নেপাল ও পাকিস্তানের কিছু অংশের সঙ্গে একটিতে।",
+       "en": "Dhaka cannot clean its air alone. The World Bank reported in 2023 that in many cities, Dhaka among them, only one third of the pollution starts inside the city. It found six large airsheds in South Asia (areas that share the same air). Bangladesh lies in one with parts of India, Nepal and Pakistan."
+      },
+      {
+       "bn": "আমার কাছে এর দুটি দিক। বাইরের ভাটা ও মাঠ যেমন আছে তেমন রেখে শহরের ভেতরের কারখানা বন্ধ করলে ফল হতাশ করবে। তাই পরিকল্পনার একক হোক ঢাকার চারপাশের বায়ু-অঞ্চল, শহরের সীমানা নয়। আর প্রতিবেশীদের সঙ্গে স্থানান্তর সহগের একটি যৌথ তালিকা শুনতে নীরস হলেও আঞ্চলিক আলোচনার প্রথম সত্যিকার ধাপ হতে পারে।",
+       "en": "My reading has two sides. Closing workshops inside the city will disappoint if kilns and fields outside it are left alone, so the planning unit should be the airshed around Dhaka and not the city line. And a shared table of transfer coefficients with the neighbours, dull as it sounds, would be the first real step in regional talks."
+      }
+     ],
+     "src": {
+      "t": "World Bank, Bangladesh Needs Urgent Actions to Curb Air Pollution, 28 March 2023",
+      "u": "https://www.worldbank.org/en/news/press-release/2023/03/28/bangladesh-needs-urgent-actions-to-curb-air-pollution"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "World Bank (2023) Bangladesh Needs Urgent Actions to Curb Air Pollution, press release, 28 March.",
+       "en": "World Bank (2023) Bangladesh Needs Urgent Actions to Curb Air Pollution, press release, 28 March."
+      },
+      {
+       "bn": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350.",
+       "en": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্থানান্তর সহগ",
+      "en": "Transfer coefficient"
+     },
+     "meaning": {
+      "bn": "অন্যত্র এক একক নিঃসরণে কোনো জায়গায় যতটা দূষণ যোগ হয়।",
+      "en": "Pollution added at a place by one unit emitted elsewhere."
+     }
+    },
+    {
+     "term": {
+      "bn": "মাপকেন্দ্র",
+      "en": "Receptor"
+     },
+     "meaning": {
+      "bn": "যেখানে দূষণ মাপা হয় বা মানুষ তা ভোগ করে।",
+      "en": "A place where pollution is measured or suffered."
+     }
+    },
+    {
+     "term": {
+      "bn": "মজুদ দূষক",
+      "en": "Stock pollutant"
+     },
+     "meaning": {
+      "bn": "সময়ের সঙ্গে জমতে থাকা দূষণ।",
+      "en": "Pollution that builds up over time."
+     }
+    },
+    {
+     "term": {
+      "bn": "বায়ু-অঞ্চল",
+      "en": "Airshed"
+     },
+     "meaning": {
+      "bn": "যে এলাকার সব অংশ একই দূষিত বাতাস ভাগ করে।",
+      "en": "An area whose parts share the same polluted air."
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-urban",
+    "x-climate",
+    "x-env"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 14, pp. 284–303. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "hidden-costs-and-enforcement",
+   "type": "topic",
+   "title": {
+    "bn": "লুকোনো খরচ, পরিদর্শন ও আইন মানানো",
+    "en": "Hidden costs, audits and enforcement"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "304–345",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "এ পর্যন্ত মনে হয়েছে নিয়ন্ত্রক সব জানেন। বাস্তবে নিজের খরচ জানে প্রতিষ্ঠান, নিয়ন্ত্রক জানেন না (পৃ. ৩০৪–৩০৫)। গত রাতে কী হয়েছে, তা-ও জানে প্রতিষ্ঠান। নিয়ন্ত্রক সকালে দেখেন শুধু নদী। প্রথম সমস্যাকে অর্থনীতিবিদেরা বলেন প্রতিকূল নির্বাচন (adverse selection), দ্বিতীয়টিকে নৈতিক ঝুঁকি (moral hazard)।",
+       "en": "So far the regulator seemed to know everything. In practice the firm knows its own costs and the regulator does not (pp. 304–305). The firm also knows what it did last night, while the regulator sees only the river in the morning. Economists call the first problem adverse selection and the second moral hazard."
+      },
+      {
+       "bn": "প্রতিষ্ঠানের আচরণ এখানে অনুমান করা যায়। মাশুল আসছে শুনলে তারা বলে কমানো সহজ, যাতে মাশুল কম হয়। সীমা আসছে শুনলে বলে কমানো ভীষণ কঠিন, যাতে সীমা ঢিলা হয় (পৃ. ৩০৬)।",
+       "en": "Firms respond to this in a predictable way. If a fee is coming, they say that cutting is easy, hoping for a low fee. If a limit is coming, they say it is ruinously hard, hoping for a loose one (p. 306)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "খরচ অনিশ্চিত হলে মাশুল আর সীমা আর যমজ থাকে না। মাশুলে দাম স্থির, পরিমাণ ওঠানামা করে। সীমায় পরিমাণ স্থির, খরচ ওঠানামা করে। ওয়াইৎজম্যানের নিয়ম (Weitzman rule) দুটি ঢাল তুলনা করে। দূষণ বাড়লে ক্ষতি যদি খাড়াভাবে বাড়ে, সীমা নিন। প্রতিষ্ঠানের খরচ যদি ক্ষতির চেয়ে খাড়াভাবে বাড়ে, মাশুল নিন (পৃ. ৩১৩)। গ্রিনহাউস গ্যাসে মাশুল ভালো হতে পারে, কারণ এক বছরের নিঃসরণে মোট মজুদ প্রায় বদলায় না (পৃ. ৩১৪)।",
+       "en": "When costs are uncertain, a fee and a limit are no longer twins. A fee fixes the price and lets the amount vary. A limit fixes the amount and lets the cost vary. Weitzman's rule compares slopes. If harm climbs steeply as pollution rises, choose the limit. If the firm's costs climb more steeply than the harm, choose the fee (p. 313). Greenhouse gases may favour a fee, because one year's emissions hardly change the total stock (p. 314)."
+      },
+      {
+       "bn": "মিশ্র পথও আছে। প্রতিষ্ঠান অনুমতিপত্র কেনাবেচা করে, আর সরকার বাঁধা দামে বাড়তি অনুমতিপত্র বেচে। তাই খরচ কখনো লাগামছাড়া হয় না। একে বলে সুরক্ষা ভালভ (safety valve)। যুক্তরাষ্ট্রের একটি বিলে ২০১২ সালের জন্য প্রস্তাব ছিল টনপ্রতি ১২ ডলার (পৃ. ৩১৭)।",
+       "en": "A mix is possible. Firms trade permits, but the state also sells extra ones at a set price, so the cost can never explode. This is a safety valve. One American bill proposed a price of $12 a ton in 2012 (p. 317)."
+      },
+      {
+       "bn": "আইন মানাতে আসল কথা ধরা পড়ার সম্ভাবনা আর জরিমানার গুণফল। কম পরিদর্শন আর বড় জরিমানায় খরচ বাঁচে, তবে প্রতিষ্ঠানের যা সম্পদ তার চেয়ে বেশি জরিমানা আদায় করা যায় না (পৃ. ৩৩২–৩৩৫)। যে বর্জ্য রাতে ফেলে দেওয়া যায়, সেখানে পাহারাদারের চেয়ে জামানত ভালো। পণ্যে কর বসান, বর্জ্য জমা দিলে টাকা ফেরত দিন (পৃ. ৩২৯–৩৩১)।",
+       "en": "For enforcement, what counts is the chance of being caught multiplied by the fine. Rare audits with heavy fines save money, but a fine cannot exceed what the firm owns (pp. 332–335). For waste that can be dumped at night, a deposit works better than a watchman. Tax the product, and return the money when the waste is handed in (pp. 329–331)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি ডাইং মিলের শোধনাগার চালাতে বছরে লাগে ৫,০০,০০০ টাকা। বন্ধ রাখলে টাকাটা বাঁচে। ধরা পড়লে জরিমানা ২০,০০,০০০ টাকা। পরিদর্শক বছরে পাঁচটির মধ্যে একটি মিলে যান।",
+       "en": "The figures are made up. Running a treatment plant costs a dyeing mill Tk 500,000 a year, so switching it off saves that sum. The fine for being caught is Tk 2,000,000, and the inspector visits one mill in five each year."
+      },
+      {
+       "bn": "প্রত্যাশিত জরিমানা ৪,০০,০০০ টাকা, সাশ্রয়ের চেয়ে কম। তাই মিল শোধনাগার বন্ধ রাখে। প্রতিকার দুটি। জরিমানা ৩০,০০,০০০ করলে প্রত্যাশিত জরিমানা হয় ৬,০০,০০০। অথবা তিনটির মধ্যে একটিতে গেলে তা হয় প্রায় ৬,৬৭,০০০। প্রথমটিতে সরকারের খরচ প্রায় নেই। কিন্তু মালিকের হারানোর মতো আছে যদি মাত্র ২০,০০,০০০ টাকা, বড় জরিমানা ফাঁকা হুমকি। তখন কাজ করবে শুধু বেশি পরিদর্শন।",
+       "en": "The expected fine is 400,000, less than the saving, so the mill switches off. There are two cures. Raise the fine to 3,000,000 and the expected fine becomes 600,000. Or visit one mill in three, and it becomes about 667,000. The first costs the state almost nothing. But if the mill's owner has only 2,000,000 to lose, a larger fine is an empty threat, and only more visits will work."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "নিয়ন্ত্রক কি কথা রাখতে পারেন? ধরুন কড়া নিয়ম ঘোষণা হলো, প্রতিষ্ঠানগুলো কিছুই করল না। এখন নিয়ম মানাতে গেলে যদি কারখানা বন্ধ হয়, সরকার তা ঢিলা করতে চাইবে। যারা আগে থেকেই এটা আঁচ করে, তারা কখনো বিনিয়োগ করে না (পৃ. ৩৩৭–৩৩৮)। যুক্তরাষ্ট্রের গাড়ি নির্মাতাদের ১৯৭৫ সালের মধ্যে একটি দূষক ৯০ শতাংশ কমাতে বলা হয়েছিল। সেই তারিখ পিছিয়ে যায় (পৃ. ৩৩৯–৩৪১)।",
+       "en": "Can the regulator keep its word? Suppose a tight rule is announced and firms do nothing. If the rule would now close factories, the state is tempted to loosen it, and firms that expect this never invest (pp. 337–338). American car makers were told to cut a pollutant by 90 per cent by 1975, and the date slipped (pp. 339–341)."
+      },
+      {
+       "bn": "যাঁরা যাচাই করেন, তাঁদের যাচাই করবে কে? গুজরাটে নিরীক্ষক বাছত ও টাকা দিত কারখানা নিজেই। নিরীক্ষকেরা প্রায়ই নিঃসরণ দেখাতেন আইনি সীমার ঠিক নিচে। প্রণোদনা বদলাতেই প্রতিবেদন আরও সত্য হলো, কারখানাও দূষণ কমাল (ডুফলো ও অন্যান্য, ২০১৩)। এর মানে নিরীক্ষকেরা খারাপ মানুষ, তা নয়। যে টাকা দেয়, তাঁরা জবাবদিহি করতেন তার কাছেই।",
+       "en": "Who checks the checkers? In Gujarat, auditors chosen and paid by the plants regularly reported emissions just below the legal limit. When their incentives were changed, their reports became more truthful and the plants cut pollution (Duflo and others, 2013). This does not mean that auditors are bad people. They answered to the firm that paid them."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "যার নিরীক্ষা, তাকেই নিরীক্ষক বাছতে ও টাকা দিতে দেবেন না।",
+       "en": "Never let the audited firm choose and pay its own auditor."
+      },
+      {
+       "bn": "ধরা পড়ার সম্ভাবনা হিসাবে নিয়ে জরিমানা রাখুন সাশ্রয়ের চেয়ে বেশি। কত ঘন ঘন পরিদর্শন হয়, তা-ও জানান, যাতে সৎ প্রতিষ্ঠান বোঝে যে অন্যদেরও যাচাই করা হচ্ছে।",
+       "en": "Set fines above the money saved, after allowing for the chance of being caught. Publish how often you inspect, so that honest firms know others are checked too."
+      },
+      {
+       "bn": "এমন সময়সীমাই ঘোষণা করুন, যা রাখতে আপনি প্রস্তুত।",
+       "en": "Announce only deadlines that you are ready to keep."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আইন মানানোর খবর চোখে পড়ে। ২০২৬ সালের ১৭ ফেব্রুয়ারি থেকে ১৬ ডিসেম্বরের মধ্যে পরিবেশ অধিদপ্তর অবৈধ ভাটার বিরুদ্ধে ৩০৩টি ভ্রাম্যমাণ আদালত ও অন্য অভিযান চালায়। মামলা হয় ৬২৪টি, আদায় হয় ১৪৪.৭৯ মিলিয়ন টাকা, ভাঙা হয় ২৪২টি চিমনি। আমার নিজের ভাগে মামলাপ্রতি প্রায় ২,৩২,০০০ টাকা।",
+       "en": "Enforcement is visible in the news. Between 17 February and 16 December 2026 the Department of Environment ran 303 mobile courts and other drives against illegal kilns, filed 624 cases, collected Tk 144.79 million and pulled down 242 chimneys. By my own division, that is about Tk 232,000 a case."
+      },
+      {
+       "bn": "এই অধ্যায়ের প্রশ্ন হলো, এক মৌসুম অবৈধভাবে চালানোর লাভ আর পার পাওয়ার সম্ভাবনার সামনে অঙ্কটি যথেষ্ট কি না। তা বোঝার মতো তথ্য কেউ প্রকাশ করেন বলে দেখিনি। অধিদপ্তরের কাছে আমার অনুরোধ, কতটি ভাটায় জরিমানা হলো শুধু তা নয়, কতটি পরিদর্শন হলো তা-ও জানানো হোক। সূত্রের বাকি অর্ধেক ওই অনুপাতটিই।",
+       "en": "The question from this chapter is whether that sum is large enough to outweigh a season's gain from running illegally, given the chance of escape. Nobody seems to publish the figures needed to tell. I would ask the department to report the number of kilns inspected and not only the number fined. That share is the missing half of the formula."
+      }
+     ],
+     "src": {
+      "t": "The Financial Express, Department of Environment drives against kilns, 17 December 2026",
+      "u": "https://thefinancialexpress.com.bd/environment/doe-demolishes-242-illegal-kiln-chimneys-collects-tk-14479m-in-fines-in-10-months"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Weitzman, M. L. (1974) Prices vs. Quantities, The Review of Economic Studies 41 (4), 477–491.",
+       "en": "Weitzman, M. L. (1974) Prices vs. Quantities, The Review of Economic Studies 41 (4), 477–491."
+      },
+      {
+       "bn": "Duflo, E., Greenstone, M., Pande, R. and Ryan, N. (2013) Truth-telling by Third-party Auditors and the Response of Polluting Firms: Experimental Evidence from India, National Bureau of Economic Research.",
+       "en": "Duflo, E., Greenstone, M., Pande, R. and Ryan, N. (2013) Truth-telling by Third-party Auditors and the Response of Polluting Firms: Experimental Evidence from India, National Bureau of Economic Research."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রতিকূল নির্বাচন",
+      "en": "Adverse selection"
+     },
+     "meaning": {
+      "bn": "এক পক্ষ নিজের ধরন জানে ও লুকাতে পারে।",
+      "en": "One side knows its type and can hide it."
+     }
+    },
+    {
+     "term": {
+      "bn": "নৈতিক ঝুঁকি",
+      "en": "Moral hazard"
+     },
+     "meaning": {
+      "bn": "এক পক্ষ কী করছে, তা দেখা যায় না।",
+      "en": "One side's actions cannot be seen."
+     }
+    },
+    {
+     "term": {
+      "bn": "সুরক্ষা ভালভ",
+      "en": "Safety valve"
+     },
+     "meaning": {
+      "bn": "যে সর্বোচ্চ দামে বাড়তি অনুমতিপত্র মেলে।",
+      "en": "A ceiling price at which extra permits are sold."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রত্যাশিত জরিমানা",
+      "en": "Expected fine"
+     },
+     "meaning": {
+      "bn": "জরিমানা গুণ তা দেওয়ার সম্ভাবনা।",
+      "en": "The fine multiplied by the chance of paying it."
+     }
+    }
+   ],
+   "related": [
+    "x-inst",
+    "x-public",
+    "x-climate",
+    "x-exper"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapters 15, 16, pp. 304–345. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "voluntary-action",
+   "type": "topic",
+   "title": {
+    "bn": "স্বেচ্ছা উদ্যোগ ও সবুজ ব্যবসা",
+    "en": "Voluntary action and green business"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "346–364",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কিছু প্রতিষ্ঠান কেউ না বললেও দূষণ কমায়। ১৯৮৮ সালে ডুপন্ট ঘোষণা দেয়, ওজোন স্তরের জন্য ক্ষতিকর সিএফসি গ্যাস তারা আর বানাবে না। দেখে মনে হয় নিখাদ বিবেকের কাজ। অথচ পুরোনো পণ্যে লাভ কমে আসছিল, আর কোম্পানির আশা ছিল পেটেন্ট করার মতো নতুন বিকল্প তারা পেয়ে যাবে (পৃ. ৩৪৭)। ভালো কাজ আর ভালো ব্যবসা কখনো একই দিকে চলে।",
+       "en": "Some firms clean up without being told to. In 1988 DuPont announced that it would stop making CFCs, the gases that harm the ozone layer. It looked like pure conscience. Yet the old product earned less and less, and the company expected to find new substitutes that it could patent (p. 347). Good deeds and good business can point the same way."
+      },
+      {
+       "bn": "এমন কাজ নিয়ে অধ্যায়টির প্রশ্ন অর্থনীতিবিদের প্রশ্ন। মুনাফা চাওয়া প্রতিষ্ঠান খরচ মেনে নেয় তখনই, যখন কিছু ফেরত আসে। সে ক্রেতা পেতে পারে, কর্মী ও ঋণদাতাকে খুশি করতে পারে, কিংবা আরও কড়া আইন ঠেকাতে পারে। কোনটি কাজ করছে জানলে বোঝা যায় উদ্যোগ কত দূর যাবে।",
+       "en": "The chapter asks an economist's question about such acts. A firm that seeks profit accepts a cost only if something comes back. It may win customers, please its workers and lenders, or keep a stricter law away. Knowing which of these is at work tells us how far the action will go."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "প্রথম পথ সবুজ ক্রেতা (green consumer)। কিছু ক্রেতা পরিচ্ছন্ন পণ্যের জন্য বেশি দাম দেন, কিন্তু পণ্যটি কীভাবে তৈরি তা দেখতে পান না। এই ফাঁক পূরণ করে বিশ্বস্ত লেবেল। যেমন ফরেস্ট স্টুয়ার্ডশিপ কাউন্সিলের আওতায় ছিল বিশ্বের উৎপাদনশীল বনের প্রায় ৭ শতাংশ (পৃ. ৩৫০)। যাচাই যতটা শক্ত, লেবেলের দামও ততটাই।",
+       "en": "The first route is the green consumer. Some buyers pay extra for a cleaner product, but they cannot see how it was made. A trusted label fills the gap. The Forest Stewardship Council, for example, covered about 7 per cent of the world's productive forest (p. 350). A label is worth only as much as the checking behind it."
+      },
+      {
+       "bn": "দ্বিতীয় পথ আইনের ছায়া। ধরুন কড়া একটি নিয়ম আসতে পারে, তবে নিশ্চিত নয়। স্বেচ্ছা চুক্তির খরচ যদি নিয়মটির প্রত্যাশিত খরচের বেশি না হয়, অর্থাৎ খরচ গুণ সম্ভাবনার মধ্যে থাকে, প্রতিষ্ঠান তা মেনে নেবে (পৃ. ৩৫৪–৩৫৭)। সরকারেরও লাভ, কারণ লম্বা লড়াই ছাড়াই নিশ্চিত ফল আসে। কিন্তু হুমকি মিলিয়ে গেলে প্রস্তাবও মিলিয়ে যায়।",
+       "en": "The second route is the shadow of the law. Suppose a tough rule may come, though nobody is sure. A firm will accept a voluntary deal if the deal costs no more than the expected cost of the rule, which is its cost multiplied by its chance (pp. 354–357). The government gains too, because it gets a sure result without a long fight. But when the threat fades, so does the offer."
+      },
+      {
+       "bn": "তৃতীয় পথ গোটা শিল্পের উদ্যোগ। ১৯৮০-এর দশকে কয়েকটি প্রাণঘাতী রাসায়নিক দুর্ঘটনার পর রাসায়নিক শিল্পের সমিতি ১৯৮৯ সালে রেসপনসিবল কেয়ার কর্মসূচি চালু করে (পৃ. ৩৫৯–৩৬০)। একটি খারাপ কারখানা সবার নাম ডোবাতে পারে, তাই প্রতিযোগীরাও একে অন্যের ওপর নজর রাখে। দুর্বলতা হলো, কোনো সদস্য কিছু না করেও সুনামটুকু ভোগ করতে পারে।",
+       "en": "The third route is action by a whole industry. After deadly chemical accidents in the 1980s, the chemical makers' association set up its Responsible Care programme in 1989 (pp. 359–360). One bad plant can ruin the name of all, so rivals have a reason to watch each other. The weakness is that a member can enjoy the good name and do little."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি ট্যানারি শুনল, নতুন নিয়মে তাকে টনপ্রতি ৩,০০০ টাকায় ১০ টন বর্জ্য কমাতে হতে পারে। খরচ ৩০,০০০ টাকা। তার ধারণা, সম্ভাবনা ৪০ শতাংশ। তাহলে প্রত্যাশিত খরচ ১২,০০০ টাকা। আগেভাগে নিজের মতো করে কমালে টনপ্রতি লাগবে মাত্র ২,০০০।",
+       "en": "The figures are made up. A tannery hears that a new rule may force it to cut 10 tons of waste at Tk 3,000 a ton, a cost of 30,000. It puts the chance at 40 per cent, so the expected cost is 12,000. Acting early and in its own way would cost only Tk 2,000 a ton."
+      },
+      {
+       "bn": "সে সর্বোচ্চ ৬ টনের প্রস্তাব দেবে, কারণ ৬ গুণ ২,০০০ হলো ১২,০০০। এবার নির্বাচন পেরিয়ে সম্ভাবনা নামল ১০ শতাংশে। প্রত্যাশিত খরচ তখন ৩,০০০ টাকা, আর সেরা প্রস্তাব নেমে আসে ১.৫ টনে। নদী বদলায়নি, ট্যানারির বিবেকও বদলায়নি। বদলেছে শুধু হুমকি।",
+       "en": "The most it will offer is 6 tons, because 6 times 2,000 is 12,000. Now the election passes and the chance falls to 10 per cent. The expected cost is 3,000, and the best offer shrinks to 1.5 tons. Nothing changed in the river or in the tannery's conscience. Only the threat did."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "স্বেচ্ছা কর্মসূচিতে কি সত্যিই দূষণ কমে? যুক্তরাষ্ট্রের ৩৩/৫০ কর্মসূচিতে যোগ দেওয়া প্রতিষ্ঠান বিষাক্ত নিঃসরণ কমিয়েছিল। তবে সতর্ক একটি গবেষণা দেখায়, কারণটি কর্মসূচি নয় (পৃ. ৩৫৮–৩৫৯)। যারা এমনিতেই কমাচ্ছিল, তারাই খুশিমনে সই করেছে। ওইসিডিও (২০০৩) বলেছে, স্বেচ্ছা পদ্ধতির পরিবেশগত ফল প্রায়ই প্রশ্নসাপেক্ষ।",
+       "en": "Do voluntary programmes really cut pollution? In the American 33/50 programme, firms that joined did cut toxic releases. But a careful study found that the programme was not the cause (pp. 358–359). Firms that were cutting anyway were happy to sign. The OECD (2003) likewise called the environmental effect of voluntary approaches often questionable."
+      },
+      {
+       "bn": "সবুজ হলে কি লাভ হয়? ৪৫টি গবেষণার একটি পর্যালোচনা দেখায়, পরিচ্ছন্ন আর লাভজনক প্রতিষ্ঠান প্রায়ই একই। কিন্তু প্রথমটি যে দ্বিতীয়টির কারণ, তা মোটেই তত স্পষ্ট নয় (পৃ. ৩৫২)। ধনী প্রতিষ্ঠান সদ্‌গুণের খরচ সহজে জোগাতে পারে, এটুকুও হতে পারে। আশার উদাহরণ বাংলাদেশের ইটভাটার পরীক্ষা। সেখানে মালিকেরা ভালো পদ্ধতি নিয়েছেন জ্বালানি বাঁচে বলে (ব্রুকস ও অন্যান্য, ২০২৫)।",
+       "en": "Does it pay to be green? One review of 45 studies found that clean firms and profitable firms are often the same firms. It is much less clear that the first causes the second (p. 352). Rich firms can simply afford more virtue. A happier case is the brick kiln trial in Bangladesh, where owners took up better methods because these saved fuel (Brooks and others, 2025)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "স্বেচ্ছা চুক্তিকে প্রথম ধাপ ধরুন, পেছনে সত্যিকার একটি নিয়ম তৈরি রাখুন।",
+       "en": "Use voluntary deals as a first step, with a real rule ready behind them."
+      },
+      {
+       "bn": "সাফল্য দাবি করার আগে সদস্যদের তুলনা করুন যোগ না দেওয়া একই রকম প্রতিষ্ঠানের সঙ্গে।",
+       "en": "Compare members with similar firms that did not join before you claim success."
+      },
+      {
+       "bn": "স্বাধীন যাচাই আর উন্মুক্ত ফল দিয়ে লেবেলের বিশ্বাস রক্ষা করুন।",
+       "en": "Protect labels with independent checks and open results."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "দেশের সবচেয়ে পরিচিত উদাহরণ পোশাকশিল্প। ২০২৬ সালের নভেম্বর পর্যন্ত বাংলাদেশে লিড (LEED, যুক্তরাষ্ট্রের সবুজ ভবনের লেবেল) সনদ পাওয়া কারখানা ৩০২টি। প্লাটিনাম ১৩৪, গোল্ড ১৪৮, সিলভার ১৬ আর সার্টিফায়েড ৪। কোনো আইন এটি বাধ্য করেনি। সম্ভাব্য কারণ বিদেশি ক্রেতা আর জ্বালানির সাশ্রয়।",
+       "en": "The garment industry is the country's best-known case. By November 2026 Bangladesh had 302 factories with LEED certificates (an American green building label): 134 at Platinum level, 148 Gold, 16 Silver and 4 Certified. No law required this. Foreign buyers and energy savings are the likely reasons."
+      },
+      {
+       "bn": "অধ্যায়টি পড়ে আমার নিজের দুটি প্রশ্ন জাগে। সনদটি বিচার করে ভবন। পাশের মিল থেকে বের হওয়া রঙিন পানির কথা কি তাতে যথেষ্ট জানা যায়? আর যেখানে বিদেশি ক্রেতার চোখ নেই, যেমন দেশের বাজারের ইট, প্লাস্টিক বা চামড়া, সেখানে কে এগোবে? আমার ধারণা, পোশাকে ক্রেতা যে কাজ করে, সেখানে সেই কাজ করতে হবে আইনের ছায়াকে।",
+       "en": "The chapter invites two questions, and both are my own. The certificate judges a building, so does it say enough about the dye water that leaves a mill next door? And who follows when no foreign buyer is watching, as in bricks, plastics or leather for the home market? There, I think, the shadow of the law must do the work that the buyer does in garments."
+      }
+     ],
+     "src": {
+      "t": "The Financial Express, LEED-certified green factories surpass 300 in Bangladesh, 20 November 2026",
+      "u": "https://thefinancialexpress.com.bd/trade/leed-certified-green-factories-surpass-300-in-bangladesh"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "OECD (2003) Voluntary Approaches for Environmental Policy: Effectiveness, Efficiency and Usage in Policy Mixes, Paris.",
+       "en": "OECD (2003) Voluntary Approaches for Environmental Policy: Effectiveness, Efficiency and Usage in Policy Mixes, Paris."
+      },
+      {
+       "bn": "Brooks, N. and others (2025) Reducing emissions and air pollution from informal brick kilns: Evidence from Bangladesh, Science 388 (6747).",
+       "en": "Brooks, N. and others (2025) Reducing emissions and air pollution from informal brick kilns: Evidence from Bangladesh, Science 388 (6747)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্বেচ্ছা চুক্তি",
+      "en": "Voluntary agreement"
+     },
+     "meaning": {
+      "bn": "আইনে বাধ্য না হয়েও দূষণ কমানোর অঙ্গীকার।",
+      "en": "A promise to cut pollution that no law requires."
+     }
+    },
+    {
+     "term": {
+      "bn": "সবুজ ক্রেতা",
+      "en": "Green consumer"
+     },
+     "meaning": {
+      "bn": "পরিচ্ছন্ন পণ্যে যিনি বেশি দাম দেন।",
+      "en": "A buyer who pays more for a cleaner product."
+     }
+    },
+    {
+     "term": {
+      "bn": "আগাম পদক্ষেপ",
+      "en": "Pre-emption"
+     },
+     "meaning": {
+      "bn": "কড়া নিয়ম ঠেকাতে আগেভাগে ব্যবস্থা নেওয়া।",
+      "en": "Acting early to keep a stricter rule away."
+     }
+    },
+    {
+     "term": {
+      "bn": "বাছাই প্রভাব",
+      "en": "Selection effect"
+     },
+     "meaning": {
+      "bn": "আগ্রহীরাই আগে যোগ দেয় বলে দেখা দেওয়া ভুল সাফল্য।",
+      "en": "A false success, because the willing join first."
+     }
+    }
+   ],
+   "related": [
+    "x-green",
+    "x-industrial",
+    "x-inst",
+    "x-bdtrade"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 17, pp. 346–364. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "risk-and-uncertainty",
+   "type": "topic",
+   "title": {
+    "bn": "ঝুঁকি, অনিশ্চয়তা ও পরিবেশের ক্ষতি",
+    "en": "Risk, uncertainty and environmental harm"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "367–396",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "তেলের ট্যাংকার তেল ফেলার জন্য তৈরি হয় না, তবু কখনো তেল পড়ে। পরিবেশের অনেক ক্ষতিই এমন, হতে পারে, না-ও হতে পারে। সব ঝুঁকি মুছে ফেলার চেষ্টা বৃথা। \"লক্ষ্য হলো ঝুঁকি সামলানো।\" (পৃ. ৩৬৭)",
+       "en": "Oil tankers are not built to spill oil, yet some do. Much environmental harm is of this kind: it may happen, or it may not. Trying to remove every risk would be futile. \"The goal is to manage risk.\" (p. 367)"
+      },
+      {
+       "bn": "দুটি শব্দ আলাদা রাখা হয়। ঝুঁকিতে (risk) সম্ভাবনা জানা, যেমন ছক্কার গুটিতে। অনিশ্চয়তায় (uncertainty) সেটুকুও জানা নেই (পৃ. ৩৭০–৩৭১)। মানুষ বিপদও মাপে নিজের মতো করে। বিরল ঘটনাকে তারা বড় করে দেখে (পৃ. ৩৬৯)। নিজের নেওয়া ঝুঁকির চেয়ে চাপিয়ে দেওয়া ঝুঁকি তাদের বেশি ভাবায় (পৃ. ৩৭২)। যে নিয়ন্ত্রক শুধু গড় মৃত্যু দেখেন, তিনি এটা ধরতে পারেন না।",
+       "en": "Two words are kept apart. With risk, we know the chances, as with a die. With uncertainty, we do not even know those (pp. 370–371). People also judge danger in their own way. They tend to overrate rare events (p. 369), and they mind a risk forced on them more than one they choose (p. 372). A regulator who looks only at average deaths will miss this."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বেশির ভাগ মানুষ ঝুঁকি অপছন্দ করেন। খারাপ চমক এড়াতে তাঁরা গড়ের চেয়ে কিছু বেশি টাকা ছাড়তেও রাজি। এই বাড়তি টাকাই ঝুঁকি প্রিমিয়াম (risk premium) (পৃ. ৩৭৪)। তাই বন্যার বাঁধের মূল্য শুধু গড়ে বাঁচানো ক্ষতি নয়। এটি মনের শান্তিও কেনে।",
+       "en": "Most people dislike risk. They would give up some money on average to avoid a bad surprise. That extra sum is the risk premium (p. 374). So the value of a flood wall is more than the average loss it prevents. It also buys peace of mind."
+      },
+      {
+       "bn": "কিছু পদক্ষেপ আর ফেরানো যায় না। বইয়ে একটি বাঁধের উদাহরণ আছে, যা সাধারণ ব্যয়-সুবিধা পরীক্ষায় পাস করে। কিন্তু এক বছর অপেক্ষা করে ক্ষতির পরিমাণ জেনে নিলে প্রকল্পের মূল্য হয় ৩৮৬ মিলিয়ন ডলার, ৩০০ মিলিয়ন নয় (পৃ. ৩৭৯–৩৮০)। লাভটা আসে পথ খোলা রাখা থেকে। একে বলে আধা-বিকল্প মূল্য (quasi-option value)। এটি সব কাজে দেরি করার যুক্তি নয়, দেরিকেও একটি বিকল্প হিসেবে গোনার যুক্তি।",
+       "en": "Some steps cannot be undone. The book gives a dam that passes an ordinary benefit-cost test. If the builder waits one year and learns how large the damage will be, the project is worth $386 million and not $300 million (pp. 379–380). The gain comes from keeping a choice open. This is quasi-option value. It gives no blanket reason to delay, but a reason to count delay as an option."
+      },
+      {
+       "bn": "ঝুঁকি সামলাতে দুটি ব্যক্তিগত হাতিয়ার আছে। দায় (liability) ক্ষতি যে করে তাকেই টাকা দিতে বাধ্য করে। তখন অসাবধানতার চেয়ে সাবধানতা সস্তা হয় (পৃ. ৩৮২)। প্রতিষ্ঠান দেউলিয়া হলে বা কেউ মামলা না করলে এটি ব্যর্থ (পৃ. ৩৮৬)। বিমা এক জনের ক্ষতি অনেকের মধ্যে ছড়িয়ে দেয়। ঘরের আগুনে তা ভালো চলে। যে বিপদ সবাইকে একসঙ্গে ধরে, বা যা মাপা যায় না, তাতে চলে না (পৃ. ৩৮৮–৩৯২)।",
+       "en": "Two private tools help to manage risk. Liability makes the one who causes harm pay for it, so that care becomes cheaper than carelessness (p. 382). It fails when the firm is bankrupt or nobody sues (p. 386). Insurance spreads a loss over many people. It works well for house fires and badly for events that strike everyone at once or cannot be measured (pp. 388–392)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। উপকূলের একখণ্ড বন কেটে চিংড়ির ঘের করলে আয় হবে ১০০ মিলিয়ন টাকা। বনটির হয়তো বিশেষ কোনো মূল্য নেই। আবার হয়তো সেটি একটি শহরকে আড়াল দেয়, তখন মূল্য ১৬০ মিলিয়ন টাকা। আজ দুটির সম্ভাবনা সমান। এক বছরের একটি গবেষণায় সত্যটা জানা যাবে।",
+       "en": "The figures are made up. Clearing a patch of coastal forest for a shrimp farm would earn Tk 100 million. The forest may be worth nothing special, or it may shield a town and be worth Tk 160 million. Today each is equally likely. A one-year study will settle the matter."
+      },
+      {
+       "bn": "এখনই কাটলে ১০০ থেকে গড় ক্ষতি ৮০ বাদ দিয়ে থাকে ২০। অপেক্ষা মানে বন সাধারণ প্রমাণিত হলে তবেই কাটা। তাতে দুইয়ের মধ্যে এক সম্ভাবনায় ১০০, অর্থাৎ পরের বছরে ৫০, যা ১০ শতাংশ হারে আজকের প্রায় ৪৫। অপেক্ষা প্রায় ২৫ বেশি দেয়। সরল পরীক্ষা হ্যাঁ বললেও তাড়াহুড়োর হ্যাঁ এই টাকাটা ফেলে দিত।",
+       "en": "Clearing now is worth 100 less the average loss of 80, so 20. Waiting means clearing only if the forest proves ordinary. That gives a one in two chance of 100, or 50 next year, which is about 45 today at 10 per cent. Waiting is better by about 25. A quick yes would have thrown that away, although the simple test said yes."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সবচেয়ে খারাপ ফল ভয়ংকর কিন্তু অসম্ভাব্য হলে নীতি কতটা সতর্ক হবে? কেউ চান, বিপর্যয়ের আশঙ্কা থাকলেই কাজ বন্ধ হোক। অন্যরা বলেন, সব সিদ্ধান্তেই ঝুঁকি আছে, কিছু না করার সিদ্ধান্তেও। অর্থনীতিবিদেরা সাধারণত আগে সংখ্যা চান। তবে অনিশ্চয়তা খুব গভীর হলে সংখ্যাগুলো ভদ্র পোশাক পরা অনুমান মাত্র হতে পারে।",
+       "en": "How cautious should policy be when the worst case is terrible but unlikely? Some want to stop anything that might bring disaster. Others reply that every choice carries some risk, including the choice to do nothing. Economists mostly ask for the numbers first, but for very deep uncertainty the numbers may be guesses in a smart suit."
+      },
+      {
+       "bn": "অনিশ্চয়তা সময়কেও ছোঁয়। অ্যারো ও অন্যান্যরা (২০১৩) বলেন, ভবিষ্যৎ প্রবৃদ্ধি জানা না থাকলে দূরের বছরগুলোর বাট্টার হার কমে আসা উচিত। তাতে নাতি-নাতনিদের কাছে পৌঁছাতে পারে এমন ক্ষতির ওজন বাড়ে।",
+       "en": "Uncertainty also touches time. Arrow and others (2013) argue that when we do not know future growth, the discount rate for distant years should fall. That gives more weight to harm that may reach our grandchildren."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিটি বড় প্রকল্পে জিজ্ঞেস করুন, অপেক্ষা করা বা ধাপে ধাপে গড়া যায় কি না।",
+       "en": "Ask of every large project whether waiting or building in stages is possible."
+      },
+      {
+       "bn": "বিপজ্জনক কারখানার বিমা বা জামানত বাধ্যতামূলক করুন, যাতে দায় আদায় করা যায়।",
+       "en": "Require dangerous plants to hold insurance or a deposit, so that liability has something to bite on."
+      },
+      {
+       "bn": "ঝুঁকি কত বড় আর আপনি কতটা নিশ্চিত, দুটিই মানুষকে জানান।",
+       "en": "Tell the public both the size of a risk and how sure you are of it."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "একটি ঝুঁকি বাংলাদেশ আগের চেয়ে অনেক ভালো সামলায়। রেড ক্রস ও রেড ক্রিসেন্ট ফেডারেশনের হিসাবে, ২০২৪ সালের মে মাসে ঘূর্ণিঝড় রিমালের সময় ১৯টি জেলায় প্রায় ৮,০৭,০০০ মানুষ ৯,৪২৪টি আশ্রয়কেন্দ্রে যান। সতর্কবার্তা আর আশ্রয়কেন্দ্র ঝড় থামায়নি। ঝড় কতটা ক্ষতি করতে পারবে, সেটা বদলেছে।",
+       "en": "Bangladesh manages one risk far better than it once did. When Cyclone Remal struck in May 2024, about 807,000 people went to 9,424 shelters in 19 districts, according to the Red Cross and Red Crescent federation. Warnings and shelters did not stop the storm. They changed what it could do."
+      },
+      {
+       "bn": "আমার চোখে দুর্বল দিকটি টাকা। ঘূর্ণিঝড় গোটা জেলাকে একসঙ্গে আঘাত করে, তাই প্রতিবেশীরা একে অন্যের বিমা হতে পারেন না। একটি উত্তর সূচকভিত্তিক বিমা, যেখানে আবহাওয়া কেন্দ্রের মাপ নির্দিষ্ট সীমা ছুঁলেই টাকা মেলে। হিল ও অন্যান্যদের (২০১৯) বাংলাদেশের পরীক্ষায় দেখা যায়, বিমা করা কৃষকেরা বেশি চাষ করেছেন। পরে টাকা ফেরতের চেয়ে কেনার সময়ের ছাড়ে ক্রেতাও বেশি মিলেছে। ছোট কথা, তবে যেকোনো সরকারি কর্মসূচির কাজে লাগবে।",
+       "en": "Money is the weaker side, in my view. A cyclone hits a whole district together, so neighbours cannot insure each other. Index insurance, which pays when a weather station records a set level, is one answer. A trial in Bangladesh by Hill and others (2019) found that insured farmers planted more, and that a discount at purchase drew more buyers than a later rebate. That is a small detail, and a useful one for any public scheme."
+      }
+     ],
+     "src": {
+      "t": "IFRC, Bangladesh: Cyclone Remal, operation update 2",
+      "u": "https://reliefweb.int/report/bangladesh/bangladesh-cyclone-remal-operation-update-2-emergency-appeal-no-mdrbd035"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350.",
+       "en": "Arrow, K. and others (2013) Determining Benefits and Costs for Future Generations, Science 341, 349–350."
+      },
+      {
+       "bn": "Hill, R. V. and others (2019) Ex ante and ex post effects of hybrid index insurance in Bangladesh, Journal of Development Economics.",
+       "en": "Hill, R. V. and others (2019) Ex ante and ex post effects of hybrid index insurance in Bangladesh, Journal of Development Economics."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ঝুঁকি প্রিমিয়াম",
+      "en": "Risk premium"
+     },
+     "meaning": {
+      "bn": "ঝুঁকি থেকে রেহাই পেতে গড়ে যা ছাড়তে মানুষ রাজি।",
+      "en": "What people give up on average to be free of a risk."
+     }
+    },
+    {
+     "term": {
+      "bn": "আধা-বিকল্প মূল্য",
+      "en": "Quasi-option value"
+     },
+     "meaning": {
+      "bn": "ফেরানো যায় না এমন কাজের আগে জেনে নেওয়ার লাভ।",
+      "en": "The gain from waiting to learn before a step that cannot be undone."
+     }
+    },
+    {
+     "term": {
+      "bn": "দায়",
+      "en": "Liability"
+     },
+     "meaning": {
+      "bn": "নিজের করা ক্ষতির টাকা দেওয়ার বাধ্যতা।",
+      "en": "The duty to pay for harm one has caused."
+     }
+    },
+    {
+     "term": {
+      "bn": "সূচকভিত্তিক বিমা",
+      "en": "Index insurance"
+     },
+     "meaning": {
+      "bn": "মাপা সূচক নির্দিষ্ট সীমা পেরোলে যে বিমা টাকা দেয়।",
+      "en": "Insurance paid when a measured index passes a set level."
+     }
+    }
+   ],
+   "related": [
+    "x-climate",
+    "x-bdclim",
+    "x-exper",
+    "x-cba"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 18, pp. 367–396. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "trade-and-treaties",
+   "type": "topic",
+   "title": {
+    "bn": "বাণিজ্য, প্রতিযোগিতা ও পরিবেশ চুক্তি",
+    "en": "Trade, competition and environmental treaties"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "397–422",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "পণ্য, টাকা আর ধোঁয়া, তিনটিই সীমান্ত পেরোয়। এতে দুটি দুশ্চিন্তা জাগে। এক, কারখানা কড়া দেশ ছেড়ে ঢিলা দেশে চলে যাবে, যাকে বলে দূষণের আশ্রয় (pollution haven)। দুই, যে কাজের সুফল সবার সঙ্গে ভাগ করতে হয়, কোনো দেশ একা তা করবে না।",
+       "en": "Goods, money and smoke all cross borders. This raises two worries. The first is that factories will run from strict countries to lax ones, to so-called pollution havens. The second is that no single country will act on a problem whose benefits it must share with everyone."
+      },
+      {
+       "bn": "প্রথম দুশ্চিন্তাটি শুনতে স্বাভাবিক, তবে বইয়ে তার প্রমাণ দুর্বল। ২৩টি দেশ আর পাঁচটি দূষণকারী শিল্প নিয়ে একটি গবেষণায় বাণিজ্যের ওপর কড়া নিয়মের স্পষ্ট প্রভাব মেলেনি (পৃ. ৪০০)। দূষণ নিয়ন্ত্রণ অনেক খরচের একটি মাত্র। মজুরি, বন্দর, বিদ্যুৎ আর দক্ষতা প্রায়ই বেশি জরুরি।",
+       "en": "The first worry sounds obvious, yet the evidence in the book is thin. A study of 23 countries and five dirty industries found no clear effect of strict rules on trade (p. 400). Pollution control is only one cost among many, and wages, ports, power and skills often matter more."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বিনিয়োগ টানতে গরিব অঞ্চল কি নিয়ম ঢিলা করবে? সরল একটি মডেলের উত্তর, না। মজুরিতে যা লাভ, নোংরা বাতাসে বাসিন্দাদের ক্ষতি তার বেশি। অঞ্চলটি পুঁজির ওপর কর বসাতে বাধ্য হলেই কেবল নিয়ম দুর্বল করার টান আসে (পৃ. ৪০১–৪০৫)। তলানিতে নামার দৌড় তাই প্রায়ই শুরু হয় খারাপ একটি কর থেকে।",
+       "en": "Should a poor region loosen its rules to win investment? In a simple model the answer is no. Residents lose more from dirty air than they gain in wages. Only when the region is forced to tax capital does the pull towards weaker rules appear (pp. 401–405). So the race to the bottom often starts with a bad tax."
+      },
+      {
+       "bn": "বাণিজ্য আইন একটি রেখা টানে। যে পণ্য নিজের মানুষের ক্ষতি করে, তার জন্য দেশ নিয়ম করতে পারে, যদি দেশি ও বিদেশি পণ্যকে একই চোখে দেখে। বিদেশে পণ্যটি কীভাবে তৈরি হলো, সে বিষয়ে নিয়ম বেশি সন্দেহের। টুনা ও চিংড়ি নিয়ে বিরোধে তা দেখা গেছে (পৃ. ৪০৬)। পরিবেশের নিয়মের আড়ালে দেশি প্রতিষ্ঠানের সুরক্ষাও লুকিয়ে থাকতে পারে। তাই উদ্দেশ্য দেখা জরুরি।",
+       "en": "Trade law draws a line. A country may set rules for a product that harms its own people, if foreign and home goods are treated alike. Rules about how a good was made abroad are more suspect, as fights over tuna and shrimp showed (p. 406). Environmental rules can also hide protection for home firms, so motive matters."
+      },
+      {
+       "bn": "চুক্তির পরীক্ষা আরও কঠিন। বিশ্ব-পুলিশ বলে কিছু নেই। তাই চুক্তিকে নিজের জোরে টিকতে হয়: বেরিয়ে যাওয়ার চেয়ে থাকাতে প্রত্যেক সদস্যের লাভ বেশি হতে হবে (পৃ. ৪১৪)। বইয়ের মডেলের ফল মন খারাপ করা, \"প্রয়োজন যত বড়, চুক্তি তত ছোট\" (পৃ. ৪১৮)। এখানে চুক্তি মানে আন্তর্জাতিক পরিবেশ চুক্তি (international environmental agreement)। সহযোগিতায় যখন লাভ সবচেয়ে বেশি, বাইরে থেকে অন্যের পরিশ্রম ভোগ করার লোভও তখন সবচেয়ে বেশি।",
+       "en": "Treaties face a harder test. No world police exists, so a treaty must be self-enforcing: each member must be better off staying than leaving (p. 414). The model in the book reaches a gloomy result, \"the greater the need, the smaller the IEA\" (p. 418). An IEA is an international environmental agreement. When cooperation would bring the most, staying outside and enjoying the work of others is most tempting too."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। দশটি সমান দেশ একটি সাগর ভাগ করে। একটি দেশ পরিষ্কারের কাজ করলে তার খরচ ৫, আর প্রতিটি দেশের লাভ ২। একা করলে সে পায় ২, দেয় ৫। তাই কেউ নড়ে না।",
+       "en": "The figures are made up. Ten equal countries share a sea. If one country cleans up, it pays 5, and every country gains 2. Acting alone, it gains 2 and pays 5, so nobody moves."
+      },
+      {
+       "bn": "এবার তিনটি দেশ চুক্তি করুক। প্রত্যেক সদস্যের লাভ ৬, খরচ ৫, হাতে থাকে ১। একটি বেরিয়ে গেলে বাকি দুটির লাভ হবে ৪, খরচ ৫। তারা কাজ থামাবে, আর যে বেরোল সে কিছুই পাবে না। তিনের চুক্তি তাই টেকে। এবার লাভ ২ থেকে বাড়িয়ে ৪ করুন। এখন দুটি দেশই যথেষ্ট, কারণ ৮ তো ৫-এর বেশি। আর কারও যোগ দেওয়ার দরকার নেই। সমস্যা বড় হলো, চুক্তি হলো ছোট।",
+       "en": "Let three sign a treaty. Each member gains 6 and pays 5, so it is 1 ahead. If one leaves, the other two would each gain 4 and pay 5, so they stop, and the leaver gets nothing. The treaty of three holds. Now raise the gain from 2 to 4. A pair is enough, since 8 is more than 5, and nobody else needs to join. The problem became more serious, and the treaty shrank."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "প্রতিযোগিতা নিয়ে পরের প্রমাণ বইয়ের মতের কাছাকাছি। দশেজলেপ্রেত্র ও সাতো (২০১৭) দেখান, কড়া নিয়মের স্বল্পমেয়াদি ক্ষতি ছোট, আর তা মূলত বেশি জ্বালানি বা বেশি দূষণের শিল্পে। নিয়ম প্রতিষ্ঠানকে উদ্ভাবনে ঠেলে, তবে সেই লাভে পুরো খরচ ওঠে বলে মনে হয় না।",
+       "en": "Later evidence on competition is close to the book's view. Dechezleprêtre and Sato (2017) find that stricter rules have small harmful effects in the short run, mainly in industries that use much energy or pollute heavily. The rules do push firms to innovate, but the gains do not seem to cover the full cost."
+      },
+      {
+       "bn": "তাহলে কি চুক্তি অর্থহীন? ব্যারেট (১৯৯৪) দেখান, দেশ অনেক হলে নিজের জোরে টেকা চুক্তি সামান্যই করতে পারে। তবু ওজোন স্তর নিয়ে মন্ট্রিয়ল প্রটোকল সফল বলেই পরিচিত (পৃ. ৪১৪)। খরচের তুলনায় সুফল ছিল বড়, সেটা সাহায্য করেছে। কঠিন প্রশ্ন হলো, জলবায়ুর কাজকে কীভাবে তেমন করে তোলা যায়।",
+       "en": "Are treaties then useless? Barrett (1994) shows that self-enforcing agreements achieve little when many countries are involved. Yet the Montreal Protocol on the ozone layer is widely seen as a success (p. 414). Its benefits were large compared with its costs, which helped. The hard question is how to make climate action look more like that."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কারখানা টানতে পরিষ্কার বাতাস বিকিয়ে দেবেন না। আগে কর, বন্দর ও বিদ্যুৎ ঠিক করুন।",
+       "en": "Do not sell clean air to win factories. Fix taxes, ports and power first."
+      },
+      {
+       "bn": "এমন চুক্তি গড়ুন যাতে সদস্যরা কিছু পায়, যেমন প্রযুক্তি, অর্থ বা বাণিজ্য সুবিধা।",
+       "en": "Build treaties that reward members, for example through technology, finance or trade."
+      },
+      {
+       "bn": "পরিবেশের নিয়ম লেখার সময় দেশি ও বিদেশি পণ্যকে সমান চোখে দেখুন।",
+       "en": "Treat home and foreign goods alike when you write an environmental rule."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "চুক্তি কীভাবে সৈকতে পৌঁছায়, জাহাজভাঙা শিল্প তার উদাহরণ। জাহাজ পুনর্ব্যবহারের চার প্রধান দেশের একটি বাংলাদেশ। নিরাপদ পুনর্ব্যবহার নিয়ে হংকং কনভেনশনেরও পক্ষ, যা কার্যকর হয়েছে ২০২৫ সালের ২৬ জুন। নিয়ম এখন ইয়ার্ডের সঙ্গে জাহাজকেও ধরে। তাই ঢিলা কোনো তীরে সরে যাওয়া কঠিন হবে।",
+       "en": "Shipbreaking shows a treaty reaching a beach. Bangladesh is one of the four major ship recycling countries, and it is a party to the Hong Kong Convention on safe recycling, which came into force on 26 June 2025. The rule now follows the ship as well as the yard, so moving to a laxer shore becomes harder."
+      },
+      {
+       "bn": "আরেকটি বদল আসছে ইউরোপ থেকে। ২০২৬ সালের ১ জানুয়ারি থেকে ইউরোপীয় ইউনিয়নের সীমান্ত কার্বন মাশুল পুরোপুরি চালুর ধাপে। এর আওতায় সিমেন্ট, লোহা ও ইস্পাত, অ্যালুমিনিয়াম, সার, বিদ্যুৎ ও হাইড্রোজেন। পোশাক সেই তালিকায় নেই। আমার পরামর্শ, সময়টা কাজে লাগান। যে মিল এখনই নিজের নিঃসরণ মাপতে পারে, তালিকা বড় হলেও সে বিপদে পড়বে না।",
+       "en": "Another change comes from Europe. Since 1 January 2026 the European Union's carbon border charge has been in its full phase. It covers cement, iron and steel, aluminium, fertilisers, electricity and hydrogen, and clothing is not on that list. My advice would be to use the time. Mills that can already measure their emissions will not be caught out if the list grows."
+      }
+     ],
+     "src": {
+      "t": "International Maritime Organization, Hong Kong Convention enters into force",
+      "u": "https://www.imo.org/en/MediaCentre/PressBriefings/Pages/Hong-Kong-Convention-entry-into-force.aspx"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Dechezleprêtre, A. and Sato, M. (2017) The Impacts of Environmental Regulations on Competitiveness, Review of Environmental Economics and Policy 11 (2), 183–206.",
+       "en": "Dechezleprêtre, A. and Sato, M. (2017) The Impacts of Environmental Regulations on Competitiveness, Review of Environmental Economics and Policy 11 (2), 183–206."
+      },
+      {
+       "bn": "Barrett, S. (1994) Self-Enforcing International Environmental Agreements, Oxford Economic Papers 46, 878–894.",
+       "en": "Barrett, S. (1994) Self-Enforcing International Environmental Agreements, Oxford Economic Papers 46, 878–894."
+      },
+      {
+       "bn": "European Commission (2026) Carbon Border Adjustment Mechanism, Taxation and Customs Union web page.",
+       "en": "European Commission (2026) Carbon Border Adjustment Mechanism, Taxation and Customs Union web page."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "দূষণের আশ্রয়",
+      "en": "Pollution haven"
+     },
+     "meaning": {
+      "bn": "দুর্বল নিয়ম দিয়ে যে জায়গা দূষণকারী শিল্প টানে।",
+      "en": "A place that draws dirty industry with weak rules."
+     }
+    },
+    {
+     "term": {
+      "bn": "তলানিতে নামার দৌড়",
+      "en": "Race to the bottom"
+     },
+     "meaning": {
+      "bn": "প্রতিযোগীরা একে একে নিয়ম ঢিলা করতে থাকা।",
+      "en": "Rivals loosening rules one after another."
+     }
+    },
+    {
+     "term": {
+      "bn": "নিজের জোরে টেকা চুক্তি",
+      "en": "Self-enforcing treaty"
+     },
+     "meaning": {
+      "bn": "যে চুক্তি ছেড়ে কোনো সদস্যের লাভ নেই।",
+      "en": "A treaty that no member gains by leaving."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিষয় জোড়া দেওয়া",
+      "en": "Issue linkage"
+     },
+     "meaning": {
+      "bn": "সমর্থন পেতে এক চুক্তিকে আরেকটির সঙ্গে বাঁধা।",
+      "en": "Tying one agreement to another to win support."
+     }
+    }
+   ],
+   "related": [
+    "x-wto",
+    "x-intl",
+    "x-climate",
+    "x-bdtrade"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 19, pp. 397–422. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  },
+  {
+   "slug": "growth-and-green-accounts",
+   "type": "topic",
+   "title": {
+    "bn": "প্রবৃদ্ধি, উন্নয়ন ও সবুজ হিসাব",
+    "en": "Growth, development and green accounts"
+   },
+   "authors": "Charles D. Kolstad",
+   "bookPages": "423–442",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "প্রবৃদ্ধি কি প্রকৃতিকে ধ্বংস করে, না বাঁচায়? প্রবৃদ্ধি মানে বেশি উৎপাদন, তাই বেশি বর্জ্য। আবার আয় বাড়লে মানুষ পরিষ্কার বাতাস চায়, তার দামও দিতে পারে। শেষ অধ্যায় এই দুই শক্তি মেপে দেখে। তারপর প্রশ্ন তোলে, প্রবৃদ্ধি আমরা আদৌ ঠিকমতো মাপি কি না।",
+       "en": "Does growth ruin nature or save it? Growth means more production, and so more waste. But richer people also ask for cleaner air and can pay for it. The last chapter weighs these two forces, and then asks whether we measure growth properly in the first place."
+      },
+      {
+       "bn": "দূষণের পথ একটি নয়। আয়ের সঙ্গে নিরাপদ পানি পাওয়া ক্রমেই বাড়ে। শহরের ধোঁয়া প্রথমে বাড়ে, পরে কমে। ঘরের বর্জ্য আর গ্রিনহাউস গ্যাস বাড়তেই থাকে (পৃ. ৪২৫–৪২৭)। এই ওঠা-নামাকে বলে পরিবেশের কুজনেৎস রেখা (environmental Kuznets curve)।",
+       "en": "Pollution does not follow one path. Access to clean water improves steadily with income. Smoke in cities tends to rise at first and then fall. Household waste and greenhouse gases keep climbing (pp. 425–427). The rise and fall is called the environmental Kuznets curve."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বহুল পরিচিত একটি গবেষণায় ধোঁয়ার মোড় ঘোরে মাথাপিছু প্রায় ৬,০০০ ডলারে, ১৯৮৫ সালের ডলারে (পৃ. ৪২৬)। একে প্রতিশ্রুতি ভাবার লোভ হয়: আগে বাড়ো, পরে পরিষ্কার করো। বইটি এ নিয়ে সতর্ক করে। রেখাটি একই সময়ের বিভিন্ন দেশের তুলনা। কোনো একটি দেশের ইতিহাস ধরে সে চলে না (পৃ. ৪২৬)। আর নিজে নিজে কিছুই কমে না। ধোঁয়া নামায় আইন, প্রযুক্তি আর মানুষের চাপ। যে দেশ মোড়ের অপেক্ষায় বসে থাকে, তাকে কয়েক দশকও অপেক্ষা করতে হতে পারে। তত দিনে এমন বন হারিয়ে যেতে পারে, যা আর ফিরবে না।",
+       "en": "For smoke, the turning point in one well-known study was about $6,000 a head in 1985 dollars (p. 426). It is tempting to read this as a promise: grow first, clean later. The book warns against that. The curve compares different countries at one time. It does not follow one country through its history (p. 426). And nothing falls by itself. Laws, technology and public pressure bring the smoke down. A country that waits for the turning point may wait for decades and lose forests that never return."
+      },
+      {
+       "bn": "উৎপাদনশীলতা মাপতেও সতর্কতা চাই। প্রতিষ্ঠান ফিল্টারে খরচ করলে সাধারণ পরিসংখ্যান খরচটা ধরে, পরিষ্কার বাতাসটা ধরে না। তখন উৎপাদনশীলতা আসলের চেয়ে খারাপ দেখায় (পৃ. ৪৩১)। যুক্তরাষ্ট্রের বিদ্যুৎকেন্দ্র নিয়ে একটি গবেষণা দূষণ কমাকে হিসাবে ধরতেই ছবিটা ভালো হয় (পৃ. ৪৩২)।",
+       "en": "Productivity needs care too. If firms spend on filters, ordinary statistics count the cost and miss the cleaner air. Measured productivity then looks worse than it is (p. 431). One study of American power plants, once it counted the fall in pollution, painted a better picture (p. 432)."
+      },
+      {
+       "bn": "জাতীয় হিসাবেও একই অন্ধ জায়গা আছে। মোট দেশজ উৎপাদন (GDP) বিক্রি হওয়া কাঠ গোনে, হারানো বন গোনে না। নিট দেশজ উৎপাদন (NDP) যন্ত্রের ক্ষয় বাদ দেয়। সবুজ হিসাব (green accounting) আরও দুই ধাপ এগোয়। ফুরিয়ে যাওয়া প্রাকৃতিক সম্পদ আর দূষণের ক্ষতিও বাদ দেয় (পৃ. ৪৩৫–৪৩৮)। প্রকৃতি বেচে চলা দেশ যতটা গরিব হচ্ছে, তখন ততটাই গরিব দেখায়।",
+       "en": "National accounts have the same blind spot. Gross domestic product, GDP, counts timber sold but not the forest lost. Net domestic product, NDP, subtracts the wear of machines. Green accounts go two steps further. They also subtract the natural resources used up and the damage from pollution (pp. 435–438). A country that lives by selling its nature then looks as poor as it is becoming."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো বানানো। একটি দ্বীপের এ বছরের আয় ১,০০০। নৌকা ও জাল ক্ষয় হয় ৮০, মাছের মজুদ কমে ১০০ মূল্যের, আর নোংরা পানিতে ক্ষতি ৫০। এর নিট উৎপাদন ৯২০, আর সবুজ আয় ৭৭০।",
+       "en": "The figures are made up. An island earns 1,000 this year. Its boats and nets wear out by 80, its fish stock shrinks by a value of 100, and dirty water does harm worth 50. Its NDP is 920, and its green income is 770."
+      },
+      {
+       "bn": "পরের বছর সে আরও বেশি মাছ ধরে। জিডিপি বেড়ে ১,০৫০, খবরে আসে ৫ শতাংশ প্রবৃদ্ধি। নৌকার ক্ষয় এবারও ৮০। কিন্তু মজুদ কমে ১৬০, নোংরা পানির ক্ষতি ৭০। সবুজ আয় দাঁড়ায় ৭৪০। প্রথম মাপে দ্বীপটি এগিয়েছে। দ্বিতীয় মাপে প্রায় ৪ শতাংশ গরিব হয়েছে। দুটিই ঠিক, তবে তারা আলাদা প্রশ্নের উত্তর দেয়।",
+       "en": "Next year it fishes harder. GDP rises to 1,050, and the news reports growth of 5 per cent. Boats again wear out by 80, but the stock now shrinks by 160 and dirty water costs 70. Green income is 740. By the first measure the island grew. By the second it became about 4 per cent poorer. Both are correct, and they answer different questions."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "কুজনেৎস রেখা সময়ের পরীক্ষায় ভালো করেনি। স্টার্নের (২০০৪) মতে এর পরিসংখ্যানের ভিত খুবই দুর্বল। তিনি আরও বলেন, কিছু উন্নয়নশীল দেশ কথিত মোড়ের বহু আগেই, ধনী দেশের অল্প পরে, পরিচ্ছন্ন মান গ্রহণ করে। আয় কোনো দিকেই নিয়তি নয়।",
+       "en": "The Kuznets curve has not aged well. Stern (2004) judges that its statistical basis is very weak. He adds that some developing countries adopt clean standards soon after rich ones, long before they reach the supposed turning point. Income is not destiny, in either direction."
+      },
+      {
+       "bn": "সবুজ হিসাবের নিজের বিতর্কও আছে: হারানো বনের দাম কত? সমালোচকেরা বলেন, এমন দাম বানানো। বিশ্বব্যাংক (২০২৪) এর একটি কাজের উত্তর দেয় জাতীয় সম্পদের হিসাব রেখে। ১৯৯৫ থেকে ২০২০ সালের মধ্যে বিশ্বে মাথাপিছু প্রকৃত সম্পদ বেড়েছে ২১ শতাংশ। কিন্তু এক-চতুর্থাংশের বেশি দেশে মাথাপিছু আয় বেড়েছে, অথচ মাথাপিছু সম্পদ কমেছে।",
+       "en": "Green accounts raise their own dispute: what price should a lost forest carry? Critics call such prices invented. The World Bank (2024) offers a practical reply by tracking national wealth instead. Between 1995 and 2020 real wealth per person rose by 21 per cent worldwide. But in more than a quarter of countries, income per person grew while wealth per person fell."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আয় বাড়লে বাতাস নিজেই পরিষ্কার হবে, এই আশায় বসে থাকবেন না। নিয়ম অনেক আগেই আসতে পারে।",
+       "en": "Do not wait for income to clean the air. Rules can come much earlier."
+      },
+      {
+       "bn": "প্রতিবছর জিডিপির পাশে একটি সবুজ সংখ্যা প্রকাশ করুন, মোটামুটি হলেও।",
+       "en": "Publish a green figure beside GDP every year, even a rough one."
+      },
+      {
+       "bn": "দেশ প্রাকৃতিক সম্পদ বেচলে সেই টাকা মানুষ ও যন্ত্রপাতিতে খাটান।",
+       "en": "When a country sells its natural wealth, invest the money in people and equipment."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "দেশ এই দ্বিতীয় সংখ্যাটি দেখার সিদ্ধান্ত নিয়েছে। ২০২৬ সালের সেপ্টেম্বরের খবর, পরিসংখ্যান ব্যুরো জাতিসংঘের পরিবেশ হিসাব পদ্ধতি জাতীয় হিসাবে আনবে এবং নিট দেশজ উৎপাদন হিসাবের দিকে যাবে। ভিত্তিবছর ২০২৫–২৬। প্রথম হিসাব আসতে পারে ২০২৮ সালের এপ্রিল বা মে মাসে।",
+       "en": "The country has decided to look at this second number. In September 2026 it was reported that the Bureau of Statistics will bring the UN's environmental accounting system into the national accounts and work towards net domestic product, with 2025–26 as the base year. The first estimates may come in April or May 2028."
+      },
+      {
+       "bn": "জলবায়ু নিয়ে তৃতীয় জাতীয় পরিকল্পনায় ২০২২ সালের নিঃসরণ ধরা হয়েছে ২৫২ মিলিয়ন টন কার্বন ডাই-অক্সাইড সমতুল্য, যা বিশ্বের মোটের ০.৫ শতাংশের কম। ২০৩৫ সালের প্রত্যাশিত মাত্রা থেকে নিজের জোরে ৬.৩৯ শতাংশ, আর বিদেশি সহায়তাসহ ২০.৩১ শতাংশ কমানোর প্রস্তাব আছে। আমার নিজের মত, প্রথম সবুজ হিসাব হোক মাটি, নদী আর ভূগর্ভের পানির। কৃষক ও শহর প্রতিদিন এগুলোর ওপরই চলে।",
+       "en": "On climate, the third national plan puts emissions in 2022 at 252 million tons of carbon dioxide equivalent, under 0.5 per cent of the world total. It offers to cut 6.39 per cent below the expected 2035 level alone, and 20.31 per cent with foreign support. My own view is that soil, rivers and groundwater deserve the first green accounts, because farmers and cities draw on them every day."
+      }
+     ],
+     "src": {
+      "t": "The Financial Express, Bangladesh opts to measure economic growth on UN scales, 23 September 2026",
+      "u": "https://thefinancialexpress.com.bd/economy/bangladesh-opts-to-measure-economic-growth-on-un-scales"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Stern, D. I. (2004) The Rise and Fall of the Environmental Kuznets Curve, World Development 32.",
+       "en": "Stern, D. I. (2004) The Rise and Fall of the Environmental Kuznets Curve, World Development 32."
+      },
+      {
+       "bn": "World Bank (2024) The Changing Wealth of Nations 2024, Washington, DC.",
+       "en": "World Bank (2024) The Changing Wealth of Nations 2024, Washington, DC."
+      },
+      {
+       "bn": "Government of Bangladesh (2025) Third Nationally Determined Contribution (NDC 3.0), submitted to the UN climate secretariat, September.",
+       "en": "Government of Bangladesh (2025) Third Nationally Determined Contribution (NDC 3.0), submitted to the UN climate secretariat, September."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "পরিবেশের কুজনেৎস রেখা",
+      "en": "Environmental Kuznets curve"
+     },
+     "meaning": {
+      "bn": "আয় বাড়ার সঙ্গে দূষণের আগে বাড়া, পরে কমা।",
+      "en": "Pollution that rises and then falls as income grows."
+     }
+    },
+    {
+     "term": {
+      "bn": "নিট দেশজ উৎপাদন",
+      "en": "Net domestic product"
+     },
+     "meaning": {
+      "bn": "জিডিপি থেকে যন্ত্র ও ভবনের ক্ষয় বাদ।",
+      "en": "GDP less the wear of machines and buildings."
+     }
+    },
+    {
+     "term": {
+      "bn": "সবুজ হিসাব",
+      "en": "Green accounting"
+     },
+     "meaning": {
+      "bn": "যে জাতীয় হিসাব প্রকৃতির ক্ষতি বাদ দেয়।",
+      "en": "National accounts that subtract natural losses."
+     }
+    },
+    {
+     "term": {
+      "bn": "সম্পদ ক্ষয়",
+      "en": "Depletion"
+     },
+     "meaning": {
+      "bn": "প্রাকৃতিক সম্পদ ফুরিয়ে যাওয়া।",
+      "en": "The using up of a natural resource."
+     }
+    }
+   ],
+   "related": [
+    "t-gdp",
+    "x-dev",
+    "x-climate",
+    "x-bdclim"
+   ],
+   "source": "Kolstad, Charles D. (2011) Environmental Economics, 2nd edition, New York and Oxford: Oxford University Press, Chapter 20, pp. 423–442. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.oup.com.au/books/higher-education/economics-finance/9780199732647"
+  }
+ ]
+}
