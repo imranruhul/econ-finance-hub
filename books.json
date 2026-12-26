@@ -170,6 +170,25 @@
    "licence": "All rights reserved",
    "file": "books/economics-stiglitz-walsh.json",
    "pages": 20
+  },
+  {
+   "slug": "handbook-of-the-history-of-economic-thought",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "অর্থনৈতিক চিন্তার ইতিহাসের হ্যান্ডবুক",
+    "en": "Handbook of the History of Economic Thought"
+   },
+   "authors": "Jürgen Georg Backhaus (ed.)",
+   "year": 2012,
+   "publisher": "Springer, New York",
+   "field": {
+    "bn": "অর্থনৈতিক চিন্তার ইতিহাস",
+    "en": "History of economic thought"
+   },
+   "licence": "All rights reserved",
+   "file": "books/handbook-of-the-history-of-economic-thought.json",
+   "pages": 15
   }
  ]
 }

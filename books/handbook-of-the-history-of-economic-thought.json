@@ -1,0 +1,3356 @@
+{
+ "slug": "handbook-of-the-history-of-economic-thought",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "অর্থনৈতিক চিন্তার ইতিহাসের হ্যান্ডবুক",
+  "en": "Handbook of the History of Economic Thought"
+ },
+ "authors": "Jürgen Georg Backhaus (ed.)",
+ "year": 2012,
+ "edition": "1st edition",
+ "publisher": "Springer, New York",
+ "isbn": "978-1-4419-8335-0",
+ "doi": "https://doi.org/10.1007/978-1-4419-8336-7",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "ইয়ুর্গেন বাকহাউস একদল বিশেষজ্ঞকে নিয়ে প্রাচীন গ্রিস থেকে ফ্রিডরিখ হায়েক পর্যন্ত অর্থনৈতিক ধারণার গল্প নতুন করে বলেছেন। ২৮টি অধ্যায়ের জন্ম মাস্ট্রিখট ও এরফুর্টের বক্তৃতা থেকে। বইটির বিশেষ শক্তি ইউরোপের মূল ভূখণ্ড। ইংরেজি ভাষার কোর্সে সাধারণত স্মিথ, রিকার্ডো ও কেইনস যে জায়গা পান, এখানে তা পেয়েছেন ক্যামেরালবাদীরা, ফ্রিডরিখ লিস্ট, গুস্তাভ শ্মোলার, ভেরনার সোমবার্ট ও হাইনরিখ ফন স্টাকেলবার্গ। দীর্ঘ একটি অধ্যায়ে আছেন বাইজেন্টাইন ও আরব-ইসলামি লেখকেরা, তাঁদের মধ্যে ইবনে খালদুন।",
+   "en": "Jürgen Backhaus gathers specialists to retell the story of economic ideas from ancient Greece to Friedrich Hayek. The 28 chapters grew out of lectures at Maastricht and Erfurt. Their special strength is continental Europe: cameralists, Friedrich List, Gustav Schmoller, Werner Sombart and Heinrich von Stackelberg receive the space that English-language courses usually give only to Smith, Ricardo and Keynes. One long chapter covers Byzantine and Arab-Islamic writers, including Ibn Khaldun."
+  },
+  {
+   "bn": "অধ্যায়গুলোর দৈর্ঘ্য, ভঙ্গি ও মত আলাদা, কয়েকজন লেখক খোলাখুলি নিজের বিষয়ের পক্ষ নেন। সম্পাদকের আশা, পুরোনো তত্ত্বের দিকে ফিরে তাকালে সংকটের সময় অর্থনীতিবিদেরা ভুল পথে যাবেন না (পৃ. ১)। এই নোট বইয়ের ক্রম মেনে চলে, কাছাকাছি চিন্তাবিদদের ১৫টি বিষয়ভিত্তিক পাতায় সাজায়, আর যোগ করে নতুন উদাহরণ ও অন্য উৎস।",
+   "en": "The chapters differ in length, style and opinion, and several authors openly defend their subject. The editor hopes that a look at old theories keeps economists from taking a wrong path in times of crisis (p. 1). These notes follow the book's order, group related thinkers on 15 topic pages and add new examples and other sources."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "অর্থনীতি, ইতিহাস বা লোকপ্রশাসনের শিক্ষার্থী, আজকের নীতি-বিতর্কের শুরু কোথায় তা জানতে চান এমন কর্মকর্তা, আর পরীক্ষার প্রস্তুতি নেওয়া প্রশিক্ষণার্থী। বেশির ভাগ অধ্যায়ে গণিত লাগে না, তবে অর্থনীতির প্রাথমিক ধারণা থাকলে সুবিধা হয়। একটানা না পড়ে বিষয় ধরে পড়ুন।",
+  "en": "Students of economics, history or public administration, officials who want to know where today's policy arguments began, and trainees preparing for examinations. No mathematics is needed for most chapters, but some background in basic economics helps. Read it by topic, not from cover to cover."
+ },
+ "summary": [
+  {
+   "bn": "গল্পের শুরু গৃহস্থালি দিয়ে। গ্রিক লেখকদের প্রশ্ন ছিল, একটি খামার ও একটি নগর ভালোভাবে চালানো যায় কীভাবে। প্রয়োজন মেটানো আর টাকার পাহাড় গড়াকে অ্যারিস্টটল আলাদা করেন। বাইজেন্টাইন ও আরব-ইসলামি লেখকেরা প্রশ্নগুলো এগিয়ে নেন। ইবনে খালদুন কর, শ্রম আর রাষ্ট্রের উত্থান-পতনকে এক সূত্রে বাঁধেন।",
+   "en": "The story starts with the household. Greek writers asked how to manage an estate and a city well, and Aristotle separated getting what one needs from piling up money. Byzantine and Arab-Islamic authors carried the questions forward, and Ibn Khaldun linked taxes, work and the rise and decline of states."
+  },
+  {
+   "bn": "আধুনিক যুগের শুরুতে শাসকেরা চাইলেন রাজস্ব ও ক্ষমতা। বাণিজ্যবাদীরা বাণিজ্য চালালেন, ক্যামেরালবাদীরা কর্মকর্তা গড়লেন। ফিজিওক্র্যাটদের জবাব, সম্পদের শুরু জমিতে, তার চলাচল হোক অবাধ। স্মিথ ও রিকার্ডো শ্রম বিভাজন, বণ্টন ও বাণিজ্যের ওপর গড়েন ধ্রুপদি অর্থনীতি। বেনথাম ও জন স্টুয়ার্ট মিল জানতে চান, সবার সুখের জন্য সরকার কী করবে।",
+   "en": "Early modern rulers then wanted revenue and power. Mercantilists managed trade, cameralists trained officials, and the physiocrats answered that wealth begins on the land and should flow freely. Smith and Ricardo built classical economics on the division of labour, distribution and trade. Bentham and John Stuart Mill asked what governments should do for general happiness."
+  },
+  {
+   "bn": "উনিশ শতক আনে নতুন হাতিয়ার ও তীব্র বিতর্ক। টুনেন, গোসেন ও কুর্নো আনেন দূরত্ব, তৃপ্তি ও গণিত। মার্ক্স মুনাফার ব্যাখ্যা খোঁজেন শ্রেণির দ্বন্দ্বে। লিস্ট দেরিতে শুরু করা দেশের জন্য সাময়িক সুরক্ষা চান। শ্মোলার প্রতিষ্ঠানকে আগে রাখেন, মেঙ্গার জোর দেন ব্যক্তির পছন্দ থেকে গড়া তত্ত্বে। ওয়ালরাস দেখেন সব বাজার একসঙ্গে, মার্শাল একটি একটি করে।",
+   "en": "The nineteenth century brought new tools and sharper quarrels. Thünen, Gossen and Cournot introduced distance, satisfaction and mathematics. Marx explained profit by conflict between classes. List defended temporary protection for late starters. Schmoller put institutions first, while Menger insisted on theory built from individual choice. Walras studied all markets together and Marshall one at a time."
+  },
+  {
+   "bn": "শেষ অংশের বিষয় পরিবর্তন ও অস্থিরতা। ভিকসেল মূল্যস্ফীতির উৎস দেখেন দুই সুদের হারের ফাঁকে। সোমবার্ট ও শুম্পেটার পুঁজিবাদকে লেখেন ইতিহাস হিসেবে, যাকে চালায় মানসিকতা ও উদ্ভাবন। স্টাকেলবার্গ দেখেন অল্প কয়েকজন বিক্রেতার বাজার। কেইনসের যুক্তি, ব্যয়ের ঘাটতি বছরের পর বছর চলতে পারে, আর অনড় নিয়ম বিচারবুদ্ধির বিকল্প নয়। হায়েকের জবাব, কোনো পরিকল্পনাকারীই যথেষ্ট জানেন না। জেমস স্টুয়ার্টের অধ্যায় ফেরে পুরোনো এক শিক্ষায়: ঋণের পেছনের জামানত যত ভালো, মুদ্রাও তত ভালো।",
+   "en": "The last part turns to change and instability. Wicksell traced inflation to a gap between two interest rates. Sombart and Schumpeter wrote capitalism as history, driven by spirit and innovation. Stackelberg studied markets with few sellers. Keynes argued that spending can fall short for years and that fixed rules cannot replace judgement. Hayek answered that no planner knows enough. A chapter on James Steuart returns to an older lesson: money is only as good as the security behind the credit."
+  },
+  {
+   "bn": "অধ্যায়গুলো একে অন্যের সঙ্গে একমত নয়, আর সেটি কাজে লাগে। শ্মোলারের অনুরাগী ও মেঙ্গারের ব্যাখ্যাকার একই বিতর্কের বিপরীত ছবি আঁকেন। কেইনস এক অধ্যায়ে অনিশ্চয়তার সতর্ক ছাত্র, আরেক অধ্যায়ে মুদ্রা নিয়ে বিভ্রান্ত এক লেখক। পাঠকের কাজ বিবরণগুলো মিলিয়ে দেখা, কে বলছেন তা খেয়াল রাখা, আর জোরালো দাবি অন্য কোনো নির্ভরযোগ্য উৎসে যাচাই করা।",
+   "en": "The chapters do not agree with one another, and that is useful. Schmoller's admirer and Menger's interpreter describe the same quarrel in opposite ways. Keynes appears as a careful student of uncertainty in one chapter and as a confused writer on money in another. Readers should compare the accounts, note who is speaking, and check strong claims against other sources."
+  },
+  {
+   "bn": "বইজুড়ে দুটি সুতো চলে। প্রথমত, রাষ্ট্র কোথায় থামবে, তা নিয়ে অর্থনীতিবিদদের তর্ক চিরদিনের। দ্বিতীয়ত, ভালো ধারণা অনেক সময় হারিয়ে যায়, আবার খুঁজে পাওয়া যায়। পুরোনো বিতর্ক জানা থাকলে নীতিনির্ধারক নতুন ভাষায় বলা পুরোনো ভুল চিনতে পারেন।",
+   "en": "Two threads run through the book. First, economists have always argued about where the state should stop. Second, good ideas are often forgotten and found again. A policy maker who knows the old debates can recognise an old mistake in new words."
+  }
+ ],
+ "summarySource": {
+  "bn": "সব ২৮টি অধ্যায় (পৃ. ১–৭১২) অবলম্বনে লেখা। বইটির সর্বস্বত্ব সংরক্ষিত (© Springer Science+Business Media, LLC ২০১২), তাই বইয়ের নিজস্ব উদাহরণ, সারণি ও চিত্র এখানে দেওয়া হয়নি।",
+  "en": "Based on all 28 chapters (pp. 1–712). The book is under full copyright (© Springer Science+Business Media, LLC 2012), so its own examples, tables and figures are not reproduced."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "ভূমিকা",
+    "en": "Introduction"
+   },
+   "authors": "Jürgen Georg Backhaus",
+   "startPage": 1
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "ভূমধ্যসাগরীয় জগতে অর্থনৈতিক চিন্তার ঐতিহ্য",
+    "en": "The Tradition of Economic Thought in the Mediterranean World"
+   },
+   "authors": "Christos P. Baloglou",
+   "startPage": 7,
+   "page": "ancient-byzantine-and-arab-islamic-thought"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "বাণিজ্যবাদ",
+    "en": "Mercantilism"
+   },
+   "authors": "Helge Peukert",
+   "startPage": 93,
+   "page": "mercantilism-and-cameralism"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "ক্যামেরালবাদীরা: সরকারি অর্থব্যবস্থার নতুন বিজ্ঞানের উর্বর উৎস",
+    "en": "The Cameralists: Fertile Sources for a New Science of Public Finance"
+   },
+   "authors": "Richard E. Wagner",
+   "startPage": 123,
+   "page": "mercantilism-and-cameralism"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "ফিজিওক্র্যাটরা",
+    "en": "The Physiocrats"
+   },
+   "authors": "Lluis Argemí d'Abadal",
+   "startPage": 137,
+   "page": "physiocrats-and-the-circular-flow"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "অ্যাডাম স্মিথ: তত্ত্ব ও নীতি",
+    "en": "Adam Smith: Theory and Policy"
+   },
+   "authors": "Andrew S. Skinner",
+   "startPage": 161,
+   "page": "smith-and-ricardo"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "ডেভিড রিকার্ডোর জীবন ও কাজ (১৭৭২–১৮২৩)",
+    "en": "Life and Work of David Ricardo (1772–1823)"
+   },
+   "authors": "Arnold Heertje",
+   "startPage": 173,
+   "page": "smith-and-ricardo"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "জন স্টুয়ার্ট মিলের লেভায়াথানের পথ: প্রথম জীবন ও প্রভাব",
+    "en": "John Stuart Mill's Road to Leviathan: Early Life and Influences"
+   },
+   "authors": "Michael R. Montgomery",
+   "startPage": 179,
+   "page": "bentham-and-john-stuart-mill"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "জন স্টুয়ার্ট মিলের লেভায়াথানের পথ ২: রাজনৈতিক অর্থনীতির মূলনীতি",
+    "en": "John Stuart Mill's Road to Leviathan II: The Principles of Political Economy"
+   },
+   "authors": "Michael R. Montgomery",
+   "startPage": 205,
+   "page": "bentham-and-john-stuart-mill"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "জেরেমি বেনথাম (১৭৪৮–১৮৩২)",
+    "en": "Jeremy Bentham (1748–1832)"
+   },
+   "authors": "Christos P. Baloglou",
+   "startPage": 279,
+   "page": "bentham-and-john-stuart-mill"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "ইয়োহান হাইনরিখ ফন টুনেন: আধুনিক অর্থনীতির এক প্রতিষ্ঠাতা",
+    "en": "Johann Heinrich von Thünen: A Founder of Modern Economics"
+   },
+   "authors": "Hans Frambach",
+   "startPage": 299,
+   "page": "thunen-and-gossen"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "কার্ল মার্ক্সের উত্তরাধিকার",
+    "en": "The Legacy of Karl Marx"
+   },
+   "authors": "Helge Peukert",
+   "startPage": 323,
+   "page": "karl-marx"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "অর্থনৈতিক একীকরণ ও উন্নয়নের জন্য ফ্রিডরিখ লিস্টের সংগ্রাম",
+    "en": "Friedrich List's Striving for Economic Integration and Development"
+   },
+   "authors": "Karl-Heinz Schmidt",
+   "startPage": 351,
+   "page": "friedrich-list"
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "গোসেনের দৃষ্টিতে বিকাশ",
+    "en": "The Entwickelung According to Gossen"
+   },
+   "authors": "Jan van Daal",
+   "startPage": 369,
+   "page": "thunen-and-gossen"
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "রাজনৈতিক অর্থনীতির বিজ্ঞানী গুস্তাভ শ্মোলার",
+    "en": "Gustav Schmoller as a Scientist of Political Economy"
+   },
+   "authors": "Reginald Hansen",
+   "startPage": 389,
+   "page": "schmoller-and-sombart"
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "অধ্যাপক মেঙ্গারের অভিজ্ঞতানির্ভর ও আরোহী অর্থনীতি",
+    "en": "The Empirical and Inductivist Economics of Professor Menger"
+   },
+   "authors": "Karl Milford",
+   "startPage": 415,
+   "page": "menger-and-hayek"
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "অঁতোয়ান ওগুস্তাঁ কুর্নো",
+    "en": "Antoine Augustin Cournot"
+   },
+   "authors": "Christos P. Baloglou",
+   "startPage": 437,
+   "page": "cournot-and-stackelberg"
+  },
+  {
+   "n": 18,
+   "title": {
+    "bn": "লেওঁ ওয়ালরাস: অর্থনীতিবিদেরা যা জানেন ও যা জানা উচিত",
+    "en": "Léon Walras: What Cutes Know and What They Should Know"
+   },
+   "authors": "J. A. Hans Maks and Jan van Daal",
+   "startPage": 465,
+   "page": "walras-and-marshall"
+  },
+  {
+   "n": 19,
+   "title": {
+    "bn": "আলফ্রেড মার্শাল",
+    "en": "Alfred Marshall"
+   },
+   "authors": "Earl Beach",
+   "startPage": 495,
+   "page": "walras-and-marshall"
+  },
+  {
+   "n": 20,
+   "title": {
+    "bn": "ক্নুট ভিকসেল ও সমকালীন রাজনৈতিক অর্থনীতি",
+    "en": "Knut Wicksell and Contemporary Political Economy"
+   },
+   "authors": "Richard E. Wagner",
+   "startPage": 513,
+   "page": "wicksell-and-schumpeter"
+  },
+  {
+   "n": 21,
+   "title": {
+    "bn": "ভেরনার সোমবার্ট",
+    "en": "Werner Sombart"
+   },
+   "authors": "Helge Peukert",
+   "startPage": 527,
+   "page": "schmoller-and-sombart"
+  },
+  {
+   "n": 22,
+   "title": {
+    "bn": "হাইনরিখ ফন স্টাকেলবার্গের বৈজ্ঞানিক অবদান",
+    "en": "The Scientific Contributions of Heinrich von Stackelberg"
+   },
+   "authors": "Peter R. Senn",
+   "startPage": 565,
+   "page": "cournot-and-stackelberg"
+  },
+  {
+   "n": 23,
+   "title": {
+    "bn": "ইয়োজেফ আলোইস শুম্পেটার: ভাষাশৈলীর অর্থনীতিবিদ",
+    "en": "Joseph Alois Schumpeter: The Economist of Rhetoric"
+   },
+   "authors": "Yuichi Shionoya",
+   "startPage": 581,
+   "page": "wicksell-and-schumpeter"
+  },
+  {
+   "n": 24,
+   "title": {
+    "bn": "অনড় নিয়মের বিরুদ্ধে: মুদ্রানীতি ও অর্থনৈতিক তত্ত্ব নিয়ে কেইনস",
+    "en": "Against Rigid Rules: Keynes's View on Monetary Policy and Economic Theory"
+   },
+   "authors": "Elke Muchlinski",
+   "startPage": 605,
+   "page": "keynes-policy-and-theory"
+  },
+  {
+   "n": 25,
+   "title": {
+    "bn": "কেইনসের দীর্ঘ মুক্তির লড়াই",
+    "en": "Keynes's \"Long Struggle of Escape\""
+   },
+   "authors": "Royall Brandis",
+   "startPage": 625,
+   "page": "keynes-policy-and-theory"
+  },
+  {
+   "n": 26,
+   "title": {
+    "bn": "জন মেনার্ড কেইনস ও মুদ্রা অর্থনীতির তত্ত্ব",
+    "en": "John Maynard Keynes and the Theory of the Monetary Economy"
+   },
+   "authors": "Hans-Joachim Stadermann and Otto Steiger",
+   "startPage": 641,
+   "page": "steuart-keynes-and-money"
+  },
+  {
+   "n": 27,
+   "title": {
+    "bn": "জেমস স্টুয়ার্ট ও মুদ্রা অর্থনীতির তত্ত্ব",
+    "en": "James Steuart and the Theory of the Monetary Economy"
+   },
+   "authors": "Hans-Joachim Stadermann and Otto Steiger",
+   "startPage": 667,
+   "page": "steuart-keynes-and-money"
+  },
+  {
+   "n": 28,
+   "title": {
+    "bn": "ফ্রিডরিখ আউগুস্ট হায়েক (১৮৯৯–১৯৯২)",
+    "en": "Friedrich August Hayek (1899–1992)"
+   },
+   "authors": "Gerrit Meijer",
+   "startPage": 689,
+   "page": "menger-and-hayek"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "ancient-byzantine-and-arab-islamic-thought",
+   "type": "topic",
+   "title": {
+    "bn": "অ্যারিস্টটল থেকে ইবনে খালদুন: অর্থনীতি শাস্ত্র হওয়ার আগের অর্থচিন্তা",
+    "en": "From Aristotle to Ibn Khaldun: economic thought before economics"
+   },
+   "authors": "Christos P. Baloglou",
+   "bookPages": "7–91",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অনেক পাঠ্যবই শুরু হয় অ্যাডাম স্মিথ দিয়ে, কিংবা গ্রিকদের পর এক লাফে চলে যায় মধ্যযুগের ইউরোপে। শুমপেটার এই লাফের পক্ষে লিখেছিলেন, সেন্ট টমাস অ্যাকুইনাসের যুগে পৌঁছাতে ৫০০ বছর নির্ভয়ে ডিঙিয়ে যাওয়া যায় (পৃ. ৯)। ক্রিস্টোস বালোগলুর দীর্ঘ অধ্যায় এতে একমত নয়। তাঁর মতে গ্রিস থেকে রোম, খ্রিস্টীয় ধর্মগুরু ও বাইজেন্টিয়াম হয়ে আরব ও ইসলামি লেখকদের কাছে একই আলোচনা বয়ে গেছে (পৃ. ৮–১০)।",
+       "en": "Many textbooks begin with Adam Smith, or jump from the Greeks to medieval Europe. Schumpeter defended that jump: \"we may safely leap over 500 years to the epoch of St. Thomas Aquinas\" (p. 9). Christos Baloglou's long chapter disagrees. It follows one conversation from Greece through Rome, the Church Fathers and Byzantium to Arab and Islamic writers (pp. 8–10)."
+      },
+      {
+       "bn": "গ্রিক শব্দ অইকোনমিয়া (oikonomia) মানে ছিল গৃহস্থালি পরিচালনা (পৃ. ১১)। সম্পদ ছিল ভালো জীবনের উপায়। তাই লেখকদের প্রশ্ন ছিল, কতটুকু যথেষ্ট, মানুষ ও জমি কীভাবে সামলাতে হয়, ন্যায্য বিনিময় কেমন। অধ্যায়টি একটি বিষয়ে সতর্ক: গ্রিকরা আলাদা কোনো অর্থশাস্ত্র গড়েনি, গড়ার চেষ্টাও করেনি (পৃ. ৭২)।",
+       "en": "The Greek word oikonomia meant running a household (p. 11). Wealth was a means to a good life, so writers asked how much was enough, how to manage people and land, and what a fair exchange looked like. The chapter is careful on one point: the Greeks did not build a separate economic science, and they were not trying to (p. 72)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "অ্যারিস্টটল সম্পদ আহরণের দুটি পথ আলাদা করেন। স্বাভাবিক আহরণ সংসারের চাহিদা মেটায় এবং চাহিদা মিটলে থামে। অর্থ উপার্জনের জন্যই অর্থ উপার্জন, যার নাম ক্রেমাটিস্টিকস (chrematistics), তার কোনো সীমা নেই। যে বিনিময়ের শেষে জিনিসটি ব্যবহার হয়, তা তাঁর কাছে গ্রহণযোগ্য। যে বাণিজ্যের শুরু ও শেষ দুটিই টাকা, তা নয়। সুদে ধার দেওয়া ছিল তাঁর চোখে সবচেয়ে খারাপ (পৃ. ১৬–১৯)।",
+       "en": "Aristotle separated two ways of getting goods. Natural acquisition supplies the household and stops when needs are met. Chrematistics, money-making for its own sake, has no such limit. Exchange that ends in use was acceptable to him; trade that begins and ends with money was not, and lending at interest was the worst case (pp. 16–19)."
+      },
+      {
+       "bn": "তাঁর ধারার পরবর্তী একটি রচনা অইকোনমিকা (Oeconomica) ঘর থেকে রাষ্ট্রে পৌঁছায়। সেখানে রাজকীয়, প্রাদেশিক, নগর ও ব্যক্তিগত, এই কয় ধরনের অর্থব্যবস্থার কথা আছে। সবার জন্য নিয়ম একটাই: খরচ আয়ের মধ্যে রাখো (পৃ. ২৭)। বইটি আরবিতে অনূদিত হয়, পরে ইউরোপেও পঠিত হয় (পৃ. ২৮–৩০)।",
+       "en": "A later work from his school, the Oeconomica, moved from the house to the state. It listed royal, provincial, city and private economies, and gave all of them one rule: keep spending within income (p. 27). It was translated into Arabic and later read in Europe (pp. 28–30)."
+      },
+      {
+       "bn": "ইসলামি জগতে অধ্যায়টি তিন ধরনের রচনা পায়: শাসকের জন্য উপদেশ, বাজার পরিদর্শকের নির্দেশিকা (hisba manuals), আর গৃহস্থালি বিষয়ক লেখা। আবু ইউসুফ খলিফাকে অতিরিক্ত করের বিরুদ্ধে সতর্ক করেন। ইবনে তাইমিয়ার মতে, ঘাটতির কারণে দাম বাড়লে ব্যবসায়ীর দোষ নেই। তবে একচেটিয়া কারবার বা কৃত্রিম সংকট হলে হস্তক্ষেপ ন্যায্য (পৃ. ৬৭–৬৯)।",
+       "en": "In the Islamic world the chapter finds three kinds of text: advice to rulers, manuals for market inspectors, and works on the household. Abu Yusuf warned a caliph against overtaxing. Ibn Taimiyah held that a price rise caused by scarcity is no merchant's fault, but that a monopoly or an artificial shortage justifies action (pp. 67–69)."
+      },
+      {
+       "bn": "সবচেয়ে দূর এগোন ইবনে খালদুন (১৩৩২–১৪০৬)। তিনি উৎপাদনকে সম্পদের উৎস ধরেন, শ্রম বিভাজন (division of labour) নিয়ে লেখেন, আর দামের ব্যাখ্যা দেন চাহিদা ও জোগান দিয়ে (পৃ. ৭০–৭১)। তাঁর রাজস্ব তত্ত্ব একটি চক্র। নতুন রাজবংশ কম কর নেয়, মানুষ বেশি খাটে। পরে খরচ বাড়ে, করহার বাড়ে, মানুষের উৎসাহ কমে। রাষ্ট্রের যখন বেশি দরকার, ঠিক তখনই রাজস্ব শুকিয়ে যায় (পৃ. ৭১–৭২)।",
+       "en": "Ibn Khaldun (1332–1406) goes furthest. He treats production as the source of wealth, discusses the division of labour, and explains prices by supply and demand (pp. 70–71). His account of public finance is a cycle. A young dynasty taxes lightly and people work hard. Needs grow, rates rise, effort falls, and revenue shrinks just when the state wants more (pp. 71–72)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি বাজার শহরে ১,০০০ ব্যবসায়ী আছেন, প্রত্যেকের উৎপাদন ১০০ টাকার। করহার ১০ শতাংশ হলে শাসক পান ১০,০০০ টাকা। তিনি হার বাড়িয়ে ৩০ শতাংশ করলেন। এক-চতুর্থাংশ ব্যবসায়ী ব্যবসা ছাড়লেন, উৎপাদন নামল ৭৫,০০০ টাকায়, রাজস্ব হলো ২২,৫০০ টাকা। এ পর্যন্ত বেশি হারে লাভই হয়েছে।",
+       "en": "These numbers are invented. A market town has 1,000 traders, and each produces goods worth Tk 100. At a tax rate of 10 per cent the ruler collects Tk 10,000. He raises the rate to 30 per cent. A quarter of the traders give up, output falls to Tk 75,000, and revenue is Tk 22,500. So far the higher rate pays."
+      },
+      {
+       "bn": "এবার তিনি হার করলেন ৬০ শতাংশ। টিকে রইলেন মাত্র ৩০০ ব্যবসায়ী, উৎপাদন ৩০,০০০ টাকা, রাজস্ব নেমে ১৮,০০০ টাকা। শহর গরিব হলো, কোষাগারও। উদাহরণটি দেখায় যে একটি বাঁকবদলের বিন্দু আছে। বাস্তব কোনো দেশে সেটি কোথায়, তা বলে না। সে জন্য তথ্যপ্রমাণ লাগে।",
+       "en": "He then tries 60 per cent. Only 300 traders remain, output is Tk 30,000, and revenue drops to Tk 18,000. The town is poorer and so is the treasury. The example shows that a turning point exists. It does not show where that point lies in a real country; only evidence can do that."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ইবনে খালদুন কি প্রথম অর্থনীতিবিদ? জঁ দাভিদ বুলাকিয়া ১৯৭১ সালে লেখেন, তিনি একটি সুসংগত গতিশীল ব্যবস্থা গড়েছিলেন। হ্যান্ডবুকটি তাঁর প্রশংসা করে, তবে মনে করায় যে তাঁর কোনো অনুসারী ধারা গড়ে ওঠেনি। তাই পশ্চিমা অর্থে তাঁকে পথিকৃৎ বলা যায় না (পৃ. ৭১)। আবদুল আজিম ইসলাহি তাঁকে জোগান-পক্ষীয় অর্থনীতির (supply-side economics) পূর্বসূরি বলেন।",
+       "en": "Was Ibn Khaldun the first economist? Jean David Boulakia argued in 1971 that he built a coherent dynamic system. The handbook praises him but adds that he left no school behind him, so he was not a pioneer \"in the western sense\" (p. 71). Abdul Azim Islahi calls him a forerunner of supply-side economics."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক পদ্ধতি নিয়ে। পুরোনো বইয়ে আধুনিক ধারণা খুঁজলে নিজের ইচ্ছামতো অর্থ বসানোর ঝুঁকি থাকে। নিরাপদ প্রশ্ন হলো, লেখক তখন কোন সমস্যার সমাধান খুঁজছিলেন।",
+       "en": "A second debate is about method. If we search old books for modern ideas, we may read into them what we want. The safer question is what problem each writer was solving at the time."
+      }
+     ],
+     "src": {
+      "t": "Boulakia, 'Ibn Khaldûn: A Fourteenth-Century Economist' (1971)",
+      "u": "https://www.journals.uchicago.edu/doi/10.1086/259818"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শুধু হার দেখে কর বিচার করবেন না। কর বসানোর পর মানুষ কী করে, সেটিও দেখুন।",
+       "en": "Judge a tax by what people do after it, as well as by its rate."
+      },
+      {
+       "bn": "দাম লাফ দিলে আগে খুঁজুন, পণ্যের সত্যিই ঘাটতি, নাকি কেউ আটকে রেখেছে। দুটির ওষুধ আলাদা।",
+       "en": "When a price jumps, first find out whether goods are scarce or someone is holding them back. The two need different remedies."
+      },
+      {
+       "bn": "সরকারি খরচ নিজেই একটি বাজার। ইবনে খালদুন সতর্ক করেছিলেন, শাসক খরচ থামালে ব্যবসাও মন্দায় পড়ে (পৃ. ৭১)।",
+       "en": "State spending is itself a market. Ibn Khaldun warned that business slumps when a ruler stops spending (p. 71)."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬–২৭ সালের বাজেট বক্তৃতা অনুযায়ী কর-জিডিপি অনুপাত প্রায় ৬.৮ শতাংশ। ২০৩০–৩১ সালের মধ্যে লক্ষ্য ৯.৬ শতাংশ। সেখানে কর অব্যাহতি পর্যালোচনা, অনলাইনে রিটার্ন ও করের ভিত্তি বাড়ানোর কথাও আছে।",
+       "en": "The Budget Speech for 2026–27 puts the tax-to-GDP ratio at about 6.8 per cent and aims for 9.6 per cent by 2030–31. It also promises a review of exemptions, online returns and a wider base."
+      },
+      {
+       "bn": "আমার মতে, ইবনে খালদুনের সতর্কতা বাংলাদেশে আংশিক খাটে। দেশে মোট কর কম। তাই ভয়টা উঁচু গড় হারের নয়, ভয় হলো একই অল্প কজন সৎ করদাতার কাছে বারবার হাত পাতা। যাঁরা এরই মধ্যে কর দিচ্ছেন তাঁদের হার বাড়ানোর চেয়ে ভিত্তি বাড়ানোই তাঁর যুক্তির কাছাকাছি। খাদ্যের দাম বাড়লে বাজার তদারকি দলের জন্য ইবনে তাইমিয়ার পার্থক্যটিও সমান কাজের।",
+       "en": "In my view, Ibn Khaldun's warning fits Bangladesh only in part. The country taxes little overall, so the danger is less a heavy average rate than the same few honest payers being asked again and again. Widening the base respects his logic better than raising rates on those already inside it. Ibn Taimiyah's distinction is just as useful to market monitoring teams when food prices rise."
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Boulakia, J. D. C. (1971), 'Ibn Khaldûn: A Fourteenth-Century Economist', Journal of Political Economy, 79(5), pp. 1105–1118 (abstract).",
+       "en": "Boulakia, J. D. C. (1971), 'Ibn Khaldûn: A Fourteenth-Century Economist', Journal of Political Economy, 79(5), pp. 1105–1118 (abstract)."
+      },
+      {
+       "bn": "Islahi, A. A. (2006), 'Ibn Khaldun's Theory of Taxation and its Relevance Today', republished by Muslim Heritage, 2010. (muslimheritage.com)",
+       "en": "Islahi, A. A. (2006), 'Ibn Khaldun's Theory of Taxation and its Relevance Today', republished by Muslim Heritage, 2010. (muslimheritage.com)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "গৃহস্থালি পরিচালনা",
+      "en": "oikonomia"
+     },
+     "meaning": {
+      "bn": "সংসার ভালোভাবে চালানো। ইকোনমি শব্দের মূল।",
+      "en": "Managing a household well; the root of the word economy."
+     }
+    },
+    {
+     "term": {
+      "bn": "অর্থ আহরণ",
+      "en": "chrematistics"
+     },
+     "meaning": {
+      "bn": "সীমাহীনভাবে, শুধু অর্থের জন্যই অর্থ খোঁজা।",
+      "en": "Seeking money without limit, for its own sake."
+     }
+    },
+    {
+     "term": {
+      "bn": "হিসবা",
+      "en": "hisba"
+     },
+     "meaning": {
+      "bn": "ইসলামি নগরে বাজার ও আচরণের সরকারি তদারকি।",
+      "en": "Public supervision of markets and conduct in Islamic cities."
+     }
+    },
+    {
+     "term": {
+      "bn": "রাজস্ব চক্র",
+      "en": "fiscal cycle"
+     },
+     "meaning": {
+      "bn": "কম হার ও প্রবৃদ্ধি, তারপর বাড়তি হার, কমতি উৎসাহ ও রাজস্বে টান।",
+      "en": "Low rates and growth, then rising rates, falling effort and shrinking revenue."
+     }
+    }
+   ],
+   "related": [
+    "x-islamic",
+    "x-revexp",
+    "x-polecon",
+    "t-revpolicy"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapter 2 by Christos P. Baloglou, pp. 7–91. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "mercantilism-and-cameralism",
+   "type": "topic",
+   "title": {
+    "bn": "বাণিজ্যবাদ ও ক্যামেরালবাদ: বাণিজ্য, সোনা-রুপা ও শাসকের বাজেট",
+    "en": "Mercantilism and cameralism: trade, treasure and the ruler's budget"
+   },
+   "authors": "Helge Peukert; Richard E. Wagner",
+   "bookPages": "93–135",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "সতেরো ও আঠারো শতকের ইউরোপীয় রাষ্ট্রগুলোর অর্থচিন্তার প্রচলিত নাম বাণিজ্যবাদ (mercantilism) (পৃ. ৯৩)। এর সবচেয়ে চেনা কথা হলো, দেশ বিদেশে যত কেনে তার চেয়ে বেশি বেচবে, যাতে সোনা-রুপা ঢোকে। হেলগে পয়কার্টের অধ্যায় দেখায়, লেখকেরা এই স্লোগানের চেয়ে অনেক বিচিত্র ছিলেন।",
+       "en": "Mercantilism is the usual name for the economic thinking of European states in the seventeenth and eighteenth centuries (p. 93). Its best-known idea is that a country should sell more abroad than it buys, so that gold and silver flow in. Helge Peukert's chapter shows that the writers were more varied than this slogan."
+      },
+      {
+       "bn": "তাঁদের বেশির ভাগ ধরে নিতেন, জমি, শ্রমিক ও পুঁজি অলস পড়ে আছে। তা হলে বাজারে টাকা বাড়লে দাম না বেড়েও উৎপাদন বাড়তে পারে (পৃ. ৯৫)। তাঁরা আবার ভাবতেন, পৃথিবীর সম্পদ মোটামুটি নির্দিষ্ট, তাই এক দেশের লাভ মানে আরেক দেশের ক্ষতি (পৃ. ৯৭)।",
+       "en": "Most of them assumed idle land, workers and capital. Under that assumption, more money in circulation can raise output and need not raise prices (p. 95). They also tended to see world wealth as fixed, so that one country's gain was another's loss (p. 97)."
+      },
+      {
+       "bn": "ক্যামেরালবাদ (cameralism) গড়ে ওঠে জার্মানভাষী অঞ্চলে। শাসকের উপদেষ্টারা যে কক্ষে বসতেন, নামটি সেখান থেকে (পৃ. ১২৪)। রাজ্যগুলো ছিল ছোট, বিশ্ববাজারের দাম নাড়ানোর ক্ষমতা তাদের ছিল না। রিচার্ড ওয়াগনারের ব্যাখ্যায় তাদের চিন্তা ছিল টিকে থাকা: মানুষ, দক্ষতা, নতুন প্রতিষ্ঠান আর সুস্থ কোষাগার (পৃ. ১২৫–১২৬)।",
+       "en": "Cameralism grew up in the German lands and took its name from the chamber where a prince's advisers met (p. 124). These lands were small and could not push world prices around. Richard Wagner explains that their concern was survival: people, skills, new firms and a sound treasury (pp. 125–126)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ইস্ট ইন্ডিয়া কোম্পানির পরিচালক টমাস মান বলেন, একটি দেশের সঙ্গে ঘাটতি থাকলেও চিন্তা নেই, যদি মোট হিসাব ইতিবাচক থাকে। কাঁচামাল আনো, পণ্য বানাও, তৈরি পণ্য রপ্তানি করো। হাতিয়ার ছিল শুল্ক, নিষেধাজ্ঞা, ভর্তুকি ও একচেটিয়া অধিকার (পৃ. ৯৬–১০০)।",
+       "en": "Thomas Mun, a director of the East India Company, argued that a deficit with one country is no worry if the overall balance is positive. Import raw materials, manufacture, and export finished goods. The tools were tariffs, bans, subsidies and monopoly rights (pp. 96–100)."
+      },
+      {
+       "bn": "মান একটি সীমাও দেখেছিলেন। সোনা আসতেই থাকলে দাম বাড়ে, রপ্তানি মার খায়। এক শতকেরও বেশি পরে হিউম বাণিজ্যবাদীদের বিরুদ্ধে প্রায় এই যুক্তিই দেন (পৃ. ৯৯)। শেষ দিকের বাণিজ্যবাদী জেমস স্টুয়ার্ট চাইতেন, রাষ্ট্রনায়ক ক্রেতা ও বিক্রেতার প্রতিযোগিতায় ভারসাম্য রাখবেন এবং নতুন যন্ত্রের মতো আকস্মিক ধাক্কা সইয়ে নেবেন (পৃ. ১১৫–১১৬)।",
+       "en": "Mun also saw a limit. If gold keeps arriving, prices rise and exports suffer. This is close to the argument Hume used against the mercantilists more than a century later (p. 99). A late mercantilist, James Steuart, asked the statesman to keep competition balanced between buyers and sellers and to soften sudden shocks such as new machinery (pp. 115–116)."
+      },
+      {
+       "bn": "ক্যামেরালবাদীরা চাইতেন, রাষ্ট্র চলবে মূলত নিজের খামার, বন, খনি ও কারখানার আয়ে। কর আসবে সবার শেষে। ইউস্টির কর-নীতি অ্যাডাম স্মিথের মতোই, সঙ্গে বাড়তি দুটি শর্ত: কর যেন জীবনের প্রয়োজনীয় জিনিস বা মানুষের মূলধন কেড়ে না নেয়, আর কল্যাণ ও নাগরিক স্বাধীনতার ক্ষতি না করে (পৃ. ১২৯–১৩০)।",
+       "en": "Cameralists wanted the state to live mainly from its own farms, forests, mines and works. Tax came last. Justi accepted rules very like Adam Smith's, and added two: a tax must not take necessities or eat into a person's capital, and it must not harm welfare or civil liberty (pp. 129–130)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি দেশ ১০০ মূল্যের কাপড় রপ্তানি করে, এক দেশ থেকে ৬০ মূল্যের তুলা আর আরেক দেশ থেকে ৩০ মূল্যের যন্ত্র আনে। দুই সরবরাহকারীর সঙ্গে আলাদাভাবে ঘাটতি থাকলেও মোট উদ্বৃত্ত ১০। বড় ঘাটতিটি সারাতে মন্ত্রী তুলা আমদানি নিষিদ্ধ করলেন। এতে কাপড়ও গেল। রপ্তানি শূন্য, অথচ যন্ত্রের জন্য ৩০ দিতেই হবে। হিসাবটি উদ্বৃত্ত ১০ থেকে ঘাটতি ৩০-এ নেমে এল।",
+       "en": "The figures are invented. A country exports cloth worth 100 and imports cotton worth 60 from one partner and machines worth 30 from another. Its overall balance is plus 10, although it runs a deficit with both suppliers taken alone. A minister who bans the cotton to \"fix\" the largest gap loses the cloth as well. Exports fall to zero, and the country must still pay 30 for machines. The balance turns from plus 10 to minus 30."
+      },
+      {
+       "bn": "এবার ধরা যাক, নিষেধাজ্ঞা উঠল, কিন্তু শুল্কে তুলার খরচ দাঁড়াল ৭০। রপ্তানি ১০০ হলেও হাতে থাকে শূন্য। মানের কথাটি আধুনিক ভাষায় টিকে আছে: উপকরণের ওপর কর মানে রপ্তানির ওপর কর।",
+       "en": "Now suppose the ban is lifted and a tariff raises the cost of cotton to 70. Exports of 100 still leave zero. Mun's point survives in modern form: a tax on inputs is a tax on exports."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "অ্যাডাম স্মিথের মতে, ব্যবসায়ী ও উৎপাদকেরা নিজেদের স্বার্থেই এই ব্যবস্থা বানিয়েছিলেন (পৃ. ১০৩)। একেলান্ড ও টলিসন একে বলেন সুবিধা-সন্ধান (rent seeking), অর্থাৎ রাষ্ট্রের কাছ থেকে বিশেষ সুবিধা পেতে সম্পদ খরচ করা (পৃ. ১০৮)। শ্মোলার দেখেন অন্য কিছু: একই সঙ্গে রাষ্ট্র ও জাতীয় অর্থনীতি গড়া (পৃ. ১০৭)। কেইনসও কিছু যুক্তি পান, কারণ টাকা বাড়লে সুদের হার কমতে পারে (পৃ. ১১১)।",
+       "en": "Adam Smith said that merchants and manufacturers designed the system for themselves (p. 103). Ekelund and Tollison restate this as rent seeking, the spending of resources to win privileges from the state (p. 108). Schmoller saw something else: \"state making and national-economy making at the same time\" (p. 107). Keynes found some sense in it too, since more money could lower interest rates (p. 111)."
+      },
+      {
+       "bn": "লরা লাহেই যোগ করেন, এসব নিয়ম ঢিলেঢালাভাবে মানা হতো বলেই ইংল্যান্ড আংশিকভাবে এগিয়েছিল। ব্রিটানিকার আলোচনায় জোর পড়ে এই ধারণার ওপর যে একজনের লাভ মানে অন্যের ক্ষতি, আর উপনিবেশের ক্ষতির ওপর।",
+       "en": "Laura LaHaye adds that England grew partly because such rules were poorly enforced. Britannica's survey stresses the zero-sum view and the harm to colonies."
+      }
+     ],
+     "src": {
+      "t": "LaHaye, 'Mercantilism', Concise Encyclopedia of Economics",
+      "u": "https://www.econlib.org/library/Enc/Mercantilism.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "একটি দেশের সঙ্গে ঘাটতি দেখে প্রতিক্রিয়ার আগে মোট বাণিজ্যের হিসাব দেখুন।",
+       "en": "Look at the whole balance of trade before reacting to a gap with one partner."
+      },
+      {
+       "bn": "প্রতিটি সুরক্ষায় কে লাভবান, তা জিজ্ঞেস করুন এবং শেষ হওয়ার তারিখ বেঁধে দিন।",
+       "en": "Ask who gains from each protection, and set an end date."
+      },
+      {
+       "bn": "রাষ্ট্রীয় প্রতিষ্ঠান নিজের খরচ তুলবে, না পারলে কারণ জানাবে।",
+       "en": "A state enterprise should earn its keep or explain why not."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬–২৭ সালের বাজেট বক্তৃতায় আমদানি শুল্কের আটটি ও সম্পূরক শুল্কের তেরোটি স্তর থাকছে। নিয়ন্ত্রণমূলক শুল্কের স্তর নয়টি থেকে ছয়টি করার প্রস্তাব আছে। পোশাকের বাইরের খাতেও শুল্কমুক্ত বন্ড সুবিধায় উপকরণ আনার সুযোগ বাড়ছে। রাষ্ট্রীয় প্রতিষ্ঠান নিয়ে সরকার স্বীকার করেছে, তার মূলধনী বিনিয়োগের কোনো পূর্ণাঙ্গ তথ্যভান্ডার নেই।",
+       "en": "The 2026–27 Budget Speech keeps eight import duty tiers and thirteen supplementary duty tiers, and plans to cut regulatory duty tiers from nine to six. It also widens duty-free bonded access to inputs beyond garments. On state firms, it admits that there is no complete database of the government's equity investments."
+      },
+      {
+       "bn": "আমার চোখে এটি পুরোনো তর্কেরই চলমান রূপ। বন্ড সুবিধা মানের পথ: রপ্তানিকারকের উপকরণে কর বসিও না। এত স্তর আবার স্মিথের বলা তদবিরকে ডেকে আনে। একজন ক্যামেরালবাদী শুরু করতেন রাষ্ট্রীয় মালিকানার ওই অনুপস্থিত তালিকা দিয়ে। যে সম্পত্তি গোনাই হয়নি, তা সামলানো যায় না।",
+       "en": "I read this as an old argument still running. Bonded access follows Mun: do not tax the inputs of exporters. The many tiers invite the lobbying Smith described. A cameralist would start with the missing list of state holdings, since nobody can manage property they have not counted."
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "LaHaye, L., 'Mercantilism', The Concise Encyclopedia of Economics, Econlib.",
+       "en": "LaHaye, L., 'Mercantilism', The Concise Encyclopedia of Economics, Econlib."
+      },
+      {
+       "bn": "Encyclopaedia Britannica, 'Cameralism' (summary page, updated 16 July 2026). (britannica.com)",
+       "en": "Encyclopaedia Britannica, 'Cameralism' (summary page, updated 16 July 2026). (britannica.com)"
+      },
+      {
+       "bn": "Recktenwald, H. C. (2008), 'Cameralism', The New Palgrave Dictionary of Economics, 2nd edition (abstract only read). (link.springer.com)",
+       "en": "Recktenwald, H. C. (2008), 'Cameralism', The New Palgrave Dictionary of Economics, 2nd edition (abstract only read). (link.springer.com)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "বাণিজ্যের ভারসাম্য",
+      "en": "balance of trade"
+     },
+     "meaning": {
+      "bn": "রপ্তানির মূল্য থেকে আমদানির মূল্য বাদ দিলে যা থাকে।",
+      "en": "Value of exports minus value of imports."
+     }
+    },
+    {
+     "term": {
+      "bn": "ধাতুবাদ",
+      "en": "bullionism"
+     },
+     "meaning": {
+      "bn": "মূল্যবান ধাতুর মজুতই জাতির সম্পদ, এই বিশ্বাস।",
+      "en": "The belief that a nation's wealth is its stock of precious metal."
+     }
+    },
+    {
+     "term": {
+      "bn": "সুবিধা-সন্ধান",
+      "en": "rent seeking"
+     },
+     "meaning": {
+      "bn": "উৎপাদনের বদলে বিশেষ সুবিধা আদায়ে শ্রম ও অর্থ ঢালা।",
+      "en": "Spending effort to win privileges, not to produce."
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্যামেরালবাদ",
+      "en": "cameralism"
+     },
+     "meaning": {
+      "bn": "রাজস্ব, প্রশাসন ও উন্নয়ন নিয়ে শাসককে পরামর্শ দেওয়ার জার্মান ধারা।",
+      "en": "The German tradition of advising princes on revenue, administration and development."
+     }
+    }
+   ],
+   "related": [
+    "x-intl",
+    "x-bdtrade",
+    "x-public",
+    "t-soe"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 3, 4 by Helge Peukert; Richard E. Wagner, pp. 93–135. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "physiocrats-and-the-circular-flow",
+   "type": "topic",
+   "title": {
+    "bn": "ফিজিওক্র্যাট: কৃষি, উদ্বৃত্ত ও আয়ের চক্রপ্রবাহ",
+    "en": "The Physiocrats: farming, surplus and the circular flow"
+   },
+   "authors": "Lluis Argemí d'Abadal",
+   "bookPages": "137–159",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ফিজিওক্র্যাটরা (Physiocrats) ছিলেন ফ্রান্সের একটি দল। নেতা ফ্রাঁসোয়া কেনে, রাজদরবারের চিকিৎসক। দলটি সবচেয়ে সক্রিয় ছিল ১৭৫৬ থেকে ১৭৭৪ সাল পর্যন্ত (পৃ. ১৩৭)। ইউইস আরহেমি দাবাদাল তাঁদের অর্থনীতির প্রথম সংগঠিত ধারা বলেন (পৃ. ১৫৭)। নামটির মানে প্রকৃতির শাসন। তাঁদের বিশ্বাস ছিল, শরীরের মতো সমাজেরও একটি স্বাভাবিক শৃঙ্খলা আছে, ভালো আইন সেটিই মেনে চলে।",
+       "en": "The Physiocrats were a French group led by François Quesnay, a court doctor, and most active between 1756 and 1774 (p. 137). Lluis Argemí d'Abadal calls them the first structured school in economics (p. 157). The name means the rule of nature. They believed that society, like the body, has a natural order, and that good laws should follow it."
+      },
+      {
+       "bn": "তাঁদের ফ্রান্স তখন সংকটে। যুদ্ধে কোষাগার চাপে, করব্যবস্থা জট পাকানো, বেশির ভাগ খামার ছোট, গরিব ও পুঁজিহীন। দলটি চেয়েছিল বাস্তব সংস্কার, আর তার পক্ষে একটি তত্ত্ব দাঁড় করায় (পৃ. ১৪১–১৪৫)।",
+       "en": "Their France was in trouble. War had strained the treasury, taxes were tangled, and most farms were small, poor and short of capital. The group wanted practical reform and offered a theory to support it (pp. 141–145)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মূল ধারণা নিট উৎপাদ (produit net): চাষের সব খরচ মেটানোর পর ফসলের যা থাকে (পৃ. ১৫০)। তাঁদের মতে, এমন উদ্বৃত্ত শুধু কৃষিতেই হয়। একটি দানা থেকে অনেক দানা হয়, কিন্তু কাপড় কেবল উপকরণের রূপ বদলায় (পৃ. ১৪৯)। তাই কারিগরদের তাঁরা বলতেন অনুৎপাদক শ্রেণি (sterile class), মানে যাঁরা খরচ তোলেন, বাড়তি কিছু রাখেন না।",
+       "en": "The central idea is the net product, or produit net: what is left of the harvest after all the costs of growing it (p. 150). In their view only farming yields such a surplus. One grain gives many grains, while cloth only changes the form of what went into it (p. 149). So they called craftsmen a sterile class, meaning that they covered their costs and no more."
+      },
+      {
+       "bn": "কেনের তাবলো ইকোনমিক (Tableau économique) তিন শ্রেণির মধ্যে খরচের গতিপথ দেখায়: কৃষক, জমির মালিক ও কারিগর। একের খরচ অন্যের আয়। বছর শেষে অর্থনীতি আবার শুরু করার অবস্থায় ফেরে (পৃ. ১৫০–১৫১)। কোনো শ্রেণি টাকা আটকে রাখলে বা ভুল জায়গায় বেশি খরচ করলে চক্রটি ছোট হয়ে যায় (পৃ. ১৫২)।",
+       "en": "Quesnay's Tableau économique traced spending among three groups: farmers, landowners and craftsmen. One group's spending is another's income, and at the end of the year the economy is ready to start again (pp. 150–151). If one class hoards, or spends too much on the wrong things, the circle shrinks (p. 152)."
+      },
+      {
+       "bn": "নীতি এসেছে তত্ত্ব থেকেই। কৃষিকে পুঁজি দাও। শস্যের বাণিজ্য অবাধ করো, যাতে ভালো দাম মেলে। নানা করের বদলে নিট উৎপাদের ওপর একটিমাত্র কর (single tax) বসাও, যা জমির মালিক খাজনা হিসেবে পান (পৃ. ১৪৫–১৫০)। অবাধ বাণিজ্য মানে অবাধ রাজনীতি ছিল না। দলটি আইনের স্বৈরতন্ত্র (legal despotism) সমর্থন করত, যেখানে শাসন করে প্রাকৃতিক আইন, রাজা তা প্রয়োগ করেন (পৃ. ১৪৭)।",
+       "en": "Policy followed from the theory. Give farming capital. Let grain trade freely so that it earns a good price. Replace the mass of taxes with one tax on the net product, which landowners receive as rent (pp. 145–150). Free trade did not mean free politics: the group defended a \"legal despotism\", in which natural laws rule and the king applies them (p. 147)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক সংখ্যা দিয়ে একটি গ্রামের ছোট হিসাব দেখা যাক। কৃষকেরা বীজ, মজুরি ও রক্ষণাবেক্ষণে ৪০ খরচ করে ১০০ মূল্যের ফসল তোলেন। উদ্বৃত্ত ৬০, যা খাজনা হিসেবে জমির মালিক পান। মালিকেরা কৃষকের কাছ থেকে ৩০-এর খাবার আর কারিগরের কাছ থেকে ৩০-এর পণ্য কেনেন। কারিগরেরা সেই ৩০-এর পুরোটাই কৃষকের খাবার ও কাঁচামালে খরচ করেন।",
+       "en": "Here is a small village table with invented numbers. Farmers spend 40 on seed, wages and upkeep and harvest 100. The surplus is 60, and it goes to landowners as rent. Landowners spend 30 on food from farmers and 30 on goods from craftsmen. Craftsmen earn 30 and spend all of it on food and raw materials from farmers."
+      },
+      {
+       "bn": "কৃষকেরা অন্য দুই শ্রেণি থেকে ৬০ পেলেন, নিজেদের জন্য রেখেছেন ৪০। পরের বছর শুরু করা যায়। এবার ধরা যাক, মালিকেরা পণ্যের খরচ থেকে ২০ আটকে রাখলেন। কারিগরের আয় ১০, কেনাকাটাও ১০, কৃষক পেলেন মোট ৪০। কেউ অলস হয়নি, তবু পরের বছরের উৎপাদন শুরু হবে ছোট ভিত্তি থেকে।",
+       "en": "Farmers have now received 60 from the other two groups and kept 40 of their own output, so the next year can begin. Suppose landowners hoard 20 of their spending on goods. Craftsmen earn 10, buy 10, and farmers receive only 40. Production next year starts from a smaller base, though nobody has become lazier."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "শিল্প কি সত্যিই অনুৎপাদক? পরের কোনো ধারাই তা মানেনি। ডেভিড হেন্ডারসনের মতে, কেনে নিজের বিশ্বাসের সঙ্গে মিলিয়েই সারণিটি বানিয়েছিলেন। অধ্যায়টি কিছুটা নরম: উদ্বৃত্ত আসত পুঁজি ও সংগঠন থেকে, আর ফ্রান্সে তখন সেসব দেখা যেত মূলত বড় খামারে (পৃ. ১৫৩)।",
+       "en": "Was industry really sterile? No later school agreed. David Henderson says that Quesnay built the table to fit his belief. The chapter is kinder: the surplus came from capital and organisation, and in France those were then visible mainly in large farms (p. 153)."
+      },
+      {
+       "bn": "তাঁদের স্থায়ী দান হলো পরস্পর জোড়া লাগানো খাতের ছবি। লিওনতিয়েফ তাঁর উপকরণ-উৎপাদ বিশ্লেষণকে (input–output analysis) কেনের কাজের ধারাবাহিকতা বলতেন (পৃ. ১৫৫)। তকভিলের অভিযোগটিও টিকে আছে: তাঁরা অর্থনৈতিক স্বাধীনতা ভালোবাসতেন, রাজনৈতিক স্বাধীনতার খোঁজ কম রাখতেন (পৃ. ১৫৬)।",
+       "en": "Their lasting gift was the picture of linked sectors. Leontief described his input–output analysis as a continuation of Quesnay (p. 155). Tocqueville's complaint also lasts: they loved economic liberty and cared little for the political kind (p. 156)."
+      }
+     ],
+     "src": {
+      "t": "Henderson, 'François Quesnay', Concise Encyclopedia of Economics",
+      "u": "https://www.econlib.org/library/Enc/bios/Quesnay.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "খরচ বাদে যা থাকে, কর বসুক তার ওপর। বিক্রির ওপর কর এমন খামার বা প্রতিষ্ঠানকেও আঘাত করে, যার কোনো উদ্বৃত্তই হয়নি।",
+       "en": "Tax what is left after costs. A tax on turnover can hit a farm or firm that made no surplus."
+      },
+      {
+       "bn": "কৃষির উন্নতিতে শুধু ভালো পরামর্শ নয়, চলতি পুঁজি ও ভালো দামও লাগে।",
+       "en": "Farm growth needs working capital and a decent price as well as good advice."
+      },
+      {
+       "bn": "কোনো খাতের আয় কমানোর আগে দেখুন, কে কার কাছ থেকে কেনে। এক-দুই মৌসুমের মধ্যেই ধাক্কাটা অন্য খাতে গিয়ে পৌঁছায়।",
+       "en": "Trace who buys from whom before cutting any sector's income. The effect returns to other sectors within a season or two."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "ফিজিওক্র্যাটরা যে ভালো দাম চাইতেন, তার একটি পথ সরাসরি কেনা। ২০২৬–২৭ সালের বাজেট বক্তৃতা বলছে, কৃষকের অ্যাপের মাধ্যমে সব উপজেলায় কৃষকের কাছ থেকে সরাসরি ধান কেনা হবে। খাদ্যগুদামের ধারণক্ষমতা ২০২৪–২৫ সালের ২৩.১৬ লাখ টন থেকে ২০২৬–২৭ সালে ২৪.৫০ লাখ টনে উঠবে।",
+       "en": "Direct buying is one way to reach the good price the Physiocrats wanted. The 2026–27 Budget Speech says that paddy will be bought directly from farmers in all upazilas through the Krishaker App, and that food storage capacity will rise from 23.16 lakh tonnes in 2024–25 to 24.50 lakh tonnes in 2026–27."
+      },
+      {
+       "bn": "আমার মন্তব্য, গুদাম ও দাম একসঙ্গে ভাবা দরকার। যে কৃষককে ফসল তুলেই বেচতে হয়, সরকারি দর যা-ই হোক, তিনি ফসল তোলার সময়ের দামই পান। তবে শুধু কৃষিই উদ্বৃত্ত গড়ে, এই দাবি আমি নকল করব না। বাংলাদেশে কারখানা ও সেবা খাতও স্পষ্টতই তা করে।",
+       "en": "My comment is that storage and price matter together. A farmer who must sell at harvest gets the harvest price, whatever the official rate. I would not copy the claim that only farming creates a surplus. In Bangladesh, factories and services clearly do so too."
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Henderson, D. R., 'François Quesnay', The Concise Encyclopedia of Economics, Econlib.",
+       "en": "Henderson, D. R., 'François Quesnay', The Concise Encyclopedia of Economics, Econlib."
+      },
+      {
+       "bn": "Encyclopaedia Britannica, 'Physiocrat' (updated 29 November 2026). (britannica.com)",
+       "en": "Encyclopaedia Britannica, 'Physiocrat' (updated 29 November 2026). (britannica.com)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নিট উৎপাদ",
+      "en": "net product"
+     },
+     "meaning": {
+      "bn": "উৎপাদনের সব খরচ মেটানোর পর যা থাকে।",
+      "en": "Output left after all costs of production are paid."
+     }
+    },
+    {
+     "term": {
+      "bn": "চক্রপ্রবাহ",
+      "en": "circular flow"
+     },
+     "meaning": {
+      "bn": "এক শ্রেণির খরচ আরেক শ্রেণির আয় হয়ে ঘুরতে থাকা।",
+      "en": "Spending by one group becoming income for another, round and round."
+     }
+    },
+    {
+     "term": {
+      "bn": "আগাম পুঁজি",
+      "en": "advances"
+     },
+     "meaning": {
+      "bn": "উৎপাদন শুরুর আগেই যে পুঁজি লাগে। ফরাসিতে avances।",
+      "en": "Capital needed before production can start; avances in French."
+     }
+    },
+    {
+     "term": {
+      "bn": "একক কর",
+      "en": "single tax"
+     },
+     "meaning": {
+      "bn": "অনেক করের বদলে উদ্বৃত্তের ওপর একটি কর।",
+      "en": "One tax on the surplus in place of many."
+     }
+    }
+   ],
+   "related": [
+    "x-agri",
+    "t-gdp",
+    "x-revexp",
+    "x-classical"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapter 5 by Lluis Argemí d'Abadal, pp. 137–159. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "smith-and-ricardo",
+   "type": "topic",
+   "title": {
+    "bn": "অ্যাডাম স্মিথ ও ডেভিড রিকার্ডো: বাজার, রাষ্ট্র ও বিমূর্ত মডেল",
+    "en": "Adam Smith and David Ricardo: markets, the state and abstract models"
+   },
+   "authors": "Andrew S. Skinner; Arnold Heertje",
+   "bookPages": "161–177",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অ্যাডাম স্মিথ গ্লাসগোতে নীতিদর্শন পড়াতেন। অর্থনীতি ছিল তাঁর কোর্সের শেষ অংশ। অ্যান্ড্রু স্কিনারের অধ্যায়ের জোর কথা, তাঁর বইগুলো একসঙ্গে পড়তে হবে। থিওরি অব মোরাল সেন্টিমেন্টস বোঝায় আমরা আচরণ বিচার করি কীভাবে, আইনশাস্ত্রের বক্তৃতা বোঝায় আইন ও সরকার, আর ওয়েলথ অব নেশনস বোঝায় বাজার (পৃ. ১৬১–১৬২)।",
+       "en": "Adam Smith taught moral philosophy at Glasgow, and economics was the last part of his course. Andrew Skinner's chapter insists that his books belong together. The Theory of Moral Sentiments explains how we judge conduct, the lectures on jurisprudence explain law and government, and the Wealth of Nations explains markets (pp. 161–162)."
+      },
+      {
+       "bn": "ডেভিড রিকার্ডো ছিলেন শেয়ার ব্যবসায়ী। ১৭৯৯ সালে প্রায় হঠাৎই স্মিথের বইটি হাতে পান, আর ১৮১৭ সালে বের করেন নিজের প্রিন্সিপলস (পৃ. ১৭৪–১৭৫)। আর্নল্ড হেয়ার্টিয়ের চোখে, অর্থনীতিতে মডেল এনেছেন তিনিই। রিকার্ডো শুরু করতেন ধরা যাক দিয়ে, অনুমানগুলো খোলাখুলি বলতেন, তারপর শেষ পর্যন্ত যুক্তি টেনে নিতেন (পৃ. ১৭৫)।",
+       "en": "David Ricardo was a stockbroker who found Smith's book almost by accident in 1799 and published his own Principles in 1817 (pp. 174–175). Arnold Heertje presents him as the person who brought models into economics. Ricardo began with \"suppose\", stated his assumptions, and followed them to the end (p. 175)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "স্মিথের বাজারে মানুষ নিজের স্বার্থে চলে, পথ দেখায় দাম। জমি, শ্রম ও পুঁজি যায় যেখানে আয় বেশি। কেউ পরিকল্পনা না করলেও ফল সমাজের কাজে লাগতে পারে। এরই নাম অদৃশ্য হাত (invisible hand) (পৃ. ১৬৩)। অবস্থা ভালো করার ইচ্ছাটিকে পাহারা দেয় নৈতিক বিচার, আটকে রাখে আইন (পৃ. ১৬২)।",
+       "en": "In Smith's market, people follow their own interest and prices guide them. Land, labour and capital move to where returns are better, and the result can serve society though nobody planned it. This is the \"invisible hand\" (p. 163). The desire to better our condition is watched over by moral judgement and held in by law (p. 162)."
+      },
+      {
+       "bn": "রাষ্ট্রের কাজও কম নয়। তাকে দিতে হবে প্রতিরক্ষা, বিচার এবং এমন গণপূর্ত (public works), যা কোনো ব্যক্তির পক্ষে লাভজনক নয় (পৃ. ১৬৫–১৬৬)। স্মিথ গরিবের মৌলিক শিক্ষা চেয়েছেন, ছোট অঙ্কের ব্যাংক নোটে সীমাও চেয়েছেন। এর তুলনা দিয়েছেন আগুন ঠেকানো দেয়াল তোলার বাধ্যবাধকতার সঙ্গে (পৃ. ১৬৫–১৬৬)। তিনি চাইতেন, রাস্তা ও সেতুর খরচ দেবেন ব্যবহারকারীরা। তা হলে যেখানে কেউ পার হয় না, সেখানে সেতু হবে না (পৃ. ১৬৭)।",
+       "en": "The state has real work to do. It must provide defence and justice, and public works that no private person could make pay (pp. 165–166). Smith backed basic schooling for the poor and limits on small bank notes, which he compared to a rule requiring walls that stop fire (pp. 165–166). He wanted users to pay for roads and bridges, so that money would not go to a bridge \"where nobody passes\" (p. 167)."
+      },
+      {
+       "bn": "রিকার্ডো দুটি দাম আলাদা করেন। স্বাভাবিক দাম (natural price) দীর্ঘ মেয়াদে ঠিক হয় পণ্যটি আবার বানানোর খরচে। বাজার দাম (market price) দিনে দিনে ঠিক হয় চাহিদা ও জোগানে। ছবির মতো যেসব জিনিস আবার বানানো যায় না, তার নিয়ম আলাদা (পৃ. ১৭৬–১৭৭)। ১৮২১ সালে যন্ত্র নিয়ে তিনি মত বদলান এবং মেনে নেন, এতে শ্রমিকের ক্ষতি হতে পারে (পৃ. ১৭৬)।",
+       "en": "Ricardo separated the natural price, set in the long run by the cost of producing goods again, from the market price, set day by day by demand and supply. Paintings and other things that cannot be reproduced follow other rules (pp. 176–177). In 1821 he changed his mind about machines and accepted that workers may suffer from them (p. 176)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "রিকার্ডোর তুলনামূলক সুবিধা (comparative advantage) হ্যান্ডবুকে প্রায় নেই, তবে ইকনলিবে ব্যাখ্যা আছে। নতুন একটি উদাহরণ দেখি। উত্তরপুরের একজন শ্রমিক দিনে ৬টি শার্ট বা ৩ বস্তা চাল উৎপাদন করেন। দক্ষিণপুরের একজন করেন ১টি শার্ট বা ২ বস্তা চাল। দুটিতেই উত্তরপুর এগিয়ে।",
+       "en": "A new case shows Ricardo's comparative advantage, an idea the handbook hardly discusses but Econlib explains. One worker in Uttarpur makes 6 shirts or 3 sacks of rice a day. One worker in Dakshinpur makes 1 shirt or 2 sacks. Uttarpur is better at both."
+      },
+      {
+       "bn": "উত্তরপুরে এক বস্তা চালের খরচ ২টি শার্ট, দক্ষিণপুরে আধখানা। তারা এক বস্তা চালের বদলে একটি শার্ট বিনিময় করুক। দক্ষিণপুরের শ্রমিক ২ বস্তা ফলিয়ে বদলালে পান ২টি শার্ট, নিজে বানালে পেতেন ১টি। উত্তরপুর এক বস্তার জন্য দেয় ১টি শার্ট, নিজে ফলালে লাগত ২টি। এক পক্ষ সবকিছুতে দুর্বল হলেও লাভ দুজনেরই।",
+       "en": "In Uttarpur a sack of rice costs 2 shirts; in Dakshinpur it costs half a shirt. Let them trade one sack for one shirt. A Dakshinpur worker who grows 2 sacks and swaps them gets 2 shirts, where making shirts would have given 1. Uttarpur gives up 1 shirt for a sack that would have cost it 2. Both gain, although one side is weaker at everything."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "স্মিথ কি সরকারবিরোধী ছিলেন? অধ্যায়টি বলে, না। সরকারকে তিনি যেসব কাজ দিয়েছেন, তার লম্বা তালিকাও দেয়। তাঁর অবিশ্বাস ছিল বিশেষ সুবিধায়, সবচেয়ে বেশি একচেটিয়া কারবার আর আইন বাঁকানো ব্যবসায়ী গোষ্ঠীতে (পৃ. ১৬৪–১৬৯)।",
+       "en": "Was Smith an enemy of government? The chapter says no and lists many tasks he gave it. He distrusted privilege, above all monopoly and business groups that bend the law (pp. 164–169)."
+      },
+      {
+       "bn": "রিকার্ডোকে দুই শিবিরই নিজের বলে দাবি করে। এক দল তাঁকে পড়ে সাধারণ ভারসাম্যের পথের ধাপ হিসেবে, অন্য দল মার্ক্সের পূর্বসূরি হিসেবে (পৃ. ১৭৫–১৭৬)। বিশুদ্ধ তত্ত্ব সরাসরি নীতিতে বসানোর অভ্যাসকে শুমপেটার নাম দেন রিকার্ডীয় দোষ (Ricardian Vice) (পৃ. ১৭৫)।",
+       "en": "Ricardo is claimed by two camps. One reads him as a step towards general equilibrium, the other as a forerunner of Marx (pp. 175–176). Schumpeter named the habit of applying pure theory straight to policy the Ricardian Vice (p. 175)."
+      }
+     ],
+     "src": {
+      "t": "Henderson, 'David Ricardo', Concise Encyclopedia of Economics",
+      "u": "https://www.econlib.org/library/Enc/bios/Ricardo.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "অনুমানগুলো খুলে বলুন। সেগুলো বদলে দেখুন, পরামর্শটি টেকে কি না।",
+       "en": "State your assumptions. Change them, and see whether the advice survives."
+      },
+      {
+       "bn": "ব্যবহারকারী চেনা গেলে প্রকল্পের খরচের একটি অংশ তাঁরাই দিন। প্রকল্পটি সত্যিই দরকার কি না, তাতেই বোঝা যায়।",
+       "en": "Where users can be identified, let them carry part of a project's cost. It tests whether the project is wanted."
+      },
+      {
+       "bn": "যন্ত্র এলে যে শ্রমিকেরা হারান, তাঁদের জন্য আগেই পরিকল্পনা করুন। পুরো দেশের লাভ হলেও একটি পেশা বা একটি শহরের বড় ক্ষতি হতে পারে।",
+       "en": "Plan for workers who lose when machines arrive. A gain for the whole country can still be a loss for one trade or one town."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ ব্যাংকের হিসাবে ২০২৫–২৬ সালে রপ্তানি ৪৮.৩৮ বিলিয়ন মার্কিন ডলার। এর ৮০.৫৪ শতাংশ নিট ও ওভেন পোশাক। চামড়া দিয়েছে ২.৫৩ শতাংশ, কৃষিপণ্য ২.০২ শতাংশ।",
+       "en": "Bangladesh Bank reports exports of 48.38 billion US dollars in 2025–26, of which knitwear and woven garments made up 80.54 per cent. Leather brought in 2.53 per cent and agricultural products 2.02 per cent."
+      },
+      {
+       "bn": "এখানে আমি তুলনামূলক সুবিধার কাজ দেখি, বিপদটাও দেখি। যা তুলনামূলক ভালো পারে, দেশ তা-ই কেন বানাবে, রিকার্ডো সেটি বোঝান। চিরকাল তা-ই বানাতে হবে, এমন কথা বলেন না। স্মিথের তালিকার সরকারি কাজ, আগে শিক্ষা ও পরিবহন, পরের সুবিধাটি অর্জনের পথ। নতুন সেলাই যন্ত্রও সেই প্রশ্ন তোলে, যা রিকার্ডো ১৮২১ সালে তুলেছিলেন।",
+       "en": "I see comparative advantage at work here, and its danger too. Ricardo explains why the country should make what it makes relatively well. He does not say that it must do so for ever. Smith's list of public tasks, schooling and transport first, is how a country earns its next advantage. New sewing machines also raise the question Ricardo faced in 1821."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Quarterly Review on RMG, April–June FY26",
+      "u": "https://www.bb.org.bd/pub/quaterly/rmg/rmg%20april-june%20fy26.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Henderson, D. R., 'David Ricardo', The Concise Encyclopedia of Economics, Econlib.",
+       "en": "Henderson, D. R., 'David Ricardo', The Concise Encyclopedia of Economics, Econlib."
+      },
+      {
+       "bn": "'Adam Smith', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "'Adam Smith', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "অদৃশ্য হাত",
+      "en": "invisible hand"
+     },
+     "meaning": {
+      "bn": "দামের ইশারায় নেওয়া নিজের স্বার্থের সিদ্ধান্তে অজান্তেই অন্যের উপকার।",
+      "en": "Self-interested choices, guided by prices, serving others without intending to."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্বাভাবিক দাম",
+      "en": "natural price"
+     },
+     "meaning": {
+      "bn": "পণ্যটি আবার বানানোর খরচ মেটায় এমন দীর্ঘমেয়াদি দাম।",
+      "en": "The long-run price that covers the cost of making a good again."
+     }
+    },
+    {
+     "term": {
+      "bn": "তুলনামূলক সুবিধা",
+      "en": "comparative advantage"
+     },
+     "meaning": {
+      "bn": "অন্য পণ্য কম ছেড়ে একটি পণ্য বানাতে পারা।",
+      "en": "Being able to make a good at a lower cost in other goods given up."
+     }
+    },
+    {
+     "term": {
+      "bn": "গণপূর্ত",
+      "en": "public works"
+     },
+     "meaning": {
+      "bn": "দরকারি স্থাপনা, যা শুধু ব্যক্তিগত মুনাফার টানে গড়ে ওঠে না।",
+      "en": "Useful facilities that private profit alone would not provide."
+     }
+    }
+   ],
+   "related": [
+    "x-classical",
+    "x-public",
+    "x-intl",
+    "x-labour"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 6, 7 by Andrew S. Skinner; Arnold Heertje, pp. 161–177. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "bentham-and-john-stuart-mill",
+   "type": "topic",
+   "title": {
+    "bn": "বেনথাম ও জন স্টুয়ার্ট মিল: উপযোগ, স্বাধীনতা ও সরকারের সীমা",
+    "en": "Bentham and John Stuart Mill: utility, liberty and the reach of government"
+   },
+   "authors": "Michael R. Montgomery; Christos P. Baloglou",
+   "bookPages": "179–297",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "জেরেমি বেনথাম চাইতেন, আইনের বিচার হোক তার ফল দেখে। তাঁর মাপকাঠি উপযোগের নীতি (principle of utility): যে নিয়ম সবচেয়ে বেশি মানুষকে সবচেয়ে বেশি সুখ দেয়, সেটিই সেরা (পৃ. ২৯১)। ক্রিস্টোস বালোগলুর অধ্যায়ে তিনি সবার আগে একজন আইন সংস্কারক। যেকোনো বড় প্রশ্নকে ছোট ছোট ভাগে ভেঙে দেখাই ছিল তাঁর পদ্ধতি (পৃ. ২৮৭)।",
+       "en": "Jeremy Bentham wanted law to be judged by its results. His test was the principle of utility: the best rule is the one that brings the greatest happiness to the greatest number (p. 291). In Christos Baloglou's chapter he is above all a legal reformer whose method was to split every large question into small parts (p. 287)."
+      },
+      {
+       "bn": "জন স্টুয়ার্ট মিলকে তাঁর বাবা বড় করেন বেনথামের চিন্তায়। ১৮২৬ সালে মানসিকভাবে ভেঙে পড়ার পর তিনি বুঝলেন, শুধু হিসাব যথেষ্ট নয়, চরিত্র ও অনুভূতিও জরুরি (পৃ. ১৮২–১৮৬)। ১৮৪৮ সালে বেরোনো তাঁর প্রিন্সিপলস অব পলিটিক্যাল ইকোনমি হয়ে ওঠে সে যুগের প্রধান পাঠ্যবই (পৃ. ১৮০)। তাঁকে নিয়ে লেখা মাইকেল মন্টগোমারির দুটি অধ্যায় এই বইয়ের দীর্ঘ অধ্যায়গুলোর মধ্যে পড়ে।",
+       "en": "John Stuart Mill was raised by his father on Bentham's ideas. After a breakdown in 1826 he decided that calculation was not enough and that character and feeling matter as well (pp. 182–186). His Principles of Political Economy of 1848 became the main textbook of its age (p. 180). Two of the book's longest chapters, by Michael Montgomery, are about him."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বেনথাম লক্ষ করেন, সম্পদের প্রতিটি বাড়তি একক আগেরটির চেয়ে কম সুখ যোগ করে (পৃ. ২৯০)। এটিই ক্রমহ্রাসমান প্রান্তিক উপযোগ (diminishing marginal utility)। অর্থনীতিবিদেরা এর ওপর তত্ত্ব গড়েন কয়েক দশক পরে। নীতির জন্য তিনি চারটি লক্ষ্য ঠিক করেন: জীবনধারণ, নিরাপত্তা, প্রাচুর্য ও সমতা, এই ক্রমে। সঙ্গে সতর্ক করেন, এগুলোর মধ্যে সংঘাত হতে পারে (পৃ. ২৯২)। নিরাপত্তা সমতার আগে, কারণ মানুষের প্রত্যাশা ভাঙলে সত্যিকারের কষ্ট হয়।",
+       "en": "Bentham noticed that each extra unit of wealth adds less happiness than the one before (p. 290). This is diminishing marginal utility, decades before economists built on it. He gave policy four aims: subsistence, security, abundance and equality, in that order, and warned that they can conflict (p. 292). Security came before equality because broken expectations cause real pain."
+      },
+      {
+       "bn": "মিল অর্থনীতিকে দুই ভাগ করেন। উৎপাদনের নিয়ম অনেকটা প্রকৃতির নিয়মের মতো। বণ্টন কিন্তু পুরোপুরি মানুষের গড়া প্রতিষ্ঠানের ব্যাপার (পৃ. ২১৩)। তবে তিনি যোগ করেন, কোনো বণ্টন-নিয়মের ফল কী হবে, তা ইচ্ছামতো ঠিক করা যায় না (পৃ. ২১৪)। দামকে তিনি ব্যাখ্যা করেন চাহিদা ও জোগানের সমীকরণ হিসেবে। তিনি এটিও দেখেন, দামের বদলে কোনো পণ্য অনেক বেশি সাড়া দেয়, কোনোটি কম (পৃ. ২১৯–২২১)।",
+       "en": "Mill divided economics in two. The laws of production are like facts of nature. The sharing of the product is \"a matter of human institutions solely\" (p. 213), although he added that the results of any sharing rule cannot be chosen at will (p. 214). He also explained price as an equation of demand and supply, and saw that some goods react to price far more than others (pp. 219–221)."
+      },
+      {
+       "bn": "সরকার নিয়ে মিলের সাধারণ নিয়ম, মানুষকে তার মতো চলতে দাও (পৃ. ২৫৩)। তারপর তিনি ব্যতিক্রমের তালিকা দেন: শিশুর শিক্ষা, যে চুক্তি আর ভাঙা যায় না, বাতিঘরের মতো গণপণ্য (public goods), আর যেসব ক্ষেত্রে কেউ প্রথম পা ফেলতে চায় না (পৃ. ২২৫, ২৫৫–২৫৯)।",
+       "en": "On government, Mill's rule was that leaving people alone \"should be the general practice\" (p. 253). He then listed exceptions: children's schooling, contracts that cannot be undone, public goods such as lighthouses, and cases where nobody will move first (pp. 225, 255–259)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক সংখ্যায় ধরা যাক, আয়ের সন্তুষ্টিকে নম্বর দেওয়া যায়। মাসে ১০,০০০ টাকার পরিবারের নম্বর ১০০, বাড়তি ১,০০০ টাকায় বাড়ে ৯। মাসে ১০০,০০০ টাকার পরিবারের নম্বর ২০০, ১,০০০ টাকা ছাড়লে কমে ১। তাহলে ১,০০০ টাকা হস্তান্তরে মোট বাড়ে ৮ নম্বর। বেনথামের হিসাব এর পক্ষে।",
+       "en": "Suppose, with invented figures, that satisfaction from income can be scored. A family on Tk 10,000 a month has 100 points and gains 9 from an extra Tk 1,000. A family on Tk 100,000 has 200 points and loses 1 if it gives up Tk 1,000. A transfer of Tk 1,000 adds 8 points in total, so Bentham's sum favours it."
+      },
+      {
+       "bn": "এবার ধরুন, ধনী পরিবারটির ভয়, নিয়ম প্রতি মাসেই বদলাতে পারে। এই দুশ্চিন্তার দাম ১০ নম্বর। মোট ফল দাঁড়ায় ঋণাত্মক ২। কর যদি নির্দিষ্ট ও আগে থেকে জানানো হয়, দুশ্চিন্তার দাম হতে পারে মাত্র ৩, তখন লাভ থাকে ৫। এ কারণেই বেনথাম নিরাপত্তাকে সমতার ওপরে রাখেন। মিলও মনে করতেন, সরকার জানা একটি অংশ নিলেও মানুষের উদ্যম টেকে, কিন্তু বাকিটা নিয়ে বড় অনিশ্চয়তা থাকলে টেকে না (পৃ. ২২৭)।",
+       "en": "Now let the rich family fear that the rule may change every month, and value that worry at 10 points. The total turns to minus 2. A fixed, announced tax might cost only 3 points of worry and leave a gain of 5. This is why Bentham ranked security above equality, and why Mill thought that effort survives a tax that takes a known part, but not great uncertainty about the rest (p. 227)."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সুখ কি মানুষে মানুষে যোগ করা যায়? বেনথাম নিজেই জানতেন, নিখুঁত মাপকাঠি নেই (পৃ. ২৮৯)। স্ট্যানফোর্ড এনসাইক্লোপিডিয়া অব ফিলোসফি তাঁকে আধুনিক উপযোগবাদের (utilitarianism) প্রতিষ্ঠাতা হিসেবে দেখে। তাঁর হিসাব নিয়ে তর্ক এখনো চলছে।",
+       "en": "Can happiness be added across people? Bentham himself knew that no exact measure existed (p. 289). The Stanford Encyclopedia of Philosophy treats him as the founder of modern utilitarianism, and the argument about his arithmetic continues."
+      },
+      {
+       "bn": "মিল কি বাজারের বন্ধু, না বড় সরকারের? মন্টগোমারির মতে, তাঁর ব্যতিক্রমগুলোই ক্রমে বড় হতে থাকা রাষ্ট্রের দরজা খুলে দেয় (পৃ. ২৭০–২৭২)। পাঠকের জানা দরকার, এই ব্যাখ্যা জোরালোভাবে বাজারপন্থী। ডেভিড হেন্ডারসন মিলের দুটি দিকই উল্লেখ করেন: উত্তরাধিকার করের প্রতি সমর্থন, আর হস্তক্ষেপ থেকে মুক্তির পক্ষে যুক্তি।",
+       "en": "Was Mill a friend of markets or of big government? Montgomery argues that his exceptions opened the door to an ever larger state (pp. 270–272). Readers should know that this is a strongly pro-market reading. David Henderson, for his part, notes both Mill's support for inheritance tax and his defence of freedom from interference."
+      }
+     ],
+     "src": {
+      "t": "Crimmins, 'Jeremy Bentham', Stanford Encyclopedia of Philosophy",
+      "u": "https://plato.stanford.edu/entries/bentham/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "হস্তক্ষেপের আগে বাজারের ব্যর্থতাটির নাম বলুন। তারপর দেখুন, সরকারি সংস্থা সত্যিই এর চেয়ে ভালো পারবে কি না।",
+       "en": "Before intervening, name the market failure. Then ask whether the public body can do better."
+      },
+      {
+       "bn": "কর হোক নিশ্চিত ও আগে জানা। হঠাৎ চমকে যত টাকা আসে, ক্ষতি হয় তার চেয়ে বেশি।",
+       "en": "Keep taxes certain. Surprise costs more than the money it brings."
+      },
+      {
+       "bn": "মিলের পরামর্শমতো সাধারণ নিয়মে সব অভাবীকে সহায়তা দিন। কর্মকর্তা বিচার করবেন অভাব, চরিত্র নয় (পৃ. ২৩২)।",
+       "en": "Give relief to everyone in need by general rules, as Mill advised, and let officials judge need, not character (p. 232)."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬–২৭ সালের বাজেটে সরকারি ব্যয় জিডিপির ১৩.৭ শতাংশ, রাজস্ব ১০.২ শতাংশ। খাদ্যবান্ধব কর্মসূচিতে অভাবের মৌসুমে ৫৫ লাখ সুবিধাভোগী মাসে ৩০ কেজি স্বল্পমূল্যের চাল পান। সিম কার্ডের ৩০০ টাকার কর উঠে যাচ্ছে।",
+       "en": "The 2026–27 budget sets public spending at 13.7 per cent of GDP and revenue at 10.2 per cent. The food-friendly programme gives 55 lakh beneficiaries 30 kg of low-price rice a month in the lean season. The budget also withdraws the Tk 300 tax on SIM cards."
+      },
+      {
+       "bn": "আমার মতে, এমন সিদ্ধান্তে বেনথামের ক্রমটি হাতের কাছে রাখার মতো তালিকা। চালের সহায়তা জীবনধারণের বিষয়। স্থিতিশীল কর-সূচি নিরাপত্তার বিষয়। সিমের সমান হারের কর তুলে নিলে বেশি উপকার গরিব ব্যবহারকারীর, কারণ একই ৩০০ টাকা তাঁর কাছে বেশি ভারী। মিল আরেকটি প্রশ্ন জুড়তেন: তালিকা কি স্পষ্ট নিয়মে প্রতিটি অভাবী পরিবারে পৌঁছায়?",
+       "en": "In my view, Bentham's ranking is a handy checklist for such choices. Rice support speaks to subsistence. A stable tax calendar speaks to security. Dropping a flat tax on SIM cards helps poor users most, since the same Tk 300 weighs more on them. Mill would add one question: do the lists reach every household in need by a clear rule?"
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Crimmins, J. E., 'Jeremy Bentham', Stanford Encyclopedia of Philosophy (revised 13 January 2026).",
+       "en": "Crimmins, J. E., 'Jeremy Bentham', Stanford Encyclopedia of Philosophy (revised 13 January 2026)."
+      },
+      {
+       "bn": "Henderson, D. R., 'John Stuart Mill', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R., 'John Stuart Mill', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "উপযোগবাদ",
+      "en": "utilitarianism"
+     },
+     "meaning": {
+      "bn": "কাজ ও আইনকে তার ফলে হওয়া সুখ ও কষ্ট দিয়ে বিচার করা।",
+      "en": "Judging acts and laws by the happiness and pain they cause."
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্রমহ্রাসমান প্রান্তিক উপযোগ",
+      "en": "diminishing marginal utility"
+     },
+     "meaning": {
+      "bn": "প্রতিটি বাড়তি একক আগেরটির চেয়ে কম তৃপ্তি দেয়।",
+      "en": "Each extra unit adds less satisfaction than the last."
+     }
+    },
+    {
+     "term": {
+      "bn": "গণপণ্য",
+      "en": "public good"
+     },
+     "meaning": {
+      "bn": "দাম না দিয়েও ব্যবহার করা যায় বলে বাজার যা কম জোগায়।",
+      "en": "Something people can use without paying, so private sellers supply too little."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থির অবস্থা",
+      "en": "stationary state"
+     },
+     "meaning": {
+      "bn": "যে অর্থনীতির বৃদ্ধি থেমে গেছে। মিল একে স্বাগত জানান, অন্যরা ভয় পেতেন।",
+      "en": "An economy that has stopped growing; Mill welcomed it, others feared it."
+     }
+    }
+   ],
+   "related": [
+    "x-welfare",
+    "x-public",
+    "x-classical",
+    "x-posnorm"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 8, 9, 10 by Michael R. Montgomery; Christos P. Baloglou, pp. 179–297. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "thunen-and-gossen",
+   "type": "topic",
+   "title": {
+    "bn": "টুনেন ও গোসেন: দূরত্ব, ভূমির খাজনা ও সময়ের ব্যবহার",
+    "en": "Thünen and Gossen: distance, land rent and the use of time"
+   },
+   "authors": "Hans Frambach; Jan van Daal",
+   "bookPages": "299–321, 369–387",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "বিশ্ববিদ্যালয়ের বাইরের দুই জার্মান এমন কিছু ধারণা গড়ে তোলেন, যা অর্থনীতিবিদেরা আবার খুঁজে পান কয়েক দশক পরে। ইয়োহান হাইনরিখ ফন টুনেন (১৭৮৩–১৮৫০) মেকলেনবুর্গে একটি জমিদারি চালাতেন এবং যত্ন করে হিসাব রাখতেন। দ্য আইসোলেটেড স্টেট বইয়ে তাঁর প্রশ্ন ছিল, শহর থেকে দূরত্ব কৃষিকে কীভাবে বদলে দেয় (পৃ. ২৯৯–৩০০, ৩০৬)। অবসরপ্রাপ্ত কর্মকর্তা হারমান হাইনরিখ গোসেন ১৮৫৪ সালে নিজের খরচে বই ছাপেন। কেউ তাতে নজর দেয়নি। ১৮৫৮ সালে তিনি মারা যান (পৃ. ৩৭২)।",
+       "en": "Two Germans outside the universities worked out ideas that economists rediscovered decades later. Johann Heinrich von Thünen (1783–1850) ran an estate in Mecklenburg and kept careful accounts. In The Isolated State he asked how distance from a town shapes farming (pp. 299–300, 306). Hermann Heinrich Gossen, a retired official, printed his book at his own expense in 1854, saw it ignored and died in 1858 (p. 372)."
+      },
+      {
+       "bn": "দুজনেই ভাবতেন প্রান্তিক পরিবর্তন নিয়ে। আরও এক কিলোমিটার, একজন শ্রমিক বা এক ঘণ্টা কতটা যোগ করে? পরে এই প্রশ্নই মূলধারার অর্থনীতির কেন্দ্রে আসে। মার্ক ব্লাউগের মতে, উনিশ শতকের প্রান্তিক বিশ্লেষণের (marginal analysis) আসল প্রতিষ্ঠাতা টুনেন (পৃ. ৩১৭)।",
+       "en": "Both thought at the margin: what does one more kilometre, worker or hour add? That question later became the core of standard economics. Mark Blaug called Thünen \"the true founder of marginal analysis in the nineteenth century\" (p. 317)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "টুনেন কল্পনা করেন সমান উর্বর এক সমভূমি। তার মাঝখানে একটিমাত্র শহর, কোনো নদী নেই (পৃ. ৩০৬)। কৃষকেরা বিক্রি করেন শুধু সেই শহরে। যে পণ্য দ্রুত পচে বা বইতে ভারী, তার চাষ হয় কাছে। গবাদিপশু হেঁটে আসতে পারে, তাই থাকে দূরে। এভাবে শহর ঘিরে তৈরি হয় কয়েকটি বলয়। বিক্রির টাকা থেকে পরিবহনসহ সব খরচ বাদ দিলে যা থাকে, সেটিই ভূমির খাজনা (land rent)। শহরের পাশে তা সবচেয়ে বেশি, শেষ সীমায় শূন্য (পৃ. ৩০৭–৩০৮)।",
+       "en": "Thünen imagined one town in the middle of a flat, equally fertile plain with no river (p. 306). Farmers sell only in the town. Goods that spoil or are heavy to move are grown close by, and cattle that can walk are kept far away. The result is a set of rings. Land rent is what remains of sales after all costs, including transport. It is highest beside the town and falls to zero at the edge (pp. 307–308)."
+      },
+      {
+       "bn": "এখান থেকে একটি স্পষ্ট শিক্ষা আসে। কোনো চাষপদ্ধতি সব জায়গায় সেরা নয়। কোনটি সেরা, তা ঠিক হয় অবস্থান ও দাম দিয়ে (পৃ. ৩০৭)। টুনেন একটি স্বাভাবিক মজুরির (natural wage) সূত্রও দেন। জীবনধারণের খরচকে শ্রমিকের উৎপাদন দিয়ে গুণ করে তার বর্গমূল নিতে হবে। সূত্রটি তাঁর সমাধিফলকে খোদাই করা হয় (পৃ. ৩০৯–৩১১)।",
+       "en": "A clear lesson follows. No farming system is best everywhere, because the best one depends on location and price (p. 307). Thünen also proposed a \"natural wage\", the square root of subsistence multiplied by the worker's product, and had it carved on his gravestone (pp. 309–311)."
+      },
+      {
+       "bn": "গোসেনের প্রথম সূত্র বলে, কোনো আনন্দের প্রতিটি বাড়তি একক আগেরটির চেয়ে কম তৃপ্তি দেয়। দ্বিতীয় সূত্র বলে, শেষ টাকাটি সব খাতে সমান তৃপ্তি দিলে মোট লাভ সবচেয়ে বেশি (পৃ. ৩৬৯–৩৭০)। তাঁর চোখে সবচেয়ে দুর্লভ জিনিস সময়। তাই তিনি প্রশ্ন করেন, সীমিত দিনটি নানা আনন্দ ও কাজের মধ্যে কীভাবে ভাগ করা উচিত (পৃ. ৩৭৩–৩৭৭)।",
+       "en": "Gossen's first law says that each further unit of a pleasure gives less than the one before. His second says that we gain most when the last unit of money brings the same satisfaction in every use (pp. 369–370). For him the scarcest thing was time, so he asked how a limited day should be divided among pleasures and work (pp. 373–377)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক সংখ্যায় দুটি ফসল ধরি, দুটিরই ফলন বিঘায় ১,০০০ কেজি। সবজির দাম কেজিতে ৪০ টাকা, উৎপাদন খরচ ২০ টাকা, এক কিলোমিটার বইতে কেজিতে ০.২০ টাকা। তাহলে শহরের মুখে বিঘাপ্রতি খাজনা ২০,০০০ টাকা, প্রতি কিলোমিটারে কমে ২০০ টাকা। চালের দাম ৩৬ টাকা, খরচ ২৮ টাকা, পরিবহন ০.০৪ টাকা। এর খাজনা শুরু ৮,০০০ টাকায়, কমে মাত্র ৪০ টাকা করে। ৭৫ কিলোমিটারে দুটি সমান। এর ভেতরে সবজি লাভজনক, বাইরে চাল। ২০০ কিলোমিটারের পর চালেও আর লাভ থাকে না। হিমায়িত ট্রাক সবজির পরিবহন খরচ অর্ধেক করলে সবজির বলয় ছড়াবে ২০০ কিলোমিটার পর্যন্ত।",
+       "en": "Take two crops with invented figures, each yielding 1,000 kg a bigha. Vegetables sell at Tk 40 a kg, cost Tk 20 to grow and Tk 0.20 a kg to carry one kilometre. Rent is therefore Tk 20,000 at the town gate and falls by Tk 200 with each kilometre. Rice sells at Tk 36, costs Tk 28 and travels for Tk 0.04. Its rent starts at Tk 8,000 and falls by only Tk 40. The two are equal at 75 km. Vegetables win inside that ring, rice wins beyond it, and rice stops paying at 200 km. A cold truck that halved the vegetable transport cost would push the ring out to 200 km."
+      },
+      {
+       "bn": "এবার গোসেনের নিয়ম। এক শিক্ষার্থীর হাতে ৪ ঘণ্টা। গণিতে পরপর ঘণ্টায় বাড়ে ১০, ৭, ৪ ও ১ নম্বর। ইংরেজিতে বাড়ে ৮, ৫ ও ২। চার ঘণ্টাই গণিত পড়লে পাওয়া যায় ২২ নম্বর। তিন আর এক ভাগে ২৯। দুই আর দুই ভাগে ৩০। এটিই সেরা, কারণ কোনো ঘণ্টা সরিয়ে আর লাভ করা যায় না।",
+       "en": "Now Gossen's rule. A student has 4 hours. Successive hours of mathematics add 10, 7, 4 and 1 marks, and successive hours of English add 8, 5 and 2. Four hours of mathematics give 22 marks. Three and one give 29. Two and two give 30, the best plan, because no hour can be moved with a gain."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "স্বাভাবিক মজুরির সূত্র কি টেকে? পল স্যামুয়েলসন এর কড়া সমালোচনা করেন (পৃ. ৩১০)। আর্থার লির বিশ্বকোষ নিবন্ধে এটি নিছক বুদ্ধিবৃত্তিক কৌতূহলের বিষয়। হান্স ফ্রাম্বাখও মানেন, আধুনিক কৃষির বর্ণনা হিসেবে বলয়গুলো সেকেলে। তবে তাঁর মতে, পদ্ধতিটি বেঁচে আছে অবস্থান তত্ত্বে (location theory) (পৃ. ৩০৮, ৩১৬–৩১৭)।",
+       "en": "Is the natural wage sound? Paul Samuelson attacked it (p. 310), and Arthur Leigh's encyclopedia article calls it \"no more than an intellectual curiosity\". Hans Frambach also grants that the farm rings are out of date as a description of modern agriculture, but holds that the method lives on in location theory (pp. 308, 316–317)."
+      },
+      {
+       "bn": "গোসেনের একটি বড় ভুল ছিল। প্রত্যেকের জন্য যা সেরা, তা থেকে তিনি চলে যান সবার মোট সর্বোচ্চে, যেন দুটি একই জিনিস (পৃ. ৩৭৮–৩৮১)। ইয়ান ফান ডাল অবশ্য বলেন, তাঁকে শুধু পূর্বসূরি হিসেবে মনে রাখা অন্যায় (পৃ. ৩৮৬)।",
+       "en": "Gossen made a real mistake. He moved from what is best for each person to the largest total for everybody, as if the two were the same (pp. 378–381). Jan van Daal adds that it is unfair to remember him only as a forerunner (p. 386)."
+      }
+     ],
+     "src": {
+      "t": "Leigh, 'Thünen, Johann Heinrich von', Encyclopedia.com",
+      "u": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/thunen-johann-heinrich-von"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোনো ফসলের পরামর্শ দেওয়ার আগে জানুন, ক্রেতা কত দূরে এবং পথের খরচ কত।",
+       "en": "Before recommending a crop, ask how far the buyer is and what the road costs."
+      },
+      {
+       "bn": "ভালো রাস্তা ও গুদাম জমির দাম বাড়ায়। তাই ভাবুন লাভ কার, আর তার কিছুটা করে আনা যায় কি না।",
+       "en": "Better roads and storage raise land values, so consider who gains and whether part can be taxed."
+      },
+      {
+       "bn": "বাজেট বিচার করুন শেষ টাকাটি দিয়ে। টাকা সরিয়ে আর লাভ না হওয়া পর্যন্ত খাত বদলান।",
+       "en": "Judge a budget by its last taka: move money until no shift would help."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬–২৭ সালের বাজেটে \"কৃষকের অ্যাপ\" দিয়ে সব উপজেলায় কৃষকের কাছ থেকে সরাসরি ধান কেনার পরিকল্পনা আছে। খাদ্যগুদামের ধারণক্ষমতা ২৩.১৬ লাখ টন থেকে বাড়িয়ে ২৪.৫০ লাখ টন করার কথাও আছে।",
+       "en": "The 2026–27 budget plans to buy paddy directly from farmers in all upazilas through the \"Krishaker App\". It also plans to raise the capacity of food warehouses from 23.16 to 24.50 lakh tonnes."
+      },
+      {
+       "bn": "আমার মতে, দুটি পরিকল্পনাই টুনেনের চোখে যাচাই করা যায়। খামারের কাছে ক্রয়কেন্দ্র থাকলে সেই দূরত্ব কমে, যা দূরের কৃষকের আয় খেয়ে ফেলে। নতুন গুদামের দাম সবচেয়ে বেশি সেখানে, যেখানে পরিবহন সবচেয়ে ব্যয়বহুল, শুধু বড় শহরের পাশে নয়। কাছের বাজার থেকে দূরত্ব আর খামারের দাম পাশাপাশি রেখে একটি সহজ মানচিত্র আঁকলেই বোঝা যাবে, পরের গুদামটি কোথায় দরকার।",
+       "en": "In my view, Thünen helps to judge both plans. A buying point close to the farm shortens the distance that eats up a remote farmer's rent. New warehouses are worth most where transport is dearest, not only near large cities. A simple map of farm price against distance from the nearest market would show where the next one should stand."
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Leigh, A. H., 'Thünen, Johann Heinrich von', International Encyclopedia of the Social Sciences, Encyclopedia.com. (encyclopedia.com)",
+       "en": "Leigh, A. H., 'Thünen, Johann Heinrich von', International Encyclopedia of the Social Sciences, Encyclopedia.com. (encyclopedia.com)"
+      },
+      {
+       "bn": "Spiegel, H. W., 'Hermann Heinrich Gossen', Encyclopedia.com. (encyclopedia.com)",
+       "en": "Spiegel, H. W., 'Hermann Heinrich Gossen', Encyclopedia.com. (encyclopedia.com)"
+      },
+      {
+       "bn": "Thünen Institute, 'Johann Heinrich von Thünen (1783–1850)'. (thuenen.de)",
+       "en": "Thünen Institute, 'Johann Heinrich von Thünen (1783–1850)'. (thuenen.de)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ভূমির খাজনা",
+      "en": "land rent"
+     },
+     "meaning": {
+      "bn": "পরিবহনসহ সব খরচ বাদ দিয়ে ফসল বিক্রির টাকার যা থাকে।",
+      "en": "What is left of crop sales after all costs, including transport."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রান্তিক বিশ্লেষণ",
+      "en": "marginal analysis"
+     },
+     "meaning": {
+      "bn": "আর এক একক বাড়লে কী হয়, তা দেখে সিদ্ধান্ত নেওয়া।",
+      "en": "Deciding by looking at the effect of one more unit."
+     }
+    },
+    {
+     "term": {
+      "bn": "গোসেনের দ্বিতীয় সূত্র",
+      "en": "Gossen's second law"
+     },
+     "meaning": {
+      "bn": "টাকা বা সময় এমনভাবে ভাগ করা, যাতে শেষ এককের তৃপ্তি সব খাতে সমান হয়।",
+      "en": "Spread money or time so that the last unit gives equal satisfaction everywhere."
+     }
+    },
+    {
+     "term": {
+      "bn": "অবস্থান তত্ত্ব",
+      "en": "location theory"
+     },
+     "meaning": {
+      "bn": "কোন কাজ কোথায় গড়ে ওঠে এবং কেন, তার আলোচনা।",
+      "en": "The study of where economic activity settles and why."
+     }
+    }
+   ],
+   "related": [
+    "x-spatial",
+    "x-agri",
+    "x-neoclass",
+    "x-math"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 11, 14 by Hans Frambach; Jan van Daal, pp. 299–321, 369–387. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "cournot-and-stackelberg",
+   "type": "topic",
+   "title": {
+    "bn": "কুর্নো ও স্টাকেলবার্গ: একচেটিয়া ও অল্প বিক্রেতার বাজার",
+    "en": "Cournot and Stackelberg: monopoly and markets with few sellers"
+   },
+   "authors": "Christos P. Baloglou; Peter R. Senn",
+   "bookPages": "437–463, 565–580",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "বাজারে যদি একজন বা মাত্র কয়েকজন বিক্রেতা থাকেন, তখন কী হয়? প্রথম স্পষ্ট উত্তর দেন ফরাসি গণিতবিদ ও শিক্ষা কর্মকর্তা আঁতোয়ান ওগ্যুস্তাঁ কুর্নো (১৮০১–১৮৭৭), ১৮৩৮ সালে (পৃ. ৪৩৮–৪৪০)। চাহিদাকে তিনি দেখান দাম ও বিক্রির পরিমাণের সম্পর্ক হিসেবে (পৃ. ৪৪৫)। ক্রিস্টোস বালোগলুর মতে, অর্থনীতিতে গণিতের প্রথম সুসংগত ব্যবহার তাঁরই (পৃ. ৪৬০–৪৬১)।",
+       "en": "What happens when a market has one seller, or only a few? Antoine Augustin Cournot (1801–1877), a French mathematician and education official, gave the first clear answer in 1838 (pp. 438–440). He drew demand as a law linking price to quantity sold (p. 445). Christos Baloglou credits him with the first consistent use of mathematics in economics (pp. 460–461)."
+      },
+      {
+       "bn": "প্রায় এক শতক পরে হাইনরিখ ফন স্টাকেলবার্গ (১৯০৫–১৯৪৬) একই প্রশ্নে ফেরেন, ১৯৩৪ সালের মার্কেট ফর্মস অ্যান্ড ইকুইলিব্রিয়াম বইয়ে। তাঁর প্রশ্ন, একটি প্রতিষ্ঠান আগে চাল দিলে আর অন্যরা তাকে অনুসরণ করলে কী বদলায় (পৃ. ৫৬৭, ৫৭১)? বাজার নিয়ে তাঁর চিন্তা এখনো পড়ানো হয়। তাঁর রাজনীতি কিন্তু অন্ধকার এক অধ্যায়। ১৯৩১ সালে তিনি নাৎসি দলে ও ১৯৩৩ সালে এসএসে যোগ দেন। পরে শাসকদের কাছ থেকে দূরে সরে যান (পৃ. ৫৬৬–৫৬৯)।",
+       "en": "Almost a century later Heinrich von Stackelberg (1905–1946) returned to the same problem in Market Forms and Equilibrium of 1934. He asked what changes when one firm moves first and the others follow (pp. 567, 571). His thinking about markets is still taught. His politics are a dark matter: he joined the Nazi party in 1931 and the SS in 1933, and later grew distant from the regime (pp. 566–569)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "কুর্নো শুরু করেন একটি খনিজ ঝরনার একমাত্র মালিককে দিয়ে। বাড়তি আয় যতক্ষণ বাড়তি খরচের চেয়ে বেশি, মালিক ততক্ষণ উৎপাদন বাড়ান। দুটি সমান হলে থামেন (পৃ. ৪৪৭–৪৪৮)। একচেটিয়া বাজারের (monopoly) জন্য পাঠ্যবইয়ে আজও এই নিয়ম।",
+       "en": "Cournot began with a single owner of a mineral spring. The owner raises output only while the extra income is larger than the extra cost, and stops where the two are equal (pp. 447–448). This is still the textbook rule for monopoly."
+      },
+      {
+       "bn": "এরপর তিনি যোগ করেন দ্বিতীয় একটি ঝরনা। প্রত্যেক মালিক ধরে নেন, অপরজনের উৎপাদন বদলাবে না। সেই অনুযায়ী নিজের সেরা জবাব বেছে নেন। দুই জবাব এক বিন্দুতে মেলে, সেখানে দাম একচেটিয়ার চেয়ে কম (পৃ. ৪৪৮–৪৫০)। বিক্রেতা অসংখ্য হলে দাম নেমে আসে শেষ এককের খরচে (পৃ. ৪৫১)। তিনি আরও দেখান, যে দুটি পণ্য একসঙ্গে ব্যবহার করতে হয়, সেগুলো দুই একচেটিয়া মালিকের হাতে থাকলে দাম বেশি পড়ে। একজনের হাতে থাকলে কম (পৃ. ৪৫১–৪৫৩)।",
+       "en": "Then he added a second spring. Each owner takes the rival's output as given and picks the best reply. The two replies meet at one point, where price is lower than under monopoly (pp. 448–450). With very many sellers, price falls to the cost of the last unit (p. 451). He also showed that two monopolists who sell goods that must be used together charge more than one owner of both would (pp. 451–453)."
+      },
+      {
+       "bn": "স্টাকেলবার্গ ধরে নেন, সব প্রতিষ্ঠান একভাবে ভাবে না। অনুসারী (follower) প্রতিদ্বন্দ্বীর উৎপাদনকে স্থির ধরে। নেতা (leader) জানে অনুসারী কী জবাব দেবে, আর সেটি ধরেই পরিকল্পনা করে (পৃ. ৫৭১)। দুজনেই নেতা হতে চাইলে স্থির কোনো দাম না-ও থাকতে পারে। তাঁর মতে, অল্প বিক্রেতার বেশির ভাগ বাজারই এভাবে অস্থির (পৃ. ৫৭০–৫৭১)।",
+       "en": "Stackelberg let firms differ in outlook. A follower takes the rival's output as given. A leader knows how the follower will react and builds that into the plan (p. 571). If both want to lead, no stable price may exist, and he thought that most markets with few sellers were unstable in this way (pp. 570–571)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক সংখ্যায় ধরা যাক, একটি কেবল সেবার দাম ১৩০ থেকে মোট বিক্রির একক বাদ দিলে যা থাকে, আর প্রতি এককের খরচ ১০। একজন বিক্রেতা থাকলে জোগান দেন ৬০ একক, দাম ৭০, লাভ ৩,৬০০। কুর্নোর মতো দুই প্রতিদ্বন্দ্বী থাকলে প্রত্যেকে দেন ৪০ একক। দাম নামে ৫০-এ, প্রত্যেকের লাভ ১,৬০০। ক্রেতা কম দামে ৬০-এর বদলে ৮০ একক পান।",
+       "en": "Suppose, with invented figures, that the price of a cable service is 130 minus the total number of units sold, and that each unit costs 10. A single seller supplies 60 units at a price of 70 and earns 3,600. Two Cournot rivals supply 40 each. The price falls to 50 and each earns 1,600. Buyers pay less and get 80 units instead of 60."
+      },
+      {
+       "bn": "এবার একটি প্রতিষ্ঠান আগে সিদ্ধান্ত নিক। নেতা দেয় ৬০ একক, জবাবে অনুসারী দেয় ৩০, দাম নামে ৪০-এ। নেতার লাভ ১,৮০০, অনুসারীর ৯০০। আগে চাল দিলে লাভ, ক্রেতারও আবার সুবিধা। কিন্তু দুজনে গোপনে এক বিক্রেতার মতো চললে দাম লাফিয়ে ফেরে ৭০-এ, আর ৩,৬০০ লাভ ভাগ হয় দুজনের মধ্যে। এই ব্যবধানের কারণেই আঁতাত (cartel) লোভনীয়, আর এ কারণেই তার ওপর নজর রাখা দরকার।",
+       "en": "Now let one firm commit first. The leader supplies 60, the follower answers with 30, and the price drops to 40. The leader earns 1,800 and the follower 900. Moving first pays, and buyers gain again. But if the two agree in secret to act as one seller, the price jumps back to 70 and they share 3,600. That gap is why cartels are tempting and why they need watching."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বুদ্ধিমান বিক্রেতা কি সত্যিই প্রতিদ্বন্দ্বীর উৎপাদনকে স্থির ধরেন? সমালোচকেরা এক শতকের বেশি সময় ধরে প্রশ্নটি তুলছেন। সমর্থকদের জবাব, যেসব শিল্পে আগে উৎপাদনক্ষমতা ঠিক হয়, পরে দাম, সেখানে মডেলটি খাটে। ম্যাকটিউটরের জীবনী জানায়, ১৮৬৪ সালে এক ফরাসি সমালোচক কুর্নোর মধ্যে রিকার্ডোর বাইরে নতুন কিছু খুঁজে পাননি। অথচ ১৮৭৯ সালে জেভন্স তাঁর প্রশংসা করেন।",
+       "en": "Would a sensible seller really treat a rival's output as fixed? Critics have pressed this for more than a century. Defenders answer that the model fits industries where capacity is chosen first and price is settled later. The MacTutor biography recalls that a French reviewer of 1864 saw nothing in Cournot beyond Ricardo, while Jevons praised him in 1879."
+      },
+      {
+       "bn": "চিন্তাবিদের তত্ত্বকে কি তাঁর রাজনীতি থেকে আলাদা করা যায়? পিটার সেনের মতে, স্টাকেলবার্গের বিজ্ঞান আলাদাভাবেই বিচার করা উচিত (পৃ. ৫৬৫, ৫৬৯)। অনেক পাঠক এত পরিষ্কার সীমারেখা মানবেন না। তাই তত্ত্ব পড়ানো আর ইতিহাস বলা, দুটি একসঙ্গে করাই ন্যায্য।",
+       "en": "Can a thinker's theory be separated from his politics? Peter Senn argues that Stackelberg's science should be judged by itself (pp. 565, 569). Many readers will not accept so clean a line, and it is fair to teach the theory and tell the history together."
+      }
+     ],
+     "src": {
+      "t": "MacTutor, 'Antoine Augustin Cournot', University of St Andrews",
+      "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Cournot/"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "বিক্রেতা কজন গুনুন। তারপর দেখুন কে আগে চাল দেয়, আর কে দ্রুত উৎপাদন বাড়াতে পারে।",
+       "en": "Count the sellers, then ask who moves first and who can expand quickly."
+      },
+      {
+       "bn": "একজন নতুন প্রতিদ্বন্দ্বীও দাম কমাতে পারে। তাই দাম বেঁধে দেওয়ার আগে বাজারে ঢোকার বাধা সরান।",
+       "en": "Even one new rival can cut prices, so remove barriers to entry before fixing prices."
+      },
+      {
+       "bn": "প্রতিযোগিতামূলক ব্যবস্থার জন্য সক্রিয় নিয়ম লাগে। প্রতিষ্ঠানগুলোকে শুধু ছেড়ে দিলে তা গড়ে ওঠে না (পৃ. ৫৭৬)।",
+       "en": "A competitive order needs active rules; it does not follow from leaving firms alone (p. 576)."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশে প্রতিযোগিতা আইন পাস হয় ২১ জুন ২০১২ তারিখে। আঙ্কটাডের একটি পর্যালোচনা বলছে, প্রতিযোগিতা কমিশন কাজ শুরু করে ২০১৮ সালে। বাংলাদেশ ব্যাংকের ২০২৬ সালের জুলাই থেকে ডিসেম্বরের মুদ্রানীতি বিবৃতিতে বলা হয়েছে, বাজারের কাঠামোগত অদক্ষতা থেকে আসা মূল্যস্ফীতি শুধু কড়া মুদ্রানীতি দিয়ে পুরোপুরি সারানো যায় না।",
+       "en": "Bangladesh passed its Competition Act on 21 June 2012, but a peer review for UNCTAD found that the Competition Commission began to work only in 2018. Bangladesh Bank's monetary policy statement for July to December 2026 says that tight money alone \"cannot fully resolve inflation driven by structural market inefficiencies\"."
+      },
+      {
+       "bn": "আমার মতে, চিনি বা ভোজ্যতেলের মতো বাজারে কী দেখতে হবে, কুর্নোর পদ্ধতি তা দেখিয়ে দেয়: আমদানিকারক কজন, কার ক্ষমতা কত, নতুন কেউ কত দ্রুত ঢুকতে পারে। দাম বেশি হলেই আঁতাত প্রমাণিত হয় না। দোকানে হঠাৎ অভিযানের চেয়ে প্রতিষ্ঠানভিত্তিক আমদানি ও মজুতের তথ্য কমিশনকে বেশি জানাবে।",
+       "en": "In my view, Cournot's method shows what to look at in markets such as sugar or edible oil: the number of importers, their capacity and how fast a new one can enter. High prices alone do not prove a cartel. Records of import volumes and stock by firm would tell the Commission more than surprise visits to shops."
+      }
+     ],
+     "src": {
+      "t": "UNCTAD, Voluntary Peer Review of Competition Law and Policy: Bangladesh (2022)",
+      "u": "https://unctad.org/system/files/official-document/ditcclp2022d1_en.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "MacTutor History of Mathematics, 'Antoine Augustin Cournot', University of St Andrews (last update November 2020). (mathshistory.st-andrews.ac.uk)",
+       "en": "MacTutor History of Mathematics, 'Antoine Augustin Cournot', University of St Andrews (last update November 2020). (mathshistory.st-andrews.ac.uk)"
+      },
+      {
+       "bn": "UNCTAD (2022), Voluntary Peer Review of Competition Law and Policy: Bangladesh. (unctad.org)",
+       "en": "UNCTAD (2022), Voluntary Peer Review of Competition Law and Policy: Bangladesh. (unctad.org)"
+      },
+      {
+       "bn": "Bangladesh Bank, Monetary Policy Statement, July–December 2026. (bb.org.bd)",
+       "en": "Bangladesh Bank, Monetary Policy Statement, July–December 2026. (bb.org.bd)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "একচেটিয়া বাজার",
+      "en": "monopoly"
+     },
+     "meaning": {
+      "bn": "একজন বিক্রেতার বাজার, যেখানে দাম তিনিই ঠিক করতে পারেন।",
+      "en": "A market with one seller, who can choose the price."
+     }
+    },
+    {
+     "term": {
+      "bn": "অল্প বিক্রেতার বাজার",
+      "en": "oligopoly"
+     },
+     "meaning": {
+      "bn": "অল্প কয়েকজন বিক্রেতার বাজার, যেখানে সবাই সবার ওপর নজর রাখে।",
+      "en": "A market with few sellers, each watching the others."
+     }
+    },
+    {
+     "term": {
+      "bn": "কুর্নো ভারসাম্য",
+      "en": "Cournot equilibrium"
+     },
+     "meaning": {
+      "bn": "যে বিন্দুতে প্রত্যেকের উৎপাদন অপরের উৎপাদনের সেরা জবাব।",
+      "en": "The point where each firm's output is its best reply to the other's."
+     }
+    },
+    {
+     "term": {
+      "bn": "আঁতাত",
+      "en": "cartel"
+     },
+     "meaning": {
+      "bn": "দাম চড়া রাখতে বিক্রেতাদের গোপন বা প্রকাশ্য সমঝোতা।",
+      "en": "A secret or open deal among sellers to keep prices high."
+     }
+    }
+   ],
+   "related": [
+    "x-mstruct",
+    "x-industrial",
+    "x-math",
+    "x-neoclass"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 17, 22 by Christos P. Baloglou; Peter R. Senn, pp. 437–463, 565–580. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "karl-marx",
+   "type": "topic",
+   "title": {
+    "bn": "কার্ল মার্ক্স: উদ্বৃত্ত, সংকট ও পুঁজিবাদের সমালোচনা",
+    "en": "Karl Marx: surplus, crisis and the critique of capitalism"
+   },
+   "authors": "Helge Peukert",
+   "bookPages": "323–350",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কার্ল মার্ক্স (১৮১৮–১৮৮৩) ব্যাখ্যা করতে চেয়েছিলেন, পুঁজিবাদ কীভাবে চলে, কেন এত দ্রুত বাড়ে, আর কেন বারবার সংকটে পড়ে (পৃ. ৩২৩–৩২৬)। তাঁর কাজের কতটা এখনো জীবন্ত আর কতটা ব্যর্থ, হেলগে পয়কার্টের অধ্যায়টি তা আলাদা করে দেখায়। মার্ক্সের কাছে যেকোনো সমাজের মূল প্রশ্ন, উৎপাদনের উপায়ের (means of production) মালিক কে। কারণ তাতেই ঠিক হয়, কে কার জন্য খাটে (পৃ. ৩২৫)।",
+       "en": "Karl Marx (1818–1883) wanted to explain how capitalism works, why it grows so fast and why it keeps running into crisis (pp. 323–326). Helge Peukert's chapter sorts what is alive in his work from what has failed. For Marx the key question about any society is who owns the means of production, because that decides who works for whom (p. 325)."
+      },
+      {
+       "bn": "তিনি ব্যবসার সরল শত্রু ছিলেন না। পুঁজিবাদ যে শক্তিতে পুরোনো জীবনধারা উল্টে দেয়, তা তাঁকে মুগ্ধ করত (পৃ. ৩২৫–৩২৬)। তাঁর অভিযোগ, এই ব্যবস্থা মানুষকে নিজের কাজের কাছেই অচেনা করে তোলে। কী তৈরি হবে, কোন পদ্ধতিতে, কত দ্রুত, শ্রমিক তা ঠিক করেন না। তাঁর দক্ষতা কাজে লাগে অন্যের লাভে। মার্ক্স এর নাম দেন বিচ্ছিন্নতা (alienation) (পৃ. ৩২৯–৩৩১)।",
+       "en": "He was no simple enemy of business. He admired the energy with which capitalism overturns old ways of living (pp. 325–326). His charge was that it makes people strangers to their own work. They do not choose the product, the method or the pace, and their skill serves someone else's gain. He called this alienation (pp. 329–331)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "যুক্তির শুরু মূল্য থেকে। মার্ক্সের মতে, পণ্যের মূল্য আসে তা বানাতে যতটা শ্রম লাগে, সেখান থেকে (পৃ. ৩৩৪)। শ্রমিক বিক্রি করেন তাঁর কাজ করার ক্ষমতা। বিনিময়ে পান বেঁচে থেকে কাজ চালিয়ে যাওয়ার মতো টাকা। কিন্তু দিনভর তিনি তার চেয়ে বেশি মূল্য তৈরি করেন। এই ফারাকই উদ্বৃত্ত মূল্য (surplus value)। তা যায় মালিকের কাছে, আর সেখান থেকেই আসে মুনাফা (পৃ. ৩৩৪–৩৩৫)।",
+       "en": "The argument starts from value. Marx held that the value of goods comes from the labour needed to make them (p. 334). Workers sell their ability to work and are paid what it takes to keep them going. During the day they create more than that. The difference, surplus value, goes to the owner and is the source of profit (pp. 334–335)."
+      },
+      {
+       "bn": "প্রতিযোগিতার চাপে মালিককে আবার যন্ত্রে টাকা ঢালতে হয়। যন্ত্র শ্রমিকের জায়গা নেয়। বেকারদের এক \"সংরক্ষিত বাহিনী\" মজুরি চেপে রাখে। প্রতি শ্রমিকের পেছনে বেশি পুঁজি আটকে থাকে, তাই মুনাফার হার কমার ঝোঁক দেখা যায়। মার্ক্সের কাছে এটি একটি ঝোঁক, যার উল্টো টানও আছে। পতনের কোনো বাঁধা তারিখ নয় (পৃ. ৩৩৫)।",
+       "en": "Competition then forces owners to reinvest in machines. Machines replace workers, and a \"reserve army\" of the unemployed holds wages down. More capital is tied up for each worker, so the rate of profit tends to fall. Marx saw this as a tendency with counter-forces, not as a fixed date with collapse (p. 335)."
+      },
+      {
+       "bn": "অর্থনীতিকে তিনি চিন্তার জগতের সঙ্গেও যুক্ত করেন। আইন, রাজনীতি ও ধর্ম দাঁড়িয়ে থাকে অর্থনৈতিক ভিত্তির ওপর। শাসক গোষ্ঠী নিজের স্বার্থকে সবার স্বার্থ বলে দেখায় (পৃ. ৩৩২–৩৩৩, ৩৩৭–৩৩৯)। কেউ একে কঠোর নিয়তিবাদ হিসেবে পড়েন। কেউ আবার খুঁজে পান খোলা মনের এক মার্ক্সকে, যাঁর কাছে মানুষের বেছে নেওয়ার সুযোগ থাকে (পৃ. ৩২৭)।",
+       "en": "He also linked economics with ideas. Law, politics and religion rest on an economic base, and ruling groups present their own interest as everybody's interest (pp. 332–333, 337–339). Some readers take this as strict determinism. Others find a more open Marx, for whom people still make choices (p. 327)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক একটি কারখানা নিই, শ্রমিক ১০ জন। প্রত্যেকে দিনে ১,৫০০ টাকার মূল্য যোগ করেন, মজুরি পান ৬০০ টাকা। উদ্বৃত্ত জনপ্রতি ৯০০ টাকা, মোট দিনে ৯,০০০ টাকা। উদ্বৃত্ত মূল্যের হার ৯০০ ভাগ ৬০০, অর্থাৎ ১৫০ শতাংশ। ধরুন, মালিক যন্ত্র ও কাঁচামালে দিনে আরও ৯,০০০ টাকা খরচ করেন। মোট খরচ ১৫,০০০ টাকা, মুনাফার হার ৬০ শতাংশ।",
+       "en": "Take an invented workshop with 10 workers. Each adds Tk 1,500 of value a day and is paid Tk 600. The surplus is Tk 900 a worker, or Tk 9,000 a day, and the rate of surplus value is 900 divided by 600, that is 150 per cent. Suppose the owner also spends Tk 9,000 a day on machines and materials. Total outlay is Tk 15,000 and the profit rate is 60 per cent."
+      },
+      {
+       "bn": "এবার প্রতিদ্বন্দ্বীদের চাপে মালিক আরও দামি যন্ত্র বসান। এই খরচ বেড়ে হয় ২৪,০০০ টাকা। শ্রমিকেরা যদি আগের সমান মূল্যই যোগ করেন, উদ্বৃত্ত থাকে ৯,০০০ টাকা, কিন্তু মুনাফার হার নামে ৩০ শতাংশে। এটিই মুনাফার হার কমার তত্ত্ব। দুর্বল জায়গাটিও সহজে চোখে পড়ে। ভালো যন্ত্রে সাধারণত শ্রমিকপ্রতি উৎপাদন বাড়ে, আর যন্ত্র সস্তা হলে খরচ কমে। যেকোনো একটি ঘটলেই আগের হার ফিরতে পারে। তাই পতন নিশ্চিত নয়।",
+       "en": "Rivals now push the owner to install costlier machines, so that this outlay rises to Tk 24,000. If the workers still add the same value, the surplus stays at Tk 9,000 but the profit rate drops to 30 per cent. That is the falling rate of profit. The weak spot is easy to see too. Better machines usually raise the value or volume that each worker produces, and cheaper machines cut the outlay. Either change can restore the old rate, so the fall is not certain."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "শ্রমের মূল্যতত্ত্ব (labour theory of value) কি টেকে? বেশির ভাগ অর্থনীতিবিদ বলেন, না। শ্রমের হিসাবে মাপা মূল্যকে বাজারদামে বদলানো কঠিন। এর নাম রূপান্তর সমস্যা, পয়কার্ট এটি নিয়ে আলোচনা করেন (পৃ. ৩৩৬–৩৩৭)। অন্যরা হিসাবটি বাদ দিয়ে ক্ষমতা ও বণ্টনের প্রশ্নগুলো রেখে দেন।",
+       "en": "Does the labour theory of value hold? Most economists say no. Peukert reviews the difficulty of turning labour values into market prices, known as the transformation problem (pp. 336–337). Others keep the questions about power and distribution while dropping the arithmetic."
+      },
+      {
+       "bn": "পুঁজিবাদের জায়গায় কী আসবে? মার্ক্স এ নিয়ে খুব কম বলেছেন (পৃ. ৩৪১)। ইকনলিবের জীবনীতে জ্যানেট বিলস কাইদান্টজিসও একই কথা লেখেন। পরিকল্পিত অর্থনীতিতে তথ্য ও প্রণোদনার প্রশ্নে উত্তর নেই, পয়কার্ট সেটি মনে করিয়ে দেন। ক্ষমতা নতুন হাতে ফিরে আসার বিপদের কথাও বলেন (পৃ. ৩৪২–৩৪৪)। মার্ক্সের কয়েকটি ভবিষ্যদ্বাণীও মেলেনি (পৃ. ৩৪৭)।",
+       "en": "What should replace capitalism? Marx said little (p. 341), and Janet Beales Kaidantzis makes the same point in her Econlib biography. Peukert points to the missing answer on information and incentives in a planned economy, and to the danger that power returns in new hands (pp. 342–344). Several of his forecasts were also wrong (p. 347)."
+      }
+     ],
+     "src": {
+      "t": "Kaidantzis, 'Karl Marx', The Concise Encyclopedia of Economics, Econlib",
+      "u": "https://www.econlib.org/library/Enc/bios/Marx.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আয় কত দ্রুত বাড়ছে শুধু তা নয়, মজুরি ও মুনাফায় কীভাবে ভাগ হচ্ছে তা-ও দেখুন।",
+       "en": "Watch how income is divided between wages and profit, not only how fast it grows."
+      },
+      {
+       "bn": "কোনো নিয়মকে সবার জন্য ভালো বলা হলে প্রশ্ন করুন, সবচেয়ে বেশি লাভ কার।",
+       "en": "When a rule is defended as good for all, ask who gains most from it."
+      },
+      {
+       "bn": "কাজের মানের দিকে নজর দিন। মজুরির পাশাপাশি মত জানানোর সুযোগ, নিরাপত্তা ও কাজের গতিও জরুরি।",
+       "en": "Pay attention to the quality of work: voice, safety and pace matter as well as pay."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২২ সালের খানা জরিপে আয়ের জিনি সূচক (Gini index) ছিল ০.৪৯৯, ২০১৬ সালে ছিল ০.৪৮২। দারিদ্র্যের হার ছিল ১৮.৭ শতাংশ। ২০২৬–২৭ সালের বাজেটে ন্যূনতম মজুরি নিয়মিত পর্যালোচনার অঙ্গীকার আছে। অনানুষ্ঠানিক খাতের দশটি অগ্রাধিকার পেশাও চিহ্নিত হয়েছে, প্রথম ধাপে পাঁচটি।",
+       "en": "The household survey of 2022 put the Gini index of income at 0.499, up from 0.482 in 2016, while 18.7 per cent of people were poor. The 2026–27 budget promises regular reviews of minimum wages and names ten priority occupations in the informal sector, five of them for the first phase."
+      },
+      {
+       "bn": "আমার মতে, মার্ক্সের প্রশ্নটি কাজে লাগাতে তাঁর মূল্যতত্ত্ব মানতে হয় না। দারিদ্র্য যখন এখনো ব্যাপক আর বৈষম্য বেড়েছে, তখন জানতে চাওয়া ন্যায্য, প্রতিটি বাড়তি টাকার কতটা শ্রমিকের হাতে যায়। মজুরি বোর্ড যদি উৎপাদনশীলতা, দাম ও মজুরি পাশাপাশি প্রকাশ করে, মালিক ও শ্রমিক তথ্য ধরে তর্ক করতে পারবেন।",
+       "en": "In my view, one need not accept Marx's theory of value to use his question. When poverty is still wide and inequality has risen, it is fair to ask how much of each extra taka reaches the worker. A wage board that publishes productivity, prices and pay side by side would let owners and workers argue over facts."
+      }
+     ],
+     "src": {
+      "t": "BSS on the Household Income and Expenditure Survey 2022",
+      "u": "https://www.bssnews.net/news-flash/165275"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Kaidantzis, J. B., 'Karl Marx', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Kaidantzis, J. B., 'Karl Marx', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha (27 December 2023), report on the final Household Income and Expenditure Survey 2022. (bssnews.net)",
+       "en": "Bangladesh Sangbad Sangstha (27 December 2023), report on the final Household Income and Expenditure Survey 2022. (bssnews.net)"
+      },
+      {
+       "bn": "Ministry of Finance, Budget Speech 2026–27. (nbr.gov.bd)",
+       "en": "Ministry of Finance, Budget Speech 2026–27. (nbr.gov.bd)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "উদ্বৃত্ত মূল্য",
+      "en": "surplus value"
+     },
+     "meaning": {
+      "bn": "শ্রমিক তাঁর মজুরির ওপরে যতটা মূল্য যোগ করেন।",
+      "en": "What workers add beyond the wage they are paid."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিচ্ছিন্নতা",
+      "en": "alienation"
+     },
+     "meaning": {
+      "bn": "নিজের কাজ ও তার ফলের কাছে অচেনা হয়ে পড়া।",
+      "en": "Being a stranger to one's own work and its product."
+     }
+    },
+    {
+     "term": {
+      "bn": "সংরক্ষিত বাহিনী",
+      "en": "reserve army"
+     },
+     "meaning": {
+      "bn": "বেকার মানুষ, যাঁদের উপস্থিতি মজুরি কম রাখে।",
+      "en": "The unemployed, whose presence keeps wages low."
+     }
+    },
+    {
+     "term": {
+      "bn": "রূপান্তর সমস্যা",
+      "en": "transformation problem"
+     },
+     "meaning": {
+      "bn": "শ্রমের মূল্য থেকে বাজারদাম বের করার জটিলতা।",
+      "en": "The difficulty of deriving market prices from labour values."
+     }
+    }
+   ],
+   "related": [
+    "x-marxian",
+    "x-labour",
+    "x-cycles",
+    "x-polecon"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapter 12 by Helge Peukert, pp. 323–350. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "friedrich-list",
+   "type": "topic",
+   "title": {
+    "bn": "ফ্রিডরিখ লিস্ট: উৎপাদন ক্ষমতা ও সময় বেঁধে সুরক্ষা",
+    "en": "Friedrich List: productive power and time-limited protection"
+   },
+   "authors": "Karl-Heinz Schmidt",
+   "bookPages": "351–368",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ফ্রিডরিখ লিস্ট (১৭৮৯–১৮৪৬) ছিলেন টুবিঙ্গেনের অধ্যাপক, সংসদ সদস্য, কারাবন্দি, পেনসিলভানিয়ায় নির্বাসিত আর রেলপথের প্রচারক (পৃ. ৩৫২–৩৫৩)। তিনি দেখছিলেন, ব্রিটিশ কারখানার সস্তা পণ্য ঢুকছে এমন এক জার্মানিতে, যা তখনো ভেতরের শুল্ক চৌকিতে খণ্ড খণ্ড। ১৮৪১ সালের দ্য ন্যাশনাল সিস্টেম অব পলিটিক্যাল ইকোনমি বইয়ে তাঁর প্রশ্ন, দেরিতে শুরু করা দেশ কীভাবে এগিয়ে থাকাদের ধরবে।",
+       "en": "Friedrich List (1789–1846) was a professor in Tübingen, a member of parliament, a prisoner, an exile in Pennsylvania and a promoter of railways (pp. 352–353). He watched British factories sell cheaply in a Germany still cut up by internal customs posts. In The National System of Political Economy of 1841 he asked how a late starter can catch up."
+      },
+      {
+       "bn": "তাঁর উত্তরের শুরু একটি পার্থক্য দিয়ে। আজকের সম্পদ এক জিনিস, আগামীকাল সম্পদ গড়ার ক্ষমতা আরেক জিনিস। তাঁর কাছে দ্বিতীয়টি অসীম গুণ বেশি জরুরি (পৃ. ৩৬২)। স্কুল, আইন, পরিবহন ও শিল্পের দক্ষতা, সবই এই উৎপাদন ক্ষমতার (productive power) অংশ।",
+       "en": "His answer began with a distinction. Wealth today is one thing, and the ability to make wealth tomorrow is another: \"The power to create riches is infinitely more important than the riches themselves\" (p. 362). Schools, laws, transport and industrial skill all belong to this productive power."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "লিস্টের পরিকল্পনার দুটি অংশ। দেশের ভেতরে শুল্কের দেয়াল তুলে দিন, যাতে প্রতিষ্ঠানগুলো বড় একটি বাজার পায়। আর সীমান্তে সীমিত শুল্ক বসান সেই শিল্পের জন্য, যার বড় হওয়ার সত্যিকারের সম্ভাবনা আছে (পৃ. ৩৫৪, ৩৬১)। কার্ল-হাইনৎস শ্মিট জোর দেন, দুটি অংশ একসঙ্গে চলতে হবে। ছোট ও বিভক্ত বাজার ঘিরে শুল্ক বসালে শুধু দুর্বল প্রতিষ্ঠান রক্ষা পায়।",
+       "en": "List's plan had two halves. Inside the country, remove customs barriers so that firms can sell to a large home market. At the border, put a limited tariff on the industries that have a real chance to grow (pp. 354, 361). Karl-Heinz Schmidt stresses that the halves belong together. A tariff around a small, divided market only protects weak firms."
+      },
+      {
+       "bn": "সুরক্ষা তাঁর কাছে স্কুল, স্থায়ী ঘর নয়। শুল্ক উৎপাদককে শেখাবে, তারপর বিদায় নেবে। এর নাম শিক্ষামূলক শুল্ক (educative tariff), এখন যাকে বলে শিশু শিল্পের যুক্তি (infant industry argument)। ধারণাটি লিস্টের একার নয়। যুক্তরাষ্ট্রের আলেকজান্ডার হ্যামিল্টনের সঙ্গে তাঁর যোগসূত্রের কথা অধ্যায়ে আছে (পৃ. ৩৬২)। সমানে সমানে মুক্ত বাণিজ্যই ছিল তাঁর শেষ লক্ষ্য (পৃ. ৩৫৪, ৩৬৪–৩৬৫)।",
+       "en": "Protection was a school, not a home. The duty should teach producers and then go. This is the educative tariff, now called the infant industry argument. List did not invent it alone, and the chapter notes his link with Alexander Hamilton in the United States (p. 362). Free trade among equals remained his long-run goal (pp. 354, 364–365)."
+      },
+      {
+       "bn": "এমন শুল্ক কখন কাজ করে, শ্মিট তার শর্ত দেন: শেষ তারিখ বাঁধা থাকবে, খাতটি উদ্ভাবনী হবে, দেশের ভেতরে বাধা থাকবে না, আর প্রশাসন হবে দক্ষ (পৃ. ৩৬৫)। লিস্ট নিজেও স্থানীয় সরকারের অর্থব্যবস্থা ও সবার দেখার জন্য খোলা সরকারি হিসাবের ওপর গুরুত্ব দেন (পৃ. ৩৫৭–৩৫৯)।",
+       "en": "Schmidt lists the conditions under which such tariffs can work: a fixed end date, sectors that innovate, no barriers inside the country, and an efficient public service (p. 365). List himself also gave weight to local finance and to public accounts open to view (pp. 357–359)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "একটি কাল্পনিক হিসাব দেখি। আমদানি করা একটি পাম্পের দাম ১০০ টাকা। দেশি উৎপাদকের এখন লাগে ১৩০ টাকা। তবে শ্রমিকেরা শেখেন বলে খরচ বছরে ৮ টাকা করে কমে: ১২২, ১১৪, ১০৬, তারপর ৯৮। দেশে বছরে বিক্রি হয় ১০,০০০ পাম্প। শুল্কের কারণে চার বছর দেশি পাম্প কিনতে হলে প্রতি পাম্পে বাড়তি খরচ ৩০, ২২, ১৪ ও ৬ টাকা। মোট ৭.২ লাখ টাকা।",
+       "en": "Here is an invented case. An imported pump costs Tk 100. A local maker needs Tk 130 now, but its cost falls by Tk 8 a year as workers learn, to 122, 114, 106 and then 98. The country buys 10,000 pumps a year. If a tariff makes it buy local pumps for four years, the extra cost is 30, 22, 14 and 6 taka on each pump. The total is Tk 7.2 lakh."
+      },
+      {
+       "bn": "পঞ্চম বছরে দেশি পাম্প আমদানির চেয়ে সস্তা, তাই শুল্ক তুলে নেওয়া যায়। খরচ যদি এরপর ৮৫ টাকায় দাঁড়ায়, ক্রেতার বাঁচে পাম্পপ্রতি ১৫ টাকা, বছরে ১.৫ লাখ টাকা। শুরুর ক্ষতি উঠে আসে আরও প্রায় পাঁচ বছরে। কিন্তু শেখা যদি ১০৬ টাকায় থেমে যায়, ক্ষতি আর শেষ হয় না। একই শুল্ক এক ক্ষেত্রে বিনিয়োগ, অন্য ক্ষেত্রে উপহার। কোনটি ঘটছে, তা বলতে পারে শুধু প্রতিবছরের খরচের তথ্য।",
+       "en": "In the fifth year the local pump is cheaper than the import, so the duty can go. If the cost then settles at Tk 85, buyers save Tk 15 on each pump, or Tk 1.5 lakh a year, and the early loss is recovered in about five more years. If learning stops at Tk 106, the loss never ends. The same tariff is an investment in one case and a gift in the other. Only yearly cost data can tell which."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সরকার কি সঠিক শিল্প বাছতে পারে? সমালোচকদের ভয়, শিশুটি কখনো বড় হয় না, আর মুনাফা খরচ করে তদবিরে। সমর্থকদের জবাব, প্রায় সব দক্ষতা হাতে-কলমে শিখতে হয়, আর বেসরকারি ঋণদাতা সেই খরচ দেয় না। এডগার জালিন ও রেনে ফ্রাই মনে করেন, লিস্টের ধারণা অনেক সময় যথেষ্ট স্পষ্ট নয়। তবে তাঁরা উন্নয়নচিন্তায় তাঁর পরবর্তী প্রভাবের কথাও লেখেন।",
+       "en": "Can governments pick the right industries? Critics fear that the infant never grows up and spends its profit on lobbying. Defenders reply that nearly all skills are learned by doing and that private lenders will not fund them. Edgar Salin and René Frey find List's ideas \"often not sufficiently clear\", although they also record his later influence on thinking about development."
+      },
+      {
+       "bn": "দ্বিতীয় ফাঁকটি ন্যায্যতার। শ্মিট মনে করিয়ে দেন, সুরক্ষার দাম কে দেয় আর লাভ কে পায়, লিস্ট সে কথা খুব কম বলেছেন (পৃ. ৩৬৩)। ওপরের উদাহরণে দাম দেন পাম্পের ক্রেতা কৃষক, আর লাভ পান কারখানার মালিক ও শ্রমিক।",
+       "en": "A second gap is fairness. Schmidt notes that List said little about who pays for protection and who gains from it (p. 363). In the example above, farmers who buy pumps pay, while factory owners and workers gain."
+      }
+     ],
+     "src": {
+      "t": "Salin and Frey, 'Friedrich List', Encyclopedia.com",
+      "u": "https://encyclopedia.com/people/social-sciences-and-law/economics-biographies/friedrich-list"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "যে আদেশে সুরক্ষা শুল্ক বসে, শেষ তারিখটিও সেই আদেশেই লিখে দিন।",
+       "en": "Write the end date of a protective duty into the order that creates it."
+      },
+      {
+       "bn": "সুরক্ষা পাওয়া প্রতিষ্ঠানের কাছ থেকে প্রতিবছর খরচ ও রপ্তানির হিসাব নিন এবং প্রকাশ করুন।",
+       "en": "Ask protected firms for cost and export figures every year, and publish them."
+      },
+      {
+       "bn": "রাস্তা, বন্দর ও প্রশিক্ষণও ঠিক করুন। শুল্ক এগুলোর বিকল্প নয়।",
+       "en": "Fix roads, ports and training as well; a tariff cannot replace them."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "নতুন সময়সূচি অনুযায়ী ২৪ নভেম্বর ২০২৯ তারিখে বাংলাদেশের স্বল্পোন্নত দেশের (LDC) তালিকা থেকে বের হওয়ার কথা। রাষ্ট্রীয় বার্তা সংস্থার হিসাবে, রপ্তানির প্রায় ৭৩ শতাংশ এই মর্যাদার বাণিজ্য সুবিধা নেয়। ২০২৫–২৬ সালে রপ্তানি আয়ের ৮০.৫৪ শতাংশ এসেছে পোশাক থেকে। নতুন বাজেটে আমদানি শুল্ক আট ধাপে, ০ থেকে ২৫ শতাংশ।",
+       "en": "Bangladesh is now due to leave the group of least developed countries on 24 November 2029. According to the state news agency, about 73 per cent of exports use the trade preferences that come with that status. Garments earned 80.54 per cent of export income in 2025–26. The new budget sets import duty in eight steps from 0 to 25 per cent."
+      },
+      {
+       "bn": "আমার মতে, ২০২৯ পর্যন্ত সময়টাকে লিস্ট স্কুলের মেয়াদ হিসেবে দেখতেন। পোশাকের বাইরের প্রতিষ্ঠান কিছু সুরক্ষা বা শুল্কমুক্ত কাঁচামাল পেতে পারে, বিনিময়ে থাকবে খরচ ও রপ্তানির বার্ষিক লক্ষ্য। দুবার লক্ষ্য ছুঁতে না পারলে সুবিধা যাবে। তিনি আরও সতর্ক করতেন, ধীর বন্দর দেশের ভেতরে বসানো শুল্ক চৌকির মতোই কাজ করে।",
+       "en": "In my view, List would use the years to 2029 as a school term. Firms outside garments could keep some protection, or duty-free inputs, in return for yearly targets on cost and exports. Those that miss them twice would lose the benefit. He would also warn that slow ports act like a customs post inside the country."
+      }
+     ],
+     "src": {
+      "t": "United Nations LDC Portal, Bangladesh graduation status",
+      "u": "https://www.un.org/ldcportal/content/bangladesh-graduation-status"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Salin, E. and Frey, R. L., 'Friedrich List', International Encyclopedia of the Social Sciences, Encyclopedia.com. (encyclopedia.com)",
+       "en": "Salin, E. and Frey, R. L., 'Friedrich List', International Encyclopedia of the Social Sciences, Encyclopedia.com. (encyclopedia.com)"
+      },
+      {
+       "bn": "List, F., The National System of Political Economy, extract from Chapter XII, Online Library of Liberty. (oll.libertyfund.org)",
+       "en": "List, F., The National System of Political Economy, extract from Chapter XII, Online Library of Liberty. (oll.libertyfund.org)"
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha (30 October 2026), report on LDC graduation. (bssnews.net)",
+       "en": "Bangladesh Sangbad Sangstha (30 October 2026), report on LDC graduation. (bssnews.net)"
+      },
+      {
+       "bn": "Bangladesh Bank, Quarterly Review on RMG, April–June 2025–26. (bb.org.bd)",
+       "en": "Bangladesh Bank, Quarterly Review on RMG, April–June 2025–26. (bb.org.bd)"
+      },
+      {
+       "bn": "Ministry of Finance, Budget Speech 2026–27. (nbr.gov.bd)",
+       "en": "Ministry of Finance, Budget Speech 2026–27. (nbr.gov.bd)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "উৎপাদন ক্ষমতা",
+      "en": "productive power"
+     },
+     "meaning": {
+      "bn": "দক্ষতা, আইন ও পরিবহনের জোরে ভবিষ্যতে সম্পদ গড়ার জাতীয় সামর্থ্য।",
+      "en": "A nation's ability to create wealth in future, through skill, law and transport."
+     }
+    },
+    {
+     "term": {
+      "bn": "শিশু শিল্পের যুক্তি",
+      "en": "infant industry argument"
+     },
+     "meaning": {
+      "bn": "নতুন শিল্পের শেখার সময়টুকুতে সাময়িক সুরক্ষা লাগতে পারে।",
+      "en": "New industries may need temporary shelter while they learn."
+     }
+    },
+    {
+     "term": {
+      "bn": "শুল্ক জোট",
+      "en": "customs union"
+     },
+     "meaning": {
+      "bn": "ভেতরে মুক্ত বাণিজ্য আর বাইরে এক শুল্ক, এমন কয়েকটি এলাকার জোট।",
+      "en": "Territories with free trade inside and one common tariff outside."
+     }
+    },
+    {
+     "term": {
+      "bn": "শিক্ষামূলক শুল্ক",
+      "en": "educative tariff"
+     },
+     "meaning": {
+      "bn": "উৎপাদককে শেখানোর জন্য বসানো শুল্ক, কাজ শেষে যা উঠে যায়।",
+      "en": "A duty meant to train producers, then end."
+     }
+    }
+   ],
+   "related": [
+    "x-intl",
+    "x-dev",
+    "x-bdtrade",
+    "x-bdldc"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapter 13 by Karl-Heinz Schmidt, pp. 351–368. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "schmoller-and-sombart",
+   "type": "topic",
+   "title": {
+    "bn": "শ্মোলার ও সোমবার্ট: প্রতিষ্ঠান, সামাজিক সংস্কার ও পুঁজিবাদের ইতিহাস",
+    "en": "Schmoller and Sombart: institutions, social reform and the history of capitalism"
+   },
+   "authors": "Reginald Hansen; Helge Peukert",
+   "bookPages": "389–413, 527–563",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "জার্মান ঐতিহাসিক ধারার (historical school) বক্তব্য, আইন, অভ্যাস ও অতীতকে বাদ দিয়ে কোনো অর্থনীতিকে বোঝা যায় না। এই ধারার নেতা গুস্তাভ শ্মোলারের জন্ম ১৮৩৮ সালে, হাইলব্রনে (পৃ. ৩৯৬)। তাঁর মতে, সব অর্থনৈতিক নীতির মূলে আছে প্রতিষ্ঠান (পৃ. ৪০২)। তিনি আগে চাইতেন তথ্য, পরিসংখ্যান ও ইতিহাস থেকে। তত্ত্ব আসবে তার পরে (পৃ. ৩৯৯–৪০২)।",
+       "en": "The German historical school held that an economy cannot be understood apart from its laws, habits and past. Its leader, Gustav Schmoller, born in Heilbronn in 1838 (p. 396), called institutions \"the core of all economic policy\" (p. 402). He wanted facts first, from statistics and history, and theory after (pp. 399–402)."
+      },
+      {
+       "bn": "ভেরনার সোমবার্ট (১৮৬৩–১৯৪১; পৃ. ৫২৭) এসেছেন একই ধারা থেকে, তবে তাঁর বিষয় আরও বড়: আধুনিক পুঁজিবাদ কীভাবে জন্মাল, বাড়ল ও বদলাল। হেলগে পয়কার্ট এই কাজের বিস্তারের প্রশংসা করেন। একই সঙ্গে স্পষ্ট বলেন, নাৎসিবাদের প্রতি সোমবার্টের সমর্থনের কোনো অজুহাত নেই (পৃ. ৫২৮)। দুটি কথাই মনে রাখা দরকার।",
+       "en": "Werner Sombart (1863–1941; p. 527) came from the same tradition and set himself a larger subject: how modern capitalism was born, grew and changed. Helge Peukert praises the breadth of that work and states that there are \"absolutely no excuses\" for Sombart's support for National Socialism (p. 528). Both judgements should be kept in mind."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "শ্মোলারের কাছে ইতিহাসই ছিল পরীক্ষাগার (পৃ. ৩৯৯–৪০১)। কারিগর সংঘ, কারখানা বা কর ভিন্ন সময়ে ভিন্ন জায়গায় কীভাবে চলেছে, তা মিলিয়ে দেখুন। বোঝা যাবে, কোন নিয়ম কোন অবস্থায় মানায়। তবে তিনি একে ইতিহাসের অটল সূত্রে পরিণত করতে রাজি হননি (পৃ. ৩৯৪–৩৯৫)।",
+       "en": "Schmoller used history in place of the laboratory (pp. 399–401). Compare how guilds, factories or taxes worked in different times and places, and you can see which rules fit which conditions. He refused to turn this into iron laws of history (pp. 394–395)."
+      },
+      {
+       "bn": "এই পদ্ধতি তাঁকে নিয়ে যায় নীতির দিকে। ১৮৬০-এর দশক থেকে শ্মোলার চান ভালো শিক্ষা, শ্রমিক সংঘ আর বাধ্যতামূলক সামাজিক বিমা (social insurance): দুর্ঘটনা, অসুখ, অক্ষমতা ও বার্ধক্যের জন্য (পৃ. ৪০২–৪০৬)। ১৮৭২ সালে অন্যদের সঙ্গে গড়েন সামাজিক সংস্কারের সমিতি ফেরাইন ফ্যুর সোৎসিয়ালপলিটিক (পৃ. ৪০৭)। রাষ্ট্র দাম বেঁধে দিক বা প্রতিযোগিতা বন্ধ করুক, তা তিনি চাননি (পৃ. ৪০৬)।",
+       "en": "The method led to policy. From the 1860s Schmoller argued for better schooling, trade unions and compulsory insurance against accident, sickness, invalidity and old age (pp. 402–406). He joined others in 1872 to found the Verein für Socialpolitik, an association for social reform (p. 407). He did not want the state to fix prices or end competition (p. 406)."
+      },
+      {
+       "bn": "সোমবার্ট প্রতিটি অর্থনৈতিক ব্যবস্থাকে (economic system) চেনেন তিনটি বৈশিষ্ট্যে: মানসিকতা, সংগঠন ও প্রযুক্তি (পৃ. ৫৪৩–৫৪৪)। পুরোনো অর্থনীতির লক্ষ্য ছিল প্রয়োজন মেটানো। পুঁজিবাদের লক্ষ্য সীমাহীন মুনাফা, আর দুতরফা হিসাব (double-entry bookkeeping) সেই লক্ষ্যকে মাপার উপায় দেয় (পৃ. ৫৪৩, ৫৪৮)। এর চূড়ান্ত পর্ব তিনি ধরেন ১৭৬০ থেকে ১৯১৪ (পৃ. ৫৫০)। তিনি দেখেন, এর ভিত্তি কয়লা পোড়ানো, যা প্রকৃতির জমানো সঞ্চয় (পৃ. ৫৫০–৫৫১)।",
+       "en": "Sombart described every economic system by three features: its spirit, its organisation and its technique (pp. 543–544). Older economies aimed at meeting needs. Capitalism aims at profit without limit, and double-entry bookkeeping made that aim measurable (pp. 543, 548). He dated its high period from 1760 to 1914 (p. 550) and saw that it rested on burning coal, a store that nature had saved up (pp. 550–551)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "বিমা বাধ্যতামূলক হবে কেন? কাল্পনিক একটি শহর ধরি, শ্রমিক ১,০০০ জন। বছরে ২ শতাংশ দুর্ঘটনায় পড়েন, প্রতিটির ক্ষতি ১০০,০০০ টাকা। অর্থাৎ ২০টি দুর্ঘটনা, মোট ২০ লাখ টাকা, শ্রমিকপ্রতি ২,০০০ টাকা। মালিক অর্ধেক দিলে শ্রমিকের পড়ে বছরে ১,০০০ টাকা, আর কোনো পরিবার পথে বসে না।",
+       "en": "Why should insurance be compulsory? Take an invented town with 1,000 workers. Each year 2 per cent have an accident that costs Tk 100,000. That is 20 accidents and Tk 20 lakh, or Tk 2,000 for each worker. If the employer pays half, a worker gives Tk 1,000 a year and no family is ruined."
+      },
+      {
+       "bn": "এবার বিমা ঐচ্ছিক করুন। অফিসের ৪০০ কর্মীর ঝুঁকি মাত্র ০.৫ শতাংশ, তাই তাঁরা বেরিয়ে যান। বাকি ৬০০ জনের ভাগে পড়ে ২০টির মধ্যে ১৮টি দুর্ঘটনা, জনপ্রতি খরচ বেড়ে হয় ৩,০০০ টাকা। এঁদের মধ্যে যাঁদের ঝুঁকি কম, এরপর তাঁরাও বেরিয়ে যান, দাম আবার বাড়ে। সবচেয়ে দরকারের সময়েই তহবিল ছোট হয়ে আসে। সবাইকে যোগ দিতে হবে, এই নিয়ম পাকটি থামায়। একা একা নেওয়া সিদ্ধান্তে যে সমস্যা মেটে না, এটি তার প্রাতিষ্ঠানিক উত্তর।",
+       "en": "Now make it voluntary. The 400 office staff have a risk of only 0.5 per cent, so they leave. The other 600 have 18 of the 20 accidents, and the cost for each of them rises to Tk 3,000. The least exposed of these leave next, and the price climbs again. The scheme shrinks just when it is needed most. A rule that everybody joins stops the spiral, which is an institutional answer to a problem that single decisions cannot solve."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "আগে তথ্য, না আগে তত্ত্ব? কার্ল মেঙ্গারের যুক্তি, অর্থনীতির দরকার নিখুঁত সাধারণ সূত্র। ১৮৮৩ সালে এই তর্ক রূপ নেয় পদ্ধতির লড়াইয়ে (Methodenstreit)। স্যামুয়েল বোস্টাফ জানান, বেশির ভাগ ইতিহাসবিদ একে অমীমাংসিত মনে করেন এবং বলেন, দুই পথই দরকার। তাঁর নিজের অবশ্য সন্দেহ, দুটি মেলানো যায় কি না। রেগিনাল্ড হানসেন শ্মোলারের দৃঢ় সমর্থক, তাঁর চোখে শ্মোলার খুবই অবমূল্যায়িত (পৃ. ৪১০)। তাই অধ্যায়টি মেঙ্গারের অধ্যায়ের পাশে রেখে পড়া ভালো।",
+       "en": "Facts first or theory first? Carl Menger argued that economics needs exact general laws, and in 1883 the quarrel became the battle of methods, the Methodenstreit. Samuel Bostaph reports that historians mostly see it as unresolved and hold that both ways of working are needed, though he himself doubts that they can be combined. Reginald Hansen is a firm defender of Schmoller, whom he considers badly underrated (p. 410), so his chapter should be read beside the one on Menger."
+      },
+      {
+       "bn": "সোমবার্ট কি গবেষক, না গল্পকার? গের্ট-ইয়ান হসপার্স অভিযোগগুলো সাজান: বর্ণনা বেশি, তথ্যে অযত্ন, তত্ত্ব কম। পয়কার্ট মানেন, দামের তত্ত্ব নেই আর কয়েকটি ভবিষ্যদ্বাণী ভুল (পৃ. ৫৫২–৫৫৩, ৫৫৫–৫৫৬)। তবে নানা অর্থনৈতিক ব্যবস্থা পাশাপাশি চলতে পারে, এই ধারণাকে তিনি মূল্য দেন (পৃ. ৫৫৬–৫৫৯)।",
+       "en": "Is Sombart a scholar or a storyteller? Gert-Jan Hospers lists the complaints: too much description, careless data and little theory. Peukert accepts the lack of a price theory and several wrong forecasts (pp. 552–553, 555–556), but values the view that many economic systems can live side by side (pp. 556–559)."
+      }
+     ],
+     "src": {
+      "t": "Bostaph, 'Social Sciences and the \"Methodenstreit\"', Libertarianism.org",
+      "u": "https://www.libertarianism.org/essays/social-sciences-methodenstreit"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "বিদেশি আইন নকল করার আগে দেখুন, কোন অভ্যাস ও দপ্তর সেখানে তাকে সফল করেছে।",
+       "en": "Before copying a foreign law, study the habits and offices that made it work there."
+      },
+      {
+       "bn": "বড় ও বিরল ঝুঁকি সবার মধ্যে ভাগ করুন। ছোট দল তা বইতে পারে না।",
+       "en": "Pool large, rare risks across everyone; small groups cannot carry them."
+      },
+      {
+       "bn": "সংস্কার চালু করুন, ফল লিখে রাখুন, শুধরে নিন। নিখুঁত তত্ত্বের অপেক্ষায় বসে থাকবেন না।",
+       "en": "Try reforms, record results and adjust, instead of waiting for a perfect theory."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬–২৭ সালের বাজেটে সর্বজনীন পেনশন কর্মসূচিকে আরও আকর্ষণীয় করতে মোট অর্থের ৩০ শতাংশ এককালীন আনুতোষিক হিসেবে দেওয়ার কথা আছে। কর্মক্ষেত্রের নিরাপত্তায় সমন্বিত পরিদর্শনব্যবস্থার অঙ্গীকারও আছে।",
+       "en": "The 2026–27 budget wants to make the universal pension scheme more attractive by paying 30 per cent of the total as a one-time gratuity. It also promises an integrated inspection system for safety at work."
+      },
+      {
+       "bn": "আমার মতে, শ্মোলার দুটিকেই স্বাগত জানাতেন, তবে ক্রম নিয়ে প্রশ্ন তুলতেন। ঐচ্ছিক পেনশনে হয়তো আসবেন মূলত নিয়মিত আয়ের মানুষ। সবচেয়ে ঝুঁকিতে থাকা শ্রমিক বাইরে থেকে যাবেন। আগে আসতে পারে দুর্ঘটনা বিমা, এক এক করে পেশা ধরে, মালিক ও শ্রমিকের ভাগাভাগি খরচে, এক জায়গায় রাখা তথ্যসহ। সোমবার্ট যোগ করতেন, যে দপ্তর টাকা রাখে, তার ওপর মানুষের আস্থাও নকশার অংশ।",
+       "en": "In my view, Schmoller would welcome both but ask about the order. A voluntary pension may draw mostly people with steady incomes, while the workers most at risk stay outside. Accident cover could come first, trade by trade, with employers and workers sharing the cost and the records kept in one place. Sombart would add that trust in the office that holds the money is part of the design."
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Bostaph, S., 'Social Sciences and the \"Methodenstreit\"', Libertarianism.org (no date shown). (libertarianism.org)",
+       "en": "Bostaph, S., 'Social Sciences and the \"Methodenstreit\"', Libertarianism.org (no date shown). (libertarianism.org)"
+      },
+      {
+       "bn": "Hospers, G.-J., 'Sombart, Werner', International Encyclopedia of the Social Sciences, Encyclopedia.com. (encyclopedia.com)",
+       "en": "Hospers, G.-J., 'Sombart, Werner', International Encyclopedia of the Social Sciences, Encyclopedia.com. (encyclopedia.com)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ঐতিহাসিক ধারা",
+      "en": "historical school"
+     },
+     "meaning": {
+      "bn": "ইতিহাস, আইন ও পরিসংখ্যানের ওপর দাঁড়ানো জার্মান অর্থনীতিবিদদের ধারা।",
+      "en": "German economists who built on history, law and statistics."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রতিষ্ঠান",
+      "en": "institution"
+     },
+     "meaning": {
+      "bn": "মানুষ একসঙ্গে কীভাবে চলবে, তার স্থায়ী নিয়ম বা অভ্যাস।",
+      "en": "A settled rule or habit that guides how people act together."
+     }
+    },
+    {
+     "term": {
+      "bn": "সামাজিক বিমা",
+      "en": "social insurance"
+     },
+     "meaning": {
+      "bn": "অসুখ, দুর্ঘটনা ও বার্ধক্যের জন্য সবার বাধ্যতামূলক তহবিল।",
+      "en": "A compulsory pool that covers sickness, accident and old age."
+     }
+    },
+    {
+     "term": {
+      "bn": "পদ্ধতির লড়াই",
+      "en": "battle of methods"
+     },
+     "meaning": {
+      "bn": "অর্থনীতির চর্চা কীভাবে হবে, তা নিয়ে মেঙ্গার ও শ্মোলারের বিতর্ক।",
+      "en": "The dispute between Menger and Schmoller on how to do economics."
+     }
+    }
+   ],
+   "related": [
+    "x-inst",
+    "x-welfare",
+    "x-labour",
+    "x-schump"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 15, 21 by Reginald Hansen; Helge Peukert, pp. 389–413, 527–563. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "menger-and-hayek",
+   "type": "topic",
+   "title": {
+    "bn": "মেঙ্গার ও হায়েক: ব্যক্তিনির্ভর মূল্য, জ্ঞান ও অপরিকল্পিত শৃঙ্খলা",
+    "en": "Menger and Hayek: subjective value, knowledge and unplanned order"
+   },
+   "authors": "Karl Milford; Gerrit Meijer",
+   "bookPages": "415–436, 689–711",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "কার্ল মেঙ্গার (১৮৪০–১৯২১) ১৮৭১ সালে প্রকাশিত একটি বই দিয়ে অস্ট্রীয় ধারার সূচনা করেন (পৃ. ৪১৫–৪১৭)। তাঁর প্রশ্ন, কোনো জিনিসের মূল্য থাকে কেন? তাঁর উত্তর, শ্রম বা খরচ পণ্যের ভেতরে মূল্য জমা রাখে না। প্রয়োজন মেটাতে জিনিসটি কতটা জরুরি, মূল্য হলো মানুষের সেই বিচার (পৃ. ৪২৯)।",
+       "en": "Carl Menger (1840–1921) founded the Austrian school with a book published in 1871 (pp. 415–417). He asked why a thing has value at all. His answer was that value is not stored inside goods by labour or by cost. It is a judgement that people make about how much a good matters to their needs (p. 429)."
+      },
+      {
+       "bn": "ফ্রিডরিখ হায়েক (১৮৯৯–১৯৯২) এই চিন্তাকে নিয়ে আসেন পরিকল্পনার যুগে। তিনি কাজ করেছেন লন্ডন, শিকাগো ও ফ্রাইবুর্গে। ১৯৭৪ সালে গুনার মিরডালের সঙ্গে নোবেল পুরস্কার পান (পৃ. ৬৯০–৬৯১)। তাঁর মূল সমস্যা ছিল জ্ঞান। অর্থনীতি চালাতে যে তথ্য লাগে, তা ছড়িয়ে আছে লাখো মানুষের কাছে। কোনো দপ্তর সময়মতো সব জোগাড় করতে পারে না (পৃ. ৬৯২–৬৯৩)।",
+       "en": "Friedrich Hayek (1899–1992) carried the approach into the age of planning. He worked in London, Chicago and Freiburg and shared the Nobel Prize with Gunnar Myrdal in 1974 (pp. 690–691). His central problem was knowledge. The facts that an economy needs are scattered among millions of people, and no office can collect them all in time (pp. 692–693)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মেঙ্গারের নিয়মটি সহজ। মানুষ প্রয়োজনগুলো সাজায়, সবচেয়ে জরুরিটি আগে মেটায়। তখন এক একক পণ্যের মূল্য হলো সেই সবচেয়ে কম জরুরি প্রয়োজন, যা মোট মজুত দিয়ে এখনো মেটে। কারণ এক একক হারালে সেটিই বাদ যাবে (পৃ. ৪৩০)। পরে এর নাম হয় প্রান্তিক উপযোগ (marginal utility)। বিনিময়ও এতে বোঝা যায়। যার কাছে যা কম মূল্যবান, সে তা ছাড়ে, তাই দুজনেরই লাভ।",
+       "en": "Menger's rule is easy to apply. A person ranks wants and meets the most pressing first. One unit of a good is then worth the least important want that the whole stock still satisfies, because that is what would be given up if a unit were lost (p. 430). This is the idea later called marginal utility. It also explains trade: each side gives up what it values less, so both gain."
+      },
+      {
+       "bn": "মেঙ্গার ব্যাখ্যা গড়েন ব্যক্তি থেকে ওপরের দিকে। দাম ও মুদ্রা এমন ফল, যা কেউ ঠিক করে বানায়নি। নিজ নিজ পরিকল্পনায় চলা বহু মানুষের কাজ থেকে তা এসেছে (পৃ. ৪২২, ৪২৪)। হায়েক একে সমাজের দৃষ্টিভঙ্গিতে রূপ দেন। বাজার, রীতি ও অনেক চলতি নিয়ম মানুষের কাজের ফল, কিন্তু মানুষের নকশা নয় (পৃ. ৭০৪)। এরই নাম স্বতঃস্ফূর্ত শৃঙ্খলা (spontaneous order)।",
+       "en": "Menger built explanations from individuals upward. Prices and money are results that nobody intended, produced by many people pursuing their own plans (pp. 422, 424). Hayek widened this into a view of society. Markets, customs and many shared rules are \"the result of human action but not of human design\" (p. 704)."
+      },
+      {
+       "bn": "এমন শৃঙ্খলায় দাম বার্তা বহন করে। দাম বাড়লে ক্রেতা কম খরচ করেন, বিক্রেতা বেশি আনেন, যদিও কারণটি কেউ না-ও জানতে পারেন (পৃ. ৬৯২–৬৯৩)। হায়েক নিষ্ক্রিয় রাষ্ট্র চাননি। নিরাপত্তা ও কাজের সময়ের নিয়ম তিনি মেনে নেন (পৃ. ৭০২)। ভালো নীতিকে তিনি তুলনা করেন মালির সঙ্গে, যিনি মাটি তৈরি করেন। প্রতিটি টুকরো গড়া কারিগর তিনি নন (পৃ. ৭০৩–৭০৪)।",
+       "en": "In such an order, prices carry messages. A higher price tells buyers to save and sellers to bring more, without anyone knowing the cause (pp. 692–693). Hayek did not ask for a passive state. He accepted rules on safety and working hours (p. 702) and compared good policy to a gardener who prepares the ground, not a craftsman who shapes each piece (pp. 703–704)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "ধরুন, একটি পরিবার দিনে পাঁচ বালতি পানি পায়। তাদের নিজেদের বিচারে পানের মূল্য ১০০, রান্নার ৮০, ধোয়ার ৪০, ঘর মোছার ১৫ আর ফুলগাছের ৫। পাঁচ বালতি থাকলে এক বালতির মূল্য মাত্র ৫, কারণ একটি কমলে শুধু ফুল শুকাবে। তিন বালতি থাকলে এক বালতির মূল্য ৪০। পানি বদলায়নি, বদলেছে তার অভাব। সংখ্যাগুলো কাল্পনিক।",
+       "en": "Suppose a family has five buckets of water a day. In its own judgement the uses are worth 100 for drinking, 80 for cooking, 40 for washing, 15 for cleaning and 5 for flowers. With five buckets, one bucket is worth only 5, because losing one means dry flowers. With three buckets, one is worth 40. The water has not changed. Its scarcity has. These numbers are invented."
+      },
+      {
+       "bn": "এবার পেঁয়াজ। ভারী বৃষ্টিতে ফসলের একাংশ নষ্ট হলো, একটি শহরে সরবরাহ কমল ১৫০ টন। কেজির দাম ৬০ থেকে ৮০ টাকায় উঠল। পরিবারগুলো ব্যবহার কমাল ১২০ টন, অন্য জেলা থেকে ব্যবসায়ীরা পাঠালেন ৩০ টন। ঘাটতি মিটে গেল, অথচ বেশির ভাগ মানুষ বৃষ্টির খবরই জানেন না। কোনো কর্মকর্তা দাম ৬০ টাকায় আটকে রাখলে ১৫০ টনের অভাব দেখা দেয় লাইনে। ব্যবসায়ীরও ট্রাক পাঠানোর কারণ থাকে না।",
+       "en": "Now take onions. Heavy rain ruins part of a crop, and a town's supply falls by 150 tonnes. The price rises from Tk 60 to Tk 80 a kilogram. Families cut use by 120 tonnes, and traders send 30 tonnes from other districts. The gap closes, although most people never heard about the rain. If an officer holds the price at Tk 60, the missing 150 tonnes show up as queues, and the traders have no reason to send lorries."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "দাম ভুল পথও দেখাতে পারে। যার হাতে টাকা আছে, দাম শুধু তার কথা বলে। দূষণের হিসাব রাখে না। বাজার যার দখলে, সে দামকে বাঁকাতেও পারে। শেষ আপত্তির উত্তরে হায়েক প্রতিযোগিতাকে দেখেন আবিষ্কারের প্রক্রিয়া হিসেবে (পৃ. ৬৯৯–৭০০)। হেরিট মেইয়ার হায়েকের প্রতি সহানুভূতিশীল, তবে সমালোচনার কথাও বলেন (পৃ. ৭০৫)। নীতির লক্ষ্য হিসেবে সামাজিক ন্যায়বিচারকে হায়েক মানেননি, সে কথাও আছে (পৃ. ৭০৭)।",
+       "en": "Prices can also mislead. They speak only for people with money, they ignore pollution, and a trader who controls the market can bend them. Hayek met this last point by treating competition as a process of discovery (pp. 699–700). Gerrit Meijer writes with sympathy for Hayek but reports the criticism too (p. 705), including the objection to his rejection of social justice as a policy aim (p. 707)."
+      },
+      {
+       "bn": "দ্বিতীয় বিতর্ক মন্দা নিয়ে। হায়েকের মতে দায়ী সস্তা ঋণ, যা বিনিয়োগকে টেনে নেয় এমন দীর্ঘ প্রকল্পে, যা শেষ করা যায় না (পৃ. ৬৯৫–৬৯৮)। প্রতিকার নিয়ে কেইনসের সঙ্গে তাঁর সংঘাত হয় (পৃ. ৬৯৮–৬৯৯)। পদ্ধতির প্রশ্নে কার্ল মিলফোর্ড দেখান, অল্প কিছু পর্যবেক্ষণ থেকে সাধারণ সূত্র কীভাবে দাঁড় করানো যায়, মেঙ্গার তার পুরো সমাধান দিতে পারেননি (পৃ. ৪৩১–৪৩৫)।",
+       "en": "A second dispute concerns slumps. Hayek blamed cheap credit that pulls investment into projects too long to finish (pp. 695–698), and clashed with Keynes over the remedy (pp. 698–699). On method, Karl Milford finds that Menger never fully solved the problem of how to support general laws with limited observations (pp. 431–435)."
+      }
+     ],
+     "src": {
+      "t": "Henderson, 'Friedrich August Hayek', Econlib",
+      "u": "https://www.econlib.org/library/Enc/bios/Hayek.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "দাম বেঁধে দেওয়ার আগে ভাবুন, দামটি কী বার্তা দিচ্ছে আর কে তা হারাবে।",
+       "en": "Before fixing a price, ask what message it carries and who will miss it."
+      },
+      {
+       "bn": "দরিদ্র পরিবারকে সরাসরি আয় বা খাদ্য দিন, দামকে তার কাজ করতে দিন।",
+       "en": "Help poor households with income or food directly, and let the price keep working."
+      },
+      {
+       "bn": "যা শুধু মাঠপর্যায়ে দেখা যায়, সেই সিদ্ধান্ত মাঠের দপ্তরকেই নিতে দিন।",
+       "en": "Let field offices decide what only they can see."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "সরকার খোলাবাজারে খাদ্য বিক্রি করে। ২০২৬–২৭ সালের বাজেট বক্তৃতা অনুযায়ী, ৪১৯টি উপজেলায় সেই চালের দাম কেজিপ্রতি ৩০ টাকা। আলাদা এক কর্মসূচিতে তালিকাভুক্ত ৫৫ লাখ মানুষ অভাবের ৬ মাসে মাসে ৩০ কেজি করে চাল কিনতে পারেন, কেজি ১৫ টাকায়। কৃষকের কাছ থেকে ধান কেনার কৃষকের অ্যাপ সব উপজেলায় নেওয়ার পরিকল্পনাও বক্তৃতায় আছে।",
+       "en": "The government sells food at open market sales points, and the 2026–27 budget speech puts the price of rice there at Tk 30 a kilogram in 419 upazilas. Under a separate programme, 55 lakh people on the list can buy 30 kilograms of rice a month at Tk 15 a kilogram during 6 lean months. The speech also plans to take the Krishaker App, used to buy paddy from farmers, to every upazila."
+      },
+      {
+       "bn": "আমার মতে, দাম বেঁধে দেওয়ার আদেশের চেয়ে এই দুই কর্মসূচি হায়েকের মালির সঙ্গে বেশি মেলে। এগুলো তালিকাভুক্ত ক্রেতাকে সাহায্য করে, বাজারের সংকেতে হাত দেয় না। অ্যাপটি আশপাশের হাটের দৈনিক দাম দেখালে আরও কাজে আসত। তখন ঢাকার ব্যবসায়ী যা দেখেন, রংপুরের কৃষকও তা-ই দেখতেন। সীমাটি বাজার-ক্ষমতায়। হাতে গোনা ক্রেতা যেখানে দাম ঠিক করে, সেখানে তথ্যের সঙ্গে প্রতিযোগিতা আইনের প্রয়োগও লাগবে।",
+       "en": "In my view, both programmes fit Hayek's gardener better than a price order does. They help listed buyers and leave the wider market signal alone. The app could do more if it also showed daily prices in nearby markets, so that a farmer in Rangpur sees what a trader in Dhaka sees. The limit is market power. Where a few buyers set the price, information must be joined by enforcement of competition law."
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Henderson, D. R. (ed.), 'Carl Menger', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R. (ed.), 'Carl Menger', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      },
+      {
+       "bn": "Henderson, D. R. (ed.), 'Friedrich August Hayek', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R. (ed.), 'Friedrich August Hayek', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ব্যক্তিনির্ভর মূল্য",
+      "en": "subjective value"
+     },
+     "meaning": {
+      "bn": "মূল্য মানুষের বিচার, পণ্যের নিজের গুণ নয়।",
+      "en": "Value as a person's judgement, not a property of the good."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রান্তিক উপযোগ",
+      "en": "marginal utility"
+     },
+     "meaning": {
+      "bn": "আর এক একক থেকে পাওয়া উপকার।",
+      "en": "The benefit from one more unit."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্বতঃস্ফূর্ত শৃঙ্খলা",
+      "en": "spontaneous order"
+     },
+     "meaning": {
+      "bn": "বহু মানুষের কাজ থেকে, কোনো নকশাকার ছাড়াই গড়ে ওঠা বিন্যাস।",
+      "en": "A pattern that grows from many actions without a designer."
+     }
+    },
+    {
+     "term": {
+      "bn": "ছড়ানো জ্ঞান",
+      "en": "dispersed knowledge"
+     },
+     "meaning": {
+      "bn": "স্থান ও সময়ের খুঁটিনাটি তথ্য, যা এক দপ্তরে থাকে না।",
+      "en": "Facts of time and place that no single office holds."
+     }
+    }
+   ],
+   "related": [
+    "x-austrian",
+    "x-inst",
+    "x-bdpov",
+    "x-polecon"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 16, 28 by Karl Milford; Gerrit Meijer, pp. 415–436, 689–711. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "walras-and-marshall",
+   "type": "topic",
+   "title": {
+    "bn": "ওয়ালরাস ও মার্শাল: বাজার বোঝার দুই পথ",
+    "en": "Walras and Marshall: two ways to study markets"
+   },
+   "authors": "J. A. Hans Maks and Jan van Daal; Earl Beach",
+   "bookPages": "465–493, 495–511",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "লেওঁ ওয়ালরাস (১৮৩৪–১৯১০) ও আলফ্রেড মার্শাল (১৮৪২–১৯২৪) সেই অর্থনীতি গড়েছেন, যা এখন সব প্রাথমিক কোর্সে পড়ানো হয়। ওয়ালরাস ১৮৭০ থেকে ১৮৯২ পর্যন্ত লোজানে পড়িয়েছেন (পৃ. ৪৬৭)। তিনি দেখেছেন সব বাজার একসঙ্গে। রুটির দাম নির্ভর করে মজুরির ওপর, মজুরি খাদ্যের ওপর, আর দুটিই যন্ত্রের দামের ওপর। এর নাম সাধারণ ভারসাম্য (general equilibrium)।",
+       "en": "Léon Walras (1834–1910) and Alfred Marshall (1842–1924) shaped the economics now taught in every first course. Walras, who taught in Lausanne from 1870 to 1892 (p. 467), looked at all markets together. The price of bread depends on wages, wages on food, and both on the price of machines. This is general equilibrium."
+      },
+      {
+       "bn": "মার্শাল ১৮৮৫ থেকে ১৯০৮ পর্যন্ত কেমব্রিজের অধ্যাপক (পৃ. ৪৯৭)। তিনি একবারে একটি বাজার ধরেন, বাকি সব স্থির রেখে। ১৮৯০ সালের প্রিন্সিপলস বইয়ে তিনি চাহিদা ও খরচকে এক ছবিতে মেলান (পৃ. ৪৯৮)। দুজনকেই অনেকে মুক্তবাজারের রক্ষক হিসেবে মনে রাখেন। অধ্যায় দুটি আরও সতর্ক এক ছবি দেখায়।",
+       "en": "Marshall, professor at Cambridge from 1885 to 1908 (p. 497), chose one market at a time and held the rest still. His Principles of 1890 joined demand and cost in one picture (p. 498). Both men are often remembered as defenders of free markets. The two chapters show something more careful."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ওয়ালরাসের মডেলে ক্রেতা বিক্রেতার চেয়ে বেশি চাইলে দাম বাড়ে, উল্টো হলে কমে। প্রতিষ্ঠান লোকসানের খাত ছেড়ে লাভের খাতে যায় (পৃ. ৪৭০)। হাতড়ে হাতড়ে ভারসাম্যের দিকে এগোনোর এই পথকে তিনি বলেন তাতোনমঁ (tâtonnement) (পৃ. ৪৭৬–৪৭৯)। জে. এ. হান্স মাক্স ও ইয়ান ভান ডাল জোর দিয়ে বলেন, তাঁর লেখায় কোনো নিলামদার নেই। চরিত্রটি পরের লেখকদের যোগ করা (পৃ. ৪৬৫, ৪৭৭)।",
+       "en": "In Walras's model, a price rises when buyers want more than sellers offer and falls in the opposite case. Firms leave lines that make losses and enter those that make profits (p. 470). He called this groping towards balance tâtonnement (pp. 476–479). J.A. Hans Maks and Jan van Daal stress that no auctioneer appears in his writings. Later authors added that figure (pp. 465, 477)."
+      },
+      {
+       "bn": "চিকিৎসক যেভাবে ওষুধ পরীক্ষা করেন, ওয়ালরাস সেভাবে অবাধ প্রতিযোগিতা পরীক্ষা করেছেন: কখন দিতে হবে, কখন নয় (পৃ. ৪৬৯)। পানি, গ্যাস ও রেলে একাধিক নেটওয়ার্কের চেয়ে একটিই সস্তা। সেখানে তিনি চান, রাষ্ট্র খরচের দামে সেবা দিক, নয়তো যে প্রতিষ্ঠান সবচেয়ে কম বিক্রয়মূল্য হাঁকবে, কাজটি তাকে দিক (পৃ. ৪৮১)। জমিও তিনি রাষ্ট্রের হাতে চেয়েছেন, যাতে খাজনা করের জায়গা নেয় (পৃ. ৪৮২–৪৮৩)।",
+       "en": "Walras studied free competition as a doctor studies a drug, to learn when to prescribe it and when not (p. 469). For water, gas and railways, where one network is cheaper than several, he wanted the state to run the service at cost or to give it to the firm that offers the lowest selling price (p. 481). He also wanted land owned by the state, with rent replacing taxes (pp. 482–483)."
+      },
+      {
+       "bn": "মার্শাল দেন রোজকার কাজের হাতিয়ার: স্থিতিস্থাপকতা (elasticity), ভোক্তার উদ্বৃত্ত (consumer surplus), স্বল্পকাল ও দীর্ঘকাল। গণিত তিনি পেছনে সরিয়ে রেখে লেখেন সাধারণ ভাষায় (পৃ. ৪৯৮–৪৯৯)। তাঁর সতর্কবার্তা, স্থির ভারসাম্য অর্থনীতি পাঠের ভূমিকামাত্র (পৃ. ৫০৩)। প্রবৃদ্ধি ও জীবনমান বাড়ানোই তাঁর কাছে বড় বিষয় (পৃ. ৫০৮–৫০৯)।",
+       "en": "Marshall gave students tools for daily use: elasticity, consumer surplus, and the short and the long run. He moved the mathematics to the back and wrote in ordinary language (pp. 498–499). He warned that static balance is \"only an introduction to economic studies\" (p. 503). Growth and the lifting of living standards were the higher subject (pp. 508–509)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক একটি শহরের ডিমের বাজার ধরি। ডিম ৮ টাকা হলে ক্রেতা চান ১,২০০টি, বিক্রেতা আনেন ৯০০টি। ঘাটতি ৩০০, তাই দাম বাড়ে। ১২ টাকায় ক্রেতা চান ৮০০টি, বিক্রেতা আনেন ১,১০০টি, তাই দাম কমে। ১০ টাকায় দুই পক্ষ মেলে ১,০০০টিতে। দামি ডিমের কারণে ডালের চাহিদা বাড়লে সেই বাজারকেও নতুন দাম খুঁজতে হয়। মার্শাল ডিমে থামতেন, ওয়ালরাস ডালের পিছু নিতেন।",
+       "en": "Imagine a town market for eggs. At Tk 8 an egg, buyers want 1,200 and sellers bring 900. The gap is 300, so the price rises. At Tk 12, buyers want 800 and sellers bring 1,100, so it falls. At Tk 10, both sides settle on 1,000. If dearer eggs raise the demand for lentils, that market must find a new price too. Marshall would stop at eggs. Walras would follow the lentils."
+      },
+      {
+       "bn": "এবার শহরে পাইপের পানি দরকার। দুটি প্রতিদ্বন্দ্বী নেটওয়ার্কের প্রতিটির খরচ বছরে ৫০ লাখ টাকা, আর ১০ লাখ একক পানির অর্ধেক করে বিক্রি। তাই এককপ্রতি খরচ ১০ টাকা। একটি নেটওয়ার্ক হলে খরচ ৫ টাকা, তবে সে ৯ টাকা দাম হাঁকতে পারে। শহর তাই নিলাম ডাকে ফি নিয়ে নয়, দাম নিয়ে। তিন প্রতিষ্ঠান দর দেয় ৭, ৬.৫ ও ৫.৮ টাকা। দশ বছরের চুক্তি হয় ৫.৮ টাকায়। নিয়ন্ত্রণহীন ৯ টাকার তুলনায় পরিবারগুলোর বাঁচে বছরে ৩২ লাখ টাকা।",
+       "en": "Now the town needs piped water. Two rival pipe networks would each cost Tk 50 lakh a year and sell half of 10 lakh units, so each unit costs Tk 10. One network costs Tk 5 a unit but could charge Tk 9. The town therefore holds an auction on price, not on a fee. Three firms offer Tk 7, Tk 6.5 and Tk 5.8. The town gives a ten-year contract at Tk 5.8, and families save Tk 32 lakh a year compared with the uncontrolled Tk 9."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সাধারণ ভারসাম্য কতটা বাস্তব? ডেভিড হেন্ডারসনের ইকনলিব নিবন্ধ জানায়, হাতড়ে এগোনোর এই প্রক্রিয়াকে অর্থনীতিবিদেরা অবাস্তব বলে সমালোচনা করেছেন। মাক্স ও ভান ডালের জবাব, ওয়ালরাস নিজেই বাজারকে দেখেছেন সদা চঞ্চল, বাতাসে দোলা হ্রদের মতো (পৃ. ৪৭৩)। পাঠ্যবই শেখায় পরের এক সংকীর্ণ রূপ (পৃ. ৪৯০–৪৯১)।",
+       "en": "How realistic is general equilibrium? David Henderson's Econlib entry reports that economists have criticised the groping process as unrealistic. Maks and van Daal answer that Walras himself saw the market as always moving, like a lake stirred by wind (p. 473), and that textbooks teach a narrower later version (pp. 490–491)."
+      },
+      {
+       "bn": "মার্শালের পদ্ধতির দুর্বলতা উল্টো দিকে। বাকি সব স্থির ধরা ডিমের বেলায় নিরাপদ। কিন্তু মজুরি বা জ্বালানি সব দামকে ছোঁয়, সেখানে নয়। আর্ল বিচের অধ্যায়টি মার্শালের প্রতি আন্তরিক এক ব্যক্তিগত সমর্থন, তাই পাঠককে সমালোচকদের লেখাও খুঁজতে হবে। নিলামের ধারণা নিয়েও বিতর্ক আছে। বিজয়ী খুব কম দর দিয়ে পরে ভালো শর্ত চাইতে পারে।",
+       "en": "Marshall's method has the reverse weakness. Holding other things equal is safe for eggs but not for wages or energy, which touch every price. Earl Beach's chapter is a warm personal defence of Marshall, so readers should add critics of their own. The auction idea is disputed as well: a winner may bid too low and later ask for better terms."
+      }
+     ],
+     "src": {
+      "t": "Henderson, 'Léon Walras', Econlib",
+      "u": "https://www.econlib.org/library/Enc/bios/Walras.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "একটি বাজার দেখার আগে ভাবুন, নীতিটি আর কোন কোন বাজার নাড়াবে।",
+       "en": "Ask which other markets a policy will move before you study only one."
+      },
+      {
+       "bn": "যেখানে একটিই নেটওয়ার্ক যুক্তিযুক্ত, সেখানে চুক্তি পাওয়ার জন্য প্রতিযোগিতা করান।",
+       "en": "Where only one network makes sense, make firms compete for the contract."
+      },
+      {
+       "bn": "বিজয়ী দর ও সেবার মান প্রকাশ করুন, পরে শর্ত বদলালে জরিমানা রাখুন।",
+       "en": "Publish the winning price and the service standard, and penalise late changes."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৬–২৭ সালের বাজেট বক্তৃতায় বলা হয়েছে, বিদ্যুতের দাম সহনীয় রাখতে নতুন বিদ্যুৎকেন্দ্র হবে প্রতিযোগিতামূলক দরপত্রে। রাষ্ট্রীয় প্রতিষ্ঠানকে শেয়ারবাজারে আনার সম্ভাব্যতা যাচাইয়ের পরিকল্পনাও আছে।",
+       "en": "The 2026–27 budget speech says that new power plants will be set up through competitive bidding to keep electricity tariffs reasonable. It also plans studies on listing state-owned enterprises on the stock market."
+      },
+      {
+       "bn": "আমার মতে, এটি ওয়ালরাসের বিক্রয়মূল্যের নিলামের কাছাকাছি। উৎপাদনে প্রতিদ্বন্দ্বী আনা যায়, কিন্তু সঞ্চালন গ্রিড স্বাভাবিক একচেটিয়া (natural monopoly) থেকেই যায়। তার জন্য লাগে নিয়ন্ত্রক বা সরকারি মালিকানা। একচেটিয়া প্রতিষ্ঠানের শেয়ার বিক্রির আগে তার দাম ঠিক করার নিয়ম চূড়ান্ত করা উচিত। নইলে শেয়ারের ক্রেতা আসলে বেশি দাম নেওয়ার ক্ষমতা কেনেন। কর্মকর্তারা শুধু বিজয়ী দর নয়, সব দর প্রকাশ করে শুরু করতে পারেন।",
+       "en": "In my view, this is close to Walras's auction on the selling price. Generation can be opened to rivals, but the transmission grid remains a natural monopoly and needs a regulator or public ownership. Before shares in a monopoly are sold, the rule for its price should be settled. Otherwise buyers of the shares pay for the power to overcharge. Officers could begin by publishing all bids received, not only the winning one."
+      }
+     ],
+     "src": {
+      "t": "Ministry of Finance, Budget Speech 2026–27",
+      "u": "https://nbr.gov.bd/uploads/budget/Budget_Speech_English.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Henderson, D. R. (ed.), 'Léon Walras', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R. (ed.), 'Léon Walras', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      },
+      {
+       "bn": "Henderson, D. R. (ed.), 'Alfred Marshall', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R. (ed.), 'Alfred Marshall', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সাধারণ ভারসাম্য",
+      "en": "general equilibrium"
+     },
+     "meaning": {
+      "bn": "যে অবস্থায় পরস্পর জড়ানো সব বাজার একসঙ্গে মেলে।",
+      "en": "A state in which all linked markets balance together."
+     }
+    },
+    {
+     "term": {
+      "bn": "আংশিক ভারসাম্য",
+      "en": "partial equilibrium"
+     },
+     "meaning": {
+      "bn": "বাকি সব স্থির ধরে একটি বাজারের ভারসাম্য।",
+      "en": "Balance in one market while the rest is held fixed."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থিতিস্থাপকতা",
+      "en": "elasticity"
+     },
+     "meaning": {
+      "bn": "দাম বদলালে পরিমাণ কতটা সাড়া দেয়।",
+      "en": "How strongly quantity responds to a change in price."
+     }
+    },
+    {
+     "term": {
+      "bn": "স্বাভাবিক একচেটিয়া",
+      "en": "natural monopoly"
+     },
+     "meaning": {
+      "bn": "যে সেবা একাধিকের চেয়ে একটি নেটওয়ার্কেই সস্তা।",
+      "en": "A service that one network supplies more cheaply than several."
+     }
+    }
+   ],
+   "related": [
+    "x-neoclass",
+    "x-mstruct",
+    "t-el",
+    "x-energy"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 18, 19 by J. A. Hans Maks and Jan van Daal; Earl Beach, pp. 465–493, 495–511. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "wicksell-and-schumpeter",
+   "type": "topic",
+   "title": {
+    "bn": "ভিকসেল ও শুম্পেটার: সুদ, ন্যায্য কর ও উদ্ভাবন",
+    "en": "Wicksell and Schumpeter: interest, just taxes and innovation"
+   },
+   "authors": "Richard E. Wagner; Yuichi Shionoya",
+   "bookPages": "513–525, 581–603",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ক্নুট ভিকসেল (১৮৫১–১৯২৬) ছিলেন সুইডেনের এক সংস্কারক। ধর্ম নিয়ে মন্তব্যের জন্য তিনি দুই মাস জেলও খাটেন (পৃ. ৫১৪)। অর্থনীতিকে তিনি দুটি স্থায়ী ধারণা দিয়েছেন। একটি বলে, ভুল সুদের হার কীভাবে দাম বাড়ার বা কমার ঢেউ তোলে। অন্যটির প্রশ্ন, গণতন্ত্রে কর কীভাবে ন্যায্য হতে পারে।",
+       "en": "Knut Wicksell (1851–1926) was a Swedish reformer who once spent two months in prison for his remarks on religion (p. 514). He gave economics two lasting ideas. One explains how a wrong interest rate can set off rising or falling prices. The other asks how taxes can be made just in a democracy."
+      },
+      {
+       "bn": "ইয়োজেফ শুম্পেটারের (১৮৮৩–১৯৫০) জন্ম ট্রিশে, কেইনসের জন্মের বছরেই (পৃ. ৫৮২–৫৮৩)। ১৯১৯ সালে কিছুদিন তিনি অস্ট্রিয়ার অর্থমন্ত্রী ছিলেন, পরে পড়িয়েছেন বন ও হার্ভার্ডে (পৃ. ৫৮৫)। অন্যরা যখন দেখছিলেন অর্থনীতি কীভাবে থিতু হয়, তিনি দেখেছেন সে নিজের ভেতর থেকে কীভাবে বদলায়।",
+       "en": "Joseph Schumpeter (1883–1950) was born at Triesch, in the same year as Keynes (pp. 582–583). He was briefly finance minister of Austria in 1919 and later taught at Bonn and Harvard (p. 585). While others studied how an economy settles down, he studied how it changes itself from inside."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ভিকসেল দুটি হারের তুলনা করেন। বাজার হার হলো ব্যাংক যা নেয়। স্বাভাবিক সুদের হার (natural rate of interest) হলো নতুন বিনিয়োগ যা আয় করতে পারে। ব্যাংক স্বাভাবিক হারের নিচে ঋণ দিলে প্রতিষ্ঠান ঋণ নেয়, চাহিদা বাড়ে, দাম ধাপে ধাপে ওঠে। ওপরে দিলে প্রক্রিয়াটি নিচে নামে (পৃ. ৫২০–৫২১)। ফাঁকটি বন্ধ করলেই তবে তা থামে।",
+       "en": "Wicksell compared two rates. The market rate is what banks charge. The natural rate (natural rate of interest) is what new investment can earn. If banks lend below the natural rate, firms borrow, demand grows and prices climb, step after step. If they lend above it, the process runs downwards (pp. 520–521). Only closing the gap stops it."
+      },
+      {
+       "bn": "কর নিয়ে তাঁর যুক্তি, খরচ ভাগ করার এমন উপায় থাকতে হবে, যাতে প্রায় সবাই রাজি, যেমন চার ভাগের তিন বা আট ভাগের সাত ভোট। তবেই প্রকল্পটি তার খরচের যোগ্য (পৃ. ৫২৩)। তাই প্রতিটি ব্যয়ের সঙ্গে তার করও একসঙ্গে ভোটে তুলতে হবে। রিচার্ড ওয়াগনার নিয়মটির দামও দেখান। বাধা উঁচু হলে কিছু ভালো প্রকল্প আটকায়, নিচু হলে সংখ্যাগরিষ্ঠ অন্যের ঘাড়ে খরচ চাপায় (পৃ. ৫২৩–৫২৪)।",
+       "en": "On taxes, he argued that a public project is worth its cost only if a way of sharing that cost can win very wide agreement, such as three-quarters or seven-eighths of the votes (p. 523). Each expense should therefore be voted on together with its tax. Richard Wagner notes the price of the rule: a high bar blocks some good projects, a low bar lets a majority load costs onto others (pp. 523–524)."
+      },
+      {
+       "bn": "শুম্পেটারের ইঞ্জিন হলো উদ্যোক্তা। তিনি আনেন নতুন সমন্বয়: নতুন পণ্য, পদ্ধতি, বাজার, কাঁচামালের উৎস বা সংগঠনের ধরন, ব্যাংকঋণের টাকায় (পৃ. ৫৯৩)। অনুকরণকারীরা না আসা পর্যন্ত মুনাফা তাঁর পুরস্কার। পুরোনো প্রতিষ্ঠান ভেসে যায়। তাঁর মতে, এই সৃজনশীল ধ্বংসই (creative destruction) পুঁজিবাদের মূল সত্য (পৃ. ৬০১)।",
+       "en": "Schumpeter's engine is the entrepreneur, who brings new combinations: a new product, method, market, source of supply or form of organisation, paid for with bank credit (p. 593). Profit is the reward until imitators arrive. Old firms are swept away, and this creative destruction \"is the essential fact about capitalism\" (p. 601)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক একটি অর্থনীতিতে নতুন প্রকল্পের আয় ৮ শতাংশ। ব্যাংক ঋণ দেয় ৫ শতাংশে। তাই ১০০ লাখ টাকা ঋণে সুদ দেওয়ার পরও বছরে থাকে ৩ লাখ টাকা। সবাই ঋণ চায়। ইট ও শ্রমিকের চাহিদা জোগানকে ছাড়ায়, দাম বাড়তে শুরু করে। দাম বাড়ছে বলে প্রকল্প আরও লাভজনক দেখায়, ঋণ আরও বাড়ে। ব্যাংকের হার ৮ শতাংশ হলে সহজ লাভ মিলিয়ে যায়, ওঠাও থামে। ১১ শতাংশে ভালো প্রকল্পও বাতিল হয়, চাকরি যায়।",
+       "en": "In an invented economy, new projects earn 8 per cent. Banks lend at 5 per cent, so a loan of Tk 100 lakh leaves Tk 3 lakh a year after interest. Everybody wants loans. Orders for bricks and labour outrun supply, and prices start to rise. Because prices rise, projects look better still, and borrowing grows. If the bank rate goes to 8 per cent, the easy gain disappears and the climb stops. At 11 per cent, sound projects are cancelled and jobs are lost."
+      },
+      {
+       "bn": "এবার এক উদ্ভাবককে আনি। শহরের সব দর্জি স্কুলের পোশাক বানান ৫০০ টাকায়, বেচেন ৫২০ টাকায়। একজন ঋণ নিয়ে কাটার যন্ত্র কেনেন, খরচ নামে ৪০০ টাকায়। ২,০০০ সেট বেচে সেটপ্রতি ১২০ টাকা, মোট ২.৪ লাখ টাকা লাভ। দুই বছর পর অন্যরাও যন্ত্র কেনেন, দাম নামে ৪২০ টাকায়, তাঁর বাড়তি লাভ শেষ। ক্রেতার হাতে থাকে সেটপ্রতি ১০০ টাকার সাশ্রয়। যে দর্জিরা বদলাননি, তাঁদের লাগে নতুন কাজ।",
+       "en": "Now add an innovator. All tailors in a town make a school uniform for Tk 500 and sell it for Tk 520. One borrows for cutting machines and brings the cost to Tk 400. Selling 2,000 sets, she earns Tk 120 on each, or Tk 2.4 lakh. Two years later others have the machines, the price falls to Tk 420, and her extra profit is gone. Buyers keep a gain of Tk 100 a set. Tailors who did not adapt need new work."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "স্বাভাবিক হার সরাসরি দেখা যায় না। কেন্দ্রীয় ব্যাংক তা অনুমান করে, আর অনুমান বদলায়। তাই মাসে মাসে নীতি চালাতে এটি কতটা কাজে লাগে, তা নিয়ে সমালোচকদের সন্দেহ আছে। ভিকসেল আরও সতর্ক করেন, প্রতিযোগিতা দক্ষ হলেও আয়ের বণ্টন ন্যায্য না-ও হতে পারে (পৃ. ৫১৮)। বাজারের পক্ষ ও বিপক্ষ, দুই দলই কথাটি আজও ব্যবহার করে।",
+       "en": "Nobody can observe the natural rate directly. Central bankers estimate it, and the estimates move. Critics therefore doubt whether it can guide policy from month to month. Wicksell also warned that competition can be efficient without making incomes just (p. 518), a point that both supporters and critics of markets still use."
+      },
+      {
+       "bn": "উদ্ভাবনের জন্য কি বাজার-ক্ষমতাসম্পন্ন বড় প্রতিষ্ঠান লাগে? শুম্পেটারের পরের লেখা সেদিকেই ইঙ্গিত দেয়। তবে ইকনলিবের নিবন্ধ বলছে, অর্থনীতিবিদেরা এর মীমাংসা করেননি। তিনি বলেছিলেন, পুঁজিবাদ নিজের সাফল্যেই ক্ষয়ে যাবে। ইউইচি শিওনোয়ার পাঠে এটি একটি প্রবণতা, নিশ্চিত ভবিষ্যৎ নয় (পৃ. ৬০০–৬০১)।",
+       "en": "Does innovation need large firms with market power? Schumpeter's later work suggests so, but Econlib's entry says that economists have not settled the matter. His forecast that capitalism would fade through its own success was, as Yuichi Shionoya reads it, a tendency and not a certainty (pp. 600–601)."
+      }
+     ],
+     "src": {
+      "t": "Henderson, 'Joseph Alois Schumpeter', Econlib",
+      "u": "https://www.econlib.org/library/Enc/bios/Schumpeter.html"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ঋণের সুদ রাখুন ভালো প্রকল্পের আয়ের কাছাকাছি, অনেক নিচেও নয়, অনেক ওপরেও নয়।",
+       "en": "Keep the lending rate near what sound projects earn, neither far below nor far above."
+      },
+      {
+       "bn": "অনুমোদন চাওয়ার সময় ব্যয়ের পাশে করটিও দেখান।",
+       "en": "Show the tax beside the expense when asking for approval."
+      },
+      {
+       "bn": "সব পুরোনো প্রতিষ্ঠানকে না বাঁচিয়ে বদলের সময় শ্রমিকের পাশে দাঁড়ান।",
+       "en": "Support workers through change instead of protecting every old firm."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "বাংলাদেশ ব্যাংক অক্টোবর ২০২৪ থেকে নীতি সুদহার ১০ শতাংশে রেখেছে। মে ২০২৬-এ গড় মূল্যস্ফীতি ছিল ৮.৬৩ শতাংশ, আর বেসরকারি ঋণ বাড়ছিল বছরে মাত্র ৫.০ শতাংশ। মার্চ ২০২৬-এ মোট ঋণের ৩২.২৬ শতাংশ ছিল খেলাপি। নতুন বাজেটে স্টার্টআপের জন্য আছে ৫০০ কোটি টাকার তহবিল।",
+       "en": "Bangladesh Bank has kept its policy rate at 10 per cent since October 2024. Average inflation was 8.63 per cent in May 2026, and private credit was growing by only 5.0 per cent a year. Bad loans stood at 32.26 per cent of all loans in March 2026. The new budget sets up a startup fund of Tk 500 crore."
+      },
+      {
+       "bn": "আমার মতে, উদ্ভাবকের কাছে নীতি সুদহারের চেয়ে খেলাপি ঋণ বড় সমস্যা। শুম্পেটারের ব্যাংকার প্রকল্প বাছেন। পুরোনো খেলাপিতে আটকে থাকা ব্যাংক বাছতে পারে না। তাই নতুন প্রতিষ্ঠান বসে থাকে, পুরোনোটি আবার ঋণ পায়। স্টার্টআপ তহবিলের উচিত ব্যর্থ উদ্যোগ দ্রুত বন্ধ করতে দেওয়া, তা থেকে শেখা কথা প্রকাশ করা, আর ব্যবস্থাপককে প্রতিটি লোকসান দিয়ে নয়, পুরো তহবিলের ফল দিয়ে বিচার করা।",
+       "en": "In my view, the bad loans matter more to innovators than the policy rate does. Schumpeter's banker chooses between projects. A bank tied up in old defaults cannot choose, so a new firm waits while an old one is refinanced. The startup fund should let failed ventures close quickly, publish what it learned from them, and judge managers on the whole portfolio, not on each loss."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Monetary Policy Statement, July–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_h1fy27_new.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Henderson, D. R. (ed.), 'Knut Wicksell', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R. (ed.), 'Knut Wicksell', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      },
+      {
+       "bn": "Henderson, D. R. (ed.), 'Joseph Alois Schumpeter', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R. (ed.), 'Joseph Alois Schumpeter', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      },
+      {
+       "bn": "Ministry of Finance, Budget Speech 2026–27. (nbr.gov.bd)",
+       "en": "Ministry of Finance, Budget Speech 2026–27. (nbr.gov.bd)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্বাভাবিক সুদের হার",
+      "en": "natural rate of interest"
+     },
+     "meaning": {
+      "bn": "যে হারে ঋণ নিলে দামের ওপর চাপ পড়ে না।",
+      "en": "The rate at which borrowing puts no pressure on prices."
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্রমবর্ধমান প্রক্রিয়া",
+      "en": "cumulative process"
+     },
+     "meaning": {
+      "bn": "দামের যে ওঠা বা নামা নিজেকেই চালিয়ে নেয়।",
+      "en": "A rise or fall in prices that feeds itself."
+     }
+    },
+    {
+     "term": {
+      "bn": "সৃজনশীল ধ্বংস",
+      "en": "creative destruction"
+     },
+     "meaning": {
+      "bn": "নতুন পদ্ধতি এসে পুরোনো প্রতিষ্ঠান ও কাজ সরিয়ে দেওয়া।",
+      "en": "New methods replacing old firms and jobs."
+     }
+    },
+    {
+     "term": {
+      "bn": "সর্বসম্মতি নীতি",
+      "en": "unanimity rule"
+     },
+     "meaning": {
+      "bn": "প্রায় সবাই রাজি হলে তবেই ব্যয় অনুমোদন।",
+      "en": "Approve spending only with nearly everyone's agreement."
+     }
+    }
+   ],
+   "related": [
+    "x-schump",
+    "x-irates",
+    "x-cycles",
+    "x-bdmon"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 20, 23 by Richard E. Wagner; Yuichi Shionoya, pp. 513–525, 581–603. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "keynes-policy-and-theory",
+   "type": "topic",
+   "title": {
+    "bn": "কেইনস: চাহিদা, অনিশ্চয়তা ও অনড় নিয়মের বিরুদ্ধে যুক্তি",
+    "en": "Keynes: demand, uncertainty and the case against rigid rules"
+   },
+   "authors": "Elke Muchlinski; Royall Brandis",
+   "bookPages": "605–621, 625–638",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "জন মেনার্ড কেইনস দ্য জেনারেল থিওরি প্রকাশ করেন ১৯৩৬ সালে, যখন লাখ লাখ মানুষ বছরের পর বছর বেকার। তাঁর মতে, পুরোনো তত্ত্ব শুধু একটি বিশেষ অবস্থার কথা বলে, পূর্ণ কর্মসংস্থানের। বাস্তব জগতে তা খাটাতে গেলে ভুল পথ দেখায়, বিপদ আনে (পৃ. ৬২৬)। তিনি শুরু করেন মোট ব্যয় থেকে। পরিবার ও প্রতিষ্ঠান খুব কম খরচ করলে উৎপাদন কমে, আর কাজ করতে চাইলেও মানুষ চাকরি হারায়।",
+       "en": "John Maynard Keynes published The General Theory in 1936, when millions had been without work for years. He said that the older theory described a special case, full employment, and was \"misleading and disastrous\" when applied to the world as it was (p. 626). His own starting point was total spending. If households and firms spend too little, output falls and people lose jobs even though they are willing to work."
+      },
+      {
+       "bn": "দুটি অধ্যায় তাঁকে দুই দিক থেকে দেখে। এলকে মুখলিনস্কি দেখেন, ভবিষ্যৎ অজানা থাকলে নীতি নিয়ে তিনি কীভাবে ভাবতেন। রয়াল ব্র্যান্ডিসের প্রশ্ন, শেখা তত্ত্ব থেকে বেরোতে তাঁর এত দেরি হলো কেন। তাঁর উত্তর, যে কারাগার থেকে কেইনস পালান, তার বেশির ভাগ তাঁর নিজেরই গড়া (পৃ. ৬৩৬)।",
+       "en": "Two chapters look at him from different sides. Elke Muchlinski studies how he thought about policy when the future is unknown. Royall Brandis asks why it took him so long to break with the theory he had been taught, and answers that he escaped from a prison \"largely of his own devising\" (p. 636)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "সামগ্রিক চাহিদা (aggregate demand) হলো পরিবার, প্রতিষ্ঠান, সরকার ও বিদেশিদের মোট ব্যয়। একজনের ব্যয় আরেকজনের আয়, তাই ব্যয় কমলে তা ছড়ায়। বেতন হারানো পরিবার কম কেনে, তখন দোকানদারের আয়ও কমে। মোট প্রভাব মাপে গুণক (multiplier)। সরকার ব্যয় বাড়িয়ে বা কর কমিয়ে এই পতন থামাতে পারে। চাঙ্গা সময়ে করা উচিত উল্টোটা।",
+       "en": "Aggregate demand is the sum of spending by households, firms, government and foreigners. One person's spending is another's income, so a cut spreads. A family that loses pay buys less, and the shopkeeper then earns less. The multiplier measures the total effect. Government can break the fall by spending more or taxing less, and should do the reverse in a boom."
+      },
+      {
+       "bn": "ওষুধ কতটা কড়া হবে, তা ঠিক করে প্রত্যাশা। বিনিয়োগকারী দূর ভবিষ্যতের হিসাব কষতে পারেন না। কেইনসের অভিযোগ, পরিপাটি তত্ত্বগুলো ভুলে যায় যে ভবিষ্যৎ সম্পর্কে আমরা খুব কম জানি (পৃ. ৬০৯)। তাই বাঁধা সূত্রে চলা কেন্দ্রীয় ব্যাংক যতটা জানে, তার চেয়ে বেশি প্রতিশ্রুতি দেয়। মুখলিনস্কির বিকল্পটি নমনীয়, তবে দায়বদ্ধ: সিদ্ধান্ত ব্যাখ্যা করুন, স্বাধীন থাকুন, জবাবদিহি মেনে নিন (পৃ. ৬০৭)।",
+       "en": "Expectations decide how strong the medicine must be. Investors cannot calculate the distant future, and Keynes complained of neat theories that ignore the fact that \"we know very little about the future\" (p. 609). A central bank that follows a fixed formula therefore promises more than it can know. Muchlinski's alternative is flexible but bound: explain decisions, stay independent and accept being held to account (p. 607)."
+      },
+      {
+       "bn": "বিদেশি লেনদেনে কেইনস চান সীমার মধ্যে স্থির বিনিময় হার, তবে তার জন্য দেশের কর্মসংস্থান বিসর্জন দিতে তিনি রাজি নন (পৃ. ৬০৯–৬১১)। আন্তর্জাতিক ক্লিয়ারিং ইউনিয়নের পরিকল্পনায় তিনি শুধু ঘাটতির দেশ নয়, উদ্বৃত্তের দেশকেও মানিয়ে নিতে বলেন (পৃ. ৬১২–৬১৩)।",
+       "en": "Abroad, Keynes wanted steady exchange rates within limits but refused to sacrifice jobs at home to them (pp. 609–611). His plan for an International Clearing Union asked surplus countries as well as deficit countries to adjust (pp. 612–613)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক একটি অর্থনীতিতে মানুষ বাড়তি প্রতি টাকার ৬০ পয়সা দেশে খরচ করে। প্রতিষ্ঠানগুলো ভয় পেয়ে বিনিয়োগ কমাল ১০০ কোটি টাকা। আয় প্রথমে কমে ১০০, তারপর ৬০, তারপর ৩৬, এভাবে চলে। মোট পতন ২৫০ কোটি টাকা। এখন কড়া নিয়ম বলছে, বাজেটে আয়-ব্যয় সমান রাখতে হবে। করের আয় কমেছে, তাই মন্ত্রণালয় ব্যয় কমাল ৪০ কোটি টাকা। মোট পতন বেড়ে দাঁড়াল ৩৫০ কোটি টাকা।",
+       "en": "Take an invented economy where people spend 60 paisa of every extra taka they earn at home. Firms become afraid and cut investment by Tk 100 crore. Income first falls by 100, then by 60, then by 36, and so on. The total fall is Tk 250 crore. A strict rule now says the budget must balance. Tax income is down, so the ministry cuts spending by Tk 40 crore, and the total fall grows to Tk 350 crore."
+      },
+      {
+       "bn": "বিবেচনার সুযোগ থাকলে মন্ত্রণালয় উল্টো ৬০ কোটি টাকার খাল ও রাস্তা মেরামত শুরু করে। মোট পতন নেমে আসে ১০০ কোটি টাকায়। কিন্তু ধরুন, আসল কারণ বন্যা, রাস্তা ভেঙে গেছে। তখন পণ্য দোকানে পৌঁছায় না, বাড়তি ব্যয় মূলত দাম বাড়ায়। একই ৬০ কোটি টাকা প্রথম ক্ষেত্রে কাজ করে, দ্বিতীয়টিতে করে না। কোনটি ঘটছে, তা কর্মকর্তাকেই বিচার করতে হয়। একা কোনো সূত্র তা পারে না।",
+       "en": "With discretion, the ministry starts Tk 60 crore of canal and road repairs instead. The total fall shrinks to Tk 100 crore. But suppose the real cause was a flood that broke the roads. Goods then cannot reach the shops, and extra spending mostly raises prices. The same Tk 60 crore works in the first case and fails in the second. The officer must judge which case it is, and no formula does that alone."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "সমালোচকদের জবাব, বিবেচনার ক্ষমতার অপব্যবহার সহজ। রাজনীতিকেরা নির্বাচনের আগে খরচ করতে ভালোবাসেন, ভালো বছরে সঞ্চয়ের কথা ভুলে যান। আইএমএফের এক নিবন্ধে সারওয়াত জাহান, আহমেদ সাবের মাহমুদ ও ক্রিস পাপাজর্জিও মনে করিয়ে দেন ১৯৭০-এর দশকের কথা। তখন ধীর প্রবৃদ্ধি ও মূল্যস্ফীতি একসঙ্গে আসে, কেইনসীয় পরামর্শে স্পষ্ট উত্তর ছিল না। তাঁরা আরও লেখেন, কেইনসীয়রাও ঘন ঘন সূক্ষ্ম সমন্বয়ের পক্ষে নন।",
+       "en": "Critics answer that discretion is easily abused. Politicians like spending before elections and forget to save in good years. A finance article from the IMF by Sarwat Jahan, Ahmed Saber Mahmud and Chris Papageorgiou recalls the 1970s, when slow growth and inflation came together and Keynesian advice had no clear reply. It adds that many Keynesians also reject constant fine-tuning."
+      },
+      {
+       "bn": "তত্ত্বটি কি সত্যিই নতুন ছিল? ব্র্যান্ডিস দেখান, ১৯২৮ সালের মধ্যেই কেইনস সরকারি কাজের পক্ষে ছিলেন, তখনো তাঁর হাতে তত্ত্ব ছিল না (পৃ. ৬৩০)। একেকটি বাজার আর পুরো অর্থনীতির যোগসূত্রও অমীমাংসিত থেকে যায় (পৃ. ৬৩৬–৬৩৭)। মুখলিনস্কির অধ্যায় দর্শনের ওপর ভর করে লেখা, এতে কেইনসের যে পাঠ, তা তাঁর নিজের।",
+       "en": "Was the theory truly new? Brandis notes that Keynes already favoured public works by 1928, before he had a theory to support them (p. 630), and that the link between single markets and the whole economy stayed unsolved (pp. 636–637). Muchlinski's chapter leans on philosophy and gives her own reading of Keynes."
+      }
+     ],
+     "src": {
+      "t": "Jahan, Mahmud and Papageorgiou, 'What Is Keynesian Economics?', IMF",
+      "u": "https://www.imf.org/external/pubs/ft/fandd/2014/09/basics.htm"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আগে খুঁজে বের করুন, সমস্যা চাহিদায় না জোগানে।",
+       "en": "Find out first whether demand or supply has failed."
+      },
+      {
+       "bn": "ছোট মেরামত প্রকল্প তৈরি রাখুন, যাতে ব্যয় দ্রুত শুরু ও সময়মতো শেষ করা যায়।",
+       "en": "Keep small repair projects ready, so that spending can start fast and stop on time."
+      },
+      {
+       "bn": "বিবেচনা প্রয়োগ করুন, আর প্রতিটি সিদ্ধান্তের কারণ প্রকাশ করুন।",
+       "en": "Use judgement, and publish the reasons for each decision."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "২০২৫–২৬ সালে সাময়িক হিসাবে প্রবৃদ্ধি ছিল ৪.১৪ শতাংশ। ২০২৬–২৭ সালের লক্ষ্য ৬.৫ শতাংশ, আর মূল্যস্ফীতি ৭.৫ শতাংশে রাখা। বাংলাদেশ ব্যাংক নীতি সুদহার ১০ শতাংশে রেখেছে, একই সঙ্গে আছে ৬০,০০০ কোটি টাকার প্রণোদনা। ব্যাংকটির কথা, বাজারের কাঠামোগত দুর্বলতা থেকে আসা মূল্যস্ফীতি শুধু কড়া মুদ্রানীতিতে পুরো সারে না।",
+       "en": "Growth was provisionally 4.14 per cent in 2025–26, and the target for 2026–27 is 6.5 per cent with inflation kept to 7.5 per cent. Bangladesh Bank holds its policy rate at 10 per cent and, at the same time, supports a stimulus of Tk 60,000 crore. It says that tight money alone cannot fully cure inflation caused by structural weaknesses in markets."
+      },
+      {
+       "bn": "আমার মতে, কড়া নীতি সুদহারের পাশে বাছাই করা প্রণোদনা কেইনসের যুক্তিতে টেকে, তবে তা অলস বসে থাকা শ্রমিক ও প্রতিষ্ঠানের কাছে পৌঁছাতে হবে। পুরোনো ঋণ শোধে গেলে চাহিদা প্রায় নড়ে না। প্রতি প্রান্তিকে ছোট একটি প্রকাশ্য নোট জানাতে পারে, কত ঋণ গেল, কাকে গেল, কত কাজ তৈরি হলো। সেটিই হবে জবাবদিহির সঙ্গে বিবেচনা।",
+       "en": "In my view, a tight policy rate beside a targeted stimulus can be defended in Keynes's terms, but only if the stimulus reaches idle workers and firms. If it refinances old debts, demand hardly moves. A short public note each quarter could show how much was lent, to whom, and how many jobs followed. That would be discretion with accountability."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Monetary Policy Statement, July–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_h1fy27_new.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Jahan, S., Mahmud, A. S. and Papageorgiou, C. (2014), 'What Is Keynesian Economics?', Finance & Development 51(3), International Monetary Fund. (imf.org)",
+       "en": "Jahan, S., Mahmud, A. S. and Papageorgiou, C. (2014), 'What Is Keynesian Economics?', Finance & Development 51(3), International Monetary Fund. (imf.org)"
+      },
+      {
+       "bn": "Henderson, D. R. (ed.), 'John Maynard Keynes', The Concise Encyclopedia of Economics, Econlib. (econlib.org)",
+       "en": "Henderson, D. R. (ed.), 'John Maynard Keynes', The Concise Encyclopedia of Economics, Econlib. (econlib.org)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সামগ্রিক চাহিদা",
+      "en": "aggregate demand"
+     },
+     "meaning": {
+      "bn": "একটি দেশের উৎপাদনের ওপর মোট ব্যয়।",
+      "en": "All spending on a country's output."
+     }
+    },
+    {
+     "term": {
+      "bn": "গুণক",
+      "en": "multiplier"
+     },
+     "meaning": {
+      "bn": "প্রতি টাকা নতুন ব্যয়ে আয় কত টাকা বদলায়।",
+      "en": "How much income changes for each taka of new spending."
+     }
+    },
+    {
+     "term": {
+      "bn": "বিবেচনার ক্ষমতা",
+      "en": "discretion"
+     },
+     "meaning": {
+      "bn": "সূত্র না মেনে প্রতিটি অবস্থা বিচার করে সিদ্ধান্ত নেওয়ার স্বাধীনতা।",
+      "en": "Freedom to judge each case instead of following a formula."
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রত্যাশা",
+      "en": "expectations"
+     },
+     "meaning": {
+      "bn": "ভবিষ্যৎ নিয়ে মানুষের ধারণা, যা আজকের কাজ চালায়।",
+      "en": "What people believe about the future, which guides them today."
+     }
+    }
+   ],
+   "related": [
+    "x-keynes",
+    "x-monetary",
+    "t-fis",
+    "x-bdfis"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 24, 25 by Elke Muchlinski; Royall Brandis, pp. 605–621, 625–638. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  },
+  {
+   "slug": "steuart-keynes-and-money",
+   "type": "topic",
+   "title": {
+    "bn": "মুদ্রা, ঋণ ও ভালো জামানত: স্টুয়ার্ট ও কেইনস",
+    "en": "Money, credit and good security: Steuart and Keynes"
+   },
+   "authors": "Hans-Joachim Stadermann and Otto Steiger",
+   "bookPages": "641–665, 667–685",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "মুদ্রা আসে কোথা থেকে, আর তার ওপর ভরসা করা যায় কেন? হান্স-ইয়োয়াখিম স্টাডারমান ও অটো স্টাইগার দুটি যুক্ত অধ্যায়ে এই প্রশ্ন তোলেন। তাঁদের মতে, সুস্থ মুদ্রার জন্ম ঋণ থেকে, যখন ব্যাংক এমন সম্পত্তির বিপরীতে ঋণ দেয়, যা সত্যিই দাবি করা যায়। এই মাপকাঠিতে তাঁরা দুই বিখ্যাত লেখককে বিচার করেন।",
+       "en": "Where does money come from, and what makes it trustworthy? Hans-Joachim Stadermann and Otto Steiger ask this in two linked chapters. Their view is that sound money is born from credit, when a bank lends against property that can really be claimed. They then judge two famous writers by that test."
+      },
+      {
+       "bn": "স্যার জেমস স্টুয়ার্ট উতরে যান। নির্বাসিত এই স্কট দেশে ফেরেন ১৭৬৩ সালে। ১৭৬৭ সালে প্রকাশ করেন ১,৩০০ পৃষ্ঠার বেশি এক বই, অ্যাডাম স্মিথের বইয়ের নয় বছর আগে (পৃ. ৬৬৭–৬৬৮)। স্মিথ এক বন্ধুকে জানান, নাম না নিয়েই তিনি বইটির জবাব দেবেন (পৃ. ৬৬৮)। বইটি প্রায় হারিয়ে যায়। জন মেনার্ড কেইনসকে বিশ শতকের শ্রেষ্ঠ অর্থনীতিবিদ মানা হয়, লেখকেরা তা জানান (পৃ. ৬৪২)। তবে তিনি উতরান আংশিকভাবে।",
+       "en": "Sir James Steuart passes. A Scottish exile who came home in 1763, he published a book of more than 1,300 pages in 1767, nine years before Adam Smith's (pp. 667–668). Smith told a friend that he would refute it without naming it (p. 668), and it was largely forgotten. John Maynard Keynes, who, they note, is regarded as the greatest economist of the twentieth century (p. 642), passes only in part."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "স্টুয়ার্ট শুরু করেন এক জমির মালিককে দিয়ে, যাঁর সম্পদ আছে কিন্তু নগদ নেই। ব্যাংক জমির ওপর দাবি রেখে তাঁকে নোট দেয়। মানুষ জমির মালিকের চেয়ে ব্যাংকের সুনামে বেশি ভরসা করে, তাই নোট চলে (পৃ. ৬৭৩)। এভাবে শক্ত জমি যেন গলে মুদ্রা হয়, যা দিয়ে কাজের দাম মেটানো যায় (পৃ. ৬৭৯, ৬৮৪)। আগে সঞ্চয় লাগে না (পৃ. ৬৭৫)।",
+       "en": "Steuart starts with a landowner who has wealth but no cash. A bank takes a claim on the land and hands over notes. The notes circulate because people trust the bank's credit more than the landowner's (p. 673). In this way solid land is \"melted\" into money that can pay for work (pp. 679, 684). Saving is not needed first (p. 675)."
+      },
+      {
+       "bn": "তিন পক্ষের আস্থা ব্যাংকের লাগে, আর তার নিজের মূলধন শুধু দ্বিতীয় রক্ষাদেয়াল (পৃ. ৬৭৫–৬৭৬)। প্রথমটি ভালো জামানত (collateral)। কিছুর বিপরীতে নয়, এমন নোট, বা ব্যাংকের নিজের ভোগের জন্য ছাড়া নোট তার মুনাফা বা মূলধন খেয়ে ফেলে (পৃ. ৬৭৬)। তবে যাঁর ভালো জামানত আছে, তাঁকে ফেরানো উচিত নয় (পৃ. ৬৮৪)। কেন্দ্রীয় ব্যাংকের জন্য ওয়াল্টার ব্যাজহটের ১৮৭৩ সালের পরামর্শের পূর্বরূপ লেখকেরা এখানেই দেখেন (পৃ. ৬৮৪–৬৮৫)।",
+       "en": "Three groups must trust the bank, and its own capital is only a second line of defence (pp. 675–676). The first line is good security. If notes are issued against nothing, or for the bank's own consumption, they eat its profit or its capital (p. 676). But a bank should not turn away borrowers who do have good security (p. 684). The authors see here an early form of Walter Bagehot's advice to central banks in 1873 (pp. 684–685)."
+      },
+      {
+       "bn": "কেইনস বুঝেছিলেন, মুদ্রা আজকের সঙ্গে আগামীকালকে জোড়ে (পৃ. ৬৪৩), আর ভয় পেলে মানুষ নগদ ধরে রাখে (পৃ. ৬৫২–৬৫৩)। লেখকদের অভিযোগ, রাষ্ট্রের ছাড়া নোটকেও তিনি একই জাতের মুদ্রা ধরেন, পেছনে কী আছে সে প্রশ্ন না করেই (পৃ. ৬৪৫–৬৪৬)। তাঁদের সতর্কবার্তা, কেন্দ্রীয় ব্যাংক সরকারকে অবাধে টাকা জোগালে হয় বেসরকারি বিনিয়োগ চাপে পড়ে, নয়তো মুদ্রা মূল্য হারায় (পৃ. ৬৫২)।",
+       "en": "Keynes understood that money links today with tomorrow (p. 643) and that people hold cash when they are afraid (pp. 652–653). The authors' complaint is that he treated notes issued by the state as money of the same kind, without asking what stood behind them (pp. 645–646). If a central bank finances the government freely, they warn, either private investment is squeezed or money loses its value (p. 652)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "কাল্পনিক একটি ছোট ব্যাংক ধরি, মূলধন ১০ লাখ টাকা। সে একটি মিলকে ১০০ লাখ টাকা ঋণ দেয়, জামানত ১৩০ লাখ টাকার জমি। মিলটি ব্যর্থ হলো। ব্যাংক জমি বেচে পেল ১১০ লাখ টাকা। তাতে ঋণ ও মামলার খরচ দুটিই উঠল, আর কারও ক্ষতি হলো না।",
+       "en": "Picture a small invented bank with capital of Tk 10 lakh. It lends Tk 100 lakh to a mill and takes land worth Tk 130 lakh as security. The mill fails. The bank sells the land for Tk 110 lakh, covers the loan and its legal costs, and nobody else is hurt."
+      },
+      {
+       "bn": "এরপর সে মাত্র ২০ লাখ টাকা দেয় এক পরিচালকের বন্ধুকে, যাঁর দলিল পরে জাল প্রমাণিত হয়। ব্যাংক ফেরত পায় ২ লাখ, হারায় ১৮ লাখ টাকা। মূলধনের ১০ লাখ শেষ, আমানতকারীদের ঘাটতি ৮ লাখ টাকা। বড় ঋণ যা করেনি, ছোট ঋণ তা করল। ঋণের আকার খুব কম কথা বলে। কী দাবি করা যাবে, কত দ্রুত, কত দামে, প্রায় সবটা বলে সেটিই।",
+       "en": "Next it lends only Tk 20 lakh to a director's friend, whose deed turns out to be forged. The bank recovers Tk 2 lakh and loses Tk 18 lakh. Its Tk 10 lakh of capital is gone, and depositors are short by Tk 8 lakh. The small loan did what the large one could not. The size of a loan tells you little. What can be claimed, how fast, and at what price tells you nearly everything."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "অধ্যায় দুটি এমন এক ধারার, যা সম্পত্তিকে অর্থনীতির কেন্দ্রে রাখে, আর কেইনসের প্রতি এরা কঠোর। অনেক অর্থনীতিবিদ বলবেন, আধুনিক রাষ্ট্রের মুদ্রা দাঁড়ায় তার কর তোলার ক্ষমতা ও বিশ্বাসযোগ্য কেন্দ্রীয় ব্যাংকের ওপর, জমির ওপর নয়। ওয়াল্টার এলটিসের কোষনিবন্ধ স্টুয়ার্টের আরেক দিকে জোর দেয়। তাঁর মতে বাজার সব সময় মেলে না, সরকারি কাজেরও তিনি পক্ষে। তাই কেউ কেউ তাঁকে কেইনসের পূর্বসূরি ভাবেন।",
+       "en": "The chapters belong to a school that puts property at the centre of economics, and they are harsh on Keynes. Many economists would reply that a modern state's money rests on its power to tax and on a credible central bank, not on land. Walter Eltis's reference article stresses another side of Steuart: he thought markets do not always clear and favoured public works, so some readers see him as a forerunner of Keynes."
+      },
+      {
+       "bn": "গল্পের একটি অংশে আধুনিক কেন্দ্রীয় ব্যাংকও একমত। ব্যাংক অব ইংল্যান্ড ২০১৪ সালে বুঝিয়ে বলে, বেশির ভাগ মুদ্রা তৈরি হয় বাণিজ্যিক ব্যাংক ঋণ দিলে, আর নীতি তা সীমায় রাখে মূলত সুদের হার দিয়ে। তবে ভালো জামানতই যথেষ্ট কি না, তা কম নিশ্চিত। সংকটে সবার জমির দাম একসঙ্গে পড়ে যেতে পারে।",
+       "en": "Modern central banks agree with one part of the story. The Bank of England explained in 2014 that most money is created when commercial banks make loans, and that policy limits it mainly through the interest rate. Whether good security is enough is less certain, because in a crisis the price of land can fall for everyone at once."
+      }
+     ],
+     "src": {
+      "t": "McLeay, Radia and Thomas, 'Money creation in the modern economy', Bank of England",
+      "u": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+     }
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "জামানতের মালিক কে, আদালত তা হাতে তুলে দিতে পারবে কি না, যাচাই করুন।",
+       "en": "Check who owns the security and whether a court can deliver it."
+      },
+      {
+       "bn": "খেলাপি ঋণ আগেভাগে জানান। দেরিতে সেই মূলধন ক্ষয় হয়, যা আমানতকারীকে বাঁচায়।",
+       "en": "Report bad loans early; delay eats the capital that protects depositors."
+      },
+      {
+       "bn": "সরকারকে কেন্দ্রীয় ব্যাংকের ঋণ সীমিত রাখুন এবং প্রকাশ করুন।",
+       "en": "Limit and publish central bank lending to the government."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "মার্চ ২০২৬-এ ব্যাংকঋণের ৩২.২৬ শতাংশ ছিল খেলাপি। ১৪ জুন ২০২৬ পর্যন্ত অর্থবছরে সরকার ব্যাংক থেকে নিট ১,৩১,৭১১ কোটি টাকা ঋণ নিয়েছে, সংশোধিত লক্ষ্য ছিল ১,১৮,০০০ কোটি। এর মধ্যে ৮,৩০৯ কোটি টাকা এসেছে বাংলাদেশ ব্যাংক থেকে, বাকিটা তফসিলি ব্যাংক থেকে। ২০২৬ সালে ব্যাংক রেজল্যুশন আইনও হয়েছে।",
+       "en": "In March 2026, 32.26 per cent of bank loans were in default. By 14 June 2026 the government had borrowed a net Tk 1,31,711 crore from banks in the fiscal year, against a revised target of Tk 1,18,000 crore. Of this, Tk 8,309 crore came from Bangladesh Bank and the rest from scheduled banks. A Bank Resolution Act was passed in 2026."
+      },
+      {
+       "bn": "আমার মতে, প্রথম সংখ্যাটিকে স্টুয়ার্ট জামানতের গল্প হিসেবে পড়তেন। বেশি দাম দেখানো জমি, বা বছরের পর বছর আদালতে আটকে থাকা জমি আসলে ভালো জামানতই ছিল না। ঋণের নতুন লক্ষ্যের চেয়ে বেশি কাজে দেবে দ্রুত অর্থঋণ আদালত ও খুঁজে দেখার মতো একক ভূমি রেকর্ড। পরের সংখ্যাগুলো দেখায় লেখকদের বলা সেই চাপ। কেন্দ্রীয় ব্যাংকের নতুন টাকা কম, কিন্তু ব্যাংক ঋণ দিচ্ছে রাষ্ট্রকে, আর বেসরকারি ঋণ এগোয় ধীরে।",
+       "en": "In my view, Steuart would read the first number as a story about security. Land valued too high, or tied up for years in court, was never good security at all. Faster money loan courts and one searchable land record would help more than new lending targets. The second set of numbers shows the squeeze described by the authors: little new central bank money, but banks lending to the state while private credit crawls."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Monetary Policy Statement, July–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_h1fy27_new.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "McLeay, M., Radia, A. and Thomas, R. (2014), 'Money creation in the modern economy', Bank of England Quarterly Bulletin, 2014 Q1. (bankofengland.co.uk)",
+       "en": "McLeay, M., Radia, A. and Thomas, R. (2014), 'Money creation in the modern economy', Bank of England Quarterly Bulletin, 2014 Q1. (bankofengland.co.uk)"
+      },
+      {
+       "bn": "Eltis, W., 'Steuart, Sir James', The New Palgrave Dictionary of Economics (abstract only read). (link.springer.com)",
+       "en": "Eltis, W., 'Steuart, Sir James', The New Palgrave Dictionary of Economics (abstract only read). (link.springer.com)"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "জামানত",
+      "en": "collateral"
+     },
+     "meaning": {
+      "bn": "ঋণ শোধ না হলে ঋণদাতা যে সম্পত্তি দাবি করতে পারেন।",
+      "en": "Property a lender may claim if the loan is not repaid."
+     }
+    },
+    {
+     "term": {
+      "bn": "ব্যাংক মূলধন",
+      "en": "bank capital"
+     },
+     "meaning": {
+      "bn": "মালিকদের টাকা, লোকসান আগে যার ওপর পড়ে।",
+      "en": "The owners' money, which absorbs losses first."
+     }
+    },
+    {
+     "term": {
+      "bn": "নগদপ্রীতি",
+      "en": "liquidity preference"
+     },
+     "meaning": {
+      "bn": "অন্য সম্পদের বদলে নগদ ধরে রাখার ইচ্ছা।",
+      "en": "The wish to hold money instead of other assets."
+     }
+    },
+    {
+     "term": {
+      "bn": "শেষ আশ্রয়ের ঋণদাতা",
+      "en": "lender of last resort"
+     },
+     "meaning": {
+      "bn": "আতঙ্কের সময় সুস্থ ব্যাংককে ঋণ দেওয়া কেন্দ্রীয় ব্যাংক।",
+      "en": "A central bank that lends to sound banks in a panic."
+     }
+    }
+   ],
+   "related": [
+    "x-banking",
+    "x-cb",
+    "x-bdmon",
+    "x-finreg"
+   ],
+   "source": "Backhaus, Jürgen Georg (ed.) (2012) Handbook of the History of Economic Thought: Insights on the Founders of Modern Economics, 1st edition, New York: Springer, Chapters 26, 27 by Hans-Joachim Stadermann and Otto Steiger, pp. 641–665, 667–685. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://doi.org/10.1007/978-1-4419-8336-7"
+  }
+ ]
+}
