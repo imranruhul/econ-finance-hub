@@ -7,9 +7,9 @@
  if(!D)L='en';
  window.HUB_LANG=L;
  var root=document.documentElement;root.setAttribute('data-lang',L);if(L==='bn')root.lang='bn';
- var btn=document.getElementById('langBtn');
- if(btn){btn.textContent=L==='bn'?'English':'বাংলা';btn.setAttribute('lang',L==='bn'?'en':'bn');btn.setAttribute('aria-label',L==='bn'?'Read in English':'বাংলায় পড়ুন');
-  btn.addEventListener('click',function(){try{localStorage.setItem('hubLang',L==='bn'?'en':'bn')}catch(e){}location.reload()})}
+ var sw=document.getElementById('langSw');
+ if(sw)[].forEach.call(sw.querySelectorAll('button'),function(b){var l=b.getAttribute('data-l');b.setAttribute('aria-pressed',l===L?'true':'false');
+  b.addEventListener('click',function(){if(l===L)return;try{localStorage.setItem('hubLang',l)}catch(e){}location.reload()})});
  if(L!=='bn')return;
  var T=D.t||{},H=D.h||{},R=(D.r||[]).map(function(p){return [new RegExp(p[0]),p[1],p[2]]}),HR=(D.hr||[]).map(function(p){return [new RegExp(p[0]),p[1]]});
  var BD='০১২৩৪৫৬৭৮৯';function bd(s){return s.replace(/[0-9]/g,function(d){return BD[d]})}
