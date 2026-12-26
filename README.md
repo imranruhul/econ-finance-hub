@@ -1,4 +1,4 @@
-# Ecofinhub
+# EcoFinHub
 
 **Economics and Finance Knowledge Hub**
 
@@ -60,7 +60,7 @@ To use your own domain later (for example a name you register), add it under **S
 
 ## Install it as an app with the open-book icon
 
-**Desktop (Edge or Chrome):** open the GitHub Pages address, then Edge ⋯ → Apps → *Install this site as an app*, or Chrome ⋮ → *Cast, save and share* → *Install page as app*. The open-book icon and the name "Ecofinhub" come from `manifest.webmanifest`.
+**Desktop (Edge or Chrome):** open the GitHub Pages address, then Edge ⋯ → Apps → *Install this site as an app*, or Chrome ⋮ → *Cast, save and share* → *Install page as app*. The open-book icon and the name "EcoFinHub" come from `manifest.webmanifest`.
 
 **iPhone:** open the GitHub Pages address in Safari → Share → *Add to Home Screen*. The open-book icon is used automatically.
 
