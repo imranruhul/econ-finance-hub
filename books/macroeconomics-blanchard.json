@@ -1,0 +1,3506 @@
+{
+ "slug": "macroeconomics-blanchard",
+ "type": "topic",
+ "status": "complete",
+ "title": {
+  "bn": "সামষ্টিক অর্থনীতি",
+  "en": "Macroeconomics"
+ },
+ "authors": "Olivier Blanchard",
+ "year": 2021,
+ "edition": "8th edition, Global Edition",
+ "publisher": "Pearson Education Limited, Harlow",
+ "isbn": "978-1-292-35147-6",
+ "doi": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748",
+ "disclaimer": {
+  "bn": "এটি একটি স্বতন্ত্র অধ্যয়ন নোট। এটি মূল বইয়ের বিকল্প নয়।",
+  "en": "Independent study note. Not a substitute for the book."
+ },
+ "overview": [
+  {
+   "bn": "পুরো একটা অর্থনীতি কীভাবে চলে, অলিভিয়ে ব্লঁশারের পাঠ্যবইটি তা-ই বোঝায়: কেন মন্দা আসে, কেন দাম বাড়ে, দেশ ধনী হয় কীসে, আর সরকার কী করতে পারে। শুরু থেকে শেষ পর্যন্ত কাজ চলে একটিই মডেল দিয়ে। প্রথমে এক-দুই বছরের খরচ, তারপর মজুরি ও দাম, তারপর কয়েক দশকের প্রবৃদ্ধি। এরপর আসে প্রত্যাশা ও বহির্বিশ্ব। শেষ ভাগের প্রশ্ন, নীতি কীভাবে চালানো উচিত।",
+   "en": "Olivier Blanchard's textbook explains how whole economies work: why they slump, why prices rise, what makes them rich, and what governments can do. It uses one model from start to finish. The model begins with spending over a year or two, adds wages and prices, then growth over decades. Expectations and the outside world come next, and the last part asks how policy should be run."
+  },
+  {
+   "bn": "অষ্টম সংস্করণে ২৪টি অধ্যায়। লেখা হয়েছে বৈশ্বিক আর্থিক সংকটের পরে, মহামারির আগে। এই নোটে সেগুলো বইয়ের ক্রম মেনে ১৬টি বিষয়ে সাজানো, সহজ ভাষায় ও নতুন উদাহরণে। পরের সময়ের তথ্য নেওয়া হয়েছে অন্য সূত্র থেকে, তা আলাদা করে বলা আছে।",
+   "en": "The eighth edition has 24 chapters and was written after the global financial crisis and before the pandemic. These notes group them into 16 topics in the book's order, in plain words and with new examples. Later evidence is added from other sources and marked as such."
+  }
+ ],
+ "whoShouldRead": {
+  "bn": "সামষ্টিক অর্থনীতির দ্বিতীয় কোর্স নিচ্ছেন এমন স্নাতক শিক্ষার্থী, বিষয়টি ঝালিয়ে নিতে চান এমন স্নাতকোত্তর শিক্ষার্থী, আর বাজেট ও মুদ্রানীতির খবর রাখেন এমন কর্মকর্তা, সাংবাদিক ও ব্যাংকারদের জন্য। মূল বইয়ে সহজ বীজগণিত ও লেখচিত্র আছে। এই নোট পড়তে শতাংশের হিসাব বুঝলেই চলবে। প্রতিটি বিষয় আলাদা করে পড়া যায়, তবে শুরু থেকে ক্রম মেনে পড়লে আগের ধারণা পরের পাতায় কাজে লাগে।",
+  "en": "Undergraduate students taking their second course in macroeconomics, master's students who need a refresher, and officials, journalists and bankers who follow the budget and monetary policy. The book itself uses simple algebra and graphs. These notes need only patience with percentages. Each topic page can be read alone, though the pages build on one another."
+ },
+ "summary": [
+  {
+   "bn": "প্রথম প্রশ্ন, স্বল্প মেয়াদে উৎপাদন কীসে ঠিক হয়? উত্তর হলো খরচ। মানুষ, কোম্পানি, সরকার ও বিদেশিরা যা কিনতে চায়, প্রতিষ্ঠান তা-ই বানায়। একজনের খরচ আরেকজনের আয়, তাই চাহিদার ছোট বদল উৎপাদনে বড় বদল আনে। কেন্দ্রীয় ব্যাংক এটি সামলায় সুদের হার দিয়ে, সরকার সামলায় কর ও নিজের কেনাকাটা দিয়ে। মাঝখানে থাকে ব্যাংক। ব্যাংক দুর্বল হলে ঋণগ্রহীতাকে নীতি হারের চেয়ে অনেক বেশি সুদ দিতে হয়, তখন নীতি হার কমলেও সুফল তার কাছে না-ও পৌঁছাতে পারে।",
+   "en": "The first question is what decides output in the short run. The answer is spending. Firms produce what people, companies, the government and foreigners want to buy. Because one person's spending is another's income, a small change in demand grows into a larger change in output. The central bank steers this through the interest rate, and the government through taxes and its own purchases. Banks stand in between. When they are weak, borrowers pay far more than the official rate, and a cut in that rate may not reach them."
+  },
+  {
+   "bn": "দ্বিতীয় প্রশ্ন, কয়েক বছর পর কী হয়? তখন মজুরি ও দাম সাড়া দেয়। বেকারত্ব স্বাভাবিক হারের নিচে চেপে রাখলে মূল্যস্ফীতি চড়ে, ওপরে থাকলে নামে। তাই উৎপাদন ফিরে যায় এমন এক স্তরে, যা ঠিক করে শ্রমিক, প্রতিষ্ঠান ও শ্রমবাজারের নিয়ম। চাহিদার নীতি পথটা মসৃণ করতে পারে, কিন্তু গন্তব্য বদলাতে পারে না।",
+   "en": "The second question is what happens after a few years. Wages and prices respond. If unemployment is held below its natural rate, inflation climbs. If it stays above, inflation falls. Output therefore returns to a level set by workers, firms and the rules of the labour market. Demand policy can smooth the road but cannot move this destination."
+  },
+  {
+   "bn": "তৃতীয় প্রশ্ন প্রবৃদ্ধি। বেশি সঞ্চয় একটা সীমা পর্যন্ত দেশকে ধনী করে। স্থায়ী প্রবৃদ্ধির জন্য চাই উন্নত প্রযুক্তি। আর তা নির্ভর করে গবেষণা, অন্যের জ্ঞান কাজে লাগানো, দক্ষতা এবং পরিশ্রমের ফল রক্ষা করে এমন প্রতিষ্ঠানের ওপর। প্রবৃদ্ধির নিজের সমস্যাও আছে: কাজ হারানো, মজুরির বৈষম্য, পৃথিবীর উষ্ণতা বাড়া।",
+   "en": "The third question is growth. Saving more makes a country richer up to a point. Lasting growth needs better technology, and that depends on research, copying what others know, skills and institutions that protect effort. Growth also brings its own problems, from lost jobs and unequal pay to a warming planet."
+  },
+  {
+   "bn": "দুটি সংযোজন ছবিটা বদলে দেয়। প্রথমটি প্রত্যাশা। সম্পদের দাম, বাড়ি কেনা, কারখানা গড়া, সবই ভবিষ্যৎ দেখে হয়। তাই একটি নীতি কাজ করে মূলত এরপর কী আসবে বলে মানুষ ভাবে, তার মাধ্যমে। দ্বিতীয়টি উন্মুক্ততা। আমদানির পথে চাহিদার একাংশ বিদেশে চলে যায়, আর সুদের হারের সঙ্গে বিনিময় হার নড়ে। যে দেশ মুদ্রার দর বেঁধে রাখে আবার পুঁজিও অবাধে চলতে দেয়, সে নিজের মুদ্রানীতি ছেড়ে দেয়।",
+   "en": "Two extensions change the picture. The first is expectations. Asset prices, house buying and factory building all look forward, so a policy works largely through what people think will follow. The second is openness. Demand leaks abroad through imports, and the exchange rate moves with interest rates. A country that fixes its currency and lets money flow freely gives up its own monetary policy."
+  },
+  {
+   "bn": "শেষের অধ্যায়গুলো বিচারবুদ্ধি নিয়ে। নীতিনির্ধারকেরা যতটা জানতে চান ততটা জানেন না, তাঁদের সামনে প্রলোভনও থাকে, তাই ভালো প্রতিষ্ঠান দরকার। প্রবৃদ্ধি সুদের হারের চেয়ে বেশি হলে সরকারি ঋণ সামলানো যায়, ঋণদাতার আস্থা গেলে তা বিপজ্জনক। মূল্যস্ফীতি কম ও স্থির রেখেও আর্থিক সংকট ঠেকানো যায়নি। লেখক শেষ করেন বিনয়ের সঙ্গে: ছোট ধাক্কা সাধারণত নিজে থেকেই সারে, বড়গুলো না-ও সারতে পারে, আর পরের ধাক্কাটি সম্ভবত অপ্রত্যাশিত দিক থেকেই আসবে, তাই প্রস্তুত থাকাই ভালো।",
+   "en": "The closing chapters are about judgement. Policymakers know less than they would like and face temptations, so good institutions matter. Public debt is manageable when growth exceeds the interest rate, and dangerous when lenders lose faith. Low and stable inflation was not enough to prevent a financial crisis. The author ends modestly: small shocks tend to heal, large ones may not, and the next one will probably be a surprise, so it pays to be prepared."
+  }
+ ],
+ "summarySource": {
+  "bn": "২৪টি অধ্যায়ের মূল পাঠ (পৃ. ২১–৫৩৯) অবলম্বনে লেখা। অধ্যায় শেষের প্রশ্ন ও বইয়ের শেষের পরিশিষ্ট ব্যবহার করা হয়নি। পৃষ্ঠা নম্বর গ্লোবাল এডিশনের, মার্কিন সংস্করণে তা আলাদা হতে পারে। বইটির সর্বস্বত্ব সংরক্ষিত (© Pearson Education Limited ২০২১), তাই বইয়ের নিজস্ব পাঠ, সারণি ও চিত্র এখানে দেওয়া হয়নি।",
+  "en": "Based on the main text of all 24 chapters (pp. 21–539). The end-of-chapter questions and the closing appendices were not used. Page numbers are those of the Global Edition and can differ from the US edition. The book is under full copyright (© Pearson Education Limited 2021), so its own text, tables and figures are not reproduced."
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": {
+    "bn": "বিশ্ব পরিক্রমা",
+    "en": "A Tour of the World"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 21,
+   "page": "measuring-the-economy"
+  },
+  {
+   "n": 2,
+   "title": {
+    "bn": "বই পরিক্রমা",
+    "en": "A Tour of the Book"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 39,
+   "page": "measuring-the-economy"
+  },
+  {
+   "n": 3,
+   "title": {
+    "bn": "পণ্যের বাজার",
+    "en": "The Goods Market"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 65,
+   "page": "goods-market-and-multiplier"
+  },
+  {
+   "n": 4,
+   "title": {
+    "bn": "আর্থিক বাজার ১",
+    "en": "Financial Markets I"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 87,
+   "page": "money-interest-and-is-lm"
+  },
+  {
+   "n": 5,
+   "title": {
+    "bn": "পণ্য ও আর্থিক বাজার: আইএস-এলএম মডেল",
+    "en": "Goods and Financial Markets: The IS-LM Model"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 107,
+   "page": "money-interest-and-is-lm"
+  },
+  {
+   "n": 6,
+   "title": {
+    "bn": "আর্থিক বাজার ২: সম্প্রসারিত আইএস-এলএম মডেল",
+    "en": "Financial Markets II: The Extended IS-LM Model"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 127,
+   "page": "financial-system-and-crisis"
+  },
+  {
+   "n": 7,
+   "title": {
+    "bn": "শ্রমবাজার",
+    "en": "The Labor Market"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 153,
+   "page": "labour-market-and-natural-unemployment"
+  },
+  {
+   "n": 8,
+   "title": {
+    "bn": "ফিলিপস রেখা, স্বাভাবিক বেকারত্ব ও মূল্যস্ফীতি",
+    "en": "The Phillips Curve, the Natural Rate of Unemployment, and Inflation"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 173,
+   "page": "phillips-curve-and-medium-run"
+  },
+  {
+   "n": 9,
+   "title": {
+    "bn": "স্বল্প থেকে মধ্য মেয়াদ: আইএস-এলএম-পিসি মডেল",
+    "en": "From the Short to the Medium Run: The IS-LM-PC Model"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 195,
+   "page": "phillips-curve-and-medium-run"
+  },
+  {
+   "n": 10,
+   "title": {
+    "bn": "প্রবৃদ্ধির তথ্য",
+    "en": "The Facts of Growth"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 219,
+   "page": "growth-facts-and-saving"
+  },
+  {
+   "n": 11,
+   "title": {
+    "bn": "সঞ্চয়, পুঁজি গঠন ও উৎপাদন",
+    "en": "Saving, Capital Accumulation, and Output"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 237,
+   "page": "growth-facts-and-saving"
+  },
+  {
+   "n": 12,
+   "title": {
+    "bn": "প্রযুক্তির অগ্রগতি ও প্রবৃদ্ধি",
+    "en": "Technological Progress and Growth"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 261,
+   "page": "technology-institutions-and-challenges"
+  },
+  {
+   "n": 13,
+   "title": {
+    "bn": "প্রবৃদ্ধির চ্যালেঞ্জ",
+    "en": "The Challenges of Growth"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 283,
+   "page": "technology-institutions-and-challenges"
+  },
+  {
+   "n": 14,
+   "title": {
+    "bn": "আর্থিক বাজার ও প্রত্যাশা",
+    "en": "Financial Markets and Expectations"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 305,
+   "page": "bond-and-stock-prices"
+  },
+  {
+   "n": 15,
+   "title": {
+    "bn": "প্রত্যাশা, ভোগ ও বিনিয়োগ",
+    "en": "Expectations, Consumption, and Investment"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 331,
+   "page": "expectations-spending-and-policy"
+  },
+  {
+   "n": 16,
+   "title": {
+    "bn": "প্রত্যাশা, উৎপাদন ও নীতি",
+    "en": "Expectations, Output, and Policy"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 353,
+   "page": "expectations-spending-and-policy"
+  },
+  {
+   "n": 17,
+   "title": {
+    "bn": "পণ্য ও আর্থিক বাজারের উন্মুক্ততা",
+    "en": "Openness in Goods and Financial Markets"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 373,
+   "page": "open-economy-goods-markets"
+  },
+  {
+   "n": 18,
+   "title": {
+    "bn": "উন্মুক্ত অর্থনীতিতে পণ্যের বাজার",
+    "en": "The Goods Market in an Open Economy"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 393,
+   "page": "open-economy-goods-markets"
+  },
+  {
+   "n": 19,
+   "title": {
+    "bn": "উৎপাদন, সুদের হার ও বিনিময় হার",
+    "en": "Output, the Interest Rate, and the Exchange Rate"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 415,
+   "page": "exchange-rates-and-regimes"
+  },
+  {
+   "n": 20,
+   "title": {
+    "bn": "বিনিময় হার ব্যবস্থা",
+    "en": "Exchange Rate Regimes"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 437,
+   "page": "exchange-rates-and-regimes"
+  },
+  {
+   "n": 21,
+   "title": {
+    "bn": "নীতিনির্ধারকদের কি বেঁধে রাখা উচিত?",
+    "en": "Should Policymakers Be Restrained?"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 461,
+   "page": "restraints-on-policymakers"
+  },
+  {
+   "n": 22,
+   "title": {
+    "bn": "রাজস্ব নীতি: সারসংক্ষেপ",
+    "en": "Fiscal Policy: A Summing Up"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 479,
+   "page": "fiscal-policy-and-debt"
+  },
+  {
+   "n": 23,
+   "title": {
+    "bn": "মুদ্রানীতি: সারসংক্ষেপ",
+    "en": "Monetary Policy: A Summing Up"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 503,
+   "page": "monetary-policy-and-inflation-targets"
+  },
+  {
+   "n": 24,
+   "title": {
+    "bn": "উপসংহার: সামষ্টিক অর্থনীতির গল্প",
+    "en": "Epilogue: The Story of Macroeconomics"
+   },
+   "authors": "Olivier Blanchard",
+   "startPage": 525,
+   "page": "story-of-macroeconomics"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "measuring-the-economy",
+   "type": "topic",
+   "title": {
+    "bn": "অর্থনীতি মাপা",
+    "en": "Measuring the economy"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "21–64",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "সামষ্টিক অর্থনীতি (macroeconomics) শুরু হয় তিনটি সংখ্যা দিয়ে: দেশ কত উৎপাদন করে, কত মানুষ কাজ খুঁজেও পায় না, আর দাম কত দ্রুত বাড়ে। বইটি আগে এই তিন সংখ্যা দিয়েই পৃথিবীকে পড়ে। ২০০৯ সালে উন্নত অর্থনীতিগুলোর উৎপাদন কমেছিল ৩.৪% (পৃ. ২৪)। ২০১৮ সালে যুক্তরাষ্ট্রে বেকারত্ব ছিল ৩.৭%, ইউরো অঞ্চলে ৮.৩% (পৃ. ২৬–৩০)। চীন কয়েক দশক ধরে বছরে প্রায় ১০% হারে বেড়ে তখন ধীর হচ্ছিল (পৃ. ৩২–৩৪)।",
+       "en": "Macroeconomics starts with three numbers: how much a country produces, how many people who want work cannot find it, and how fast prices rise. The book first uses them to read the world. In 2009 output in the advanced economies fell by 3.4% (p. 24). In 2018 the United States had 3.7% unemployment while the euro area had 8.3% (pp. 26–30). China had grown by close to 10% a year for decades and was slowing (pp. 32–34)."
+      },
+      {
+       "bn": "প্রতিটি সংখ্যা আলাদা প্রশ্নের উত্তর দেয়, কোনোটিই নিখুঁত নয়। সংখ্যাগুলো কীভাবে তৈরি হয় তা জানা থাকলে খবর ভুল বোঝার ঝুঁকি কমে।",
+       "en": "Each number answers a different question, and none is perfect. Learning how they are built is the best protection against misreading the news."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "মোট দেশজ উৎপাদন (GDP) তিন পথে হিসাব করা যায়। সব চূড়ান্ত পণ্য ও সেবা যোগ করুন। অথবা প্রতিটি প্রতিষ্ঠান কেনা উপকরণে যতটুকু মূল্য যোগ করেছে, তা যোগ করুন। অথবা উৎপাদন থেকে পাওয়া সব আয় যোগ করুন। তিনটি যোগফল মিলতেই হবে, কারণ যা বিক্রি হয় তা শেষে কারও না কারও আয় (পৃ. ৪১–৪২)।",
+       "en": "Gross domestic product, or GDP, can be reached by three roads. Add up all final goods and services. Or add up the value each firm adds to what it buys. Or add up all incomes earned in production. The three totals must agree, because whatever is sold ends up as someone's income (pp. 41–42)."
+      },
+      {
+       "bn": "চলতি মূল্যের জিডিপি (nominal GDP) আজকের দামে মাপা, তাই দাম বাড়লে সেটিও বাড়ে। স্থির মূল্যের জিডিপি (real GDP) দাম ধরে রেখে দেখায়, সত্যিই বেশি জিনিস তৈরি হচ্ছে কি না। ফোনের মতো পণ্য প্রতি বছর উন্নত হয়। তখন পরিসংখ্যানবিদেরা আন্দাজ করেন, দামের কতটুকু ভালো মানের জন্য (পৃ. ৪৫)।",
+       "en": "Nominal GDP uses today's prices, so it rises when prices rise. Real GDP holds prices fixed and shows whether more is actually being made. When a product improves, as phones do every year, statisticians estimate how much of the price reflects better quality (p. 45)."
+      },
+      {
+       "bn": "বেকারত্বের হারে (unemployment rate) ধরা হয় কেবল তাদের, যারা কাজ খুঁজছে। যারা হাল ছেড়ে দিয়েছে তারা শ্রমশক্তির বাইরে চলে যায়, তাই খারাপ কারণেও হারটি কমতে পারে। এ জন্য পাশে রাখতে হয় শ্রমশক্তিতে অংশগ্রহণের হার (পৃ. ৪৬)।",
+       "en": "The unemployment rate counts only people who are looking for a job. Those who have given up leave the labour force, so the rate can fall for a bad reason. The participation rate has to be read beside it (p. 46)."
+      },
+      {
+       "bn": "মূল্যস্ফীতির (inflation) দুটি প্রচলিত মাপ আছে। জিডিপি ডিফ্লেটর ধরে দেশে তৈরি জিনিস। ভোক্তা মূল্যসূচক (consumer price index) ধরে পরিবার যা কেনে, আমদানি পণ্যসহ। দুটি সাধারণত একসঙ্গে চলে, তবে আমদানি করা তেলের দাম লাফ দিলে ভোক্তা সূচক বেশি বাড়ে (পৃ. ৪৮–৫০)।",
+       "en": "Inflation has two common measures. The GDP deflator covers what the country produces. The consumer price index covers what households buy, including imports. They usually move together, but a jump in the price of imported oil pushes the consumer index up more (pp. 48–50)."
+      },
+      {
+       "bn": "সংখ্যাগুলোকে জোড়া দেয় দুটি নিয়মিত সম্পর্ক। উৎপাদন অস্বাভাবিক দ্রুত বাড়লে বেকারত্ব কমে, এটি ওকানের সূত্র (Okun's law)। বেকারত্ব কম থাকলে মূল্যস্ফীতি বাড়তে চায়, এটি ফিলিপস রেখা (Phillips curve) (পৃ. ৫১–৫২)।",
+       "en": "Two regularities tie the numbers together. When output grows unusually fast, unemployment tends to fall; this is Okun's law. When unemployment is low, inflation tends to rise; this is the Phillips curve (pp. 51–52)."
+      },
+      {
+       "bn": "বইয়ের বাকি অংশ সাজানো তিনটি সময়ের মাপে। কয়েক বছরের হিসাবে উৎপাদন নড়ে চাহিদায়। এক দশকের মতো সময়ে আসল হয়ে ওঠে জোগান: দক্ষতা, যন্ত্র ও প্রযুক্তি। আর অর্ধশতকের হিসাবে প্রশ্নগুলো শিক্ষা, সঞ্চয় ও সরকার পরিচালনার মান নিয়ে (পৃ. ৫৩–৫৪)।",
+       "en": "Three time horizons organise the rest of the book. Over a few years demand moves output. Over a decade or so supply matters: skills, machines and technology. Over half a century the questions are education, saving and the quality of government (pp. 53–54)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি ছোট দ্বীপে শুধু চাল আর চুল কাটার সেবা উৎপাদন হয়। গত বছর হয়েছিল ১০০ বস্তা চাল, দর ২,০০০ টাকা, আর ১,০০০ বার চুল কাটা, দর ১০০ টাকা। চলতি মূল্যের জিডিপি ৩০০,০০০ টাকা। এ বছর ১০৪ বস্তা চাল ২,২০০ টাকা দরে, আর ১,০০০ বার চুল কাটা ১২০ টাকা দরে। চলতি মূল্যের জিডিপি ৩৪৮,৮০০ টাকা, অর্থাৎ প্রায় ১৬% বেশি।",
+       "en": "These figures are invented. A small island makes only rice and haircuts. Last year it produced 100 sacks of rice at Tk 2,000 and 1,000 haircuts at Tk 100. Nominal GDP was Tk 300,000. This year it makes 104 sacks at Tk 2,200 and 1,000 haircuts at Tk 120, so nominal GDP is Tk 348,800, a rise of about 16%."
+      },
+      {
+       "bn": "এবার এ বছরের উৎপাদন গত বছরের দামে মাপুন: ৩০৮,০০০ টাকা। প্রকৃত প্রবৃদ্ধি ৩%-এরও কম। বাকি প্রায় সবটাই মূল্যস্ফীতি, ১৩%-এর সামান্য বেশি। যে পত্রিকা কেবল প্রথম সংখ্যাটি ছাপে, সে দ্বীপবাসীকে বোঝায় তারা আসলের চেয়ে অনেক ভালো আছে।",
+       "en": "Now value this year's output at last year's prices: Tk 308,000. Real growth is under 3%. Almost all the rest is inflation, a little over 13%. A newspaper that reports only the first figure tells islanders they are far better off than they are."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "জিডিপি কি মানুষের ভালো থাকা মাপে? আইএমএফের একটি পরিচিতি নিবন্ধে টিম ক্যালেনের উত্তর, না। ঘরের বিনা মজুরির কাজ ও কালোবাজার এতে বাদ পড়ে, যন্ত্রপাতির ক্ষয় ও প্রকৃতির ক্ষতিও ধরা হয় না। তবু অর্থনীতি বাড়ছে কি না বোঝার এটাই সবচেয়ে ভালো একক মাপ।",
+       "en": "Does GDP measure welfare? An IMF primer by Tim Callen says no. It leaves out unpaid work at home and the black market, and it ignores the wear on machines and damage to nature. It remains the best single gauge of whether an economy is expanding."
+      },
+      {
+       "bn": "কত মূল্যস্ফীতি সবচেয়ে ভালো, তা নিয়েও মতভেদ আছে। বইয়ের হিসাবে অর্থনীতিবিদদের মত ১ থেকে ৪%-এর মধ্যে (পৃ. ৫১)।",
+       "en": "What inflation rate is best is also disputed. The book reports a range of opinion from 1 to 4% among economists (p. 51)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "কোনো সিদ্ধান্তে যাওয়ার আগে জিজ্ঞেস করুন, প্রবৃদ্ধির হিসাবটি প্রকৃত না চলতি মূল্যের।",
+       "en": "Ask whether a growth figure is real or nominal before drawing any conclusion."
+      },
+      {
+       "bn": "বেকারত্বের হার পড়ুন অংশগ্রহণের হার ও কাজের মানের সঙ্গে মিলিয়ে।",
+       "en": "Read unemployment together with participation and the quality of jobs."
+      },
+      {
+       "bn": "প্রথম হিসাবকে সাময়িক ধরুন, কারণ জাতীয় হিসাব পরে সংশোধিত হয়।",
+       "en": "Treat first estimates as provisional, since national accounts are revised."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: তিনটি সতর্কতাই বাংলাদেশে একসঙ্গে দেখা যায়। ২০২৫–২৬ সালের প্রবৃদ্ধি প্রথমে ধরা হয় ৪.১৪%, পরে ৩.৬৮%। ২০২৪ সালের শ্রমশক্তি জরিপে বেকারত্ব ৩.৬৬%, অথচ কর্মরতদের প্রায় ৮৪% অনানুষ্ঠানিক কাজে। এখানে কম হার মানে ভালো কাজের প্রাচুর্য নয়, বরং বসে থাকার সামর্থ্য বেশির ভাগ মানুষের নেই।",
+       "en": "Our own comment: Bangladesh shows all three cautions at once. Growth for 2025–26 was first put at 4.14% and later at 3.68%. The 2024 labour force survey found unemployment of 3.66%, yet about 84% of those employed were in informal work. A low rate here says more about people being unable to afford idleness than about plentiful good jobs."
+      }
+     ],
+     "src": {
+      "t": "UNB, GDP growth accelerates to 3.68% in FY26 (BBS data), 7 October 2026",
+      "u": "https://unb.com.bd/category/Business/gdp-growth-accelerates-to-368-in-fy26/197275"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Callen, Tim, Gross Domestic Product: An Economy's All, Back to Basics, Finance & Development, International Monetary Fund.",
+       "en": "Callen, Tim, Gross Domestic Product: An Economy's All, Back to Basics, Finance & Development, International Monetary Fund."
+      },
+      {
+       "bn": "The Financial Express, report on the Labour Force Survey 2024 of the Bangladesh Bureau of Statistics, 12 September 2025.",
+       "en": "The Financial Express, report on the Labour Force Survey 2024 of the Bangladesh Bureau of Statistics, 12 September 2025."
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha, report on provisional national accounts for 2025–26, 10 June 2026.",
+       "en": "Bangladesh Sangbad Sangstha, report on provisional national accounts for 2025–26, 10 June 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রকৃত জিডিপি",
+      "en": "Real GDP"
+     },
+     "meaning": {
+      "bn": "স্থির দামে মাপা উৎপাদন",
+      "en": "output valued at fixed prices"
+     }
+    },
+    {
+     "term": {
+      "bn": "মূল্য সংযোজন",
+      "en": "Value added"
+     },
+     "meaning": {
+      "bn": "বিক্রি থেকে অন্য প্রতিষ্ঠানের কাছ থেকে কেনা উপকরণের দাম বাদ",
+      "en": "a firm's sales minus what it buys from other firms"
+     }
+    },
+    {
+     "term": {
+      "bn": "অংশগ্রহণের হার",
+      "en": "Participation rate"
+     },
+     "meaning": {
+      "bn": "প্রাপ্তবয়স্কদের যে অংশ কাজ করছে বা খুঁজছে",
+      "en": "share of adults working or looking for work"
+     }
+    },
+    {
+     "term": {
+      "bn": "জিডিপি ডিফ্লেটর",
+      "en": "GDP deflator"
+     },
+     "meaning": {
+      "bn": "চলতি মূল্যের জিডিপিকে প্রকৃত জিডিপি দিয়ে ভাগ",
+      "en": "nominal GDP divided by real GDP"
+     }
+    }
+   ],
+   "related": [
+    "t-gdp",
+    "t-cpi",
+    "x-unemp",
+    "x-curacc"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 1, 2, pp. 21–64. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "goods-market-and-multiplier",
+   "type": "topic",
+   "title": {
+    "bn": "পণ্যের বাজার ও গুণক",
+    "en": "The goods market and the multiplier"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "65–83",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "এক-দুই বছরের হিসাবে একটি দেশ কত উৎপাদন করবে, তা মূলত ঠিক হয় মানুষ কত কিনতে চায় তা দিয়ে। দোকানে বিক্রি বাড়লে কারখানা বেশি বানায়। উৎপাদন থেকে আসে মজুরি, মজুরি খরচ হয়, আর তাতে চাহিদা আবার বাড়ে। স্বল্পমেয়াদি সামষ্টিক অর্থনীতির মূলে আছে এই চক্র।",
+       "en": "Over a year or two, how much a country produces depends mainly on how much people want to buy. If shops sell more, factories make more. Production then pays wages, wages are spent, and demand rises again. This circle is the heart of short-run macroeconomics."
+      },
+      {
+       "bn": "খরচের কয়েকটি বড় ভাগ আছে। ২০১৮ সালে যুক্তরাষ্ট্রে জিডিপির ৬৮% ছিল পরিবারের ভোগ, ১৭.৫% বিনিয়োগ, ১৭.২% সরকারি ক্রয়, আর আমদানি ছিল রপ্তানির চেয়ে বেশি (পৃ. ৬৬–৬৭)। এখানে বিনিয়োগ (investment) মানে নতুন যন্ত্র, ভবন ও বাড়ি, শেয়ার কেনা নয়।",
+       "en": "Spending has a few large parts. In the United States in 2018 household consumption was 68% of GDP, investment 17.5% and government purchases 17.2%, while imports exceeded exports (pp. 66–67). Investment here means new machines, buildings and homes, not buying shares."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "কর দেওয়ার পর হাতে আসা প্রতিটি বাড়তি টাকার একটি অংশ পরিবার খরচ করে। এই অংশটির নাম প্রান্তিক ভোগ প্রবণতা (marginal propensity to consume)। কর বাড়লে হাতের আয় কমে, খরচও কমে। এই প্রথম মডেলে বিনিয়োগ ও সরকারি ক্রয়কে নির্দিষ্ট ধরে নেওয়া হয় (পৃ. ৬৮–৭০)।",
+       "en": "Households spend a part of each extra unit of income after tax. That part is the marginal propensity to consume. Taxes lower spending by lowering income after tax. Investment and government purchases are taken as given in this first model (pp. 68–70)."
+      },
+      {
+       "bn": "ভারসাম্যে (equilibrium) উৎপাদন আর চাহিদা সমান। এই শর্ত সমাধান করলে দেখা যায়, উৎপাদন হলো স্বয়ম্ভূত খরচ গুণ একটি গুণক (multiplier)। এক থেকে প্রান্তিক ভোগ প্রবণতা বাদ দিয়ে তা দিয়ে এককে ভাগ করলে গুণক পাওয়া যায়। প্রবণতা ০.৬ হলে গুণক ২.৫ (পৃ. ৭১–৭২)। অর্থাৎ খরচ ১ বিলিয়ন বাড়লে সব ধাপ শেষে উৎপাদন বাড়ে ২.৫ বিলিয়ন।",
+       "en": "In equilibrium production equals demand. Solve that condition and output equals autonomous spending times a multiplier. The multiplier is one divided by one minus the marginal propensity to consume. With a propensity of 0.6 it is 2.5 (pp. 71–72). A rise in spending of 1 billion therefore raises output by 2.5 billion once every round is complete."
+      },
+      {
+       "bn": "ধাপগুলো শেষ হতে সময় লাগে। বাড়তি বিক্রি টিকবে কি না তা দেখে তবেই প্রতিষ্ঠান উৎপাদন বাড়ায়। তাই উৎপাদন মানিয়ে নেয় কয়েক প্রান্তিকে, কয়েক দিনে নয় (পৃ. ৭৪–৭৫)।",
+       "en": "The rounds take time. Firms wait to see whether higher sales last before they produce more, so output adjusts over quarters, not days (pp. 74–75)."
+      },
+      {
+       "bn": "একই ভারসাম্য আরেকভাবে পড়া যায়: বিনিয়োগ সমান ব্যক্তিগত সঞ্চয় যোগ সরকারি সঞ্চয় (পৃ. ৭৯)। এখান থেকে আসে এক চমক। সবাই একসঙ্গে বেশি জমাতে গেলে চাহিদা কমে, আয় কমে, শেষে মোট সঞ্চয় একটুও না-ও বাড়তে পারে। বইয়ে এর নাম সঞ্চয়ের কূটাভাস (paradox of saving) (পৃ. ৮১)।",
+       "en": "The same equilibrium can be read another way: investment equals private saving plus public saving (p. 79). This leads to a surprise. If everyone tries to save more, demand falls, income falls, and total saving may not rise at all. The book calls it the paradox of saving (p. 81)."
+      },
+      {
+       "bn": "কর কমালেও একই চক্র চলে, তবে শুরুটা হয় দুর্বল। কারণ প্রথম কেনাকাটার আগেই পরিবার তার একাংশ জমিয়ে ফেলে। সরকারি ক্রয় কিন্তু পুরোটাই সরাসরি চাহিদায় যোগ হয়। এ কারণেই খরচ ও কর সমান পরিমাণে বাড়ালে একটির প্রভাব অন্যটিকে পুরোপুরি কাটাকাটি করে না।",
+       "en": "A tax cut works through the same circle but starts weaker, because households save part of it before the first purchase is made. Government purchases enter demand in full. That is why equal changes in spending and taxes do not simply cancel out."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি পৌরসভা ১০ কোটি টাকায় রাস্তা মেরামত করল। শ্রমিক ও সরবরাহকারীরা পাওয়া টাকার ৬০% স্থানীয় পণ্যে খরচ করেন, বাকিটা জমান বা আমদানি পণ্যে দেন। প্রথম ধাপে যোগ হয় ১০। দ্বিতীয় ধাপে ৬, তৃতীয় ধাপে ৩.৬, চতুর্থ ধাপে ২.১৬। যোগফল এগোয় ২৫ কোটির দিকে।",
+       "en": "These figures are invented. A town council repairs roads for Tk 10 crore. Workers and suppliers spend 60% of what they receive on local goods and save or import the rest. The first round adds 10. The second adds 6, the third 3.6, the fourth 2.16. The sum runs towards 25 crore."
+      },
+      {
+       "bn": "এবার ধরুন, কেনা জিনিসের অর্ধেক আসে শহরের বাইরে থেকে। তখন স্থানীয়ভাবে আবার খরচ হয় মাত্র ৩০%, মোট গিয়ে থামে ১৪.৩ কোটির কাছাকাছি। প্রতি ধাপে কতটা বাইরে চলে যায়, গুণকের আকার তার ওপর নির্ভর করে।",
+       "en": "Now suppose half of what they buy comes from outside the town. Only 30% is respent locally and the total stops near 14.3 crore. The size of the multiplier depends on how much leaks away at each step."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বাস্তবে গুণক কত বড়? ভ্যালেরি রেমির ২০১৯ সালের পর্যালোচনায় সরকারি ক্রয়ের বেশির ভাগ হিসাব ০.৬ থেকে ১-এর মধ্যে। কর বদলের প্রভাব আরও বড়, ২ থেকে ৩-এর মধ্যে। তিনি এ-ও বলেন, কিছু পরিস্থিতিতে হিসাব এই সীমার বাইরে যেতে পারে। অলিভিয়ে ব্লঁশার ও ড্যানিয়েল লি ২০১৩ সালে দেখান, সংকটের শুরুর দিকে ইউরোপের কৃচ্ছ্রসাধনের ক্ষতি পূর্বাভাসকারীরা কম করে ধরেছিলেন।",
+       "en": "How big is the real multiplier? Valerie Ramey's 2019 survey puts most estimates for government purchases between 0.6 and 1, with larger effects, between 2 and 3, for tax changes. She adds that estimates can fall outside these ranges in some conditions. Olivier Blanchard and Daniel Leigh found in 2013 that forecasters had understated the damage done by European austerity early in the crisis."
+      },
+      {
+       "bn": "সরকার কি খরচ বাড়িয়েই যত খুশি উৎপাদন পেতে পারে? বইটি সন্দেহের কারণ দেখায়: খরচ ও কর বদলাতে সময় লাগে, মানুষ ভবিষ্যৎ ভেবে চলে, আমদানি চাহিদা শুষে নেয়, আর ঋণ জমে (পৃ. ৮০–৮২)।",
+       "en": "Can a government simply spend its way to any output it likes? The book lists reasons for doubt: spending and taxes are slow to change, people look ahead, imports absorb demand, and debt builds up (pp. 80–82)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "মন্দায় বাড়তি সরকারি খরচ উৎপাদন যতটা বাড়ায়, তা খরচের সমান না-ও হতে পারে। তাই আগে হিসাব করুন কতটা বাইরে চলে যায়।",
+       "en": "In a slump, extra public spending can raise output by a different amount from its own cost, so estimate the leaks first."
+      },
+      {
+       "bn": "দীর্ঘ মেয়াদে মিতব্যয়িতা প্রবৃদ্ধির জন্য ভালো, কিন্তু মন্দার সময় তা মন্দা আরও গভীর করতে পারে।",
+       "en": "Thrift is good for growth in the long run but can deepen a recession."
+      },
+      {
+       "bn": "প্রণোদনা হিসেবে কাজ শুরুর জন্য তৈরি প্রকল্প ভালো, বছরের পর বছর লাগে এমন বড় পরিকল্পনা নয়।",
+       "en": "Projects that are ready to start work better as stimulus than large plans that take years."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: ২০২৬ সালে বাংলাদেশের সামনে ঠিক এই প্রশ্নটিই ছিল। বাংলাদেশ ব্যাংকের অক্টোবর-ডিসেম্বর ২০২৬ সময়ের মুদ্রানীতি বিবৃতিতে ৬০,০০০ কোটি টাকার প্রণোদনার কথা আছে, যার ২০,০০০ কোটি টাকা বন্ধ কারখানা চালু করতে। মডেলটি বলে, আগে দেখুন প্রতি টাকার কতটা দেশে থাকে। পোশাক কারখানা মজুরি দেয় দেশে, কিন্তু কাপড়, তুলা ও যন্ত্রের বড় অংশ আমদানি করে। তাই মোট অঙ্কের চেয়ে মজুরি বাবদ কত যাচ্ছে, সেটাই বেশি জরুরি।",
+       "en": "Our own comment: in 2026 Bangladesh faced exactly this choice. Bangladesh Bank's statement for October to December 2026 describes a stimulus package of Tk 60,000 crore, of which Tk 20,000 crore is meant to help closed factories reopen. The model suggests asking how much of each taka stays at home. A garment factory pays local wages but imports much of its cloth, cotton and machinery, so the wage bill matters more than the headline sum."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Ramey, Valerie A. (2019) Ten Years after the Financial Crisis: What Have We Learned from the Renaissance in Fiscal Research?, Journal of Economic Perspectives, 33(2), pp. 89–114.",
+       "en": "Ramey, Valerie A. (2019) Ten Years after the Financial Crisis: What Have We Learned from the Renaissance in Fiscal Research?, Journal of Economic Perspectives, 33(2), pp. 89–114."
+      },
+      {
+       "bn": "Blanchard, Olivier and Leigh, Daniel (2013) Growth Forecast Errors and Fiscal Multipliers, NBER Working Paper 18779.",
+       "en": "Blanchard, Olivier and Leigh, Daniel (2013) Growth Forecast Errors and Fiscal Multipliers, NBER Working Paper 18779."
+      },
+      {
+       "bn": "Jahan, Sarwat, Mahmud, Ahmed Saber and Papageorgiou, Chris (2014) What Is Keynesian Economics?, Finance & Development, 51(3), International Monetary Fund.",
+       "en": "Jahan, Sarwat, Mahmud, Ahmed Saber and Papageorgiou, Chris (2014) What Is Keynesian Economics?, Finance & Development, 51(3), International Monetary Fund."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "স্বয়ম্ভূত খরচ",
+      "en": "Autonomous spending"
+     },
+     "meaning": {
+      "bn": "যে খরচ চলতি আয়ের ওপর নির্ভর করে না",
+      "en": "spending that does not depend on current income"
+     }
+    },
+    {
+     "term": {
+      "bn": "গুণক",
+      "en": "Multiplier"
+     },
+     "meaning": {
+      "bn": "বাড়তি খরচের প্রতি এককে উৎপাদন যত বাড়ে",
+      "en": "the rise in output for each unit of extra spending"
+     }
+    },
+    {
+     "term": {
+      "bn": "প্রান্তিক ভোগ প্রবণতা",
+      "en": "Marginal propensity to consume"
+     },
+     "meaning": {
+      "bn": "কর-পরবর্তী বাড়তি আয়ের যে অংশ খরচ হয়",
+      "en": "share of extra income after tax that is spent"
+     }
+    },
+    {
+     "term": {
+      "bn": "ব্যয়যোগ্য আয়",
+      "en": "Disposable income"
+     },
+     "meaning": {
+      "bn": "কর বাদ ও ভাতা যোগ করার পর হাতে থাকা আয়",
+      "en": "income after taxes and transfers"
+     }
+    }
+   ],
+   "related": [
+    "x-keynes",
+    "t-fis",
+    "t-revpolicy"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 3, pp. 65–83. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "money-interest-and-is-lm",
+   "type": "topic",
+   "title": {
+    "bn": "অর্থ, সুদ ও আইএস-এলএম মডেল",
+    "en": "Money, interest and the IS-LM model"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "87–123",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "সুদের হার কে ঠিক করে? স্বল্প মেয়াদে প্রধানত কেন্দ্রীয় ব্যাংক। আইএস-এলএম মডেল (IS-LM model) এই কথাটিকে পণ্যের বাজারের সঙ্গে জোড়ে। সুদের হার ও খরচ মিলে কীভাবে উৎপাদন ঠিক করে, আর সরকার বা কেন্দ্রীয় ব্যাংক নড়লে কী হয়, একটি ছবিতেই তা দেখা যায়।",
+       "en": "Who decides the interest rate? In the short run, mostly the central bank. The IS-LM model joins that fact to the goods market. It shows, in one picture, how the interest rate and spending settle output together, and what happens when the government or the central bank moves."
+      },
+      {
+       "bn": "মানুষ সম্পদ রাখে দুভাবে। অর্থ (money) হাতে রাখলে খরচ করা যায়, কিন্তু সুদ প্রায় মেলে না। বন্ড (bond) সুদ দেয়, কিন্তু তা দিয়ে কেনাকাটা চলে না। কেনাকাটা বেশি হলে মানুষ বেশি অর্থ রাখে, সুদের হার বেশি হলে কম রাখে (পৃ. ৮৮–৯০)।",
+       "en": "People hold wealth as money, which pays little or nothing but can be spent, or as bonds, which pay interest but cannot. They hold more money when they buy more and less when the interest rate is high (pp. 88–90)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতিতে টাকা ঢোকাতে কেন্দ্রীয় ব্যাংক বন্ড কেনে, টাকা তুলে নিতে বন্ড বেচে। এর নাম খোলাবাজার কার্যক্রম (open market operations) (পৃ. ৯৩–৯৪)। বন্ডের দাম আর সুদের হার চলে উল্টো দিকে। এক বছর পর ১০০ ডলার দেবে এমন বন্ডের দাম ৯৯ ডলার হলে সুদ ১.০%, দাম ৯০ ডলার হলে ১১.১% (পৃ. ৯৫)। বন্ড কিনলে দাম বাড়ে, সুদের হার নামে।",
+       "en": "A central bank buys bonds to put money into the economy and sells them to take it out. These are open market operations (pp. 93–94). Bond prices and interest rates move in opposite directions. A bond that promises $100 in a year yields 1.0% if it costs $99 and 11.1% if it costs $90 (p. 95). Buying bonds pushes their price up and the rate down."
+      },
+      {
+       "bn": "বাস্তবে ব্যাংকটি আগে হার ঠিক করে, তারপর সেই হার ধরে রাখতে যত অর্থ লাগে তত জোগায় (পৃ. ১১৩)। লেখচিত্রে এটিই সমতল এলএম রেখা। অন্য রেখাটি আইএস, তা নিচের দিকে নামে: সুদ কমলে বিনিয়োগ বাড়ে, গুণকের পথে উৎপাদনও বাড়ে (পৃ. ১০৮–১১১)। দুই রেখা যেখানে কাটে, উৎপাদন সেখানে স্থির হয়।",
+       "en": "In practice the bank picks the rate it wants and supplies whatever money makes that rate hold (p. 113). On the graph this is the flat LM line. The other line, IS, slopes down: a lower rate encourages investment, which raises output through the multiplier (pp. 108–111). Output settles where the two lines cross."
+      },
+      {
+       "bn": "কর বাড়লে আইএস বাঁ দিকে সরে, উৎপাদন কমে (পৃ. ১১৫)। সুদের হার কমলে এলএম নিচে নামে, উৎপাদন বাড়ে (পৃ. ১১৬)। দুটি একসঙ্গে ব্যবহার করলে তাকে বলে নীতির মিশ্রণ (policy mix)। সরকার ঘাটতি কমাতে পারে, একই সময়ে কেন্দ্রীয় ব্যাংক সুদ কমাতে পারে। তাতে চাহিদা টিকে থাকে, বিনিয়োগও বাড়ে (পৃ. ১১৬–১২০)।",
+       "en": "A tax rise moves IS to the left and lowers output (p. 115). A rate cut moves LM down and raises output (p. 116). Using both together is the policy mix. A government can cut its deficit while the central bank lowers rates, so demand holds up and investment gains (pp. 116–120)."
+      },
+      {
+       "bn": "সুদের হার শূন্যের খুব নিচে নামতে পারে না, কারণ মানুষ তখন নগদ টাকাই ধরে রাখে। ওই তলায় পৌঁছালে বাড়তি টাকা পড়েই থাকে, সাধারণ মুদ্রানীতি আর কাজ করে না। এর নাম তারল্য ফাঁদ (liquidity trap) (পৃ. ১০১–১০৩)।",
+       "en": "The rate cannot fall much below zero, because people would rather keep cash. At that floor, extra money is simply held and ordinary monetary policy stops working. This is the liquidity trap (pp. 101–103)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি দেশের উৎপাদন ১,০০০। সুদের হার এক শতাংশ বিন্দু বাড়লে বিনিয়োগ কমে ৫, আর গুণক ২। সরকারকে ঘাটতি কমাতে হবে ১০, কেবল এটুকু করলে উৎপাদন কমবে ২০।",
+       "en": "These figures are invented. A country's output is 1,000. Investment falls by 5 for each percentage point on the interest rate, and the multiplier is 2. The government must cut its deficit by 10, which alone would lower output by 20."
+      },
+      {
+       "bn": "একই সময়ে কেন্দ্রীয় ব্যাংক হার ২ বিন্দু কমালে বিনিয়োগ বাড়ে ১০, উৎপাদন বাড়ে ২০। উৎপাদন আবার ১,০০০। ঘাটতি কমল, যন্ত্রপাতিও বেশি বসল। হার যদি আগে থেকেই শূন্যে থাকত, এই ভারসাম্য আনা যেত না, আর একই বাজেট ছাঁটাই অর্থনীতিকে আঘাত করত।",
+       "en": "If the central bank cuts the rate by 2 points at the same time, investment rises by 10 and output by 20. Output is back at 1,000. The deficit is smaller and more machines are being built. If the rate were already at zero, this offset would not be available, and the same budget cut would hurt."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ব্যাংক এখানে কোথায়? বইয়ের মডেলে ব্যাংক আমানতের বিপরীতে রিজার্ভ রাখে, আর মোট পরিমাণ নিয়ন্ত্রণ করে কেন্দ্রীয় ব্যাংক (পৃ. ৯৭–৯৯)। ব্যাংক অব ইংল্যান্ডের অর্থনীতিবিদেরা ২০১৪ সালে বলেন, কোনটা আগে ঘটে তা নিয়ে ভুল হয় সহজেই। ব্যাংক ঋণ দেওয়ার মুহূর্তেই একটি আমানত তৈরি হয়, রিজার্ভ আসে পরে। তাঁরাও সুদের হারকেই প্রধান হাতিয়ার মনে করেন, তাই কাজের বেলায় দুই ব্যাখ্যা মিলে যায়।",
+       "en": "How do banks fit in? In the book's model banks hold reserves against deposits and the central bank controls the total (pp. 97–99). Economists at the Bank of England argued in 2014 that the causal order is easily misread. When a bank lends, it creates a deposit at the same moment, and reserves follow. They too see the interest rate as the main lever, so the two accounts meet in practice."
+      },
+      {
+       "bn": "কত দ্রুত কাজ হয়? যুক্তরাষ্ট্রের তথ্যে দেখা যায়, হার এক বিন্দু বাড়লে আট প্রান্তিক পরে উৎপাদন কমে প্রায় ০.৭%, আর প্রায় ছয় প্রান্তিক দাম তেমন নড়ে না (পৃ. ১২১–১২২)।",
+       "en": "How fast does it work? Evidence for the United States suggests that after a one-point rise in the rate, output falls by about 0.7% after eight quarters, while prices barely move for about six quarters (pp. 121–122)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "রাজস্ব নীতি ও মুদ্রানীতি একসঙ্গে বিচার করুন, কারণ একটি অন্যটিকে সাহায্যও করতে পারে, বাতিলও করতে পারে।",
+       "en": "Judge fiscal and monetary policy together, because each can cancel or support the other."
+      },
+      {
+       "bn": "সুদের হার বদলের ফল দামে দেখা দিতে এক বছর বা তার বেশি লাগবে, এটা ধরে রাখুন।",
+       "en": "Expect lags of a year or more before a rate change shows up in prices."
+      },
+      {
+       "bn": "ভালো বছরে সুদের হার শূন্যের খানিকটা ওপরে রাখুন, যাতে খারাপ বছরে কমানোর জায়গা থাকে।",
+       "en": "Keep some room above zero in good years, so that rates can be cut in bad ones."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: জুলাই ২০২৩ থেকে বাংলাদেশ ব্যাংক অর্থের পরিমাণ নয়, সুদের হার ধরে চলে। ৩০ জুলাই ২০২৬ তারা নীতি হার ১০% থেকে কমিয়ে ৯.৫০% করে। ব্যাংকটি নিজেই জানিয়েছে, বাজারের সুদ মোটামুটি দ্রুত সাড়া দিয়েছে, কিন্তু বেসরকারি ঋণ দুর্বল, আগস্ট ২০২৬ পর্যন্ত এক বছরে বেড়েছে মাত্র ৪.৭৫%। কারণটা আছে আইএস রেখার দিকে। প্রতিষ্ঠান বিনিয়োগ করতে না চাইলে, বা ব্যাংক ঋণ দিতে না পারলে, কম সুদে উৎপাদন সামান্যই নড়ে।",
+       "en": "Our own comment: Bangladesh Bank has steered an interest rate, not a money target, since July 2023. It cut its policy rate from 10% to 9.50% on 30 July 2026. The bank itself reports that market rates followed fairly quickly while lending to firms stayed weak, up only 4.75% in the year to August 2026. The IS side explains why. If firms do not want to invest, or banks cannot lend, a lower rate moves output very little."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "McLeay, Michael, Radia, Amar and Thomas, Ryland (2014) Money Creation in the Modern Economy, Bank of England Quarterly Bulletin, 2014 Q1.",
+       "en": "McLeay, Michael, Radia, Amar and Thomas, Ryland (2014) Money Creation in the Modern Economy, Bank of England Quarterly Bulletin, 2014 Q1."
+      },
+      {
+       "bn": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026.",
+       "en": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "আইএস রেখা",
+      "en": "IS curve"
+     },
+     "meaning": {
+      "bn": "সুদের হার ও উৎপাদনের যেসব জুটিতে উৎপাদন ও চাহিদা সমান",
+      "en": "combinations of interest rate and output at which production equals demand"
+     }
+    },
+    {
+     "term": {
+      "bn": "এলএম রেখা",
+      "en": "LM curve"
+     },
+     "meaning": {
+      "bn": "প্রতিটি উৎপাদন স্তরে কেন্দ্রীয় ব্যাংকের ঠিক করা সুদের হার",
+      "en": "the interest rate set by the central bank, at every level of output"
+     }
+    },
+    {
+     "term": {
+      "bn": "নীতির মিশ্রণ",
+      "en": "Policy mix"
+     },
+     "meaning": {
+      "bn": "রাজস্ব ও মুদ্রানীতির একসঙ্গে ব্যবহার",
+      "en": "fiscal and monetary policy used together"
+     }
+    },
+    {
+     "term": {
+      "bn": "তারল্য ফাঁদ",
+      "en": "Liquidity trap"
+     },
+     "meaning": {
+      "bn": "শূন্য সুদের অবস্থা, যেখানে বাড়তি অর্থে কোনো কাজ হয় না",
+      "en": "a zero interest rate at which extra money has no effect"
+     }
+    }
+   ],
+   "related": [
+    "x-irates",
+    "x-monetary",
+    "t-islm",
+    "x-cb"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 4, 5, pp. 87–123. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "financial-system-and-crisis",
+   "type": "topic",
+   "title": {
+    "bn": "আর্থিক ব্যবস্থা ও ২০০৮ সালের সংকট",
+    "en": "The financial system and the 2008 crisis"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "127–147",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "সরল মডেলে সুদের হার একটাই। বাস্তবে ঋণগ্রহীতার অভিজ্ঞতা আলাদা। একটি ছোট প্রতিষ্ঠান কেন্দ্রীয় ব্যাংকের হারের চেয়ে বেশি সুদ দেয়, আর ঋণদাতারা ভয় পেলে ব্যবধানটা হঠাৎ অনেক বেড়ে যায়। ২০০৮ সালের সংকট ছিল তেমনই একটি সময়, আর তার শুরু দোকানে নয়, ব্যাংকে।",
+       "en": "The simple model has one interest rate. Real borrowers face something else. A small firm pays more than the central bank's rate, and the gap can widen violently when lenders are frightened. The 2008 crisis was such a moment, and it began in the banks, not in the shops."
+      },
+      {
+       "bn": "মডেলে তাই দুটি সংশোধন লাগে। খরচের সিদ্ধান্তে আসল হলো প্রকৃত সুদের হার (real interest rate), অর্থাৎ নামিক হার থেকে প্রত্যাশিত মূল্যস্ফীতি বাদ। আর ঋণগ্রহীতার কাছে আসল হলো সেই প্রকৃত হারের সঙ্গে ঝুঁকির বাড়তি সুদ (risk premium) (পৃ. ১২৯–১৩২)।",
+       "en": "Two corrections are needed. What matters for spending is the real rate, the nominal rate less expected inflation. And what matters for borrowers is that real rate plus a risk premium (pp. 129–132)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ঝুঁকির বাড়তি সুদ আসে দুই কারণে: টাকা ফেরত না পাওয়ার আশঙ্কা, আর ঝুঁকির প্রতি ঋণদাতার অনীহা। নিরাপদ হার ৪% আর খেলাপির আশঙ্কা ২% হলে, কেবল গড় হিসাব দেখেন এমন ঋণদাতাও প্রায় ২.১ বিন্দু বেশি চাইবেন (পৃ. ১৩২)।",
+       "en": "The risk premium has two sources: the chance of not being repaid and the lender's dislike of risk. With a safe rate of 4% and a 2% chance of default, a lender who cares only about averages asks for about 2.1 points extra (p. 132)."
+      },
+      {
+       "bn": "ব্যাংক টিকে থাকে পাতলা একটি মূলধনের ওপর। যে ব্যাংকের সম্পদ ১০০ আর মূলধন ২০, তার মূলধন অনুপাত (capital ratio) ২০%, লিভারেজ (leverage) ৫ (পৃ. ১৩৪)। লিভারেজ বেশি হলে সুসময়ে লাভ বাড়ে, দুঃসময়ে পতন কাছে আসে। সম্পদের দাম কমলে ব্যাংক হিসাব ঠিক করতে বিক্রি শুরু করে। সবাই একসঙ্গে বেচলে দাম আরও পড়ে, লোকসান ছড়ায়। তার ওপর আমানতকারীরা টাকা তুলতে ছুটলে ভালো ব্যাংকও পড়ে যেতে পারে (পৃ. ১৩৪–১৩৬)।",
+       "en": "Banks live on thin cushions. A bank with assets of 100 and capital of 20 has a capital ratio of 20% and leverage of 5 (p. 134). More leverage raises profit in good times and brings failure closer in bad ones. When assets lose value, banks sell to repair their books. If all sell together, prices fall further and the losses spread. When depositors also run, even a sound bank can fall (pp. 134–136)."
+      },
+      {
+       "bn": "সম্প্রসারিত মডেলে আইএস রেখা নির্ভর করে নীতি হার যোগ ঝুঁকির বাড়তি সুদের ওপর। আর্থিক ধাক্কায় এই বাড়তি সুদ চড়ে, কেন্দ্রীয় ব্যাংক কিছু না করলেও উৎপাদন নামে (পৃ. ১৩৭–১৩৮)। ব্যাংকটি পাল্টা হার কমাতে পারে, তবে শূন্য পর্যন্তই (পৃ. ১৩৯)।",
+       "en": "In the extended model the IS curve depends on the policy rate plus the premium. A financial shock raises the premium and pushes output down although the central bank has done nothing (pp. 137–138). The central bank can answer by cutting its rate, but only down to the zero floor (p. 139)."
+      },
+      {
+       "bn": "ঘটেছিল ঠিক তা-ই। যুক্তরাষ্ট্রে বাড়ির দাম ২০০০ থেকে ২০০৬ সালের মাঝামাঝি পর্যন্ত দ্বিগুণের বেশি হয়, তারপর পড়ে। ২০০৬ সালে নতুন বন্ধকি ঋণের প্রায় ২০% ছিল দুর্বল ঋণগ্রহীতাকে দেওয়া (subprime) (পৃ. ১৪০–১৪১)। প্রথম লোকসান বড় ছিল না, ৩০০ বিলিয়ন ডলারের কাছাকাছি (পৃ. ১৪১)। কিন্তু লুকানো লিভারেজ, জটিল সিকিউরিটি আর স্বল্পমেয়াদি তহবিল মিলে লেহম্যান ব্রাদার্সের পতনের পর তা আতঙ্ক হয়ে ওঠে (পৃ. ১৪১–১৪৩)। সরকার ব্যাংক উদ্ধারে ৭০০ বিলিয়ন ডলার ও বড় প্রণোদনা দেয়, তবু ২০০৯ সালে উৎপাদন কমে ৩.৫% (পৃ. ১৪৪–১৪৬)।",
+       "en": "That is what happened. American house prices more than doubled between 2000 and mid-2006 and then fell. By 2006 about 20% of new mortgages were subprime (pp. 140–141). The first losses were modest, near $300 billion (p. 141). Hidden leverage, complicated securities and short-term funding turned them into panic when Lehman Brothers failed (pp. 141–143). The government answered with a $700 billion rescue for banks and a large stimulus, and output still fell by 3.5% in 2009 (pp. 144–146)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। ব্যাংক ক-এর সম্পদ ১০০ টাকা, মূলধন ১০ টাকা। ব্যাংক খ-এর সম্পদ একই, মূলধন ৪ টাকা। একটি খারাপ বছরে দুই ব্যাংকেরই ঋণের মূল্য ৫% কমল।",
+       "en": "These figures are invented. Bank A has assets of Tk 100 and capital of Tk 10. Bank B has the same assets and capital of Tk 4. A bad year wipes 5% off the value of loans at both."
+      },
+      {
+       "bn": "ব্যাংক ক আহত, তবু ৫ টাকা মূলধন নিয়ে বেঁচে আছে। ব্যাংক খ-এর দেনা এখন সম্পদের চেয়ে বেশি, সে দেউলিয়া। আগের ১০% মূলধন অনুপাতে ফিরতে ব্যাংক ক-কে সম্পদ ৯৫ থেকে নামিয়ে ৫০ করতে হবে, নয়তো মালিকদের নতুন টাকা আনতে হবে। সে যদি ঋণ ফেরত চায়, ভালো ঋণগ্রহীতা ভোগেন এমন লোকসানের জন্য যা তাঁর দোষে হয়নি।",
+       "en": "Bank A is hurt but alive with capital of 5. Bank B owes more than it owns and is insolvent. To return to its old capital ratio of 10%, Bank A must shrink its assets from 95 to 50 or find new owners' money. If it calls in loans, healthy borrowers suffer for losses they did not cause."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ব্যাংকে হুড়োহুড়ি কি মানুষের ভয়ের দোষ, না ব্যাংকের? ডগলাস ডায়মন্ড ও ফিলিপ ডিবভিগ ১৯৮৩ সালে দেখান, ভালো ব্যাংকেও হুড়োহুড়ি হতে পারে, কারণ প্রত্যেক আমানতকারী অন্যদের ভয় পান। আমানত বিমা সেই ভয় সরায়। একই বছরে বেন বার্নানকি যুক্তি দেন, ব্যাংকের পতনই ১৯২৯ সালের মন্দাকে দীর্ঘ মহামন্দায় পরিণত করেছিল। তিনজনই ২০২২ সালের নোবেল পান।",
+       "en": "Is a run a failure of nerves or of banks? Douglas Diamond and Philip Dybvig showed in 1983 that a sound bank can face a run simply because each depositor fears the others. Deposit insurance removes the fear. Ben Bernanke's work of the same year argued that failing banks turned the slump of 1929 into the long Depression. All three shared the 2022 Nobel prize."
+      },
+      {
+       "bn": "কঠিন প্রশ্নটি খরচের। বিমা ও উদ্ধার বাজার শান্ত করে, কিন্তু বেপরোয়া ঋণও ডেকে আনতে পারে। তাই বেশির ভাগ অর্থনীতিবিদ এর সঙ্গে কড়া মূলধন বিধি চান।",
+       "en": "The harder question is cost. Insurance and rescues calm markets but can invite reckless lending, so most economists pair them with strict capital rules."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "শুধু নীতি হার নয়, ঋণগ্রহীতা আসলে কত সুদ দিচ্ছেন তা দেখুন।",
+       "en": "Watch the rate borrowers actually pay, not only the policy rate."
+      },
+      {
+       "bn": "ভালো বছরে ব্যাংকের মূলধন গড়ুন। সংকটের মধ্যে তা বাড়াতে গেলে ঋণ কমে যায়।",
+       "en": "Build bank capital in good years, because raising it in a crisis shrinks lending."
+      },
+      {
+       "bn": "লোকসান আগেভাগে স্বীকার করুন, কারণ লুকানো লোকসান সব ব্যাংকের ওপর আস্থা নষ্ট করে।",
+       "en": "Recognise losses early, since hidden losses destroy trust in every bank."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: এই অধ্যায় বাংলাদেশের জন্য খুবই প্রাসঙ্গিক। ২০২৬ সালের শেষ প্রান্তিকের বিবৃতিতে বাংলাদেশ ব্যাংক খেলাপি ঋণ দেখিয়েছে মোট ঋণের ৩২.৭৮%, ব্যাংকের মূলধন গুরুতর ক্ষয়ের কথাও লিখেছে। মডেলের ভাষায়, এখানে ঝুঁকির বাড়তি সুদ বেশি আর ঋণ দেওয়ার ক্ষমতা কম। তাই ব্যাংক মেরামত না হলে নীতি হার কমিয়ে ফল হবে দুর্বল। নতুন আমানত আইনে বিমার অঙ্ক ১ লাখ থেকে ২ লাখ টাকা হয়েছে। এতে ছোট সঞ্চয়কারী সুরক্ষা পান, কিন্তু খারাপ ঋণ সারে না।",
+       "en": "Our own comment: this chapter speaks directly to Bangladesh. Bangladesh Bank puts non-performing loans at 32.78% of all loans in its statement for the last quarter of 2026, and it writes of serious erosion of bank capital. In terms of the model the risk premium is high and lending power is low, so a cut in the policy rate has a weak effect until banks are repaired. A new deposit law has raised the insured amount from Tk 1 lakh to Tk 2 lakh, which protects small savers but does not mend the loans."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Royal Swedish Academy of Sciences (2022) Popular information: the Prize in Economic Sciences 2022, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (2022) Popular information: the Prize in Economic Sciences 2022, Nobel Prize Outreach."
+      },
+      {
+       "bn": "The Daily Star, report on the new deposit protection law of Bangladesh.",
+       "en": "The Daily Star, report on the new deposit protection law of Bangladesh."
+      },
+      {
+       "bn": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026.",
+       "en": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রকৃত সুদের হার",
+      "en": "Real interest rate"
+     },
+     "meaning": {
+      "bn": "নামিক সুদ থেকে প্রত্যাশিত মূল্যস্ফীতি বাদ",
+      "en": "nominal rate minus expected inflation"
+     }
+    },
+    {
+     "term": {
+      "bn": "ঝুঁকির বাড়তি সুদ",
+      "en": "Risk premium"
+     },
+     "meaning": {
+      "bn": "ঝুঁকি নেওয়ার জন্য চাওয়া অতিরিক্ত সুদ",
+      "en": "extra interest asked for bearing risk"
+     }
+    },
+    {
+     "term": {
+      "bn": "লিভারেজ",
+      "en": "Leverage"
+     },
+     "meaning": {
+      "bn": "মূলধন দিয়ে সম্পদকে ভাগ",
+      "en": "assets divided by capital"
+     }
+    },
+    {
+     "term": {
+      "bn": "তড়িঘড়ি বিক্রি",
+      "en": "Fire sale"
+     },
+     "meaning": {
+      "bn": "বাধ্য হয়ে কম দামে সম্পদ বিক্রি",
+      "en": "forced selling of assets at low prices"
+     }
+    }
+   ],
+   "related": [
+    "x-crises",
+    "t-finsec",
+    "x-banking",
+    "x-finreg"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 6, pp. 127–147. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "labour-market-and-natural-unemployment",
+   "type": "topic",
+   "title": {
+    "bn": "শ্রমবাজার ও স্বাভাবিক বেকারত্ব",
+    "en": "The labour market and natural unemployment"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "153–172",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতি খুব চাঙা থাকলেও বেকারত্ব কখনো শূন্যে নামে না। কেন নামে না, আর মজুরি ও দাম মানিয়ে নেওয়ার সময় পেলে হারটি কোথায় গিয়ে স্থির হয়, এই অধ্যায়ের প্রশ্ন সেটাই। উত্তর লুকিয়ে আছে একটি টানাটানিতে: এক দিকে শ্রমিক কত মজুরি আদায় করতে পারেন, অন্য দিকে প্রতিষ্ঠান কত দাম নেয়।",
+       "en": "Unemployment never falls to zero, even in a boom. This chapter asks why, and where the rate settles once wages and prices have had time to adjust. The answer comes from a tug of war between the wages workers can obtain and the prices firms charge."
+      },
+      {
+       "bn": "শ্রমবাজার সারাক্ষণ নড়াচড়ার জায়গাও। ২০১৮ সালে যুক্তরাষ্ট্রের শ্রমশক্তিতে ছিলেন ১৬২.০ মিলিয়ন মানুষ, বেকারত্ব ৩.৯% (পৃ. ১৫৪)। প্রতি মাসে প্রায় ৮.৫ মিলিয়ন কর্মী চাকরি ছাড়তেন বা হারাতেন, আর বেকারদের প্রায় ৪৪% বেকারত্ব থেকে বেরিয়ে যেতেন (পৃ. ১৫৫)। কম হারের আড়ালে দ্রুত আসা-যাওয়া থাকতে পারে, আবার বেশি হারের আড়ালে থাকতে পারেন বছরের পর বছর আটকে থাকা মানুষ।",
+       "en": "A labour market is also a place of constant movement. In the United States in 2018 the labour force was 162.0 million people and the unemployment rate was 3.9% (p. 154). Every month about 8.5 million workers left or lost a job, and roughly 44% of the unemployed left unemployment (p. 155). A low rate can hide a fast flow, and a high rate can hide people stuck for years."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "শুরু মজুরি দিয়ে। শ্রমিক দর-কষাকষি করেন, একা বা ইউনিয়নের মাধ্যমে। যাঁকে বদলানো কঠিন, তাঁর জোর বেশি। কর্মী ধরে রাখতে ও উৎসাহ দিতে প্রতিষ্ঠান প্রয়োজনের চেয়ে বেশিও দিতে পারে, একে বলে দক্ষতা মজুরি (efficiency wage)। বিখ্যাত উদাহরণ হেনরি ফোর্ডের দিনে পাঁচ ডলার মজুরি: তাঁর কারখানায় বছরে কর্মী বদলের হার ১৯১৩ সালের ৩৭০% থেকে ১৯১৫ সালে নেমে আসে ১৬%-এ (পৃ. ১৬১)।",
+       "en": "Start with wages. Workers bargain, alone or through unions, and their hand is stronger when they are hard to replace. Firms may also pay more than the minimum needed, to keep and motivate staff. Henry Ford's five-dollar day is the famous case: yearly turnover at his plant fell from 370% in 1913 to 16% in 1915 (p. 161)."
+      },
+      {
+       "bn": "মজুরি তাই নির্ভর করে তিনটি বিষয়ের ওপর: শ্রমিক কত দাম আশা করছেন, বেকারত্বের হার, আর বেকার ভাতা বা চাকরির সুরক্ষার মতো আরও কিছু বিষয়। বেকারত্ব বাড়লে শ্রমিকের জোর কমে, মজুরিও কমে। ভাতা ভালো হলে মজুরি বাড়ে (পৃ. ১৬২)।",
+       "en": "So the wage depends on three things: the prices workers expect, the unemployment rate, and a group of other factors such as unemployment benefits and job protection. Higher unemployment weakens workers and lowers the wage. Better benefits raise it (p. 162)."
+      },
+      {
+       "bn": "এবার দাম। প্রতিষ্ঠান মজুরি খরচের ওপর একটি বাড়তি অংশ যোগ করে দাম ঠিক করে, এর নাম মার্কআপ (markup)। প্রতিযোগিতা দুর্বল হলে মার্কআপ বড় হয় (পৃ. ১৬৪)। মার্কআপ ঠিক হয়ে গেলে প্রতিষ্ঠান শ্রমিকের হাতে কতটা প্রকৃত মজুরি (real wage) ছাড়বে, সেটাও ঠিক হয়ে যায় (পৃ. ১৬৫)।",
+       "en": "Now prices. Firms set the price as the wage cost plus a markup. The markup is larger where competition is weak (p. 164). Once the markup is fixed, the real wage that firms are willing to leave to workers is fixed too (p. 165)."
+      },
+      {
+       "bn": "যে বেকারত্বের হারে এই দুই দাবি মিলে যায়, তার নাম স্বাভাবিক বেকারত্বের হার (natural rate of unemployment)। মূল্য নির্ধারণ যতটুকু প্রকৃত মজুরির সুযোগ রাখে, শ্রমিককে তা মানাতে যতটা বেকারত্ব লাগে, হারটি ঠিক ততটাই (পৃ. ১৬৬)। ভাতা বাড়লে দাবি মেলাতে আরও বেশি বেকারত্ব লাগে। প্রতিযোগিতা আইন ঢিলে করে মার্কআপ বাড়ালেও একই ফল (পৃ. ১৬৬–১৬৭)।",
+       "en": "The natural rate of unemployment is the rate at which these two claims agree. Unemployment is just high enough to make workers accept the real wage that pricing allows (p. 166). Raise benefits, and a higher rate is needed to bring the claims into line. Raise the markup by relaxing competition law, and the same thing happens (pp. 166–167)."
+      },
+      {
+       "bn": "স্বাভাবিক শব্দটি জুতসই নয়, কারণ প্রকৃতির কোনো নিয়মে এটি ঠিক হয় না। ঠিক করে আইন ও প্রতিষ্ঠান। কাঠামোগত হার বললে বরং ভালো হতো (পৃ. ১৬৭)।",
+       "en": "Natural is a poor word, since nothing in nature fixes it. Laws and institutions do. Structural rate would be a better name (p. 167)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি শহরে দর-কষাকষিতে প্রকৃত মজুরি দাঁড়ায় ১.০ থেকে বেকারত্বের হারের দ্বিগুণ বাদ। প্রতিষ্ঠান মার্কআপ রাখে ১০%, তাই তাদের ছেড়ে দেওয়া প্রকৃত মজুরি ১ ভাগ ১.১, অর্থাৎ প্রায় ০.৯১। বেকারত্ব প্রায় ৪.৫% হলে দুটি মেলে।",
+       "en": "These figures are invented. In a town, bargaining gives a real wage equal to 1.0 minus twice the unemployment rate. Firms add a markup of 10%, so the real wage they leave is 1 divided by 1.1, or about 0.91. The two agree when unemployment is about 4.5%."
+      },
+      {
+       "bn": "একটি একীভূতকরণে বিক্রেতা কমে গেল, মার্কআপ বেড়ে হলো ১৫%। এখন প্রকৃত মজুরি নামল প্রায় ০.৮৭-এ, আর শ্রমিক তা মেনে নেওয়ার আগে বেকারত্ব উঠতে হবে প্রায় ৬.৫%-এ। ক্রেতা বেশি দাম দেন, মজুরিতে কম জিনিস মেলে, কম মানুষ কাজ পান। সবই এক প্রতিযোগিতার বদলে।",
+       "en": "A merger leaves fewer sellers and the markup rises to 15%. The real wage on offer drops to about 0.87, and unemployment must rise to about 6.5% before workers settle for it. Shoppers pay more, wages buy less and fewer people work, all from one change in competition."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বেকারত্বের মূলে কি মজুরির দর-কষাকষি, নাকি খোঁজার সময়? দ্বিতীয় মতটির জন্য ২০১০ সালে নোবেল পান পিটার ডায়মন্ড, ডেল মর্টেনসেন ও ক্রিস্টোফার পিসারিদেস। চাকরি খুঁজতে সময় লাগে, কর্মী খুঁজতেও লাগে। তাই শূন্য পদ আর বেকার মানুষ পাশাপাশি থাকে। তাঁদের কাজে আরও দেখা যায়, ভাতা উদার হলে খোঁজা দীর্ঘ হয়, তবে নিজের উপযুক্ত কাজও মেলে।",
+       "en": "Is unemployment mainly about wage bargaining or about search? The 2010 Nobel prize went to Peter Diamond, Dale Mortensen and Christopher Pissarides for the second view. Finding a job and finding a worker both take time, so vacancies and unemployed people exist side by side. Their work also finds that more generous benefits lengthen the search, while helping people find a better match."
+      },
+      {
+       "bn": "নীতির প্রশ্ন তাই সুরক্ষা ভালো না খারাপ, তা নয়। প্রশ্ন হলো, নতুন চাকরিতে যাওয়ার স্রোত না থামিয়ে মানুষকে কীভাবে সুরক্ষা দেওয়া যায়।",
+       "en": "The policy question is therefore not whether protection is good or bad, but how to insure people without freezing the flow into new jobs."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রতিযোগিতা নীতি আসলে শ্রমনীতিও, কারণ মার্কআপ কমলে প্রকৃত মজুরি ও কাজ দুটিই বাড়ে।",
+       "en": "Competition policy is also labour policy, because lower markups mean higher real wages and more jobs."
+      },
+      {
+       "bn": "বাড়তি চাহিদা দিয়ে বেকারত্ব কাঠামোগত স্তরের নিচে বেশি দিন ধরে রাখা যায় না।",
+       "en": "Extra demand cannot hold unemployment below its structural level for long."
+      },
+      {
+       "bn": "শুধু হার নয়, আসা-যাওয়া এবং কত দিন ধরে কেউ বেকার, তা-ও মাপুন।",
+       "en": "Measure flows and duration, not only the rate."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: মডেলটি ধরে নেয়, বেশির ভাগ মানুষ চুক্তিতে চাকরি করেন। বাংলাদেশে ২০২৪ সালের জরিপে ৬৯.০৯ মিলিয়ন কর্মরত মানুষের মধ্যে ৩৫.৭৬ মিলিয়নই নিজের কাজ নিজে করেন। সেখানে চাপটা দেখা দেয় কম আয়ে, প্রকাশ্য বেকারত্বে নয়। দর-কষাকষি বেশি চলে আনুষ্ঠানিক খাতে। পোশাক খাতে নভেম্বর ২০২৬-এ ন্যূনতম মজুরি ১২,৫০০ থেকে বেড়ে ১৭,০০০ টাকা ঠিক হয়েছে। ফোর্ডের কারখানার মতো সেখানেও কর্মী বদলের হার, প্রশিক্ষণ ও উৎপাদনশীলতার দিকে নজর রাখা দরকার।",
+       "en": "Our own comment: the model assumes most people are employees with a contract. In Bangladesh the 2024 survey counted 35.76 million own-account workers among 69.09 million employed. There the adjustment shows up in low earnings rather than in open unemployment. Bargaining matters most in formal sectors. In garments, the minimum wage was agreed at Tk 17,000 in November 2026, up from Tk 12,500, and turnover, training and productivity should be watched there, as in Ford's plant."
+      }
+     ],
+     "src": {
+      "t": "The Financial Express, Labour Force Survey 2024 (BBS data), 12 September 2025",
+      "u": "https://thefinancialexpress.com.bd/home/bd-jobless-rate-hits-3-yr-high-at-366pc-in-2024"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Royal Swedish Academy of Sciences (2010) Popular information: Markets with search costs, the Prize in Economic Sciences 2010, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (2010) Popular information: Markets with search costs, the Prize in Economic Sciences 2010, Nobel Prize Outreach."
+      },
+      {
+       "bn": "The Financial Express, report on the garment wage board decision, November 2026.",
+       "en": "The Financial Express, report on the garment wage board decision, November 2026."
+      },
+      {
+       "bn": "The Financial Express, report on the Labour Force Survey 2024 of the Bangladesh Bureau of Statistics, 12 September 2025.",
+       "en": "The Financial Express, report on the Labour Force Survey 2024 of the Bangladesh Bureau of Statistics, 12 September 2025."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "মার্কআপ",
+      "en": "Markup"
+     },
+     "meaning": {
+      "bn": "খরচের ওপর দামের বাড়তি অংশ",
+      "en": "the amount by which price exceeds cost"
+     }
+    },
+    {
+     "term": {
+      "bn": "দক্ষতা মজুরি",
+      "en": "Efficiency wage"
+     },
+     "meaning": {
+      "bn": "কর্মী ধরে রাখতে ও উৎসাহ দিতে প্রয়োজনের বেশি মজুরি",
+      "en": "pay above the minimum needed, to keep and motivate staff"
+     }
+    },
+    {
+     "term": {
+      "bn": "সংরক্ষণ মজুরি",
+      "en": "Reservation wage"
+     },
+     "meaning": {
+      "bn": "সবচেয়ে কম যে মজুরিতে একজন কাজ নিতে রাজি",
+      "en": "the lowest wage at which a person will take a job"
+     }
+    },
+    {
+     "term": {
+      "bn": "স্বাভাবিক বেকারত্বের হার",
+      "en": "Natural rate of unemployment"
+     },
+     "meaning": {
+      "bn": "যে হারে মজুরি ও দামের সিদ্ধান্ত মিলে যায়",
+      "en": "the rate at which wage and price decisions agree"
+     }
+    }
+   ],
+   "related": [
+    "x-labour",
+    "x-unemp",
+    "x-emp"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 7, pp. 153–172. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "phillips-curve-and-medium-run",
+   "type": "topic",
+   "title": {
+    "bn": "ফিলিপস রেখা ও মধ্য মেয়াদ",
+    "en": "The Phillips curve and the medium run"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "173–213",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "একটু বেশি মূল্যস্ফীতি মেনে নিয়ে কি বেকারত্ব কমানো যায়? কিছু দিনের জন্য যায়, চিরদিনের জন্য যায় না। কেন, এই দুই অধ্যায় তা বোঝায়, তারপর স্বল্প ও মধ্য মেয়াদকে জোড়ে একটি মডেলে।",
+       "en": "Can a country buy lower unemployment by accepting higher inflation? For a while, yes. For good, no. These two chapters explain why, and then join the short run and the medium run into one model."
+      },
+      {
+       "bn": "১৯৫৮ সালে এ ডব্লিউ ফিলিপস ১৮৬১ থেকে ১৯৫৭ সালের ব্রিটিশ তথ্য এঁকে দেখেন, বেকারত্ব কম থাকলে মজুরি দ্রুত বাড়ে (পৃ. ১৭৩)। কিছু দিন সম্পর্কটিকে নীতিনির্ধারকের খাবারের তালিকার মতো মনে হয়েছিল, যেখান থেকে ইচ্ছেমতো বেছে নেওয়া যায়। ১৯৭০-এর দশকে মনে হলো সেটি উধাও।",
+       "en": "In 1958 A. W. Phillips plotted British data from 1861 to 1957 and found that low unemployment went with rising wages (p. 173). For a time the link looked like a menu for policymakers. In the 1970s it seemed to vanish."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আধুনিক রূপে তিনটি অংশ আছে। প্রত্যাশিত মূল্যস্ফীতি (expected inflation) বাড়লে মূল্যস্ফীতি বাড়ে, বেকারত্ব বাড়লে কমে, আর মার্কআপ বা মজুরি নির্ধারণের পরিবেশ বদলালে লাফ দেয় (পৃ. ১৭৫)। আসল চাবি হলো মানুষ কী আশা করে।",
+       "en": "The modern version has three parts. Inflation rises with expected inflation, falls when unemployment is higher, and jumps when markups or wage-setting conditions change (p. 175). What people expect is the key."
+      },
+      {
+       "bn": "মানুষ যদি প্রতি বছর একই অল্প মূল্যস্ফীতি আশা করে, তবে বেকারত্ব ও মূল্যস্ফীতির হার চলে উল্টো দিকে। তারা যদি ভাবে আগামী বছরও গত বছরের মতোই হবে, তবে কম বেকারত্ব মূল্যস্ফীতিকে বছর বছর ওপরে ঠেলে। যুক্তরাষ্ট্র ১৯৬০-এর দশকে চলেছে প্রথম পথে, প্রায় ১৯৭০ থেকে ১৯৯৫ দ্বিতীয় পথে, তারপর আবার ফিরেছে প্রথম পথে (পৃ. ১৭৬–১৮০)।",
+       "en": "If people expect the same modest inflation every year, unemployment and the inflation rate move in opposite directions. If they expect next year to look like last year, then low unemployment makes inflation climb, year after year. The United States behaved in the first way in the 1960s, in the second from about 1970 to 1995, and has since returned to the first (pp. 176–180)."
+      },
+      {
+       "bn": "মিল্টন ফ্রিডম্যান ও এডমন্ড ফেলপস ঘটনার আগেই সতর্ক করেছিলেন (পৃ. ১৮১)। স্থায়ী সম্পর্কটি হলো অপ্রত্যাশিত মূল্যস্ফীতি আর বেকারত্বের ব্যবধানের মধ্যে। বেকারত্ব স্বাভাবিক হারের নিচে থাকলে তবেই মূল্যস্ফীতি প্রত্যাশা ছাড়ায় (পৃ. ১৮২)।",
+       "en": "Milton Friedman and Edmund Phelps had warned of this before it happened (p. 181). The lasting relation is between the inflation surprise and the unemployment gap: inflation exceeds expectations only while unemployment is below its natural rate (p. 182)."
+      },
+      {
+       "bn": "এটিকে আইএস ও এলএম রেখার পাশে বসালে পুরো গল্পটি দেখা যায়। ধরুন উৎপাদন সম্ভাব্য স্তরের (potential output) ওপরে। মূল্যস্ফীতি লক্ষ্য ছাড়ায়। কেন্দ্রীয় ব্যাংক প্রকৃত সুদ বাড়ায়, খরচ কমে, উৎপাদন সম্ভাব্য স্তরে ফেরে (পৃ. ১৯৯–২০১)। যে প্রকৃত সুদে উৎপাদন সেখানে টিকে থাকে, তার নাম নিরপেক্ষ বা স্বাভাবিক হার (neutral rate)। মধ্য মেয়াদে অর্থের প্রভাব পড়ে শুধু দামে (পৃ. ২০১)।",
+       "en": "Put this beside the IS and LM curves and the full story appears. Suppose output is above potential. Inflation goes above target. The central bank raises the real interest rate, spending slows, and output returns to potential (pp. 199–201). The real rate that keeps output there is called the neutral or natural rate. In the medium run money affects only prices (p. 201)."
+      },
+      {
+       "bn": "ফেরার পথ সব সময় খোলা থাকে না। নীতি হার শূন্যে থাকতেই দাম পড়তে শুরু করলে প্রকৃত সুদ বাড়ে, খরচ কমে, দাম আরও দ্রুত পড়ে (পৃ. ২০২–২০৩)। যুক্তরাষ্ট্রে বেকারত্ব ১৯২৯ সালের ৩.২% থেকে ১৯৩৩ সালে পৌঁছায় ২৪.৯%-এ (পৃ. ২০৪)।",
+       "en": "The return trip can fail. If prices start falling when the policy rate is already zero, the real rate rises, spending drops and prices fall faster (pp. 202–203). In the United States unemployment went from 3.2% in 1929 to 24.9% in 1933 (p. 204)."
+      },
+      {
+       "bn": "বাজেট ছাঁটাই নিয়ে চেনা ঝগড়াটিও মডেলটি বোঝায়। ঘাটতি কমালে শুরুতে উৎপাদন কমে। কেন্দ্রীয় ব্যাংক প্রকৃত সুদ নামিয়ে আনলে উৎপাদন আবার সম্ভাব্য স্তরে ফেরে, তখন সরকারি ঋণ কম আর বেসরকারি বিনিয়োগ বেশি (পৃ. ২০৫–২০৬)। কষ্টটা সত্যি, তবে স্থায়ী হওয়ার কথা নয়।",
+       "en": "The model also explains a familiar quarrel over budget cuts. Cutting the deficit lowers output at first. Once the central bank has brought the real rate down, output is back at potential with less public borrowing and more private investment (pp. 205–206). The pain is real, but it need not be permanent."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। স্বাভাবিক হার ৫%, আর বেকারত্ব এর চেয়ে এক বিন্দু কম হলে মূল্যস্ফীতিতে যোগ হয় আধা বিন্দু। মানুষ ধরে নেয় গত বছর যা হয়েছে এবারও তা-ই হবে, শুরুর মূল্যস্ফীতি ৩%।",
+       "en": "These figures are invented. The natural rate is 5%, and each point of unemployment below it adds half a point to inflation. People expect whatever happened last year, and inflation starts at 3%."
+      },
+      {
+       "bn": "একটি সরকার বেকারত্ব ৩%-এ ধরে রাখল। মূল্যস্ফীতি প্রথম বছরে হলো ৪%, দ্বিতীয় বছরে ৫%, পঞ্চম বছরে ৮%। তা আবার ৩%-এ নামাতে বেকারত্ব ৫%-এর ওপরে রাখতে হবে: ৭% রাখলে লাগবে পাঁচ বছর। আগের পাওয়া চাকরির দাম দিতে হয় পরে।",
+       "en": "A government holds unemployment at 3%. Inflation becomes 4% in the first year, 5% in the second and 8% in the fifth. To bring it back to 3%, unemployment must then sit above 5%: at 7% it takes five years. The jobs gained early are paid for later."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "রেখাটি কি এখন প্রায় সমতল? যুক্তরাষ্ট্রের সাম্প্রতিক তথ্যে বেকারত্ব এক বিন্দু কমলে মূল্যস্ফীতি বাড়ে মাত্র ০.১৬ বিন্দুর মতো (পৃ. ১৮০)। তারপর মহামারির পর দাম হঠাৎ লাফ দেয়। বেন বার্নানকি ও অলিভিয়ে ব্লঁশার ২০২৩ সালে সিদ্ধান্তে আসেন, ২০২১ সালের মার্কিন উল্লম্ফনের বেশির ভাগই এসেছিল জ্বালানি, খাদ্য ও দুষ্প্রাপ্য পণ্যের ধাক্কা থেকে। গরম শ্রমবাজারের প্রভাব ছিল ধীর, কিন্তু বেশি স্থায়ী।",
+       "en": "Is the curve now flat? In recent American data one point less unemployment adds only about 0.16 points to inflation (p. 180). Then prices surged after the pandemic. Ben Bernanke and Olivier Blanchard concluded in 2023 that most of the American jump in 2021 came from shocks to energy, food and scarce goods, while overheated labour markets mattered more slowly and more persistently."
+      },
+      {
+       "bn": "তেলের ধাক্কা আরেক সমস্যা আনে। তাতে একই সঙ্গে মূল্যস্ফীতি বাড়ে, উৎপাদন কমে (stagflation)। কেন্দ্রীয় ব্যাংক একা দুটোই সারাতে পারে না (পৃ. ২০৮–২০৯)।",
+       "en": "Oil shocks raise a second problem. They lift inflation and lower output at once, so the central bank cannot fix both (pp. 208–209)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রত্যাশা আগলে রাখুন। মানুষ একবার বেশি মূল্যস্ফীতি আশা করতে শুরু করলে তা নামাতে অনেক দাম দিতে হয়।",
+       "en": "Guard expectations, since once people expect high inflation it is costly to bring down."
+      },
+      {
+       "bn": "টাকা ছাপিয়ে স্থায়ী চাকরির প্রতিশ্রুতি দেবেন না।",
+       "en": "Do not promise permanent jobs from printing money."
+      },
+      {
+       "bn": "গভীর মন্দায় আগেভাগে নামুন, দাম পড়তে শুরু করার আগেই।",
+       "en": "Act early in a deep slump, before prices begin to fall."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: বাংলাদেশে কয়েক বছর ধরে মূল্যস্ফীতি বেশি ছিল। তাই এখানকার প্রত্যাশা সম্ভবত দ্বিতীয় ধরনের, গত বছরের দিকে তাকিয়ে গড়া। নভেম্বর ২০২৬ পর্যন্ত এক বছরে দাম বেড়েছে ৭.৯৭%, মজুরি বেড়েছে ৭.৭১%, আর বারো মাসের গড় মূল্যস্ফীতি ৮.৬৩%। মূল্যস্ফীতি কমছে, এটা ভালো খবর, তবে শ্রমিকের মজুরি তখনও পিছিয়ে পড়ছিল। এখানে চাহিদার মতোই জরুরি খাদ্য ও জ্বালানির ধাক্কা। তাই সুদের হারের পাশাপাশি জোগান বাড়ানোর ব্যবস্থাও চাই।",
+       "en": "Our own comment: inflation in Bangladesh stayed high for years, so expectations are probably of the second kind, looking back at last year. Prices rose 7.97% in the year to November 2026, against wage growth of 7.71%, and the twelve-month average was 8.63%. Falling inflation is welcome, but workers' pay was still slipping behind. Food and fuel shocks matter here as much as demand, which means supply measures must work beside interest rates."
+      }
+     ],
+     "src": {
+      "t": "UNB, inflation eases in November (BBS data), 7 December 2026",
+      "u": "https://unb.com.bd/category/Business/inflation-eases-in-november-12-month-average-falls-to-863-pc/202220"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Bernanke, Ben and Blanchard, Olivier (2023) What Caused the US Pandemic-Era Inflation?, NBER Working Paper 31417.",
+       "en": "Bernanke, Ben and Blanchard, Olivier (2023) What Caused the US Pandemic-Era Inflation?, NBER Working Paper 31417."
+      },
+      {
+       "bn": "United News of Bangladesh, report on consumer prices and wages of the Bangladesh Bureau of Statistics, 7 December 2026.",
+       "en": "United News of Bangladesh, report on consumer prices and wages of the Bangladesh Bureau of Statistics, 7 December 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ফিলিপস রেখা",
+      "en": "Phillips curve"
+     },
+     "meaning": {
+      "bn": "বেকারত্ব ও মূল্যস্ফীতির সম্পর্ক",
+      "en": "the link between unemployment and inflation"
+     }
+    },
+    {
+     "term": {
+      "bn": "উৎপাদন ব্যবধান",
+      "en": "Output gap"
+     },
+     "meaning": {
+      "bn": "প্রকৃত উৎপাদন থেকে সম্ভাব্য উৎপাদন বাদ",
+      "en": "actual output minus potential output"
+     }
+    },
+    {
+     "term": {
+      "bn": "স্ট্যাগফ্লেশন",
+      "en": "Stagflation"
+     },
+     "meaning": {
+      "bn": "মূল্যস্ফীতি বেশি, উৎপাদন পড়তি",
+      "en": "high inflation with falling output"
+     }
+    },
+    {
+     "term": {
+      "bn": "মূল্যহ্রাসের ঘূর্ণি",
+      "en": "Deflation spiral"
+     },
+     "meaning": {
+      "bn": "দাম পড়ে প্রকৃত সুদ বাড়ে, মন্দা আরও গভীর হয়",
+      "en": "falling prices that raise real rates and deepen a slump"
+     }
+    }
+   ],
+   "related": [
+    "t-adas",
+    "x-cycles",
+    "x-monetarism",
+    "t-pt"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 8, 9, pp. 173–213. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "growth-facts-and-saving",
+   "type": "topic",
+   "title": {
+    "bn": "প্রবৃদ্ধি: তথ্য ও সঞ্চয়ের ভূমিকা",
+    "en": "Growth: the facts and the role of saving"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "219–260",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "খবরে থাকে তেজি আর মন্দার কথা, অথচ একটি জীবনের হিসাবে মানুষ কেমন থাকবে তা ঠিক করে প্রবৃদ্ধি (growth)। ১৮৯০ সালের পর থেকে আমেরিকায় মাথাপিছু উৎপাদন বেড়েছে প্রায় দশ গুণ (পৃ. ২২০)। বছরে এক বিন্দু বেশি প্রবৃদ্ধি ৪০ বছর চললে একটি দেশ ৪৮% বেশি ধনী হয় (পৃ. ২২৫)।",
+       "en": "Booms and slumps fill the news, but over a lifetime growth decides how people live. Since 1890 American output per person has risen about ten times (p. 220). One extra point of growth each year for 40 years leaves a country 48% richer than it would have been (p. 225)."
+      },
+      {
+       "bn": "দেশে দেশে তুলনায় সাবধান থাকতে হয়। ২০১৮ সালে বাজার বিনিময় হারে মাথাপিছু জিডিপি ছিল ভারতে ২,০১৬ ডলার, যুক্তরাষ্ট্রে ৬২,৫১৭ ডলার, ব্যবধান ৩১ গুণ। ভারতে জিনিসের দাম কম, তা হিসাবে ধরলে ব্যবধান প্রায় ৮ গুণ (পৃ. ২২১–২২২)। এই সংশোধনের নাম ক্রয়ক্ষমতার সমতা (purchasing power parity)।",
+       "en": "Comparing countries needs care. In 2018 GDP per person was $2,016 in India and $62,517 in the United States at market exchange rates, a gap of 31 times. Allowing for lower Indian prices the gap is about 8 times (pp. 221–222). That correction is called purchasing power parity."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "তিনটি তথ্য চোখে পড়ে। আজকের মাপের প্রবৃদ্ধি নতুন জিনিস; ইতিহাসের বেশির ভাগ সময় মাথাপিছু উৎপাদন প্রায় নড়েইনি। আজকের ধনী দেশগুলোর মধ্যে যারা ১৯৫০ সালে গরিব ছিল, তারা এগিয়ে থাকা দেশকে অনেকটাই ধরে ফেলেছে (convergence)। তবে ধরে ফেলা আপনা-আপনি হয় না। দক্ষিণ কোরিয়া, তাইওয়ান, সিঙ্গাপুর ও হংকং পেরেছে, চীন পথে আছে, আর আফ্রিকার অনেক দেশ আগে পিছিয়ে পড়েছিল, প্রবৃদ্ধি ফিরেছে ২০০০ সালের পরে (পৃ. ২২৫–২৩০)।",
+       "en": "Three facts stand out. Growth on today's scale is recent: for most of history output per person hardly moved. Rich countries that were poorer in 1950 have caught up with the leader. And catching up is not automatic. South Korea, Taiwan, Singapore and Hong Kong managed it, China is on the way, and many African countries fell behind before growth returned after 2000 (pp. 225–230)."
+      },
+      {
+       "bn": "এসব তথ্যের পেছনের মডেলটি শুরু হয় সরল একটি কথা দিয়ে। যন্ত্র বেশি থাকলে শ্রমিক বেশি বানান, কিন্তু প্রতিটি নতুন যন্ত্রে বাড়তি লাভ আগেরটির চেয়ে কম (পৃ. ২৩০–২৩১)। নতুন যন্ত্রের টাকা আসে সঞ্চয় থেকে। তার একাংশ যায় কেবল ক্ষয়ে যাওয়া যন্ত্র বদলাতে (পৃ. ২৪০–২৪১)।",
+       "en": "The model behind these facts starts from a simple idea. Workers with more machines make more, but each additional machine adds less (pp. 230–231). Saving pays for new machines. Some of that only replaces the ones that wear out (pp. 240–241)."
+      },
+      {
+       "bn": "যন্ত্র যত জমে, ক্ষয়ও তত বাড়ে, অথচ বাড়তি উৎপাদন কমতে থাকে। একসময় সঞ্চয় দিয়ে কেবল বদলানোর খরচই ওঠে। তখন শ্রমিকপ্রতি পুঁজি আর বাড়ে না। এর নাম স্থিতাবস্থা (steady state) (পৃ. ২৪১–২৪৩)। সঞ্চয়ের হার বাড়লে এই স্থির স্তর উঁচু হয়, কিছু দিন প্রবৃদ্ধিও দ্রুত হয়, কিন্তু চিরদিন চলে না (পৃ. ২৪৩–২৪৫)।",
+       "en": "As machines pile up, wear and tear grows in step while the extra output shrinks. At some point saving only covers replacement. Capital per worker then stops rising. This is the steady state (pp. 241–243). A higher saving rate lifts that resting level and speeds growth for a while, but it cannot make growth last for ever (pp. 243–245)."
+      },
+      {
+       "bn": "সঞ্চয় বেশি হলেই যে ভালো, তা-ও নয়। যে দেশ সব জমায়, সে কিছুই খায় না। যে হারে দীর্ঘ মেয়াদে ভোগ সবচেয়ে বেশি হয়, তার নাম সোনালি নিয়মের স্তর (golden rule) (পৃ. ২৪৭–২৪৮)। দক্ষতাও একধরনের পুঁজি (human capital), তা গড়ে ওঠে শিক্ষায় (পৃ. ২৫৪–২৫৬)।",
+       "en": "More saving is not always better either. A country that saved everything would eat nothing. The rate that gives the highest lasting consumption is the golden rule level (pp. 247–248). Skills count as capital too, and schooling builds them (pp. 254–256)."
+      },
+      {
+       "bn": "ওঠার গতি ধীর। সাধারণ কিছু মান ধরে করা একটি হিসাবে সঞ্চয়ের হার ১০ থেকে বাড়িয়ে ২০% করলে শেষে শ্রমিকপ্রতি উৎপাদনও দ্বিগুণ হয়। কিন্তু ১০ বছরে আসে লাভের মাত্র ৪০%, আর ২০ বছরে ৬৩% (পৃ. ২৫০–২৫২)। ফল আসার অনেক আগেই ভোটার নীতিটির বিচার করে ফেলতে পারেন।",
+       "en": "The climb is slow. In one calculation with ordinary values, a doubling of the saving rate from 10 to 20% ends by doubling output per worker, but only 40% of the gain has arrived after 10 years and 63% after 20 (pp. 250–252). Voters may judge the policy long before it pays."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। তাঁতিপ্রতি উৎপাদন হলো তাঁতিপ্রতি তাঁতের সংখ্যার বর্গমূল, বছরে তাঁতের দশ ভাগের এক ভাগ নষ্ট হয়, আর গ্রামটি উৎপাদনের ২০% জমায়। তাঁতিপ্রতি তাঁত স্থির হয় ৪-এ, উৎপাদন ২-এ, ভোগ ১.৬-এ।",
+       "en": "These figures are invented. Each weaver's output equals the square root of the looms per weaver, a tenth of the looms wear out every year, and the village saves 20% of output. Looms per weaver settle at 4, output per weaver at 2 and consumption at 1.6."
+      },
+      {
+       "bn": "গ্রামটি ৩০% জমালে তাঁত বেড়ে হয় ৯, উৎপাদন ৩, ভোগ ২.১। কিন্তু মিতব্যয়ের প্রথম বছরে ভোগ ১.৬ থেকে নেমে যায় ১.৪-এ। বর্তমান প্রজন্ম কিছু ছাড়ে, পরের প্রজন্ম পায়। তাই সঞ্চয়নীতি কেবল অর্থনীতির নয়, রাজনীতিরও সিদ্ধান্ত।",
+       "en": "If the village saves 30%, looms rise to 9, output to 3 and consumption to 2.1. Yet in the first year of thrift consumption falls from 1.6 to 1.4. The present generation gives something up and later ones gain, which is why saving policy is a political choice as well as an economic one."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "গরিব দেশ কি সত্যিই ধরে ফেলে? পল জনসন ও ক্রিস পাপাজর্জিউ ১৯৬০ থেকে ২০১০ সালের ১৮২টি দেশের তথ্য পর্যালোচনা করে দেখেন, গরিব দেশগুলো দল হিসেবে ব্যবধান কমাচ্ছে, এমন প্রমাণ সামান্য। বরং কয়েকটি গোষ্ঠী আছে, যেখানে দেশগুলো নিজেদের মধ্যে কাছাকাছি আসে। বইয়ের সতর্কতার সঙ্গে এটি মেলে: ধরে ফেলা ইতিহাসের কোনো নিয়ম নয় (পৃ. ২৩০)।",
+       "en": "Do poor countries catch up? Paul Johnson and Chris Papageorgiou reviewed 182 countries over 1960 to 2010 and found little sign that poor countries as a group are closing the gap. They see clubs of countries that converge among themselves. This agrees with the book's caution that convergence is no law of history (p. 230)."
+      },
+      {
+       "bn": "মডেলটির নির্মাতা রবার্ট সলো ১৯৮৭ সালে নোবেল পান। তাঁর নিজের পরীক্ষায় দেখা যায়, শ্রম ও পুঁজি বাড়ানো দিয়ে আমেরিকার প্রবৃদ্ধির সামান্য অংশই ব্যাখ্যা করা যায়। বাকিটা এসেছে অন্য কোথাও থেকে, পরের পাতার বিষয় সেটাই।",
+       "en": "Robert Solow, who built the model, received the 1987 Nobel prize. His own test showed that more labour and capital explained only a small share of American growth. The rest had to come from somewhere else, which is the subject of the next page."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "দ্রুত উঠতে সঞ্চয় ও বিনিয়োগ বাড়ান, তবে এগুলোই চিরদিন প্রবৃদ্ধি টানবে, এমন আশা করবেন না।",
+       "en": "Raise saving and investment to climb faster, but do not expect them to carry growth for ever."
+      },
+      {
+       "bn": "শিক্ষা ও প্রশিক্ষণকে বিনিয়োগ হিসেবেই ধরুন।",
+       "en": "Count teaching and training as investment."
+      },
+      {
+       "bn": "জীবনমানের তুলনা করুন ক্রয়ক্ষমতার সমতায়, বাজার বিনিময় হারে নয়।",
+       "en": "Compare living standards at purchasing power parity, not at market exchange rates."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: ২০২৫–২৬ সালের সাময়িক হিসাবে বিনিয়োগ জিডিপির ২৭.৯৩%, জাতীয় সঞ্চয় ২৬.৯৩%, দুটিই আগের বছরের চেয়ে কম। মডেলের ভাষায়, শ্রমিকপ্রতি পুঁজি গড়ার গতি কমছে। দুটির ফারাক সামান্য, তাই কঠিন প্রশ্নটি মানের: বিনিয়োগের প্রতিটি টাকা সত্যিই চালু কারখানা, রাস্তা বা শ্রেণিকক্ষে পৌঁছাচ্ছে কি না।",
+       "en": "Our own comment: provisional accounts for 2025–26 put investment at 27.93% of GDP and national saving at 26.93%, both lower than a year earlier. In the model that means slower building of capital per worker. The gap between the two is small, so the harder question is quality: whether each taka of investment reaches a working factory, road or classroom."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Sangbad Sangstha, provisional national accounts 2025–26 (BBS data), 10 June 2026",
+      "u": "https://www.bssnews.net/news-flash/394314"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Johnson, Paul and Papageorgiou, Chris (2020) What Remains of Cross-Country Convergence?, Journal of Economic Literature, 58(1), pp. 129–175.",
+       "en": "Johnson, Paul and Papageorgiou, Chris (2020) What Remains of Cross-Country Convergence?, Journal of Economic Literature, 58(1), pp. 129–175."
+      },
+      {
+       "bn": "The Royal Swedish Academy of Sciences (1987) Press release: the Prize in Economic Sciences 1987, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (1987) Press release: the Prize in Economic Sciences 1987, Nobel Prize Outreach."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ক্রয়ক্ষমতার সমতা",
+      "en": "Purchasing power parity"
+     },
+     "meaning": {
+      "bn": "একই দামের তালিকা ধরে আয়ের তুলনা",
+      "en": "comparison of incomes using the same set of prices"
+     }
+    },
+    {
+     "term": {
+      "bn": "ক্রমহ্রাসমান প্রতিদান",
+      "en": "Decreasing returns"
+     },
+     "meaning": {
+      "bn": "প্রতিটি বাড়তি এককে লাভ আগেরটির চেয়ে কম",
+      "en": "each extra unit adds less than the one before"
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থিতাবস্থা",
+      "en": "Steady state"
+     },
+     "meaning": {
+      "bn": "যে স্তরে শ্রমিকপ্রতি পুঁজি আর বদলায় না",
+      "en": "the level at which capital per worker stops changing"
+     }
+    },
+    {
+     "term": {
+      "bn": "সোনালি নিয়ম",
+      "en": "Golden rule"
+     },
+     "meaning": {
+      "bn": "যে পুঁজিতে দীর্ঘ মেয়াদে ভোগ সবচেয়ে বেশি",
+      "en": "the capital level that gives the most lasting consumption"
+     }
+    }
+   ],
+   "related": [
+    "t-solow",
+    "x-neoclass",
+    "x-dev"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 10, 11, pp. 219–260. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "technology-institutions-and-challenges",
+   "type": "topic",
+   "title": {
+    "bn": "প্রযুক্তি, প্রতিষ্ঠান ও প্রবৃদ্ধির চ্যালেঞ্জ",
+    "en": "Technology, institutions and the challenges of growth"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "261–298",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "শুধু যন্ত্র বাড়িয়ে প্রবৃদ্ধি ধরে রাখা যায় না। তাহলে কী পারে? কাজ করার আরও ভালো উপায়। এখানে প্রযুক্তি কথাটির অর্থ ব্যাপক: নতুন পণ্য, নতুন পদ্ধতি, আবার ভালো ব্যবস্থাপনা ও সংগঠনও। প্রযুক্তি কোথা থেকে আসে, কোনো কোনো দেশে কেন তার অভাব, আর চাকরি, মজুরি ও জলবায়ুতে তার প্রভাব কী, এই দুই অধ্যায়ের প্রশ্ন সেগুলো।",
+       "en": "If machines alone cannot keep growth going, what does? Better ways of doing things. Technology here is meant broadly: new products, new methods, and also better management and organisation. These chapters ask where technology comes from, why some countries lack it, and what it does to jobs, pay and the climate."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ভালো প্রযুক্তিকে ভাবুন বাড়তি হাত হিসেবে: জ্ঞান দ্বিগুণ হলে একজন শ্রমিক দুজনের কাজ করেন, একে বলে কার্যকর শ্রম (effective labour) (পৃ. ২৬২–২৬৩)। দীর্ঘ মেয়াদে শ্রমিকপ্রতি উৎপাদন বাড়ে ঠিক প্রযুক্তির গতিতে, আর কিছুর নয় (পৃ. ২৬৬–২৬৭)।",
+       "en": "Think of better technology as extra pairs of hands: with twice the know-how, one worker does the work of two (pp. 262–263). In the long run output per worker grows at the speed of technology and nothing else (pp. 266–267)."
+      },
+      {
+       "bn": "সবচেয়ে বড় ধনী দেশগুলোতে প্রতিষ্ঠানগুলো গবেষণায় খরচ করে জিডিপির ২ থেকে ৩% (পৃ. ২৬৮)। কত খরচ করবে তা ঠিক করে দুটি বিষয়। একটি গবেষণার উর্বরতা: এক একক গবেষণা থেকে কত কাজের ধারণা মেলে। অন্যটি লাভ ধরে রাখার সুযোগ (appropriability): উদ্ভাবক লাভের কতটা নিজের কাছে রাখতে পারেন। মেধাস্বত্ব (patent) দ্বিতীয়টি বাড়ায়, কিন্তু ধারণা ছড়ানো ধীর করে। তাই আইনকে দুইয়ের মধ্যে ভারসাম্য রাখতে হয় (পৃ. ২৬৮–২৭১)।",
+       "en": "In the largest rich countries firms spend between 2 and 3% of GDP on research (p. 268). Two things decide how much they spend. One is fertility: how many useful ideas a unit of research yields. The other is appropriability: how much of the gain the inventor keeps. Patents raise the second but slow the spread of ideas, so the law must balance the two (pp. 268–271)."
+      },
+      {
+       "bn": "যেসব দেশ প্রযুক্তির সামনের সারিতে নেই, তারা উদ্ভাবনের বদলে অনুকরণ করতে পারে, তাতে খরচ কম (পৃ. ২৭২)। ব্যবস্থাপনাও বড় কথা। ভারতের বস্ত্র কারখানায় পরামর্শকেরা কাজের ধরন উন্নত করলে উৎপাদনশীলতা বাড়ে ১৮% (পৃ. ২৭২)। তবু অনেক গরিব দেশ তেমন অনুকরণও করে না। বইটি আঙুল তোলে প্রতিষ্ঠানের (institutions) দিকে, সবার আগে সম্পত্তির অধিকারের নিরাপত্তায়। উত্তর ও দক্ষিণ কোরিয়ার ইতিহাস ও সংস্কৃতি ছিল এক। তারপর নিয়ম হলো আলাদা, পথও হলো একেবারে আলাদা (পৃ. ২৭৩–২৭৫)।",
+       "en": "Countries far from the frontier can copy instead of invent, which is cheaper (p. 272). Management counts as well. When consultants improved practices in Indian textile plants, productivity rose by 18% (p. 272). Yet many poor countries do not copy much. The book points to institutions, above all secure property rights. North and South Korea shared a history and a culture, and then took different rules and very different paths (pp. 273–275)."
+      },
+      {
+       "bn": "উন্নতি কি কাজ খেয়ে ফেলে? ১৮৯০ সালের পর আমেরিকায় মাথাপিছু উৎপাদন বেড়েছে দশ গুণ, আর কর্মসংস্থান বেড়েছে প্রায় ৬.৫ গুণ। তাই সব মিলিয়ে উত্তর, না (পৃ. ২৮৫)। তবে কিছু শ্রমিক ঠিকই হারেন। ১৯৮০-এর দশকের শুরু থেকে হাইস্কুল শেষ না করা আমেরিকানদের আপেক্ষিক মজুরি কমেছে ১১%, উচ্চতর ডিগ্রিধারীদের বেড়েছে ৩১% (পৃ. ২৯০)।",
+       "en": "Does progress destroy work? Since 1890 American output per person has risen tenfold and employment has grown about 6.5 times, so not in total (p. 285). But particular workers lose. Since the early 1980s the relative pay of Americans who did not finish high school has fallen by 11%, while that of people with advanced degrees has risen by 31% (p. 290)."
+      },
+      {
+       "bn": "প্রবৃদ্ধি পৃথিবীকেও গরম করেছে, ১৮৫০ সালের পর থেকে প্রায় ১.২ ডিগ্রি (পৃ. ২৯৬)। অর্থনীতিবিদেরা চান কার্বনের একটি দাম (carbon price)। সরকার দ্বিধায় থাকে, কারণ খরচটা পড়ে এখনই, ভোটারের ঘাড়ে, আর সুফল আসে পরে, ভাগ হয় গোটা পৃথিবীতে (পৃ. ২৯৭–২৯৮)।",
+       "en": "Growth has also warmed the planet by about 1.2 degrees since 1850 (p. 296). Economists would put a price on carbon. Governments hesitate because the cost is felt now and by voters, while the benefit comes later and is shared by the world (pp. 297–298)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি দেশে উৎপাদন বাড়ে বছরে ৭%, শ্রমিক ১%, পুঁজি ১০%। আয়ের ৬০% পায় শ্রম, ৪০% পুঁজি। শ্রমিক বাড়ায় এসেছে ০.৬ বিন্দু, পুঁজি থেকে ৪ বিন্দু। বাকি ২.৪ বিন্দু হলো অবশিষ্ট (Solow residual), যার কৃতিত্ব প্রযুক্তি ও ভালো সংগঠনের।",
+       "en": "These figures are invented. Output in a country grows 7% a year, workers by 1% and capital by 10%. Labour earns 60% of income and capital 40%. Workers account for 0.6 points of growth and capital for 4 points. The remaining 2.4 points are the residual, credited to technology and better organisation."
+      },
+      {
+       "bn": "পরে পুঁজির বৃদ্ধি ৪%-এ নামলে, প্রযুক্তি একই থাকলেও উৎপাদন বাড়বে ৪.৬%। যে দেশ মূলত বিনিয়োগের জোরে চলছে, তার সেই দিনের প্রস্তুতি রাখা উচিত।",
+       "en": "If capital growth later slows to 4%, output growth drops to 4.6% even with the same technology. A country that has been running on investment should prepare for that day."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "প্রতিষ্ঠান দেশে দেশে আলাদা হয় কেন? উত্তরের একটি অংশ ঔপনিবেশিক শাসকদের গড়া নিয়মে খুঁজে পেয়ে ২০২৪ সালের নোবেল পান ড্যারন আসেমোগলু, সাইমন জনসন ও জেমস রবিনসন। এখন সবচেয়ে ধনী এক-পঞ্চমাংশ দেশ সবচেয়ে গরিব এক-পঞ্চমাংশের চেয়ে প্রায় ৩০ গুণ ধনী। নতুন ধারণা পুরোনোকে সরিয়ে কীভাবে প্রবৃদ্ধি চালায়, তা দেখিয়ে ২০২৫ সালের পুরস্কার পান জোয়েল মোকির, ফিলিপ আজিওঁ ও পিটার হাউইট।",
+       "en": "Why do institutions differ? Daron Acemoglu, Simon Johnson and James Robinson won the 2024 Nobel prize for tracing part of the answer to the rules colonisers set up. The richest fifth of countries are now about 30 times richer than the poorest fifth. The 2025 prize honoured Joel Mokyr, Philippe Aghion and Peter Howitt for showing how new ideas drive growth by pushing out old ones."
+      },
+      {
+       "bn": "উৎপাদনশীলতার ধীরগতি কি স্থায়ী? কেউ ভাবেন, বড় উদ্ভাবনগুলো পেছনে পড়ে গেছে। কেউ আশা করেন, কৃত্রিম বুদ্ধিমত্তা নতুন ঢেউ আনবে (পৃ. ২৮৪)। লেখক জানেন বলে দাবি করেন না।",
+       "en": "Is the slowdown in productivity here to stay? Some think the great inventions are behind us. Others expect artificial intelligence to bring a new wave (p. 284). The author does not claim to know."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "উদ্ভাবককে ততটুকুই সুরক্ষা দিন, যতটুকু পুরস্কারের জন্য দরকার, তার বেশি নয়।",
+       "en": "Protect inventors enough to reward them, and no more than that."
+      },
+      {
+       "bn": "পরিবর্তন ঠেকানোর চেষ্টা না করে শ্রমিককে নতুন কাজে যেতে সাহায্য করুন।",
+       "en": "Help workers move to new jobs instead of trying to stop change."
+      },
+      {
+       "bn": "চুক্তি ও সম্পত্তি নিরাপদ করুন, কারণ প্রযুক্তি অনুকরণ করতেও আস্থা লাগে।",
+       "en": "Make contracts and property safe, since copying technology also needs trust."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: ২০২০–২১ সালে বাংলাদেশ গবেষণা ও উন্নয়নে খরচ করেছে জিডিপির ০.৩০%, ধনী দেশের তুলনায় সামান্য অংশ। যে দেশ এখনও অন্যদের কাছ থেকে শিখতে পারে, তার জন্য এর চেয়ে বড় চিন্তা দুর্বল দক্ষতা ও ধীর আদালত, কারণ এগুলো অনুকরণকেই কঠিন করে। দুই দিকই একসঙ্গে এগোনো দরকার, বিশেষ করে ২৪ নভেম্বর ২০২৯-এর আগে। সেদিন স্বল্পোন্নত দেশের তালিকা থেকে বেরোলে বাণিজ্যের কিছু সুবিধা আর থাকবে না।",
+       "en": "Our own comment: Bangladesh spent 0.30% of GDP on research and development in 2020–21, a fraction of what rich countries spend. For a country that can still learn from others, this is less alarming than weak skills and slow courts, which make copying hard. The two should rise together, especially before the country leaves the least developed group on 24 November 2029 and loses some of the trade advantages that come with it."
+      }
+     ],
+     "src": {
+      "t": "The Financial Express, report on research and development spending in Bangladesh",
+      "u": "https://thefinancialexpress.com.bd/economy/rd-expenditure-frustrating"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Royal Swedish Academy of Sciences (2024) Popular information: the Prize in Economic Sciences 2024, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (2024) Popular information: the Prize in Economic Sciences 2024, Nobel Prize Outreach."
+      },
+      {
+       "bn": "The Royal Swedish Academy of Sciences (2025) Press release: the Prize in Economic Sciences 2025, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (2025) Press release: the Prize in Economic Sciences 2025, Nobel Prize Outreach."
+      },
+      {
+       "bn": "United News of Bangladesh, report on the new date for graduation from the least developed country group, 2026.",
+       "en": "United News of Bangladesh, report on the new date for graduation from the least developed country group, 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "কার্যকর শ্রম",
+      "en": "Effective labour"
+     },
+     "meaning": {
+      "bn": "প্রযুক্তির স্তর দিয়ে গুণ করা শ্রমিকসংখ্যা",
+      "en": "workers multiplied by the state of technology"
+     }
+    },
+    {
+     "term": {
+      "bn": "লাভ ধরে রাখার সুযোগ",
+      "en": "Appropriability"
+     },
+     "meaning": {
+      "bn": "উদ্ভাবক নিজের ধারণার লাভ কতটা রাখতে পারেন",
+      "en": "how far inventors keep the gains from their ideas"
+     }
+    },
+    {
+     "term": {
+      "bn": "সলো অবশিষ্ট",
+      "en": "Solow residual"
+     },
+     "meaning": {
+      "bn": "শ্রম বা পুঁজি বাড়া দিয়ে যে প্রবৃদ্ধি ব্যাখ্যা হয় না",
+      "en": "growth not explained by more labour or capital"
+     }
+    },
+    {
+     "term": {
+      "bn": "দক্ষতামুখী পরিবর্তন",
+      "en": "Skill-biased change"
+     },
+     "meaning": {
+      "bn": "যে উন্নতিতে দক্ষ শ্রমিকের চাহিদা বেশি বাড়ে",
+      "en": "progress that raises demand for skilled workers most"
+     }
+    }
+   ],
+   "related": [
+    "x-rd",
+    "x-inst",
+    "x-endog",
+    "x-climate"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 12, 13, pp. 261–298. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "bond-and-stock-prices",
+   "type": "topic",
+   "title": {
+    "bn": "বন্ডের দাম, শেয়ারের দাম ও বুদ্‌বুদ",
+    "en": "Bond prices, share prices and bubbles"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "305–330",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "যন্ত্র, বাড়ি, বন্ড বা শেয়ার কেনা মানে ভবিষ্যতের ওপর বাজি ধরা। পরে আসবে এমন টাকার সঙ্গে আজকের হাতের টাকার তুলনা করতে অর্থনীতিবিদেরা একটি হাতিয়ার ব্যবহার করেন: প্রত্যাশিত বর্তমান মূল্য (expected present discounted value)। এই অধ্যায়ে তা খাটানো হয়েছে বন্ড ও শেয়ারে।",
+       "en": "Buying a machine, a house, a bond or a share is a bet on the future. To compare money that comes later with money in hand today, economists use one tool, the expected present discounted value. This chapter applies it to bonds and shares."
+      },
+      {
+       "bn": "আগামী বছর পাওয়া যাবে এমন এক ডলারের দাম আজকের এক ডলারের চেয়ে কম, কারণ আজকের ডলার ধার দিয়ে সুদ পাওয়া যায়। সুদ ৫% হলে তার দাম প্রায় ৯৫ সেন্ট, ১০% হলে প্রায় ৯১ (পৃ. ৩০৬)। সুদ যত বেশি আর অপেক্ষা যত লম্বা, প্রতিশ্রুতির দাম তত কম। ২০টি বার্ষিক কিস্তিতে দেওয়া ১ মিলিয়ন ডলারের লটারি পুরস্কারের আজকের মূল্য ৬% সুদে প্রায় ৬০৮,০০০ ডলার (পৃ. ৩০৮–৩০৯)।",
+       "en": "A dollar due next year is worth less than a dollar now, because today's dollar can be lent. At 5% interest it is worth about 95 cents, at 10% about 91 (p. 306). The higher the rate and the longer the wait, the less a promise is worth. A lottery prize of $1 million paid in 20 yearly parts is worth about $608,000 at 6% (pp. 308–309)."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আগে বন্ড। বিনিয়োগকারী একটি দীর্ঘমেয়াদি বন্ড রাখতে পারেন, অথবা স্বল্পমেয়াদি বন্ড কিনে বারবার নবায়ন করতে পারেন। দুটিরই ক্রেতা থাকতে হলে লাভও কাছাকাছি হতে হবে। তাই দীর্ঘমেয়াদি সুদ মোটামুটি প্রত্যাশিত স্বল্পমেয়াদি সুদগুলোর গড়, সঙ্গে ঝুঁকির জন্য কিছু বাড়তি (পৃ. ৩১৩–৩১৬)।",
+       "en": "Take bonds first. An investor can hold a long bond, or hold short ones and keep renewing them. If both are to find buyers, they must offer similar returns. So the long rate is roughly the average of the short rates people expect, plus a premium for risk (pp. 313–316)."
+      },
+      {
+       "bn": "মেয়াদ অনুযায়ী সুদের হার আঁকলে পাওয়া যায় ইল্ড কার্ভ (yield curve)। এটি ভবিষ্যৎ নিয়ে একটি বার্তা। নভেম্বর ২০০০-এ যুক্তরাষ্ট্রের রেখাটি সামান্য নিচে ঢালু ছিল, ৬.২% থেকে ৫.৮%, কারণ বাজার মন্দাভাব ও সুদ কমার আশা করছিল। জুন ২০০১-এ সুদ সত্যিই কমেছে, রেখা উঠছে ৩.৫% থেকে ৫.৭%-এ (পৃ. ৩১১)।",
+       "en": "Plot the rates by maturity and you have the yield curve. It is a message about the future. In November 2000 the American curve sloped slightly down, from 6.2% to 5.8%, because markets expected a slowdown and rate cuts. By June 2001 the cuts had come and the curve ran up from 3.5% to 5.7% (p. 311)."
+      },
+      {
+       "bn": "শেয়ার দেয় লভ্যাংশের প্রতিশ্রুতি, কিন্তু কত তা অজানা। প্রত্যাশিত লভ্যাংশকে সুদের হার ও শেয়ারের ঝুঁকির বাড়তি অংশ (equity premium) দিয়ে বাট্টা করলে যা হয়, দাম তার সমান হওয়ার কথা (পৃ. ৩১৮–৩২০)। এর মানে দাম নড়ে নতুন খবরে, আর নতুন খবর আগে জানা যায় না। তাই রোজকার বাজার আগাম বলা যাবে, এমন আশা করা ঠিক নয় (পৃ. ৩২০)।",
+       "en": "A share promises dividends of unknown size. Its price should equal the present value of the dividends people expect, discounted at the interest rate plus an equity premium (pp. 318–320). It follows that prices move on news, and news cannot be predicted. That is why nobody should expect to forecast the market day by day (p. 320)."
+      },
+      {
+       "bn": "একই ঘটনায় দাম দুই দিকেই যেতে পারে। সবার জানা সুদ কমানোর ঘোষণায় কিছুই বদলায় না। খরচ বাড়লে মুনাফা বাড়ে, কিন্তু তাতে কেন্দ্রীয় ব্যাংক সুদ বাড়ালে ভালো খবরেও শেয়ার পড়তে পারে (পৃ. ৩২১–৩২২)।",
+       "en": "The same event can push prices either way. A rate cut that everyone expected changes nothing. Strong spending raises profits, but if it makes the central bank raise rates, shares may fall on good news (pp. 321–322)."
+      },
+      {
+       "bn": "দাম কখনো কখনো ভিত্তি ছেড়েও যায়। বুদ্‌বুদের (bubble) সময় মানুষ কেনে এই আশায় যে পরে অন্য কেউ আরও বেশি দেবে। ১০ মার্চ ২০০০-এ নাসডাক সূচক ওঠে ৫,০৪৮.৬২-এ, আর অক্টোবর ২০০২-এর মধ্যে হারায় মূল্যের প্রায় ৮০% (পৃ. ৩২৪)।",
+       "en": "Prices also leave their foundations. In a bubble people buy because they expect others to pay more later. The NASDAQ index reached 5,048.62 on 10 March 2000 and had lost almost 80% of its value by October 2002 (p. 324)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি শেয়ার চিরকাল বছরে ১০ টাকা লভ্যাংশ দেবে বলে আশা। নিরাপদ সুদ ৬%, ঝুঁকির জন্য বিনিয়োগকারী চান আরও ৪ বিন্দু। দাম হওয়া উচিত ১০ ভাগ ০.১০, অর্থাৎ ১০০ টাকা।",
+       "en": "These figures are invented. A share is expected to pay Tk 10 a year for ever. The safe rate is 6% and investors want 4 points more for the risk. The price should be 10 divided by 0.10, which is Tk 100."
+      },
+      {
+       "bn": "নিরাপদ সুদ ৪%-এ নামলে দাম ওঠে ১২৫ টাকায়। একই দিনে বিনিয়োগকারীরা ভয় পেয়ে ৬ বিন্দু চাইলে দাম ফেরে ১০০-তে। যিনি শুধু সুদের হার দেখছেন, তিনি অবাক হবেন। আর যিনি ২০০ টাকা দিচ্ছেন, তাঁর ভরসা লভ্যাংশ নয়, পরের ক্রেতা।",
+       "en": "If the safe rate falls to 4% the price rises to Tk 125. If on the same day investors grow nervous and want 6 points, the price goes back to 100. Someone watching only the interest rate would be puzzled. Someone paying Tk 200 is counting on a buyer, not on dividends."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বাজার কি দক্ষ? ২০১৩ সালের নোবেল ভাগ করে নেন এমন কয়েকজন, যাঁদের জোর ছিল ভিন্ন ভিন্ন উত্তরে। ইউজিন ফামা দেখান, দাম কত দ্রুত খবর শুষে নেয়। রবার্ট শিলার দেখান, লভ্যাংশ দিয়ে যতটা বোঝানো যায় শেয়ারের দাম তার চেয়ে বেশি দোলে, আর কয়েক বছরের লাভ খানিকটা আগাম বলা যায়। দুটি কথাই একসঙ্গে সত্য হতে পারে।",
+       "en": "Are markets efficient? The 2013 Nobel prize was shared by people who stressed different answers. Eugene Fama showed how fast prices absorb news. Robert Shiller showed that share prices swing more than dividends can justify, and that returns over several years are partly predictable. Both findings can be true at once."
+      },
+      {
+       "bn": "ইল্ড কার্ভ কি মন্দার আগাম সতর্কতা দিতে পারে? নিউইয়র্ক ফেডের আর্তুরো এস্ত্রেয়া ২০০৫ সালে জানান, ১৯৬০ সালের পর যুক্তরাষ্ট্রের প্রতিটি মন্দার আগে রেখাটি উল্টে গিয়েছিল, সাধারণত চার থেকে ছয় প্রান্তিক আগে। এটি কাজের সংকেত, তবে অটল নিয়ম নয়।",
+       "en": "Can the yield curve warn of recessions? Arturo Estrella of the New York Fed reported in 2005 that since 1960 every American recession had been preceded by an inverted curve, usually by four to six quarters. It is a useful signal, not a law."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "দাম ঠিক কি না বিচার করার আগে লিখে ফেলুন, কোন আয়ের জন্য দামটি দেওয়া হচ্ছে।",
+       "en": "Before judging a price, write down the income it is meant to pay for."
+      },
+      {
+       "bn": "কেন্দ্রীয় ব্যাংকের দেখা উচিত বাজার কী আশা করেছিল, কেবল কী ঘোষণা হলো তা নয়।",
+       "en": "Central banks should watch what markets expected, not only what was announced."
+      },
+      {
+       "bn": "ধারের টাকায় কেনা সীমিত রাখুন, কারণ ঋণে ফোলা বুদ্‌বুদই সবচেয়ে বেশি ক্ষতি করে।",
+       "en": "Limit buying with borrowed money, since bubbles do most harm when debt feeds them."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: বন্ডের শিক্ষাটি ২০২৫ সালে বাংলাদেশেই দেখা গেছে। আইএমএফ জানায়, জুন থেকে অক্টোবরের মধ্যে সরকারি বন্ডের সুদ কমেছে প্রায় ২৫০ ভিত্তি বিন্দু, অথচ নীতি হার ছিল ১০%-এই। কেন্দ্রীয় ব্যাংক নড়ার আগেই প্রত্যাশা ও তহবিলের জোগান বাজারকে নাড়িয়েছে। শেয়ারবাজারে নিয়ন্ত্রক সংস্থা জুলাই ২০২৬-এ মার্জিন ঋণের খসড়া বিধি প্রকাশ করে। বুদ্‌বুদ কবে ফাটবে কেউ আগে বলতে পারে না, তাই ধারের টাকায় কেনার সীমাই বাস্তব উত্তর।",
+       "en": "Our own comment: the bond lesson was visible in Bangladesh in 2025. The IMF reports that yields on government bonds fell by about 250 basis points between June and October while the policy rate stayed at 10%. Expectations and the supply of funds moved the market before the central bank did. In shares, the regulator published draft margin rules in July 2026. Limits on borrowed buying are the practical answer to bubbles that nobody can date in advance."
+      }
+     ],
+     "src": {
+      "t": "IMF Country Report 26/24, Bangladesh, January 2026",
+      "u": "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Royal Swedish Academy of Sciences (2013) Popular information: Trendspotting in asset markets, the Prize in Economic Sciences 2013, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (2013) Popular information: Trendspotting in asset markets, the Prize in Economic Sciences 2013, Nobel Prize Outreach."
+      },
+      {
+       "bn": "Estrella, Arturo (2005) The Yield Curve as a Leading Indicator: Frequently Asked Questions, Federal Reserve Bank of New York.",
+       "en": "Estrella, Arturo (2005) The Yield Curve as a Leading Indicator: Frequently Asked Questions, Federal Reserve Bank of New York."
+      },
+      {
+       "bn": "Bangladesh Sangbad Sangstha, report on the draft margin rules of the Bangladesh Securities and Exchange Commission, July 2026.",
+       "en": "Bangladesh Sangbad Sangstha, report on the draft margin rules of the Bangladesh Securities and Exchange Commission, July 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "বর্তমান মূল্য",
+      "en": "Present value"
+     },
+     "meaning": {
+      "bn": "ভবিষ্যতের টাকার আজকের দাম",
+      "en": "what a future payment is worth today"
+     }
+    },
+    {
+     "term": {
+      "bn": "ইল্ড কার্ভ",
+      "en": "Yield curve"
+     },
+     "meaning": {
+      "bn": "মেয়াদ অনুযায়ী আঁকা সুদের হার",
+      "en": "interest rates plotted against maturity"
+     }
+    },
+    {
+     "term": {
+      "bn": "শেয়ারের বাড়তি লাভ",
+      "en": "Equity premium"
+     },
+     "meaning": {
+      "bn": "শেয়ার রাখার ঝুঁকির জন্য চাওয়া বাড়তি লাভ",
+      "en": "extra return asked for holding shares"
+     }
+    },
+    {
+     "term": {
+      "bn": "বুদ্‌বুদ",
+      "en": "Bubble"
+     },
+     "meaning": {
+      "bn": "কেবল আবার বেচার আশায় টিকে থাকা দাম",
+      "en": "a price held up by the hope of resale"
+     }
+    }
+   ],
+   "related": [
+    "t-bond",
+    "x-markets",
+    "x-financial"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 14, pp. 305–330. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "expectations-spending-and-policy",
+   "type": "topic",
+   "title": {
+    "bn": "প্রত্যাশা, খরচ ও নীতি",
+    "en": "Expectations, spending and policy"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "331–368",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "ফ্ল্যাট কিনছে এমন পরিবার আর কারখানা গড়ছে এমন প্রতিষ্ঠান, দুজনেই তাকায় অনেক বছর সামনে। তাই আজকের খরচ শুধু আজকের আয় ও সুদের হারে ঠিক হয় না, ঠিক হয় মানুষ সামনে কী দেখছে তা দিয়েও। কথাটি মেনে নিলে নীতিকে অন্য রকম দেখায়: পদক্ষেপটির চেয়ে বড় হয়ে ওঠে, সেটি দেখে মানুষ কী আশা করছে।",
+       "en": "A family choosing a flat and a firm choosing a factory both look years ahead. So today's spending depends not only on today's income and interest rate but on what people think is coming. Once this is taken in, policy looks different: what matters is less the move itself than what it leads people to expect."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "১৯৫০-এর দশকে মিল্টন ফ্রিডম্যান ও ফ্রাঙ্কো মদিলিয়ানি বলেন, মানুষ ভোগের পরিকল্পনা করে সারা জীবনের হিসাবে (পৃ. ৩৩২)। মোট সম্পদের তিন ভাগ: ব্যাংকের টাকা ও শেয়ার, বাড়ি, আর মানব সম্পদ (human wealth), মানে কর বাদে ভবিষ্যৎ বেতনের বর্তমান মূল্য (পৃ. ৩৩২)। বেশির ভাগ মানুষ অবশ্য হুবহু সেই পরিকল্পনায় চলেন না। ভবিষ্যৎ অনিশ্চিত, আর ব্যাংক ডিগ্রি দেখে ঋণ দেয় না। তাই ভোগ নির্ভর করে মোট সম্পদ ও চলতি আয় দুটির ওপরই (পৃ. ৩৩৪–৩৩৫)।",
+       "en": "In the 1950s Milton Friedman and Franco Modigliani argued that people plan consumption over a lifetime (p. 332). Total wealth has three parts: money in accounts and shares, housing, and human wealth, which is the present value of future pay after tax (p. 332). Most people do not spend strictly by that plan. They are unsure of the future, and banks will not lend against a degree. So consumption depends on total wealth and on current income (pp. 334–335)."
+      },
+      {
+       "bn": "এর একটি ফল: আয় সাময়িকভাবে বাড়লে ভোগ বাড়ে তার চেয়ে কম, কারণ একাংশ জমা হয়। আবার আয় না বদলালেও ভোগ বদলাতে পারে, যেমন মানুষ আস্থা হারালে (পৃ. ৩৩৭–৩৩৮)।",
+       "en": "One result is that a temporary gain in income raises consumption by less than the gain, since part is saved. Consumption can also change when income has not, for example when people lose confidence (pp. 337–338)."
+      },
+      {
+       "bn": "প্রতিষ্ঠান যন্ত্র কেনে, যদি তা থেকে প্রত্যাশিত মুনাফার বর্তমান মূল্য দামের চেয়ে বেশি হয় (পৃ. ৩৩৯–৩৪০)। পুঁজি ব্যবহারের খরচ (user cost of capital) হলো প্রকৃত সুদ যোগ যন্ত্রের ক্ষয়ের হার (পৃ. ৩৪২)। বাস্তবে চলতি মুনাফাও বড় কথা, কারণ বাইরের ঋণদাতা সতর্ক থাকে (পৃ. ৩৪৪)। বিনিয়োগ ভোগের চেয়ে অনেক বেশি দোলে, তবে জিডিপিতে তার অংশ কম। তাই ওঠানামায় দুটির অবদান প্রায় সমান (পৃ. ৩৪৭)।",
+       "en": "A firm buys a machine if the present value of the profit it should bring exceeds its price (pp. 339–340). The rental cost of capital is the real interest rate plus the rate at which the machine wears out (p. 342). In practice current profit matters as well, because outside lenders are cautious (p. 344). Investment swings far more than consumption, yet it is a smaller share of GDP, so the two contribute about equally to ups and downs (p. 347)."
+      },
+      {
+       "bn": "এবার নীতি। কেবল আজকের সুদ কমল, কিন্তু কেউ ভাবল না তা কম থাকবে, তাহলে খরচ প্রায় নড়েই না। মানুষ যদি বিশ্বাস করে সুদ অনেক দিন কম থাকবে, প্রভাব হয় বড় (পৃ. ৩৫৬–৩৫৭)। এ জন্যই কেন্দ্রীয় ব্যাংকাররা ভবিষ্যৎ নিয়ে এত মেপে কথা বলেন। এর নাম আগাম নির্দেশনা (forward guidance) (পৃ. ৩৫৮–৩৫৯)।",
+       "en": "Now policy. If only today's rate falls and nobody expects it to stay low, spending hardly moves. If people believe rates will stay low, the effect is large (pp. 356–357). That is why central bankers speak so carefully about the future, a practice known as forward guidance (pp. 358–359)."
+      },
+      {
+       "bn": "বাজেট ছাঁটাইয়েরও দুই দিক। তাতে এখনকার চাহিদা কমে। আবার মানুষ যদি বিশ্বাস করে পরে সুদ ও কর কম হবে, তবে এখনকার চাহিদা বাড়ে। কোন দিক জিতবে তা নির্ভর করে বিশ্বাসযোগ্যতা, সময়, অর্থনীতির অবস্থা ও কেন্দ্রীয় ব্যাংকের সহায়তার ওপর (পৃ. ৩৬১–৩৬৫)।",
+       "en": "A budget cut also has two sides. It lowers demand now. If it convinces people that interest rates and future taxes will be lower, it raises demand now. Which side wins depends on credibility, timing, the state of the economy and the central bank's help (pp. 361–365)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। শিক্ষক রিনার আয় বছরে ৬ লাখ টাকা। সামনে ৩০ বছর চাকরি, তারপর ২০ বছর অবসর। সুদ বাদ দিলে তিনি ৫০ বছরে খরচ করতে পারেন ১৮০ লাখ, অর্থাৎ বছরে ৩.৬ লাখ টাকা।",
+       "en": "These figures are invented. Rina, a teacher, earns Tk 6 lakh a year and has 30 working years and 20 retired years ahead. Ignoring interest, she can spend 180 lakh over 50 years, or Tk 3.6 lakh a year."
+      },
+      {
+       "bn": "এককালীন ১ লাখ টাকা বোনাস ৫০ বছরে ভাগ করলে বছরে যোগ হয় মাত্র ২,০০০ টাকা। আর বেতন স্থায়ীভাবে বছরে ১ লাখ টাকা বাড়লে মোট যোগ হয় ৩০ লাখ, বছরে ৬০,০০০ টাকা। খরচ চাঙা করতে সরকার একবার কিছু টাকা দিলে রিনা দোকানে ছুটবেন না। তবে সঞ্চয়হীন এক প্রতিবেশী ছুটতে পারেন।",
+       "en": "A one-time bonus of Tk 1 lakh, spread over 50 years, adds only Tk 2,000 a year. A permanent raise of Tk 1 lakh a year adds 30 lakh in all, or Tk 60,000 a year. A government that hands out a single payment to revive spending should not expect Rina to rush to the shops, though a neighbour with no savings might."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "কৃচ্ছ্রসাধনে কি উৎপাদন বাড়তে পারে? ২০১০ সালে ইউরোপের নেতারা তা-ই আশা করেছিলেন। তথ্য তাঁদের পক্ষে যায়নি: যে দেশ বেশি ছাঁটাইয়ের পরিকল্পনা করেছিল, তার প্রবৃদ্ধি পূর্বাভাসের চেয়ে তত কম হয় (পৃ. ৩৬৫–৩৬৬)। ২০১৩ সালের গবেষণাপত্রে ব্লঁশার ও লি দেখান, পরিকল্পিত ছাঁটাই প্রতি এক বিন্দু বাড়লে জিডিপি পূর্বাভাসের চেয়ে প্রায় ১% কম হয়েছে, পরের বছরগুলোতে ব্যবধান ছিল ছোট।",
+       "en": "Can austerity be expansionary? European leaders hoped so in 2010. The evidence was unkind: countries that planned larger cuts grew more slowly than forecast (pp. 365–366). In their 2013 paper Blanchard and Leigh put the shortfall at about 1% of GDP for each extra point of planned cuts, and smaller in later years."
+      },
+      {
+       "bn": "অনিশ্চয়তা নিজেই খরচ আটকে দেয়। ছবিটা শিগগিরই পরিষ্কার হতে পারে, এমন হলে অপেক্ষা করাই লাভ (পৃ. ৩৬৬)। স্কট বেকার, নিকোলাস ব্লুম ও স্টিভেন ডেভিস পত্রিকার লেখা থেকে একটি সূচক বানিয়ে দেখেন, নীতির অনিশ্চয়তা বাড়ার পরে বিনিয়োগ ও উৎপাদন কমে।",
+       "en": "Uncertainty itself holds spending back, because waiting has value when the picture may soon be clearer (p. 366). Scott Baker, Nicholas Bloom and Steven Davis built an index from newspaper articles and found that rising policy uncertainty comes before falls in investment and output."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "আজকের পদক্ষেপ নয় কেবল, নীতির পুরো পথটি ব্যাখ্যা করুন।",
+       "en": "Explain the path of policy, not only today's step."
+      },
+      {
+       "bn": "এককালীন সহায়তা দিন তাঁদের, যাঁদের সঞ্চয় নেই।",
+       "en": "Aim one-off payments at people without savings."
+      },
+      {
+       "bn": "চাহিদা দুর্বল থাকলে ভবিষ্যতের বাজেট ছাঁটাই বিশ্বাসযোগ্যভাবে ঘোষণা করুন, তারপর ধাপে ধাপে কার্যকর করুন।",
+       "en": "Announce credible future budget cuts and phase them in while demand is weak."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: ২০২৬ সালের শেষ বিবৃতিতে বাংলাদেশ ব্যাংক জানায়, জরিপে মূল্যস্ফীতির প্রত্যাশা বাড়তে দেখা গেছে, যদিও মাপা মূল্যস্ফীতি আগস্টে নেমেছিল ৮.২৬%-এ। এমন প্রত্যাশা সুদ কমানোর সুফল নষ্ট করতে পারে। বিশ্বব্যাংকের হিসাবে দারিদ্র্য ২০২২ সালের ১৮.৭% থেকে ২০২৫ সালে বেড়ে হয়েছে ২১.৪%। এই সীমার কাছের পরিবার যা পায় তা-ই খরচ করে। তাই সবাইকে ছাড় দেওয়ার চেয়ে ঠিক মানুষকে সহায়তা দিলে চাহিদা বেশি বাড়বে।",
+       "en": "Our own comment: Bangladesh Bank noted in its last statement of 2026 that surveys show inflation expectations rising, even though measured inflation had come down to 8.26% in August. Expectations of that kind can undo a rate cut. The World Bank estimated that poverty rose from 18.7% in 2022 to 21.4% in 2025. Families near that line spend what they get, so well-aimed transfers would support demand more than general relief."
+      }
+     ],
+     "src": {
+      "t": "World Bank, press release on Bangladesh, 8 April 2026",
+      "u": "https://www.worldbank.org/en/news/press-release/2026/04/08/urgent-reforms-needed-to-restore-macro-stability-sustain-growth-and-create-jobs-in-bangladesh"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Baker, Scott R., Bloom, Nicholas and Davis, Steven J. (2016) Measuring Economic Policy Uncertainty, Quarterly Journal of Economics, 131(4), pp. 1593–1636.",
+       "en": "Baker, Scott R., Bloom, Nicholas and Davis, Steven J. (2016) Measuring Economic Policy Uncertainty, Quarterly Journal of Economics, 131(4), pp. 1593–1636."
+      },
+      {
+       "bn": "Blanchard, Olivier and Leigh, Daniel (2013) Growth Forecast Errors and Fiscal Multipliers, NBER Working Paper 18779.",
+       "en": "Blanchard, Olivier and Leigh, Daniel (2013) Growth Forecast Errors and Fiscal Multipliers, NBER Working Paper 18779."
+      },
+      {
+       "bn": "The Royal Swedish Academy of Sciences (1985) Press release: the Prize in Economic Sciences 1985, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (1985) Press release: the Prize in Economic Sciences 1985, Nobel Prize Outreach."
+      },
+      {
+       "bn": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026.",
+       "en": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "মানব সম্পদ",
+      "en": "Human wealth"
+     },
+     "meaning": {
+      "bn": "কর বাদে প্রত্যাশিত বেতনের বর্তমান মূল্য",
+      "en": "present value of expected pay after tax"
+     }
+    },
+    {
+     "term": {
+      "bn": "স্থায়ী আয়",
+      "en": "Permanent income"
+     },
+     "meaning": {
+      "bn": "যে আয়ের ওপর দীর্ঘদিন ভরসা করা যায়",
+      "en": "the steady income a person can count on"
+     }
+    },
+    {
+     "term": {
+      "bn": "টোবিনের কিউ",
+      "en": "Tobin's q"
+     },
+     "meaning": {
+      "bn": "পুঁজির বাজারমূল্যকে নতুন করে কেনার খরচ দিয়ে ভাগ",
+      "en": "market value of capital divided by its replacement cost"
+     }
+    },
+    {
+     "term": {
+      "bn": "আগাম নির্দেশনা",
+      "en": "Forward guidance"
+     },
+     "meaning": {
+      "bn": "সুদের হারের ভবিষ্যৎ পথ নিয়ে ঘোষণা",
+      "en": "statements about the future path of interest rates"
+     }
+    }
+   ],
+   "related": [
+    "x-newclass",
+    "x-forecast",
+    "t-fis"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 15, 16, pp. 331–368. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "open-economy-goods-markets",
+   "type": "topic",
+   "title": {
+    "bn": "উন্মুক্ত অর্থনীতিতে বাণিজ্য ও চাহিদা",
+    "en": "Trade and demand in an open economy"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "373–414",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতি উন্মুক্ত হলে নতুন দুটি বাছাই আসে। ক্রেতা বাছেন দেশি না বিদেশি পণ্য। সঞ্চয়কারী বাছেন দেশি না বিদেশি সম্পদ। দুই বাছাইয়ের পেছনে কোন দাম কাজ করে, এই দুই অধ্যায় তা দেখায়, তারপর প্রশ্ন করে বাণিজ্য চাহিদার চলন কীভাবে বদলায়।",
+       "en": "Open an economy and two new choices appear. Buyers choose between home and foreign goods. Savers choose between home and foreign assets. These chapters set out the prices behind both choices and then ask how trade changes the working of demand."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "নামিক বিনিময় হার (nominal exchange rate) বলে, এক একক দেশি মুদ্রায় কত বিদেশি মুদ্রা মেলে। বইটি এই দিক থেকেই মাপে, তাই হার বাড়া মানে দেশি মুদ্রা শক্তিশালী হওয়া (পৃ. ৩৭৭)। বাংলাদেশে বলা হয় উল্টো করে, এক ডলারে কত টাকা। তাই সেখানে সংখ্যা বাড়া মানে টাকা দুর্বল হওয়া।",
+       "en": "The nominal exchange rate says how much foreign money one unit of home money buys. The book uses this direction, so a rise means the home currency is stronger (p. 377). In Bangladesh rates are quoted the other way, as taka per dollar, so a higher figure there means a weaker taka."
+      },
+      {
+       "bn": "ক্রেতার কাছে জরুরি হলো প্রকৃত বিনিময় হার (real exchange rate), যাতে দুই দেশের দামও ধরা থাকে (পৃ. ৩৭৮–৩৭৯)। মুদ্রার দর স্থির, কিন্তু দেশের দাম বিদেশের চেয়ে দ্রুত বাড়ছে, এমন হলেও দেশি পণ্য দামি হয়ে যায় (পৃ. ৩৮০)।",
+       "en": "Buyers care about the real exchange rate, which also allows for prices in both countries (pp. 378–379). If the currency is steady but home prices rise faster than foreign ones, home goods become dearer all the same (p. 380)."
+      },
+      {
+       "bn": "সঞ্চয়কারীর ক্ষেত্রে নিয়মটির নাম সুদের সমতা (interest parity)। টাকা অবাধে চলাচল করতে পারলে, যে মুদ্রার দাম পড়বে বলে মনে হচ্ছে, তার বন্ডকে সেই ক্ষতি পোষাতে বেশি সুদ দিতে হয় (পৃ. ৩৮৬–৩৮৭)।",
+       "en": "For savers the rule is interest parity. If money can move freely, a bond in a currency expected to lose value must pay more interest to make up for the loss (pp. 386–387)."
+      },
+      {
+       "bn": "এবার চাহিদায় বাণিজ্য যোগ করুন। দেশি পণ্যের চাহিদা হলো দেশের খরচ, তা থেকে আমদানি বাদ, সঙ্গে রপ্তানি যোগ (পৃ. ৩৯৪)। দেশের আয় বাড়লে আমদানি বাড়ে, বিদেশের আয় বাড়লে রপ্তানি বাড়ে (পৃ. ৩৯৫)। এর ফল দুটি। বাড়তি খরচের একাংশ বিদেশে চলে যায়, তাই গুণক ছোট হয়, বাণিজ্য ভারসাম্যও খারাপ হয় (পৃ. ৩৯৯–৪০০)। আর বিদেশে তেজিভাব এলে উৎপাদন ও বাণিজ্য ভারসাম্য দুটিই ভালো হয় (পৃ. ৪০১)।",
+       "en": "Now add trade to demand. Demand for home goods is domestic spending, less imports, plus exports (p. 394). Imports rise with home income and exports with foreign income (p. 395). Two things follow. Part of any extra spending leaks abroad, so the multiplier is smaller and the trade balance worsens (pp. 399–400). And a boom abroad helps output and the trade balance together (p. 401)."
+      },
+      {
+       "bn": "এতে একটি লোভ জন্মায়। প্রতিটি দেশ চায় খরচটা অন্যরা করুক। তাই সমন্বয় না থাকলে বিশ্বমন্দায় সবাই দরকারের চেয়ে কম করে (পৃ. ৪০২–৪০৩)।",
+       "en": "That creates a temptation. Each country would like others to do the spending, so without coordination all may do too little in a world slump (pp. 402–403)."
+      },
+      {
+       "bn": "মুদ্রা দুর্বল হলে রপ্তানি সস্তা, আমদানি দামি হয়। আমদানির বাড়তি বিল ছাপিয়ে যাওয়ার মতো পরিমাণ যদি বদলায়, তবেই বাণিজ্য ভারসাম্য ভালো হয়। এই শর্তের নাম মার্শাল-লার্নার শর্ত (Marshall-Lerner condition) (পৃ. ৪০৪)। একই সঙ্গে মানুষ গরিব হয়, কারণ বিদেশি পণ্য কিনতে বেশি লাগে (পৃ. ৪০৫)।",
+       "en": "A weaker currency makes exports cheaper and imports dearer. The trade balance improves if quantities respond enough to outweigh the higher import bill, a requirement called the Marshall-Lerner condition (p. 404). It also makes people poorer, since foreign goods cost more (p. 405)."
+      },
+      {
+       "bn": "শেষ কথা, চলতি হিসাব (current account) সমান ব্যক্তিগত সঞ্চয় যোগ সরকারি সঞ্চয়, তা থেকে বিনিয়োগ বাদ (পৃ. ৪০৮)। ঘাটতি মানে দেশ যত জমায় তার চেয়ে বেশি বিনিয়োগ করে, বাকিটা বিদেশ থেকে ধার নেয়।",
+       "en": "Finally, the current account equals private saving plus public saving less investment (p. 408). A deficit means a country invests more than it saves and borrows the rest from abroad."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। একটি দেশের রপ্তানি ১০০, আমদানি ১০০। মুদ্রার দাম পড়ল ১০%। রপ্তানির পরিমাণ বাড়ল ৬%, আমদানির পরিমাণ কমল ৫%, আর প্রতিটি আমদানি পণ্যের দাম দেশে বাড়ল ১০%।",
+       "en": "These figures are invented. A country exports 100 and imports 100. Its currency loses 10% of its value. Export volume rises by 6% and import volume falls by 5%, while each imported item costs 10% more at home."
+      },
+      {
+       "bn": "রপ্তানি থেকে আসে ১০৬। আমদানিতে যায় ৯৫ গুণ ১.১০, অর্থাৎ ১০৪.৫। ভারসাম্য ভালো হলো ১.৫। কোনো পরিমাণই না বদলালে ভারসাম্য খারাপ হতো ১০। এ কারণেই মুদ্রার দরপতন শুরুতে ক্ষতি করে, পরে কাজে লাগতে পারে।",
+       "en": "Exports earn 106. Imports cost 95 times 1.10, or 104.5. The balance improves by 1.5. If neither volume had moved, the balance would have worsened by 10. This is why a weaker currency can hurt at first and help later."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "একটি ফোন যখন দশ দেশ ঘুরে তৈরি হয়, তখন বিনিময় হারের কি আর গুরুত্ব আছে? ড্যানিয়েল লির নেতৃত্বে আইএমএফের অর্থনীতিবিদেরা ২০১৫ সালে বলেন, আছে। প্রকৃত দর ১০% কমলে গড়ে নিট রপ্তানি বাড়ে জিডিপির প্রায় ১.৫%, বেশির ভাগই এক বছরের মধ্যে। তবে সরবরাহ শৃঙ্খলের ভেতরে কেনাবেচা হওয়া যন্ত্রাংশে সাড়া দুর্বল বলে মনে হয়।",
+       "en": "Do exchange rates still matter when phones are assembled across ten countries? IMF economists led by Daniel Leigh answered yes in 2015. On average a 10% real depreciation raises net exports by about 1.5% of GDP, much of it within a year. The response looks weaker for parts traded within supply chains."
+      },
+      {
+       "bn": "ঘাটতি কি খারাপ? আইএমএফের আতীশ ঘোষ ও উমা রামকৃষ্ণন বলেন, তা কারণের ওপর নির্ভর করে। ভালো বিনিয়োগের জন্য ধার স্বাস্থ্যকর। কিন্তু ঋণদাতা হঠাৎ নবায়ন বন্ধ করতে পারে, এমন ধার নয়।",
+       "en": "Is a deficit bad? Atish Ghosh and Uma Ramakrishnan of the IMF say that it depends on the cause. Borrowing for good investment is healthy. Borrowing that lenders may suddenly refuse to renew is not."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "মন্দা না এনে বাণিজ্য ভারসাম্য ভালো করতে মুদ্রার দর কমানোর সঙ্গে বাজেটও আঁটসাঁট করুন।",
+       "en": "To improve trade without a slump, combine a weaker currency with tighter budgets."
+      },
+      {
+       "bn": "ঘাটতির জন্য বাণিজ্য অংশীদারকে দোষ দেওয়ার আগে নিজের সঞ্চয় ও বিনিয়োগ দেখুন।",
+       "en": "Look at saving and investment before blaming trade partners for a deficit."
+      },
+      {
+       "bn": "প্রকৃত হারে নজর রাখুন, কারণ মূল্যস্ফীতি সস্তা মুদ্রার সুবিধা মুছে দিতে পারে।",
+       "en": "Track the real rate, because inflation can undo a cheaper currency."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: আইএমএফের হিসাবে ২০২৪–২৫ সালে বাংলাদেশের চলতি হিসাব ছিল প্রায় শূন্য, সঞ্চয় ও বিনিয়োগ দুটিই জিডিপির ২৮.২%। দেখতে ভারসাম্যপূর্ণ, কিন্তু পণ্য বাণিজ্যের ঘাটতি ছিল বড়, তা ভরেছে প্রবাসী আয়। পণ্য রপ্তানির ৭৫%-এর বেশি পোশাক, আর তার কাঁচামালের বড় অংশ আমদানি করা। তাই টাকার দাম কমলে কারখানার লাভ সরল সূত্রের চেয়ে কম হয়, অথচ জ্বালানি ও ভোজ্যতেলের জন্য পরিবারের খরচ বাড়ে।",
+       "en": "Our own comment: the IMF put Bangladesh's current account close to zero in 2024–25, with saving and investment both 28.2% of GDP. That looks balanced, but the goods trade gap was large and workers' remittances filled it. Garments make up more than 75% of goods exports, and much of their material is imported. A cheaper taka therefore helps factories less than the simple formula suggests, while families pay more for fuel and edible oil."
+      }
+     ],
+     "src": {
+      "t": "IMF Press Release 26/029, Bangladesh Article IV consultation, 30 January 2026",
+      "u": "https://www.imf.org/en/news/articles/2026/01/30/pr-26029-bangladesh-imf-executive-board-concludes-2025-article-iv-consultation"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "International Monetary Fund (2015) Exchange Rates Still Matter for Trade, IMF Survey, 28 September 2015.",
+       "en": "International Monetary Fund (2015) Exchange Rates Still Matter for Trade, IMF Survey, 28 September 2015."
+      },
+      {
+       "bn": "Ghosh, Atish and Ramakrishnan, Uma, Current Account Deficits, Back to Basics, Finance & Development, International Monetary Fund.",
+       "en": "Ghosh, Atish and Ramakrishnan, Uma, Current Account Deficits, Back to Basics, Finance & Development, International Monetary Fund."
+      },
+      {
+       "bn": "United News of Bangladesh, report on graduation from the least developed country group and garment exports, 2026.",
+       "en": "United News of Bangladesh, report on graduation from the least developed country group and garment exports, 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রকৃত বিনিময় হার",
+      "en": "Real exchange rate"
+     },
+     "meaning": {
+      "bn": "বিদেশি পণ্যের হিসাবে দেশি পণ্যের দাম",
+      "en": "price of home goods in terms of foreign goods"
+     }
+    },
+    {
+     "term": {
+      "bn": "সুদের সমতা",
+      "en": "Interest parity"
+     },
+     "meaning": {
+      "bn": "দেশি ও বিদেশি বন্ডে সমান প্রত্যাশিত লাভ",
+      "en": "equal expected returns on home and foreign bonds"
+     }
+    },
+    {
+     "term": {
+      "bn": "মার্শাল-লার্নার শর্ত",
+      "en": "Marshall-Lerner condition"
+     },
+     "meaning": {
+      "bn": "কখন মুদ্রার দরপতনে বাণিজ্য ভারসাম্য ভালো হয়",
+      "en": "when a weaker currency improves the trade balance"
+     }
+    },
+    {
+     "term": {
+      "bn": "চলতি হিসাব",
+      "en": "Current account"
+     },
+     "meaning": {
+      "bn": "বাণিজ্য ভারসাম্যের সঙ্গে বিদেশ থেকে নিট আয় ও হস্তান্তর",
+      "en": "trade balance plus net income and transfers from abroad"
+     }
+    }
+   ],
+   "related": [
+    "x-intl",
+    "t-ca",
+    "x-bop",
+    "x-curacc"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 17, 18, pp. 373–414. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "exchange-rates-and-regimes",
+   "type": "topic",
+   "title": {
+    "bn": "বিনিময় হার ও ব্যবস্থা বাছাই",
+    "en": "Exchange rates and the choice of regime"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "415–460",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "টাকা সীমান্ত পেরোতে পারলে সুদের হার আর বিনিময় হার বাঁধা পড়ে এক সুতোয়। কেন্দ্রীয় ব্যাংক একটি নাড়ালে অন্যটিও নড়ে। এই দুই অধ্যায় সেই সম্পর্ক মডেলে বসায়, তারপর তোলে পুরোনো প্রশ্ন: মুদ্রার দর কি বাজারে ভাসবে (floating), না বেঁধে রাখা হবে (fixed)?",
+       "en": "When money can cross borders, the interest rate and the exchange rate are tied together. A central bank that moves one moves the other. These chapters build that link into the model and then ask an old question: should a country let its currency float or hold it fixed?"
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "ধরুন, বিনিয়োগকারীরা ভাবছেন আগামী বছর বিনিময় হার একটি নির্দিষ্ট স্তরে ফিরবে। দেশের সুদ বিদেশের চেয়ে বেশি হলে তাঁরা টাকা আনেন, মুদ্রা সঙ্গে সঙ্গে শক্তিশালী হয়। এতটাই হয় যে পরে তার প্রত্যাশিত পতন বাড়তি সুদের ঠিক সমান। বইয়ের উদাহরণে মার্কিন সুদ ২ থেকে ৫% হলে ডলার প্রায় ৩% চড়ে (পৃ. ৪১৭–৪১৯)।",
+       "en": "Suppose investors expect the exchange rate to return to some level next year. If home interest rates rise above foreign ones, investors move in and the currency strengthens at once, until it is expected to lose exactly what the extra interest pays. In the book's example a rise in the American rate from 2 to 5% lifts the dollar by about 3% (pp. 417–419)."
+      },
+      {
+       "bn": "ভাসমান হারে মুদ্রানীতি তাই কাজ করে দুই পথে। সুদ বাড়লে বিনিয়োগ কমে, আর মুদ্রা শক্তিশালী হলে রপ্তানি কমে (পৃ. ৪২১–৪২২)। রাজস্ব সম্প্রসারণে ঘটে অন্য কিছু: কেন্দ্রীয় ব্যাংক পাল্টা সুদ বাড়ালে মুদ্রা শক্তিশালী হয়, লাভের একাংশ হারিয়ে যায় (পৃ. ৪২৩–৪২৪)।",
+       "en": "So under a floating rate monetary policy has two channels. Higher interest discourages investment, and the stronger currency discourages exports (pp. 421–422). Fiscal expansion works the other way round: if the central bank raises rates in response, the currency appreciates and part of the gain is lost (pp. 423–424)."
+      },
+      {
+       "bn": "দর বেঁধে রাখুন, পুঁজি অবাধে চলতে দিন, তখন দেশের সুদ বিদেশের সুদের সমান হতেই হবে। নিজের মুদ্রানীতি আর থাকে না (পৃ. ৪২৮–৪২৯)। একত্রীকরণের পর জার্মানি সুদ বাড়ালে তার সঙ্গী দেশগুলোকেও বাড়াতে হয়। ফ্রান্সে বেকারত্ব ১৯৯০ সালের ৮.৯% থেকে ১৯৯২ সালে ওঠে ১০.৪%-এ (পৃ. ৪৩০)।",
+       "en": "Fix the rate, allow free capital movement, and the home interest rate must equal the foreign one. Monetary policy is gone (pp. 428–429). When Germany raised rates after reunification, its partners had to follow, and French unemployment rose from 8.9% in 1990 to 10.4% in 1992 (p. 430)."
+      },
+      {
+       "bn": "সময় পেলে স্থির দরের দেশও মানিয়ে নেয়, কারণ বিদেশের তুলনায় তার দাম কমতে থাকে। পথটা ধীর ও কষ্টের, অবমূল্যায়ন (devaluation) তার চেয়ে দ্রুত (পৃ. ৪৩৮–৪৪০)। কিন্তু যে বাঁধন ছেড়ে দেওয়া হতে পারে, তা আক্রমণ ডেকে আনে। বিনিয়োগকারী যদি ভাবেন এক মাসের মধ্যে ২০% অবমূল্যায়নের আশঙ্কা ২৫%, তবে শুধু ওই মাসের জন্যই চাইবেন ৫% বাড়তি সুদ (পৃ. ৪৪২–৪৪৩)। দর বাঁচাতে গিয়ে অর্থনীতি ভেঙে পড়তে পারে, ফলে ভয়টাই নিজের কারণ তৈরি করে (পৃ. ৪৪৩)।",
+       "en": "Given time, a fixed-rate country adjusts anyway, because its prices fall relative to those abroad. The journey is slow and painful, and a devaluation is quicker (pp. 438–440). But a peg that may be abandoned invites attack. If investors see a 25% chance of a 20% devaluation within a month, they want 5% extra interest for that month alone (pp. 442–443). Defending the peg can wreck the economy, so the fear may bring about its own cause (p. 443)."
+      },
+      {
+       "bn": "ভাসমান দরেরও খরচ আছে। দর নির্ভর করে বহু দূর ভবিষ্যতের প্রত্যাশিত সুদের ওপর, তাই খবরে অনেক দোলে (পৃ. ৪৪৫–৪৪৮)। বইটির রায়: সাধারণত ভাসমান দরই ভালো, ব্যতিক্রম দুটি। এক, ঘনিষ্ঠভাবে যুক্ত কয়েকটি দেশের অভিন্ন মুদ্রা। দুই, আস্থা ফেরাতে যে দেশের শক্ত বাঁধন (hard peg) দরকার (পৃ. ৪৪৮–৪৫১)।",
+       "en": "Floating has its own cost. The rate depends on interest rates expected far into the future, so it can swing widely on news (pp. 445–448). The book's verdict is that floating is usually better, with two exceptions: a group of closely linked countries that share a currency, and a country that needs a hard peg to regain trust (pp. 448–451)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। এক বছর পর এক ডলারে একটি মুদ্রার ১০০ একক মিলবে বলে আশা। বিদেশি সুদ ৪%, দেশি সুদ ১০%। সমতার নিয়মে আজকের দর ১০০ গুণ ১.০৪ ভাগ ১.১০, অর্থাৎ ডলারপ্রতি প্রায় ৯৪.৫।",
+       "en": "These figures are invented. A currency is expected to trade at 100 units per dollar a year from now. The foreign interest rate is 4% and the home rate is 10%. Parity puts today's rate at 100 times 1.04 divided by 1.10, or about 94.5 per dollar."
+      },
+      {
+       "bn": "কেন্দ্রীয় ব্যাংক দেশি সুদ ৭%-এ নামালে আজকের দর হয় প্রায় ৯৭.২। আগামী বছরের হিসাব না বদলালেও মুদ্রা এক দিনেই প্রায় ৩% দুর্বল হলো। আর সুদ কমা দেখে মানুষ যদি আগামী বছর ১০৫ আশা করতে শুরু করে, দর লাফিয়ে যায় প্রায় ১০২-এ। বেশির ভাগ ক্ষতি করে প্রত্যাশাই।",
+       "en": "If the central bank cuts the home rate to 7%, today's rate moves to about 97.2. The currency weakens by almost 3% on the day although nothing has changed about next year. If the cut also makes people expect 105 next year, the rate jumps to about 102. Expectations do most of the damage."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "দেশকে কি বাছতেই হবে? ১৯৯৯ সালের নোবেলজয়ী রবার্ট মুন্ডেল দেখান, পুঁজির অবাধ চলাচল, স্থির দর আর স্বাধীন মুদ্রানীতি, তিনটি একসঙ্গে পাওয়া যায় না, একে বলে ত্রয়ী সংকট (trilemma)। এলেন রে আপত্তি তোলেন, ভাসমান দরেও পুরো স্বাধীনতা আসে না, কারণ বিশ্বের আর্থিক চক্র প্রতিটি উন্মুক্ত দেশে পৌঁছায় (পৃ. ৪২৫)।",
+       "en": "Must a country choose? Robert Mundell, who won the 1999 Nobel prize, showed that free capital movement, a fixed rate and an independent monetary policy cannot all be had together. Hélène Rey objects that floating does not bring full freedom either, because a global financial cycle reaches every open country (p. 425)."
+      },
+      {
+       "bn": "দর ধরে রাখা কেন কঠিন, বাজারের আকার দেখলে বোঝা যায়। আন্তর্জাতিক নিষ্পত্তি ব্যাংকের হিসাবে এপ্রিল ২০২৫-এ দিনে ৯.৬ ট্রিলিয়ন ডলারের মুদ্রা কেনাবেচা হয়েছে। আর্জেন্টিনার শক্ত বাঁধন মূল্যস্ফীতি থামিয়ে প্রবৃদ্ধি এনেছিল, তারপর ২০০১ সালে ভেঙে পড়ে (পৃ. ৪৫২)।",
+       "en": "The scale of the market explains why holding a rate is hard. The Bank for International Settlements counted $9.6 trillion of currency trading a day in April 2025. Argentina's hard peg ended inflation and brought growth, then collapsed in 2001 (p. 452)."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "একই সঙ্গে স্থির বিনিময় হার ও স্বাধীন সুদের হারের প্রতিশ্রুতি দেবেন না।",
+       "en": "Do not promise a fixed rate and an independent interest rate at the same time."
+      },
+      {
+       "bn": "দর অতিমূল্যায়িত হলে বাঁধন ছাড়ুন আগেভাগে, রিজার্ভ শক্ত থাকতেই।",
+       "en": "Leave an overvalued peg early, while reserves are still strong."
+      },
+      {
+       "bn": "শ্রম, বাজেট বা ধাক্কা ভাগ করা যায়, এমন জায়গাতেই মুদ্রা ভাগ করুন।",
+       "en": "Share a currency only where labour, budgets or shocks are shared as well."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: বাংলাদেশ এমন কয়েকটি ব্যবস্থা পার করে এসেছে। সরকারি দর মে ২০২৪-এ ডলারপ্রতি ১১০ থেকে ১১৭ টাকা, আর ডিসেম্বর ২০২৪-এ ১২২ টাকা হয়। মে ২০২৫-এ আসে সীমার মধ্যে ধাপে ধাপে বদলানো দর (crawling peg)। আইএমএফ এখনও বলে, বাস্তবে দর মুক্ত নয়, অনেকটা নিয়ন্ত্রিত। পুঁজি চলাচলে বিধিনিষেধ থাকায় কেন্দ্রীয় ব্যাংকের হাতে কিছুটা স্বাধীনতা আছে। ২৬.৮ বিলিয়ন ডলারের রিজার্ভে ৩.৮ মাসের আমদানি চলে। এটি কাজের বিমা, তবে ভুল দর দীর্ঘদিন ধরে রাখার জন্য যথেষ্ট নয়।",
+       "en": "Our own comment: Bangladesh has moved through several of these regimes. The official rate went from 110 to 117 taka per dollar in May 2024 and to 122 by December 2024. A crawling peg with a band came in May 2025, and the IMF still describes practice as closer to managed than free. Limits on capital movement give the central bank some room of its own. Reserves of US$26.8 billion, or 3.8 months of imports, are useful insurance but would not outlast a long defence of the wrong rate."
+      }
+     ],
+     "src": {
+      "t": "IMF Country Report 26/24, Bangladesh, January 2026",
+      "u": "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Royal Swedish Academy of Sciences (1999) Press release: the Prize in Economic Sciences 1999, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (1999) Press release: the Prize in Economic Sciences 1999, Nobel Prize Outreach."
+      },
+      {
+       "bn": "Bank for International Settlements (2025) Triennial Central Bank Survey: foreign exchange turnover in April 2025, 30 September 2025.",
+       "en": "Bank for International Settlements (2025) Triennial Central Bank Survey: foreign exchange turnover in April 2025, 30 September 2025."
+      },
+      {
+       "bn": "International Monetary Fund (2026) Press Release 26/029, Bangladesh Article IV consultation, 30 January 2026.",
+       "en": "International Monetary Fund (2026) Press Release 26/029, Bangladesh Article IV consultation, 30 January 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "ত্রয়ী সংকট",
+      "en": "Trilemma"
+     },
+     "meaning": {
+      "bn": "স্থির দর, অবাধ পুঁজি, নিজস্ব মুদ্রানীতি: তিনটির মধ্যে দুটিই কেবল সম্ভব",
+      "en": "only two of three can hold: fixed rate, free capital, own monetary policy"
+     }
+    },
+    {
+     "term": {
+      "bn": "অবমূল্যায়ন",
+      "en": "Devaluation"
+     },
+     "meaning": {
+      "bn": "সরকারি সিদ্ধান্তে স্থির দর কমানো",
+      "en": "an official cut in a fixed exchange rate"
+     }
+    },
+    {
+     "term": {
+      "bn": "শক্ত বাঁধন",
+      "en": "Hard peg"
+     },
+     "meaning": {
+      "bn": "এমন স্থির দর, যা ছাড়া খুব ব্যয়বহুল",
+      "en": "a fixed rate made very costly to abandon"
+     }
+    },
+    {
+     "term": {
+      "bn": "উপযুক্ত মুদ্রা অঞ্চল",
+      "en": "Optimal currency area"
+     },
+     "meaning": {
+      "bn": "যে দেশগুলো এক মুদ্রায় লাভবান হয়",
+      "en": "countries that gain from sharing one currency"
+     }
+    }
+   ],
+   "related": [
+    "x-fxrate",
+    "x-fxr",
+    "t-mm",
+    "x-reserves"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapters 19, 20, pp. 415–460. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "restraints-on-policymakers",
+   "type": "topic",
+   "title": {
+    "bn": "নীতিনির্ধারকদের কি বেঁধে রাখা উচিত?",
+    "en": "Should policymakers be restrained?"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "461–476",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "অর্থনীতি যাঁরা চালান, অনেকে তাঁদের বিশ্বাস করেন না। কেউ বলেন, তাঁরা ভালো কিছু করার মতো যথেষ্ট জানেন না। কেউ বলেন, জানেন ঠিকই, কিন্তু নিজের স্বার্থ দেখেন। দুই মত থেকেই আসে একই প্রস্তাব: তাঁদের হাত বেঁধে দাও। এই অধ্যায় যুক্তি দুটি আলাদা করে মাপে, কারণ দুটির জন্য বাঁধনও আলাদা।",
+       "en": "Many people distrust those who run the economy. Some say policymakers know too little to do good. Others say they know enough but serve themselves. Both views lead to the same proposal: tie their hands. This chapter weighs the two arguments separately, because they call for different ties."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "শুরু অজ্ঞতা দিয়ে। দশটি আলাদা মডেলকে জিজ্ঞেস করা হয়েছিল, যুক্তরাষ্ট্রে সুদ এক বিন্দু কমালে কী হবে। গড়ে এক বছর পরে উৎপাদন ০.৮% বেশি, কিন্তু উত্তর ছড়িয়ে ছিল ০.১ থেকে ২.১% পর্যন্ত (পৃ. ৪৬৩)। ওষুধ কতটা কড়া জানা না থাকলে মাত্রা কম দিতে হয়। কাগজে-কলমে সব সমস্যা মেটায় এমন বড় ছাঁটাই বাস্তবে ভীষণ ক্ষতি করতে পারে (পৃ. ৪৬৪)। শিক্ষাটি সতর্কতা ও সংযত লক্ষ্যের, হাত গুটিয়ে বসে থাকার নয় (পৃ. ৪৬৫)।",
+       "en": "Start with ignorance. Ten different models were asked what a one-point cut in the American interest rate would do. On average output was 0.8% higher after a year, but the answers ran from 0.1 to 2.1% (p. 463). When you do not know how strong a medicine is, you give a smaller dose. A cut large enough to solve everything on paper could do great harm in practice (p. 464). The lesson is caution and modest goals, not paralysis (p. 465)."
+      },
+      {
+       "bn": "এবার প্রত্যাশা। নীতি আসলে সরকার ও মানুষের মধ্যে একধরনের খেলা। সরকার সত্যি মন থেকেই কম মূল্যস্ফীতির প্রতিশ্রুতি দিতে পারে। কিন্তু সেই ভরসায় মজুরি ঠিক হয়ে গেলে একটু বাড়তি মূল্যস্ফীতি বেকারত্ব কমায়, তাই কথা ভাঙার লোভ আসে। মানুষ তা আগেই বোঝে, মজুরি বেশি ধরে। শেষে মূল্যস্ফীতি বাড়ে, চাকরি বাড়ে না (পৃ. ৪৬৫–৪৬৭)। ১৯৭৭ সালে ফিন কিডল্যান্ড ও এডওয়ার্ড প্রেসকট এর নাম দেন সময়ের অসংগতি (time inconsistency) (পৃ. ৪৬৬)।",
+       "en": "Now expectations. Policy is a game between government and public. A government may promise low inflation and mean it. Once wages are set on that promise, a little extra inflation would lower unemployment, so it is tempted to break its word. People see this coming, set wages higher, and the country ends with more inflation and no extra jobs (pp. 465–467). Finn Kydland and Edward Prescott named the problem time inconsistency in 1977 (p. 466)."
+      },
+      {
+       "bn": "তাই খানিকটা স্বাধীনতা ছাড়লে নীতিনির্ধারকের শক্তি বরং বাড়তে পারে। প্রচলিত উপায় হলো স্বাধীন কেন্দ্রীয় ব্যাংক (central bank independence), যার প্রধানেরা লম্বা মেয়াদে থাকেন এবং সাধারণ নাগরিকের চেয়ে মূল্যস্ফীতি নিয়ে একটু বেশি ভাবেন (পৃ. ৪৬৭–৪৬৮)। ১৯৬০ থেকে ১৯৯০ সালে ১৮টি ধনী দেশে দেখা যায়, স্বাধীনতা যত বেশি, মূল্যস্ফীতি তত কম। এটি সহসম্পর্ক, প্রমাণ নয় (পৃ. ৪৬৮–৪৬৯)।",
+       "en": "Giving up some freedom can therefore make a policymaker stronger. The usual device is an independent central bank whose heads serve long terms and care a little more about inflation than the average citizen does (pp. 467–468). In 18 rich countries between 1960 and 1990 more independence went with lower inflation. That is a correlation, not proof (pp. 468–469)."
+      },
+      {
+       "bn": "এরপর রাজনীতি। নির্বাচনের আগে নেতারা ভোটার খুশি করতে পারেন। আবার কষ্টের ছাঁটাই কে করবে তা নিয়ে দলগুলো একে অন্যের হার মানার অপেক্ষায় দেরি করতে পারে (পৃ. ৪৭০–৪৭২)। আমেরিকায় প্রশাসনের শেষ বছরে গড় প্রবৃদ্ধি ৩.৬%, প্রথম বছরে ২.৮% (পৃ. ৪৭১)। বাজেটের নিয়ম (fiscal rules) এমন খেলা সীমিত রাখার চেষ্টা করে।",
+       "en": "Then politics. Politicians may please voters before an election, and parties may delay painful cuts while each waits for the other to give in (pp. 470–472). American growth has averaged 3.6% in the last year of an administration against 2.8% in the first (p. 471). Rules on budgets try to limit such games."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। কেন্দ্রীয় ব্যাংক ৩% মূল্যস্ফীতির প্রতিশ্রুতি দিল, ইউনিয়ন সেই হিসাবে মজুরি ঠিক করল। ব্যাংক ৫% হতে দিলে এক বছরের জন্য বেকারত্ব ৬% থেকে ৫%-এ নামে। মন্ত্রী খুশি।",
+       "en": "These figures are invented. A central bank promises 3% inflation and unions set wages on that basis. If the bank delivers 5% instead, unemployment drops from 6% to 5% for one year. The minister is pleased."
+      },
+      {
+       "bn": "পরের বছর ইউনিয়ন চায় ৫%। এখন ৫% মূল্যস্ফীতিতেও বেকারত্ব ৬%-এই থাকে, আবার চমক দিতে লাগবে ৭%। কয়েক দফা পরে দেশের হাতে থাকে বেশি মূল্যস্ফীতি আর সেই পুরোনো বেকারত্ব। যে ব্যাংককে হুকুম দেওয়া যেত না, সে ধরে রাখত ৩% আর ৬%, দুটিই।",
+       "en": "Next year unions ask for 5%. Inflation of 5% now leaves unemployment at 6%, and another surprise would need 7%. After three rounds the country has higher inflation and the old unemployment. A bank that could not be told what to do would have kept both 3% and 6%."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "বাজেটের নিয়ম কি কাজ করে? যুক্তরাষ্ট্রের ১৯৯০ সালের আইন খরচের সীমা বেঁধে দেয়, নতুন প্রতিশ্রুতির টাকা নিজেকেই জোগাড় করতে বলে। ১৯৯৮ সালের মধ্যে বাজেটে উদ্বৃত্ত আসে, প্রবৃদ্ধিও সাহায্য করে (পৃ. ৪৭৩–৪৭৫)। ইউরোপে ঘাটতির ৩% ও ঋণের ৬০% সীমা অনেক সময়ই মানা হয়নি (পৃ. ৪৭৪–৪৭৫)।",
+       "en": "Do budget rules work? The American act of 1990 capped spending and made new promises pay for themselves, and by 1998 the budget was in surplus, helped by growth (pp. 473–475). Europe's limits of 3% of GDP for deficits and 60% for debt were often ignored (pp. 474–475)."
+      },
+      {
+       "bn": "এপ্রিল ২০২৪-এ ইউরোপ কাঠামোটি নতুন করে লেখে। দুটি মানদণ্ড থাকছে, তবে এখন প্রতিটি দেশ চার বছরের একটি পথে রাজি হয়, সংস্কার করলে সাত বছর পর্যন্ত। ঋণ অন্তত কতটা কমাতে হবে, তা-ও সূত্রে বাঁধা। এই বদল অধ্যায়ের একটি কথাই মেনে নেয়: খারাপ বছরের জন্য বেশি শক্ত নিয়ম শেষে ভাঙাই হয়।",
+       "en": "Europe rewrote its framework in April 2024. The two reference numbers stay, but each country now agrees on a path of four years, or up to seven with reforms, and the slowest debt reductions are set by formula. The change accepts the chapter's point that a rule too rigid for bad years will be broken."
+      },
+      {
+       "bn": "এই ধারার কাজের জন্য কিডল্যান্ড ও প্রেসকট ২০০৪ সালে নোবেল পান।",
+       "en": "Kydland and Prescott received the 2004 Nobel prize for this line of work."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "প্রভাব অনিশ্চিত হলে ছোট ছোট পদক্ষেপ নিন, ফল দেখে এগোন।",
+       "en": "When effects are uncertain, move in smaller steps and check the results."
+      },
+      {
+       "bn": "কেন্দ্রীয় ব্যাংককে দিন স্পষ্ট লক্ষ্য, নিশ্চিত মেয়াদ, আর জবাবদিহির দায়িত্ব।",
+       "en": "Give the central bank a clear goal, secure terms and a duty to explain itself."
+      },
+      {
+       "bn": "মন্দার জন্য জায়গা রেখে রাজস্ব নিয়ম লিখুন, আর প্রতিটি লঙ্ঘন প্রকাশ করুন।",
+       "en": "Write fiscal rules with room for recessions, and publish every breach."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: কেন্দ্রীয় ব্যাংকের স্বাধীনতা বাংলাদেশে এখন জীবন্ত প্রশ্ন। জানুয়ারি ২০২৬-এর আইএমএফ প্রতিবেদনে কেন্দ্রীয় ব্যাংক আইনের সংস্কার নিয়ে আলোচনা আছে: পর্ষদে সরকারের প্রতিনিধি থাকবেন না, শীর্ষ ব্যক্তিদের মেয়াদ হবে ছয় বছর। যুক্তিটি ওপরের যুক্তিই। যে ব্যাংককে দুর্বল ব্যাংক বাঁচাতে হয়, বাজেটেও টাকা জোগাতে হয়, তার কম মূল্যস্ফীতির প্রতিশ্রুতি কেউ বিশ্বাস করে না। আইন বদলালে সুবিধা হয়, তবে আস্থা গড়ে কঠিন সিদ্ধান্ত নেওয়ার ইতিহাস।",
+       "en": "Our own comment: central bank independence is a live question in Bangladesh. The IMF report of January 2026 discusses a reform of the central bank law that would remove government representatives from the board and give its leaders six-year terms. The logic is the one above. A bank that must also rescue weak lenders and finance the budget cannot promise low inflation and be believed. Legal change helps, but only a record of difficult decisions builds trust."
+      }
+     ],
+     "src": {
+      "t": "IMF Country Report 26/24, Bangladesh, January 2026",
+      "u": "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "The Royal Swedish Academy of Sciences (2004) Press release: the Prize in Economic Sciences 2004, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (2004) Press release: the Prize in Economic Sciences 2004, Nobel Prize Outreach."
+      },
+      {
+       "bn": "Council of the European Union, Economic governance framework, web page on the 2024 reform of the EU fiscal rules.",
+       "en": "Council of the European Union, Economic governance framework, web page on the 2024 reform of the EU fiscal rules."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "সময়ের অসংগতি",
+      "en": "Time inconsistency"
+     },
+     "meaning": {
+      "bn": "আজ যে পরিকল্পনা সেরা, পরে তা ভাঙার লোভ হয়",
+      "en": "a plan that is best today but tempting to break later"
+     }
+    },
+    {
+     "term": {
+      "bn": "রাজনৈতিক বাণিজ্যচক্র",
+      "en": "Political business cycle"
+     },
+     "meaning": {
+      "bn": "নির্বাচন জিততে তৈরি করা ওঠানামা",
+      "en": "ups and downs created to win elections"
+     }
+    },
+    {
+     "term": {
+      "bn": "ধৈর্যের লড়াই",
+      "en": "War of attrition"
+     },
+     "meaning": {
+      "bn": "অন্য পক্ষ আগে হার মানবে, এই আশায় দুই পক্ষের দেরি",
+      "en": "each side delays, hoping the other gives in first"
+     }
+    },
+    {
+     "term": {
+      "bn": "রাজস্ব নিয়ম",
+      "en": "Fiscal rule"
+     },
+     "meaning": {
+      "bn": "ঘাটতি, ঋণ বা খরচের স্থায়ী সীমা",
+      "en": "a standing limit on deficits, debt or spending"
+     }
+    }
+   ],
+   "related": [
+    "t-frules",
+    "x-polecon",
+    "x-cb",
+    "x-cba"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 21, pp. 461–476. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "fiscal-policy-and-debt",
+   "type": "topic",
+   "title": {
+    "bn": "রাজস্ব নীতি ও সরকারি ঋণ",
+    "en": "Fiscal policy and public debt"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "479–500",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "যে সরকার আয়ের চেয়ে বেশি খরচ করে, তাকে ধার করতে হয়। তা কি বিপজ্জনক? অধ্যায়টি আগে হিসাব কষে, পরে বিচার করে। উন্নত দেশগুলোর সরকারি ঋণ (public debt) ২০০৭ সালে জিডিপির ৭৩% থেকে ২০১৮ সালে হয় ১০৪%, জাপানে ২৪০% (পৃ. ৪৭৯)। এদের কেউ কেউ কম সুদে, নির্বিঘ্নে ধার করে। আবার কোনো কোনো দেশ এর চেয়ে অনেক কম ঋণেই ঋণদাতার আস্থা হারিয়েছে।",
+       "en": "A government that spends more than it raises must borrow. Is that dangerous? The chapter answers with arithmetic first and judgement second. Debt in advanced economies rose from 73% of GDP in 2007 to 104% in 2018, and to 240% in Japan (p. 479). Some of these countries borrow cheaply and calmly. Others have lost the trust of lenders at much lower levels."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "বাজেট ঘাটতি হলো পুরোনো ঋণের সুদ যোগ চলতি খরচ, তা থেকে কর বাদ। সুদ বাদ দিলে যা থাকে, তার নাম প্রাথমিক ঘাটতি (primary deficit) (পৃ. ৪৮১–৪৮৩)। মূল্যস্ফীতি পুরোনো ঋণের মূল্য খেয়ে ফেলে। তাই দাম দ্রুত বাড়লে সরকারি হিসাবের ঘাটতি আসলের চেয়ে খারাপ দেখায় (পৃ. ৪৮২)।",
+       "en": "The deficit is interest on past debt plus current spending less taxes. Leave out the interest and you have the primary deficit (pp. 481–483). Inflation eats away the value of old debt, so the official deficit looks worse than the true one when prices rise fast (p. 482)."
+      },
+      {
+       "bn": "আজ কর কমানো মানে পরে কর বাড়ানো। যত দেরি, বিল তত বড়, কারণ প্রতি বছর সুদ যোগ হয় (পৃ. ৪৮৩–৪৮৫)।",
+       "en": "A tax cut today means higher taxes later. The longer the wait, the larger the bill, since interest is added every year (pp. 483–485)."
+      },
+      {
+       "bn": "আসল কথা অর্থনীতির আকারের তুলনায় ঋণ কত, অর্থাৎ ঋণ-জিডিপি অনুপাত (debt ratio)। অনুপাতটি বদলায় দুই কারণে। এক, প্রকৃত সুদ ও প্রবৃদ্ধির ফারাক, গুণ আগের ঋণ। দুই, প্রাথমিক ঘাটতি (পৃ. ৪৮৬)। প্রবৃদ্ধি সুদের চেয়ে দ্রুত হলে অনুপাত নিজে থেকেই নামে। যুদ্ধের পর ব্রিটেনের ঋণ ১৯৪৬ সালে জিডিপির ২৭০% থেকে ১৯৭৪ সালে নামে ৪৭%-এ। প্রাথমিক উদ্বৃত্ত এই পতনের এক-তৃতীয়াংশেরও কম ব্যাখ্যা করে (পৃ. ৪৮৭)।",
+       "en": "What counts is debt compared with the size of the economy. That ratio changes for two reasons: the gap between the real interest rate and the growth rate, multiplied by the debt already there, and the primary deficit (p. 486). If growth is faster than the interest rate, the ratio falls by itself. After the war Britain brought its debt from 270% of GDP in 1946 to 47% in 1974, and primary surpluses explain less than a third of the fall (p. 487)."
+      },
+      {
+       "bn": "ভয় ঢুকলে বেশি ঋণ বিপদ হয়ে ওঠে। ঋণদাতা বেশি সুদ চায়, বিল বাড়ে, আর তাতে ভয়টাই ঠিক মনে হয়। একটি হিসাবে ঋণ জিডিপির ১০০%, প্রবৃদ্ধি ২%, সুদ লাফিয়ে ৩ থেকে ৮% হলো। ঋণ স্থির রাখতে যে উদ্বৃত্ত লাগে, তা জিডিপির ১ থেকে বেড়ে হয় ৬% (পৃ. ৪৯২)। খুব কম সরকারই তা পারে। ২০১২ সালে ইউরোপীয় কেন্দ্রীয় ব্যাংকের প্রধানের স্পষ্ট প্রতিশ্রুতি ইতালি ও স্পেনের এমন ঘূর্ণি থামিয়েছিল (পৃ. ৪৯৩–৪৯৪)।",
+       "en": "High debt turns bad when fear sets in. Lenders ask for more interest, the bill grows, and the fear looks justified. In one calculation debt is 100% of GDP, growth is 2% and the interest rate jumps from 3 to 8%. The surplus needed to hold debt steady goes from 1 to 6% of GDP (p. 492). Few governments can do that. In 2012 a clear promise by the head of the European Central Bank ended such a spiral for Italy and Spain (pp. 493–494)."
+      },
+      {
+       "bn": "ঘূর্ণি না থামলে পথ থাকে দুটি: খেলাপি হওয়া (default), নয়তো টাকা ছাপানো (money finance)। দ্বিতীয়টির শেষ প্রচণ্ড মূল্যস্ফীতিতে। মানুষ মুদ্রা ছেড়ে পালাতে থাকলে সেই উৎসও শুকিয়ে যায় (পৃ. ৪৯৪–৪৯৬)।",
+       "en": "If the spiral is not stopped, two exits remain: default, or printing money. The second ends in very high inflation, and as people flee the currency even that source dries up (pp. 494–496)."
+      },
+      {
+       "bn": "বাজেট পড়ার সময় আরও দুটি কথা কাজে লাগে। মন্দায় কর আদায় কমে, তাই ঘাটতির একাংশ আসলে কেবল বাণিজ্যচক্রের ফল (পৃ. ৪৮৯–৪৯০)। আর যুদ্ধ বা দুর্যোগের খরচ ধার করে মেটানোই ভালো, তাতে বোঝাটা অনেক বছরে ছড়িয়ে যায় (পৃ. ৪৯০–৪৯২)।",
+       "en": "Two smaller points help when reading a budget. In a recession tax receipts fall, so part of the deficit is only the business cycle at work (pp. 489–490). And wars or disasters are better paid for with borrowing, which spreads the cost over many years (pp. 490–492)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। ঋণ জিডিপির ৫০%, প্রকৃত সুদ ৫%, প্রবৃদ্ধি ৩%। অনুপাত যাতে না বাড়ে, সরকারের দরকার ৫০-এর ২%, অর্থাৎ জিডিপির ১% প্রাথমিক উদ্বৃত্ত।",
+       "en": "These figures are invented. Debt is 50% of GDP, the real interest rate is 5% and growth is 3%. To stop the ratio rising the government needs a primary surplus of 2% of 50, or 1% of GDP."
+      },
+      {
+       "bn": "এবার ধরুন সুদ ১%, প্রবৃদ্ধি ৫%। একই ঋণ নিয়ে এখন জিডিপির ২% প্রাথমিক ঘাটতি চিরদিন চালানো যায়, অনুপাত বাড়ে না। দুই দেশের ঋণ সমান, কিন্তু সমস্যা সমান নয়। দ্বিতীয় দেশের প্রবৃদ্ধি ১%-এ নামলে, সেই আরামের ঘাটতিই প্রতি বছর অনুপাতে যোগ করবে ২ বিন্দু।",
+       "en": "Now let the interest rate be 1% and growth 5%. The same debt allows a primary deficit of 2% of GDP for ever without the ratio rising. The two countries owe the same amount but do not face the same problem. If the second country's growth falls to 1%, its comfortable deficit adds 2 points to the ratio every year."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "ঘাটতিতে কি আদৌ কিছু আসে যায়? ডেভিড রিকার্ডোর ধারণাটি নতুন করে তোলেন রবার্ট ব্যারো: মানুষ ভবিষ্যতের কর আগেই দেখতে পায়, তাই কর কমলে পুরোটাই জমিয়ে ফেলে (Ricardian equivalence)। লেখক একে গুরুত্ব দেন, তবে আক্ষরিক অর্থে নেন না: মানুষ ভাবে বিল আসবে অনেক পরে, পড়বে অন্যের ঘাড়ে (পৃ. ৪৮৮–৪৮৯)।",
+       "en": "Does a deficit matter at all? David Ricardo's idea, revived by Robert Barro, is that people foresee the future tax and save the whole tax cut. The author takes this seriously but not literally: people expect the bill to come late and to fall on others (pp. 488–489)."
+      },
+      {
+       "bn": "২০১৯ সালের এক বক্তৃতায় ব্লঁশার দেখান, যুক্তরাষ্ট্রের ইতিহাসে নিরাপদ সুদ প্রবৃদ্ধির চেয়ে কম থাকাই স্বাভাবিক, তাই ঋণের খরচ আশঙ্কার চেয়ে কম হতে পারে। সঙ্গে বলেন, এটি বেশি ঋণের পক্ষে যুক্তি নয়, কারণ আস্থা হারানোর ঝুঁকি থেকেই যায়। তাঁর লেখার পর সুদের হার বেড়েছে।",
+       "en": "In a 2019 lecture Blanchard showed that safe interest rates below growth have been normal in American history, so debt may cost less than feared. He added that this was no argument for more debt, because a loss of confidence can still strike. Rates have risen since he wrote."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "ঋণের অনুপাত, সুদ ও প্রবৃদ্ধি একসঙ্গে দেখুন, কখনো একা একটি নয়।",
+       "en": "Watch the debt ratio, the interest rate and growth together, never one alone."
+      },
+      {
+       "bn": "ধার করুন যুদ্ধ, দুর্যোগ ও ভালো সরকারি বিনিয়োগের জন্য, আর রোজকার খরচ চালান রোজকার করে।",
+       "en": "Borrow for war, disaster and good public investment, and use ordinary taxes for ordinary spending."
+      },
+      {
+       "bn": "ঋণ কমান ভালো বছরে ধীরে ধীরে, খারাপ বছরে হঠাৎ করে নয়।",
+       "en": "Reduce debt steadily in good years instead of abruptly in bad ones."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: ২০২৪–২৫ সালে জিডিপির ৪১% সরকারি ঋণ বাংলাদেশের জন্য খুব বেশি নয়। বিশ্বব্যাংক ও আইএমএফ ঋণসংকটের ঝুঁকি বলছে মাঝারি। দুর্বল জায়গা আয়। কর এসেছে জিডিপির মাত্র ৬.৮%, তাই ছোট থালার বড় অংশ খেয়ে ফেলে সুদ। দেশি ঋণের প্রায় ২৯.৭% শোধ করতে হবে এক বছরের মধ্যে, তখন বাজার যে সুদ চাইবে তাতেই নতুন করে ধার নিতে হবে। নিরাপত্তার জন্য কোনো একটি খরচ কমানোর চেয়ে রাজস্ব বাড়ানো বেশি কাজে দেবে।",
+       "en": "Our own comment: at 41% of GDP in 2024–25 Bangladesh's public debt is not high, and the World Bank and IMF rate the risk of distress as moderate. The weak point is income. Taxes brought in only 6.8% of GDP, so interest takes a large bite of a small meal. About 29.7% of domestic debt falls due within a year and must be refinanced at whatever rate the market then asks. Raising revenue would do more for safety than any single spending cut."
+      }
+     ],
+     "src": {
+      "t": "World Bank and IMF, Joint Debt Sustainability Analysis for Bangladesh, January 2026",
+      "u": "https://documents1.worldbank.org/curated/en/099031026152040124/pdf/BOSIB-1ddb40f3-1fc8-4fac-a7e3-3453630474f8.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Blanchard, Olivier (2019) Public Debt and Low Interest Rates, American Economic Review, 109(4), pp. 1197–1229.",
+       "en": "Blanchard, Olivier (2019) Public Debt and Low Interest Rates, American Economic Review, 109(4), pp. 1197–1229."
+      },
+      {
+       "bn": "World Bank and International Monetary Fund (2026) Joint Debt Sustainability Analysis for Bangladesh, January 2026.",
+       "en": "World Bank and International Monetary Fund (2026) Joint Debt Sustainability Analysis for Bangladesh, January 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "প্রাথমিক ঘাটতি",
+      "en": "Primary deficit"
+     },
+     "meaning": {
+      "bn": "সুদ বাদে খরচ থেকে কর বাদ",
+      "en": "spending less taxes, without interest"
+     }
+    },
+    {
+     "term": {
+      "bn": "ঋণ-জিডিপি অনুপাত",
+      "en": "Debt ratio"
+     },
+     "meaning": {
+      "bn": "সরকারি ঋণকে জিডিপি দিয়ে ভাগ",
+      "en": "public debt divided by GDP"
+     }
+    },
+    {
+     "term": {
+      "bn": "চক্র-সমন্বিত ঘাটতি",
+      "en": "Cyclically adjusted deficit"
+     },
+     "meaning": {
+      "bn": "উৎপাদন স্বাভাবিক থাকলে ঘাটতি যত হতো",
+      "en": "the deficit there would be at normal output"
+     }
+    },
+    {
+     "term": {
+      "bn": "কর মসৃণ রাখা",
+      "en": "Tax smoothing"
+     },
+     "meaning": {
+      "bn": "করের হার স্থির রেখে অস্বাভাবিক খরচে ধার করা",
+      "en": "keeping tax rates steady and borrowing for unusual costs"
+     }
+    }
+   ],
+   "related": [
+    "t-debt",
+    "x-bddebt",
+    "x-sovdm",
+    "t-fis"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 22, pp. 479–500. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "monetary-policy-and-inflation-targets",
+   "type": "topic",
+   "title": {
+    "bn": "মুদ্রানীতি ও মূল্যস্ফীতির লক্ষ্য",
+    "en": "Monetary policy and inflation targets"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "503–521",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "২০০৮ সালের সংকটের আগে কেন্দ্রীয় ব্যাংকাররা ভাবতেন, রেসিপি পাওয়া গেছে: মূল্যস্ফীতির একটি লক্ষ্য ঠিক করো, সুদের হার নাড়াও, বাকিটা নিজেই হবে। ধনী দেশের গড় মূল্যস্ফীতি ১৯৮১ সালের ১০.৫% থেকে ২০১৮ সালে নেমেছিল ২.৩%-এ (পৃ. ৫০৯)। সংকট দেখাল, রেসিপিতে কিছু জিনিস বাদ ছিল। কী টিকে আছে আর কী নিয়ে আবার প্রশ্ন, এই অধ্যায় তা-ই দেখে।",
+       "en": "Before the 2008 crisis central bankers thought they had found the recipe: name an inflation target, adjust the interest rate, and the rest will follow. Average inflation in rich countries had come down from 10.5% in 1981 to 2.3% in 2018 (p. 509). The crisis showed that the recipe left things out. This chapter reviews what still holds and what is open again."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আগের রেসিপিতে লক্ষ্য ছিল অর্থের পরিমাণ। তা ব্যর্থ হয়, কারণ মানুষ কত অর্থ হাতে রাখতে চায় তা বারবার বদলাত, ফলে অর্থের বৃদ্ধি দেখে দাম বোঝা যেত না (পৃ. ৫০৫–৫০৭)। মূল্যস্ফীতির লক্ষ্যমাত্রা (inflation targeting) সরাসরি আসল লক্ষ্যে তাকায়। কেন্দ্রীয় ব্যাংক মূল্যস্ফীতি স্থির রাখতে পারলে উৎপাদনও সম্ভাব্য স্তরের কাছে থাকে। ধাক্কায় দুটি আলাদা দিকে গেলে ব্যাংক লক্ষ্যে ফেরে ধীরে ধীরে (পৃ. ৫০৭)।",
+       "en": "An older recipe set a target for the quantity of money. It failed because people kept changing how much money they wished to hold, so money growth stopped being a guide to prices (pp. 505–507). Inflation targeting looks at the goal directly. If the central bank succeeds in keeping inflation steady, output also stays near its potential. When shocks push the two apart, the bank returns to target gradually (p. 507)."
+      },
+      {
+       "bn": "জন টেলর এটিকে সহজ একটি নিয়মে রূপ দেন, নাম টেলর নিয়ম (Taylor rule)। মূল্যস্ফীতি লক্ষ্যের ওপরে গেলে সুদ বাড়াও, বেকারত্ব স্বাভাবিক হারের ওপরে গেলে কমাও। তবে মূল্যস্ফীতি যত বাড়ে, সুদ বাড়াতে হবে তার চেয়ে বেশি। নইলে যখন প্রকৃত সুদ বাড়ার কথা, তখনই তা কমে যাবে (পৃ. ৫০৮)।",
+       "en": "John Taylor turned this into a simple rule. Raise the interest rate when inflation is above target and lower it when unemployment is above its natural rate. The response to inflation must be more than one for one. Otherwise the real rate falls just when it should rise (p. 508)."
+      },
+      {
+       "bn": "লক্ষ্য কত নিচে রাখা উচিত? মূল্যস্ফীতি সময় ও শ্রম নষ্ট করে, করের হিসাব বিকৃত করে, মানুষকে বিভ্রান্ত করে, আর প্রায়ই অস্থির হয়ে ওঠে (পৃ. ৫০৯–৫১১)। আবার অল্প মূল্যস্ফীতিতে আপেক্ষিক মজুরি সহজে মানিয়ে নেয়, মন্দায় সুদ কমানোর জায়গাও থাকে (পৃ. ৫১২–৫১৩)। বেশির ভাগ কেন্দ্রীয় ব্যাংক বেছেছে ২%। লেখকের ঝোঁক আরও ওপরে, ৪%-এর দিকে, কারণ শূন্য সুদের তলা কত ক্ষতি করতে পারে সংকট তা দেখিয়েছে (পৃ. ৫১৩–৫১৪)।",
+       "en": "How low should the target be? Inflation wastes time and effort, distorts taxes, confuses people and tends to become erratic (pp. 509–511). A little of it helps relative wages adjust and leaves room to cut rates in a slump (pp. 512–513). Most central banks chose 2%. The author leans towards a higher figure, about 4%, because the crisis showed how costly the zero floor is (pp. 513–514)."
+      },
+      {
+       "bn": "ওই তলায় পৌঁছে কেন্দ্রীয় ব্যাংকগুলো বিপুল পরিমাণে দীর্ঘমেয়াদি বন্ড কেনে, একে বলে পরিমাণগত শিথিলতা (quantitative easing)। যুক্তরাষ্ট্রের মুদ্রাভিত্তি (monetary base) ২০০৮ সালের ৮৫০ বিলিয়ন ডলার থেকে ২০১৫ সালে হয় ৪,০০০ বিলিয়ন ডলার (পৃ. ৫১৪–৫১৫)।",
+       "en": "At that floor central banks bought long-term bonds on a vast scale, which is called quantitative easing. The American monetary base went from $850 billion in 2008 to $4,000 billion in 2015 (pp. 514–515)."
+      },
+      {
+       "bn": "শেষ অংশ আর্থিক স্থিতিশীলতা। বাড়ির দামের বুদ্‌বুদ ঠেকাতে সুদের হার ভোঁতা অস্ত্র। বেশি নিশানা মেলে অন্য কিছু হাতিয়ারে: বাড়ির দামের তুলনায় ঋণের সীমা, তেজি সময়ে ব্যাংকের বেশি মূলধন, কিছু পুঁজিপ্রবাহে নিয়ন্ত্রণ। এগুলোর নাম সামষ্টিক সতর্কতামূলক হাতিয়ার (macroprudential tools) (পৃ. ৫১৭–৫১৯)।",
+       "en": "The last piece is financial stability. The interest rate is a blunt tool against a housing bubble. Better aimed tools include limits on the size of a loan relative to the house, higher capital for banks in booms, and controls on some capital flows. They are known as macroprudential tools (pp. 517–519)."
+      },
+      {
+       "bn": "এসবের পেছনে আছে কেন্দ্রীয় ব্যাংকের সবচেয়ে পুরোনো কাজ: সবাই যখন ভয়ে হাত গুটিয়ে নেয়, তখন সুস্থ ব্যাংককে ধার দেওয়া (lender of last resort) (পৃ. ৫১৭)। এটি না থাকলে একটি গুজবও পতন ডেকে আনতে পারে।",
+       "en": "Behind all this stands the oldest job of a central bank: lending to sound banks when everyone else is afraid to (p. 517). Without it a rumour can become a collapse."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "সংখ্যাগুলো কাল্পনিক। নিরপেক্ষ প্রকৃত সুদ ২%, লক্ষ্য ৩%। ব্যাংকের নিয়ম: নামিক সুদ সমান ৫% যোগ মূল্যস্ফীতির ব্যবধানের ১.৫ গুণ, তা থেকে বেকারত্বের ব্যবধান বাদ। মূল্যস্ফীতি হলো ৭%, বেকারত্ব স্বাভাবিকের চেয়ে ১ বিন্দু বেশি। নিয়ম বলে ৫ যোগ ৬ বাদ ১, অর্থাৎ ১০%, প্রকৃত সুদ ৩%।",
+       "en": "These figures are invented. The neutral real rate is 2% and the target is 3%. The bank follows a rule: nominal rate equals 5% plus 1.5 times the inflation gap, minus the unemployment gap. Inflation reaches 7% and unemployment is 1 point above normal. The rule gives 5 plus 6 minus 1, or 10%, and a real rate of 3%."
+      },
+      {
+       "bn": "ধরুন ব্যাংক ১.৫-এর বদলে ০.৫ ব্যবহার করল। তখন সুদ হবে ৬%, মূল্যস্ফীতির চেয়ে কম। প্রকৃত সুদ বিয়োগ ১%, ধার সস্তা মনে হবে, মূল্যস্ফীতি আরও চড়বে। ব্যাংক সুদ বাড়িয়েও আসলে নীতি ঢিলে করল।",
+       "en": "Suppose the bank used 0.5 instead of 1.5. It would set 6%, below inflation. The real rate would be minus 1%, borrowing would look cheap and inflation would climb further. The bank would have raised its rate and still loosened policy."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "নতুন হাতিয়ার কি পুরোনোর জায়গা নিতে পারে? বেন বার্নানকি ২০২০ সালে হিসাব করেন, নিরপেক্ষ নামিক সুদ ২ থেকে ৩% হলে বন্ড কেনা ও আগাম নির্দেশনা মিলে প্রায় ৩ বিন্দু সুদ কমানোর সমান কাজ করে, হার আরও কম হলে তার চেয়ে কম। এই হিসাবে ৪% লক্ষ্যের তাড়া কমে যায়।",
+       "en": "Do the new tools replace the old ones? Ben Bernanke estimated in 2020 that bond purchases and guidance together are worth about 3 points of rate cuts when the neutral nominal rate is between 2 and 3%, and less when it is lower. On that view a 4% target is less urgent."
+      },
+      {
+       "bn": "নিয়ম কি অক্ষরে অক্ষরে মানতে হবে? ফেডারেল রিজার্ভ কয়েকটি নীতি-নিয়ম মিলিয়ে দেখে, কিন্তু কোনোটিই যন্ত্রের মতো মানে না। কারণ তথ্য পরে সংশোধিত হয়, আর কোনো সূত্রেই সব ধাক্কা ধরা পড়ে না।",
+       "en": "Should rules bind? The Federal Reserve compares several policy rules but does not follow any of them mechanically, because data are revised and no formula covers every shock."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "নীতির বিচার করুন প্রকৃত সুদ দিয়ে, নামিক সুদ দিয়ে নয়।",
+       "en": "Judge policy by the real interest rate, not the nominal one."
+      },
+      {
+       "bn": "লক্ষ্যটি স্পষ্ট করে বলুন, আর প্রতিবার ব্যর্থতার ব্যাখ্যা দিন।",
+       "en": "State the target plainly and explain every miss."
+      },
+      {
+       "bn": "আর্থিক স্থিতিশীলতার স্পষ্ট দায়িত্ব দিন একটি সংস্থাকে।",
+       "en": "Give one body clear responsibility for financial stability."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: নভেম্বর ২০২৬-এ নীতি হার ৯.৫০%, মূল্যস্ফীতি ৭.৯৭%। অর্থাৎ বাংলাদেশে প্রকৃত নীতি হার ছিল প্রায় ১.৫%। হারটি ধনাত্মক, যা কাছের অতীতে অনেকটা সময় ছিল না। তাই সুদ কমানো উচিত ধীরে। তবে খাদ্যবহির্ভূত মূল্যস্ফীতি তখনও ৯.২৬%। কতবার হার বদলাল তা গোনার চেয়ে মানুষ যে দামের মুখোমুখি হন তার সঙ্গে হার মেলানো ভালো অভ্যাস। খেলাপি ঋণও দেখায়, সুদের হারের পাশে ব্যাংক তদারকি কেন জরুরি।",
+       "en": "Our own comment: with the policy rate at 9.50% and inflation at 7.97% in November 2026, the real policy rate in Bangladesh was about 1.5%. That is positive, which it was not for much of the recent past, and it argues for cutting slowly. But non-food inflation was still 9.26%. Comparing the rate with prices people actually face is a better habit than counting rate changes. Bad loans also show why bank supervision has to stand beside the interest rate."
+      }
+     ],
+     "src": {
+      "t": "UNB, inflation eases in November (BBS data), 7 December 2026",
+      "u": "https://unb.com.bd/category/Business/inflation-eases-in-november-12-month-average-falls-to-863-pc/202220"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Bernanke, Ben S. (2020) The New Tools of Monetary Policy, American Economic Review, 110(4), pp. 943–983.",
+       "en": "Bernanke, Ben S. (2020) The New Tools of Monetary Policy, American Economic Review, 110(4), pp. 943–983."
+      },
+      {
+       "bn": "Board of Governors of the Federal Reserve System, Policy Rules and How Policymakers Use Them.",
+       "en": "Board of Governors of the Federal Reserve System, Policy Rules and How Policymakers Use Them."
+      },
+      {
+       "bn": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026.",
+       "en": "Bangladesh Bank (2026) Monetary Policy Statement, October–December 2026, 30 September 2026."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "মূল্যস্ফীতির লক্ষ্যমাত্রা",
+      "en": "Inflation targeting"
+     },
+     "meaning": {
+      "bn": "ঘোষিত মূল্যস্ফীতির দিকে সরাসরি চালিত নীতি",
+      "en": "policy aimed directly at an announced inflation rate"
+     }
+    },
+    {
+     "term": {
+      "bn": "টেলর নিয়ম",
+      "en": "Taylor rule"
+     },
+     "meaning": {
+      "bn": "মূল্যস্ফীতি ও বেকারত্বের সঙ্গে নীতি হারের সূত্র",
+      "en": "a formula linking the policy rate to inflation and unemployment"
+     }
+    },
+    {
+     "term": {
+      "bn": "পরিমাণগত শিথিলতা",
+      "en": "Quantitative easing"
+     },
+     "meaning": {
+      "bn": "কেন্দ্রীয় ব্যাংকের বড় অঙ্কের বন্ড কেনা",
+      "en": "large bond purchases by the central bank"
+     }
+    },
+    {
+     "term": {
+      "bn": "সামষ্টিক সতর্কতামূলক হাতিয়ার",
+      "en": "Macroprudential tools"
+     },
+     "meaning": {
+      "bn": "পুরো আর্থিক ব্যবস্থা রক্ষার বিধি",
+      "en": "rules that protect the financial system as a whole"
+     }
+    }
+   ],
+   "related": [
+    "x-monetary",
+    "x-cb",
+    "t-pt",
+    "x-bdmon"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 23, pp. 503–521. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  },
+  {
+   "slug": "story-of-macroeconomics",
+   "type": "topic",
+   "title": {
+    "bn": "সামষ্টিক অর্থনীতির গল্প",
+    "en": "The story of macroeconomics"
+   },
+   "authors": "Olivier Blanchard",
+   "bookPages": "525–539",
+   "sections": [
+    {
+     "id": "explain",
+     "h": {
+      "bn": "ব্যাখ্যা",
+      "en": "Explanation"
+     },
+     "p": [
+      {
+       "bn": "এই বইয়ের মডেলগুলো দেখে মনে হয় সব মীমাংসিত। আসলে এগুলো খুব পুরোনো নয়, আর এসেছে তর্কের ভেতর দিয়ে। শেষ অধ্যায় সেই গল্প বলে, মহামন্দা থেকে ২০০৮ সালের সংকট পর্যন্ত। গল্পটি পড়া দরকার, কারণ প্রতিটি ঝগড়া আজকের হাতিয়ারে কিছু না কিছু রেখে গেছে।",
+       "en": "The models in this book look settled. They are not old, and they were won in argument. The closing chapter tells that story, from the Great Depression to the crisis of 2008. It is worth reading because each quarrel left something behind in the tools we use now."
+      }
+     ]
+    },
+    {
+     "id": "how",
+     "h": {
+      "bn": "কীভাবে কাজ করে",
+      "en": "How it works"
+     },
+     "p": [
+      {
+       "bn": "আধুনিক সামষ্টিক অর্থনীতির শুরু ১৯৩৬ সালে, জন মেনার্ড কেইনসের জেনারেল থিওরি দিয়ে। মহামন্দার কোনো সর্বসম্মত ব্যাখ্যা তখন ছিল না। কেইনস দিলেন চাহিদা, গুণক আর মানুষের মেজাজ যে বিনিয়োগকে চালায়, এই ধারণার ওপর গড়া একটি ব্যাখ্যা (পৃ. ৫২৬)।",
+       "en": "Modern macroeconomics begins in 1936 with John Maynard Keynes's General Theory. Economists had no agreed explanation of the Depression. Keynes offered one built on demand, the multiplier, and the idea that moods shape investment (p. 526)."
+      },
+      {
+       "bn": "১৯৫০-এর দশকের শুরুতে বেশির ভাগ অর্থনীতিবিদ একটি মিশ্রণ মেনে নেন: স্বল্প মেয়াদে কেইনস, দীর্ঘ মেয়াদে পুরোনো ধারণা। এর নাম নব্যধ্রুপদি সংশ্লেষণ (neoclassical synthesis) (পৃ. ৫২৬–৫২৭)। জন হিকস ও অ্যালভিন হ্যানসেন দেন আইএস-এলএম চিত্র। অন্যরা যোগ করেন ভোগ, বিনিয়োগ, অর্থ ও প্রবৃদ্ধির তত্ত্ব। লরেন্স ক্লাইন ১৬টি সমীকরণে বানান মার্কিন অর্থনীতির শুরুর দিকের একটি পরিসংখ্যান মডেল (পৃ. ৫২৭)।",
+       "en": "By the early 1950s most economists accepted a blend: Keynes for the short run, older ideas for the long run. It was called the neoclassical synthesis (pp. 526–527). John Hicks and Alvin Hansen gave it the IS-LM diagram. Others added theories of consumption, investment, money and growth, and Lawrence Klein built an early statistical model of the American economy with 16 equations (p. 527)."
+      },
+      {
+       "bn": "এরপর আসে মুদ্রাবাদীদের (monetarists) চ্যালেঞ্জ। ১৯৬৩ সালে মিল্টন ফ্রিডম্যান ও আনা শোয়ার্টজ দেখান, আমেরিকার ইতিহাসে, এমনকি মহামন্দাতেও, অর্থের ভূমিকা ছিল বিরাট। সূক্ষ্মভাবে হাল ধরার মতো জ্ঞান সরকারের আছে কি না, তা নিয়েও ফ্রিডম্যানের সন্দেহ ছিল (পৃ. ৫২৮)। এডমন্ড ফেলপসের সঙ্গে তাঁর সতর্কবাণী ছিল, মূল্যস্ফীতি দিয়ে স্থায়ী চাকরি কেনা যায় না। তা শিগগিরই সত্য প্রমাণিত হয় (পৃ. ৫২৯)।",
+       "en": "Then came the challenge of the monetarists. Milton Friedman and Anna Schwartz argued in 1963 that money had mattered greatly in American history, even in the Depression. Friedman also doubted that governments knew enough to steer closely (p. 528). His warning, with Edmund Phelps, that inflation could not buy lasting jobs was soon proved right (p. 529)."
+      },
+      {
+       "bn": "১৯৭০-এর দশকে রবার্ট লুকাস, টমাস সার্জেন্ট ও রবার্ট ব্যারো আরও এগোন। মানুষ যদি সামনে ভেবে চলে, তবে অতীতের তথ্যে বানানো মডেল বলতে পারে না নতুন নীতিতে কী হবে, কারণ মানুষ আচরণ বদলে ফেলবে। এটিই লুকাসের সমালোচনা (Lucas critique) (পৃ. ৫২৯–৫৩১)। কেইনসপন্থীরা জবাবে দেখান, মজুরি ও দাম একেক সময়ে একেকটি ঠিক হয় বলে মানুষ যুক্তিশীল হলেও চাহিদার জোর থাকে (পৃ. ৫৩২)।",
+       "en": "In the 1970s Robert Lucas, Thomas Sargent and Robert Barro went further. If people think ahead, a model fitted to the past cannot tell you what a new policy will do, since people will change their behaviour. This is the Lucas critique (pp. 529–531). Keynesians replied by showing that wages and prices set at different times keep demand powerful even when people are rational (p. 532)."
+      },
+      {
+       "bn": "এরপর কাজ চলে তিন ধারায়। এডওয়ার্ড প্রেসকট ও অন্যরা বাণিজ্যচক্র ব্যাখ্যা করেন প্রযুক্তির ওঠানামা দিয়ে। নতুন কেইনসীয়রা (New Keynesians) দেখেন মজুরি ও দাম কেন সহজে নড়ে না। পল রোমার ও লুকাস ফেরেন প্রবৃদ্ধির প্রশ্নে (পৃ. ৫৩৩–৫৩৪)। ২০০০-এর দশকে টুকরোগুলো জোড়া লেগে তৈরি হয় ডিএসজিই (DSGE) নামের মডেল, যা কেন্দ্রীয় ব্যাংকগুলো ব্যবহার করে (পৃ. ৫৩৫–৫৩৬)।",
+       "en": "Three lines of work followed. Edward Prescott and others explained cycles by changes in technology. New Keynesians studied why wages and prices are sticky. Paul Romer and Lucas returned to growth (pp. 533–534). By the 2000s the pieces had been joined into models that carry the name DSGE and are used by central banks (pp. 535–536)."
+      },
+      {
+       "bn": "তারপর এল সংকট। আর্থিক ব্যবস্থা যে এত ভয়াবহভাবে ভেঙে পড়তে পারে, বেশির ভাগ অর্থনীতিবিদ তা দেখেননি (পৃ. ৫৩৬)। লেখকের শিক্ষা: সাধারণ ধাক্কা অর্থনীতি নিজেই সামলে নেয়, কিন্তু খুব বড় ধাক্কা এমন শক্তি জাগাতে পারে, যা অবস্থা আরও খারাপ করে (পৃ. ৫৩৭)।",
+       "en": "Then the crisis came, and most economists had not seen that the financial system could fail so badly (p. 536). The lesson the author draws is that economies recover from ordinary shocks, but a very large one may set off forces that make things worse (p. 537)."
+      }
+     ]
+    },
+    {
+     "id": "example",
+     "h": {
+      "bn": "নতুন একটি উদাহরণ",
+      "en": "A new worked example"
+     },
+     "p": [
+      {
+       "bn": "ঘটনাটি কাল্পনিক। একটি শহরের বাস কোম্পানি দেখল, আগে ভাড়া ৫% বাড়লে যাত্রী কমেছে ২%। এবার তারা ভাড়া ৪০% বাড়াবে, হিসাব করল যাত্রী কমবে ১৬%।",
+       "en": "This case is invented. In one town a bus company sees that whenever fares rose by 5% in the past, passengers fell by 2%. It plans a rise of 40% and forecasts a fall of 16%."
+      },
+      {
+       "bn": "কিন্তু আগের বাড়তিগুলো ছিল ছোট, মানুষ ভেবেছিল সাময়িক। এক লাফে স্থায়ীভাবে ভাড়া বাড়লে মানুষ মোটরসাইকেল কেনে, ভাগে গাড়ি নেয়, বাসা বদলায়। যাত্রী কমে গেল অর্ধেক। পুরোনো সংখ্যাগুলো ঠিক ছিল, পূর্বাভাস ভুল, কারণ খেলার নিয়মই বদলে গেছে। বাসের লাইনে দাঁড়িয়ে এটিই লুকাসের সমালোচনা।",
+       "en": "But past rises were small and seen as temporary. A permanent jump makes people buy motorcycles, share rides or move house, and half the passengers leave. The old numbers were accurate and the forecast was wrong, because the rule of the game had changed. That is the Lucas critique in a bus queue."
+      }
+     ]
+    },
+    {
+     "id": "debates",
+     "h": {
+      "bn": "মূল বিতর্ক",
+      "en": "Main debates"
+     },
+     "p": [
+      {
+       "bn": "একটি বিরাট মডেলেই কি চলে? ২০১৭ সালে ব্লঁশারের উত্তর, না। তিনি অন্তত পাঁচ রকম মডেলের কথা বলেন, যেমন ভিত্তি বোঝার, নীতির, শেখানোর ও পূর্বাভাসের। একটির কাজ দিয়ে আরেকটির বিচার করা উচিত নয়। ডিএসজিই মডেলের নির্মাতাদের তিনি আরও বিনয়ী হতে ও অন্য ধারার কাজের দিকে তাকাতে বলেন।",
+       "en": "Is one grand model enough? Blanchard argued in 2017 that it is not. He listed at least five kinds, among them models for foundations, for policy, for teaching and for forecasting, and said none should be judged by another's job. He asked builders of DSGE models to be more modest and more open to other work."
+      },
+      {
+       "bn": "কেউ কেউ সংকটকে দেখেন কেইনসের প্রত্যাবর্তন হিসেবে। সারওয়াত জাহান ও সহকর্মীদের লেখা আইএমএফের একটি পরিচিতি নিবন্ধে আছে, ১৯৭০-এর দশকে মূল্যস্ফীতি ও বেকারত্ব একসঙ্গে বাড়লে তাঁর ধারণা জনপ্রিয়তা হারায়। ২০০৮ সালের মন্দা ঠেকাতে সরকারগুলো খরচ বাড়ালে তা আবার ফিরে আসে।",
+       "en": "Others see the crisis as a revival of Keynes. An IMF primer by Sarwat Jahan and colleagues says his ideas lost favour in the 1970s, when inflation and unemployment rose together, and came back when governments fought the slump of 2008 with spending."
+      }
+     ]
+    },
+    {
+     "id": "lessons",
+     "h": {
+      "bn": "নীতিগত শিক্ষা",
+      "en": "Policy lessons"
+     },
+     "l": [
+      {
+       "bn": "মডেলের উত্তর কাজে লাগানোর আগে জিজ্ঞেস করুন, এটি কোন প্রশ্নের জন্য বানানো।",
+       "en": "Ask what question a model was built to answer before using its answer."
+      },
+      {
+       "bn": "নতুন নীতিতে মানুষ সাড়া দেবে, এটা ধরে নিন। পুরোনো ধারা টেনে লম্বা করবেন না।",
+       "en": "Expect people to react to a new policy, so do not simply extend old trends."
+      },
+      {
+       "bn": "সাধারণ ওঠানামার পাশাপাশি বিরল কিন্তু বড় ধাক্কার জন্যও প্রস্তুত থাকুন।",
+       "en": "Prepare for rare, large shocks as well as for ordinary cycles."
+      }
+     ]
+    },
+    {
+     "id": "bangladesh",
+     "h": {
+      "bn": "বাংলাদেশের জন্য প্রাসঙ্গিকতা",
+      "en": "Relevance to Bangladesh"
+     },
+     "p": [
+      {
+       "bn": "আমাদের নিজস্ব মন্তব্য: এই ইতিহাসের একটি ছোট সংস্করণ বাংলাদেশেও ঘটেছে। বাংলাদেশ ব্যাংক চলত অর্থের পরিমাণ ধরে। জুলাই ২০২৩-এ আসে সুদের হারভিত্তিক কাঠামো, ধনী দেশগুলো একই বদল করার অনেক পরে। বাইরে থেকে আনা মডেলে এখনও দেশের বাস্তবতা বসাতে হয়: অনানুষ্ঠানিক কাজ, প্রবাসী আয়, দুর্বল ব্যাংক। এই অধ্যায় থেকে ধার নেওয়ার মতো সেরা অভ্যাস হলো, নিজের দেশের তথ্যে মডেল যাচাই করা, আর না মিললে তা স্বীকার করা।",
+       "en": "Our own comment: Bangladesh lived through a small version of this history. Bangladesh Bank steered the quantity of money until it moved to an interest-rate framework in July 2023, long after the rich countries had made the same change. Imported models still need local facts, such as informal work, remittances and weak banks. The most useful habit to borrow from this chapter is testing a model against one's own country's data and admitting when it fails."
+      }
+     ],
+     "src": {
+      "t": "Bangladesh Bank, Monetary Policy Statement, October–December 2026",
+      "u": "https://www.bb.org.bd/monetaryactivity/mps/mps_q2fy27.pdf"
+     },
+     "own": true
+    },
+    {
+     "id": "sources",
+     "h": {
+      "bn": "ব্যবহৃত অন্যান্য সূত্র",
+      "en": "Other sources used"
+     },
+     "l": [
+      {
+       "bn": "Blanchard, Olivier (2018) On the Future of Macroeconomic Models, Oxford Review of Economic Policy, 34(1–2), pp. 43–54.",
+       "en": "Blanchard, Olivier (2018) On the Future of Macroeconomic Models, Oxford Review of Economic Policy, 34(1–2), pp. 43–54."
+      },
+      {
+       "bn": "Blanchard, Olivier (2017) On the Need for (At Least) Five Classes of Macro Models, Peterson Institute for International Economics, 10 April 2017.",
+       "en": "Blanchard, Olivier (2017) On the Need for (At Least) Five Classes of Macro Models, Peterson Institute for International Economics, 10 April 2017."
+      },
+      {
+       "bn": "Jahan, Sarwat, Mahmud, Ahmed Saber and Papageorgiou, Chris (2014) What Is Keynesian Economics?, Finance & Development, 51(3), International Monetary Fund.",
+       "en": "Jahan, Sarwat, Mahmud, Ahmed Saber and Papageorgiou, Chris (2014) What Is Keynesian Economics?, Finance & Development, 51(3), International Monetary Fund."
+      },
+      {
+       "bn": "The Royal Swedish Academy of Sciences (1995) Press release: the Prize in Economic Sciences 1995, Nobel Prize Outreach.",
+       "en": "The Royal Swedish Academy of Sciences (1995) Press release: the Prize in Economic Sciences 1995, Nobel Prize Outreach."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": {
+      "bn": "নব্যধ্রুপদি সংশ্লেষণ",
+      "en": "Neoclassical synthesis"
+     },
+     "meaning": {
+      "bn": "স্বল্প মেয়াদে কেইনস, দীর্ঘ মেয়াদে পুরোনো ধারণার মিশ্রণ",
+      "en": "Keynes for the short run joined to older ideas for the long run"
+     }
+    },
+    {
+     "term": {
+      "bn": "লুকাসের সমালোচনা",
+      "en": "Lucas critique"
+     },
+     "meaning": {
+      "bn": "নীতি বদলালে অতীতের সম্পর্ক ভেঙে যেতে পারে",
+      "en": "past relations may break when policy changes"
+     }
+    },
+    {
+     "term": {
+      "bn": "নামিক অনমনীয়তা",
+      "en": "Nominal rigidity"
+     },
+     "meaning": {
+      "bn": "মজুরি ও দামের ধীরে বদলানো",
+      "en": "wages and prices that change slowly"
+     }
+    },
+    {
+     "term": {
+      "bn": "ডিএসজিই মডেল",
+      "en": "DSGE model"
+     },
+     "meaning": {
+      "bn": "ভবিষ্যৎমুখী মানুষ ও আকস্মিক ধাক্কা নিয়ে পুরো অর্থনীতির মডেল",
+      "en": "a model of the whole economy with forward-looking people and random shocks"
+     }
+    }
+   ],
+   "related": [
+    "t-schools",
+    "x-newk",
+    "x-monetarism",
+    "x-newclass"
+   ],
+   "source": "Blanchard, Olivier (2021) Macroeconomics, 8th edition, Global Edition, Harlow: Pearson Education Limited, Chapter 24, pp. 525–539. Independent notes in the note writer's own words, with other sources listed above.",
+   "sourceUrl": "https://www.pearson.com/store/en-gb/p/macroeconomics-global-edition/P200000003748"
+  }
+ ]
+}

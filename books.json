@@ -208,6 +208,25 @@
    "licence": "All rights reserved",
    "file": "books/power-and-progress.json",
    "pages": 12
+  },
+  {
+   "slug": "macroeconomics-blanchard",
+   "type": "topic",
+   "status": "complete",
+   "title": {
+    "bn": "সামষ্টিক অর্থনীতি",
+    "en": "Macroeconomics"
+   },
+   "authors": "Olivier Blanchard",
+   "year": 2021,
+   "publisher": "Pearson Education Limited, Harlow",
+   "field": {
+    "bn": "সামষ্টিক অর্থনীতি",
+    "en": "Macroeconomics"
+   },
+   "licence": "All rights reserved",
+   "file": "books/macroeconomics-blanchard.json",
+   "pages": 16
   }
  ]
 }
